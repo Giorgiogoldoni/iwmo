@@ -216,7 +216,7 @@ def momentum_for(tickers):
   import numpy as np
   import yfinance as yf
   symbols=list(dict.fromkeys(yahoo_ticker(t) for t in tickers if t))
-  data=yf.download(symbols,period="5y",interval="1d",auto_adjust=True,group_by="ticker",threads=True,progress=False)
+  data=yf.download(symbols,period="5y",interval="1d",auto_adjust=False,group_by="ticker",threads=True,progress=False)
   if data.empty:return result
   raw={}
   for sym in symbols:
