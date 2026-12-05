@@ -638,3 +638,26 @@ Il confronto settembre–dicembre è il più utile per il prossimo audit: circa 
 Un controllo indipendente di coerenza: il Top 10 del portafoglio iShares al 30 settembre 2026 condivide 9 titoli su 10 con il Top 10 dell'indice MSCI World Momentum al 30 ottobre 2026. L'unica differenza nella fascia dei primi dieci è Lam Research nel portafoglio iShares contro Cisco nel Top 10 MSCI. Questo sostiene la qualità del proxy holdings, pur non trasformandolo nella composizione ufficiale dell'indice.
 
 La dashboard `holdings.html` ora espone il turnover storico per le sole azioni; `reviews.html` confronta i Top 10 ufficiali MSCI con la fotografia iShares di settembre e con il rank Parent proxy corrente.
+
+ 
+### Chiarimento decisivo sulla metodologia MSCI aggiornata (luglio 2025)
+
+Il PDF ufficiale MSCI di luglio 2025 chiarisce due meccanismi distinti, che non vanno confusi:
+
+1. **Buffer di selezione per rank (3.1.1):** si dà priorità ai primi 50% del numero obiettivo; poi si mantengono i componenti precedenti che ricadono nella fascia di rank dal 50% al 150% del target; se non si raggiunge il numero obiettivo, si completa seguendo il rank. Per un target 347, il modello usa priorità sui primi 174 e buffer fino al rank 521.
+2. **Turnover buffer sui pesi (3.1.2):** per un titolo mantenuto o aggiunto, se il peso passa da x a y, il peso effettivo pro forma è x + (y-x)/2. Le cancellazioni non beneficiano del buffer. Dopo il buffer, i pesi sono normalizzati al 100%, quindi si applica l'eventuale issuer cap previsto per l'indice.
+
+La revisione è trimestrale: febbraio, maggio, agosto e novembre. Il modello `parent_universe.py` resta una ricostruzione statica; la nuova pipeline `review_nov2026.py` applica entrambi i meccanismi separatamente e usa lo snapshot iShares del 30 settembre come proxy dei componenti e dei pesi precedenti alla revisione di novembre.
+
+**Issuer cap:** l'Appendice II del PDF luglio 2025 cita esplicitamente il cap del 5% per MSCI ACWI Momentum e MSCI USA Momentum. Non elenca MSCI World Momentum. Perciò il modello principale MSCI World non applica il cap 5%; la colonna cap 5% della dashboard Parent resta una sensibilità, non una regola assunta. La documentazione non permette di affermare che il cap 5% sia applicato a MSCI World Momentum.
+
+La pipeline di novembre usa:
+- Parent SWDA storico al 30 novembre 2026;
+- prezzi locali fino a T-1 mese, per il ranking della revisione;
+- 347 componenti come numero obiettivo pubblicato da MSCI al 30 novembre;
+- holdings IWMO del 30 settembre come proxy del paniere precedente;
+- holdings IWMO del 5 dicembre come portafoglio effettivo successivo alla revisione;
+- confronto tra selezione pura, buffer di rank e buffer di rank più turnover parziale del 50%.
+
+Limiti residui: il paniere precedente e i pesi sono holdings ETF, non componenti/pesi ufficiali MSCI; SWDA è proxy del Parent; mancano i tassi risk-free locali e l'ottimizzazione del fondo. La pipeline è quindi un test storico controllato, non una replica ufficiale.
+Fonte metodologia: https://www.msci.com/indexes/documents/methodology/2_MSCI_Momentum_Indexes_Methodology_20250725.pdf
