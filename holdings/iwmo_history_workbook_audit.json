@@ -1,6 +1,6 @@
 {
   "source": "holdings/IWMO_holdings_history.xlsx",
-  "generated_at": "2026-12-05T20:07:00.752508Z",
+  "generated_at": "2026-12-05T20:07:31.747172Z",
   "sheets": [
     {
       "sheet": "Current holdings",
@@ -146,213 +146,7 @@
           "6m+12m",
           "available",
           42
-        ],
-        [
-          "AAPL",
-          "APPLE",
-          "Information Technology",
-          "Equity",
-          "145694689.35",
-          "2.78258",
-          "145694689.35",
-          "420051.0",
-          "US0378331005",
-          NaN,
-          2.78258,
-          "AAPL",
-          "APPLE",
-          "US0378331005",
-          "AAPL",
-          21.56,
-          29.91,
-          26.51,
-          0.8135106939364748,
-          1.128162647115529,
-          "2026-11-04",
-          -0.422,
-          0.7032,
-          "6m+12m",
-          "available",
-          238
-        ],
-        [
-          "LLY",
-          "ELI LILLY",
-          "Health Care",
-          "Equity",
-          "144885524.85",
-          "2.76712",
-          "144885524.85",
-          "104163.0",
-          "US5324571083",
-          NaN,
-          2.76712,
-          "LLY",
-          "ELI LILLY",
-          "US5324571083",
-          "LLY",
-          43.66,
-          58.16,
-          36.63,
-          1.191974123175478,
-          1.587980963766241,
-          "2026-11-04",
-          0.2993,
-          1.2993,
-          "6m+12m",
-          "available",
-          107
-        ],
-        [
-          "ASML",
-          "ASML HOLDING",
-          "Information Technology",
-          "Equity",
-          "116081496.84",
-          "2.217",
-          "116081496.84",
-          "84851.0",
-          "NL0010273215",
-          NaN,
-          2.217,
-          "ASML",
-          "ASML HOLDING",
-          "NL0010273215",
-          "ASML.AS",
-          -5.8,
-          40.97,
-          38,
-          -0.1527002323809841,
-          1.078222932449767,
-          "2026-11-05",
-          -1.37,
-          0.4219,
-          "6m+12m",
-          "available",
-          328
-        ],
-        [
-          "CSCO",
-          "CISCO SYSTEMS INC",
-          "Information Technology",
-          "Equity",
-          "102746407.54",
-          "1.96232",
-          "102746407.54",
-          "942109.0",
-          "US17275R1023",
-          NaN,
-          1.96232,
-          "CSCO",
-          "CISCO SYSTEMS INC",
-          "US17275R1023",
-          "CSCO",
-          13.06,
-          39.17,
-          27.29,
-          0.4785605165759377,
-          1.434995824282762,
-          "2026-11-04",
-          -0.4929,
-          0.6698,
-          "6m+12m",
-          "available",
-          250
-        ],
-        [
-          "PANW",
-          "PALO ALTO NETWORKS",
-          "Information Technology",
-          "Equity",
-          "96838507.68",
-          "1.84949",
-          "96838507.68",
-          "209648.0",
-          "US6974351057",
-          NaN,
-          1.84949,
-          "PANW",
-          "PALO ALTO NETWORKS",
-          "US6974351057",
-          "PANW",
-          89.48,
-          58.76,
-          44.33,
-          2.018600080324472,
-          1.325456908612437,
-          "2026-11-04",
-          0.8677,
-          1.8677,
-          "6m+12m",
-          "available",
-          51
-        ],
-        [
-          "MRK",
-          "MERCK & CO",
-          "Health Care",
-          "Equity",
-          "90127782.0",
-          "1.72132",
-          "90127782.0",
-          "631368.0",
-          "US58933Y1055",
-          NaN,
-          1.72132,
-          "MRK",
-          "MERCK & CO",
-          "US58933Y1055",
-          "MRK",
-          32.41,
-          82.28,
-          28.2,
-          1.149207223548296,
-          2.917779316890905,
-          "2026-11-04",
-          1.3162,
-          2.3162,
-          "6m+12m",
-          "available",
-          28
-        ],
-        [
-          "RY",
-          "ROYAL BANK OF CANADA",
-          "Financials",
-          "Equity",
-          "82957090.46",
-          "1.58437",
-          "82957090.46",
-          "442259.0",
-          "CA7800871021",
-          NaN,
-          1.58437,
-          "RY",
-          "ROYAL BANK OF CANADA",
-          "CA7800871021",
-          "RY.TO",
-          15.4,
-          39.17,
-          13.81,
-          1.114713434184721,
-          2.836111862420223,
-          "2026-11-05",
-          1.2188,
-          2.2188,
-          "6m+12m",
-          "available",
-          35
         ]
-      ],
-      "date_like_values": [
-        "2027299.59",
-        "FR0000120271",
-        "US24703L2025",
-        "NO0011202772",
-        "1.202467711229222",
-        "0.8116973909620273",
-        "2026-11-04",
-        "2026-11-05"
       ]
     },
     {
@@ -414,97 +208,480 @@
           "JPMORGAN CHASE & CO",
           3.882961239643009,
           "Financials"
-        ],
-        [
-          "2026-12-05",
-          "2026-12-05T19:12:12.201934+00:00",
-          "official_blackrock_historical",
-          "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=uk-ishares&locale=en_GB&portfolioId=270051&userType=individual&asOfDate=20251231&component=holdings",
-          "PLTR",
-          NaN,
-          "PALANTIR TECHNOLOGIES INC CLASS A",
-          3.825492023715879,
-          "Information Technology"
-        ],
-        [
-          "2026-12-05",
-          "2026-12-05T19:12:12.201934+00:00",
-          "official_blackrock_historical",
-          "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=uk-ishares&locale=en_GB&portfolioId=270051&userType=individual&asOfDate=20251231&component=holdings",
-          "GE",
-          NaN,
-          "GE AEROSPACE",
-          1.882759577619362,
-          "Industrials"
-        ],
-        [
-          "2026-12-05",
-          "2026-12-05T19:12:12.201934+00:00",
-          "official_blackrock_historical",
-          "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=uk-ishares&locale=en_GB&portfolioId=270051&userType=individual&asOfDate=20251231&component=holdings",
-          "GOOGL",
-          NaN,
-          "ALPHABET INC CLASS A",
-          1.770638949744374,
-          "Communication"
-        ],
-        [
-          "2026-12-05",
-          "2026-12-05T19:12:12.201934+00:00",
-          "official_blackrock_historical",
-          "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=uk-ishares&locale=en_GB&portfolioId=270051&userType=individual&asOfDate=20251231&component=holdings",
-          "GEV",
-          NaN,
-          "GE VERNOVA INC",
-          1.603499280411809,
-          "Industrials"
-        ],
-        [
-          "2026-12-05",
-          "2026-12-05T19:12:12.201934+00:00",
-          "official_blackrock_historical",
-          "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=uk-ishares&locale=en_GB&portfolioId=270051&userType=individual&asOfDate=20251231&component=holdings",
-          "ORCL",
-          NaN,
-          "ORACLE CORP",
-          1.553088482178426,
-          "Information Technology"
-        ],
-        [
-          "2026-12-05",
-          "2026-12-05T19:12:12.201934+00:00",
-          "official_blackrock_historical",
-          "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=uk-ishares&locale=en_GB&portfolioId=270051&userType=individual&asOfDate=20251231&component=holdings",
-          "GOOG",
-          NaN,
-          "ALPHABET INC CLASS C",
-          1.472585513523202,
-          "Communication"
-        ],
-        [
-          "2026-12-05",
-          "2026-12-05T19:12:12.201934+00:00",
-          "official_blackrock_historical",
-          "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=uk-ishares&locale=en_GB&portfolioId=270051&userType=individual&asOfDate=20251231&component=holdings",
-          "SAN",
-          NaN,
-          "BANCO SANTANDER SA",
-          1.247885029468667,
-          "Financials"
         ]
       ],
-      "date_like_values": [
-        "2026-12-05",
-        "2026-12-05T19:12:12.201934+00:00",
-        "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=uk-ishares&locale=en_GB&portfolioId=270051&userType=individual&asOfDate=20251231&component=holdings",
-        "FR0000120271",
-        "US24703L2025",
-        "NO0011202772",
-        "0.2026355945428094",
-        "0.04596979242026362",
-        "0.427984842520259",
-        "0.0371506352202702",
-        "0.001430677308320241"
+      "snapshot_groups": [
+        {
+          "source_status": "legacy_unverified",
+          "source_asof": NaN,
+          "date": "2026-11-27",
+          "rows": 381,
+          "unique_tickers": 366,
+          "weight_sum": 99.65024999999997
+        },
+        {
+          "source_status": "legacy_unverified",
+          "source_asof": NaN,
+          "date": "2026-11-30",
+          "rows": 381,
+          "unique_tickers": 366,
+          "weight_sum": 99.65024999999997
+        },
+        {
+          "source_status": "legacy_unverified",
+          "source_asof": NaN,
+          "date": "2026-12-02",
+          "rows": 381,
+          "unique_tickers": 366,
+          "weight_sum": 99.65024999999997
+        },
+        {
+          "source_status": "legacy_unverified",
+          "source_asof": NaN,
+          "date": "2026-12-03",
+          "rows": 381,
+          "unique_tickers": 366,
+          "weight_sum": 99.65024999999997
+        },
+        {
+          "source_status": "legacy_unverified",
+          "source_asof": NaN,
+          "date": "2026-12-04",
+          "rows": 381,
+          "unique_tickers": 366,
+          "weight_sum": 99.65024999999997
+        },
+        {
+          "source_status": "official_blackrock",
+          "source_asof": NaN,
+          "date": "2026-12-05",
+          "rows": 8809,
+          "unique_tickers": 369,
+          "weight_sum": 2300.0006900000158
+        },
+        {
+          "source_status": "official_blackrock_historical",
+          "source_asof": NaN,
+          "date": "2026-12-05",
+          "rows": 763,
+          "unique_tickers": 592,
+          "weight_sum": 199.95046730784864
+        }
+      ],
+      "source_status_counts": {
+        "official_blackrock": 8832,
+        "legacy_unverified": 1905,
+        "official_blackrock_historical": 763
+      },
+      "source_asof_dates": [],
+      "capture_dates": [
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-05"
+      ],
+      "top10_by_snapshot": [
+        {
+          "source_status": "legacy_unverified",
+          "source_asof": NaN,
+          "capture_date": "2026-11-27",
+          "top10": [
+            {
+              "ticker": "MU",
+              "name": "MICRON TECHNOLOGY",
+              "weight_pct": 5.01562
+            },
+            {
+              "ticker": "AMD",
+              "name": "ADVANCED MICRO DEVICES",
+              "weight_pct": 4.15423
+            },
+            {
+              "ticker": "XOM",
+              "name": "EXXONMOBIL HOLDINGS CORP",
+              "weight_pct": 2.84545
+            },
+            {
+              "ticker": "JNJ",
+              "name": "JOHNSON & JOHNSON",
+              "weight_pct": 2.70447
+            },
+            {
+              "ticker": "ASML",
+              "name": "ASML HOLDING",
+              "weight_pct": 2.55901
+            },
+            {
+              "ticker": "GOOGL",
+              "name": "ALPHABET CLASS A",
+              "weight_pct": 2.38417
+            },
+            {
+              "ticker": "CSCO",
+              "name": "CISCO SYSTEMS INC",
+              "weight_pct": 1.94807
+            },
+            {
+              "ticker": "GOOG",
+              "name": "ALPHABET CLASS C",
+              "weight_pct": 1.89803
+            },
+            {
+              "ticker": "INTC",
+              "name": "INTEL CORPORATION",
+              "weight_pct": 1.83507
+            },
+            {
+              "ticker": "AMAT",
+              "name": "APPLIED MATERIAL INC",
+              "weight_pct": 1.6578
+            }
+          ]
+        },
+        {
+          "source_status": "legacy_unverified",
+          "source_asof": NaN,
+          "capture_date": "2026-11-30",
+          "top10": [
+            {
+              "ticker": "MU",
+              "name": "MICRON TECHNOLOGY",
+              "weight_pct": 5.01562
+            },
+            {
+              "ticker": "AMD",
+              "name": "ADVANCED MICRO DEVICES",
+              "weight_pct": 4.15423
+            },
+            {
+              "ticker": "XOM",
+              "name": "EXXONMOBIL HOLDINGS CORP",
+              "weight_pct": 2.84545
+            },
+            {
+              "ticker": "JNJ",
+              "name": "JOHNSON & JOHNSON",
+              "weight_pct": 2.70447
+            },
+            {
+              "ticker": "ASML",
+              "name": "ASML HOLDING",
+              "weight_pct": 2.55901
+            },
+            {
+              "ticker": "GOOGL",
+              "name": "ALPHABET CLASS A",
+              "weight_pct": 2.38417
+            },
+            {
+              "ticker": "CSCO",
+              "name": "CISCO SYSTEMS INC",
+              "weight_pct": 1.94807
+            },
+            {
+              "ticker": "GOOG",
+              "name": "ALPHABET CLASS C",
+              "weight_pct": 1.89803
+            },
+            {
+              "ticker": "INTC",
+              "name": "INTEL CORPORATION",
+              "weight_pct": 1.83507
+            },
+            {
+              "ticker": "AMAT",
+              "name": "APPLIED MATERIAL INC",
+              "weight_pct": 1.6578
+            }
+          ]
+        },
+        {
+          "source_status": "legacy_unverified",
+          "source_asof": NaN,
+          "capture_date": "2026-12-02",
+          "top10": [
+            {
+              "ticker": "MU",
+              "name": "MICRON TECHNOLOGY",
+              "weight_pct": 5.01562
+            },
+            {
+              "ticker": "AMD",
+              "name": "ADVANCED MICRO DEVICES",
+              "weight_pct": 4.15423
+            },
+            {
+              "ticker": "XOM",
+              "name": "EXXONMOBIL HOLDINGS CORP",
+              "weight_pct": 2.84545
+            },
+            {
+              "ticker": "JNJ",
+              "name": "JOHNSON & JOHNSON",
+              "weight_pct": 2.70447
+            },
+            {
+              "ticker": "ASML",
+              "name": "ASML HOLDING",
+              "weight_pct": 2.55901
+            },
+            {
+              "ticker": "GOOGL",
+              "name": "ALPHABET CLASS A",
+              "weight_pct": 2.38417
+            },
+            {
+              "ticker": "CSCO",
+              "name": "CISCO SYSTEMS INC",
+              "weight_pct": 1.94807
+            },
+            {
+              "ticker": "GOOG",
+              "name": "ALPHABET CLASS C",
+              "weight_pct": 1.89803
+            },
+            {
+              "ticker": "INTC",
+              "name": "INTEL CORPORATION",
+              "weight_pct": 1.83507
+            },
+            {
+              "ticker": "AMAT",
+              "name": "APPLIED MATERIAL INC",
+              "weight_pct": 1.6578
+            }
+          ]
+        },
+        {
+          "source_status": "legacy_unverified",
+          "source_asof": NaN,
+          "capture_date": "2026-12-03",
+          "top10": [
+            {
+              "ticker": "MU",
+              "name": "MICRON TECHNOLOGY",
+              "weight_pct": 5.01562
+            },
+            {
+              "ticker": "AMD",
+              "name": "ADVANCED MICRO DEVICES",
+              "weight_pct": 4.15423
+            },
+            {
+              "ticker": "XOM",
+              "name": "EXXONMOBIL HOLDINGS CORP",
+              "weight_pct": 2.84545
+            },
+            {
+              "ticker": "JNJ",
+              "name": "JOHNSON & JOHNSON",
+              "weight_pct": 2.70447
+            },
+            {
+              "ticker": "ASML",
+              "name": "ASML HOLDING",
+              "weight_pct": 2.55901
+            },
+            {
+              "ticker": "GOOGL",
+              "name": "ALPHABET CLASS A",
+              "weight_pct": 2.38417
+            },
+            {
+              "ticker": "CSCO",
+              "name": "CISCO SYSTEMS INC",
+              "weight_pct": 1.94807
+            },
+            {
+              "ticker": "GOOG",
+              "name": "ALPHABET CLASS C",
+              "weight_pct": 1.89803
+            },
+            {
+              "ticker": "INTC",
+              "name": "INTEL CORPORATION",
+              "weight_pct": 1.83507
+            },
+            {
+              "ticker": "AMAT",
+              "name": "APPLIED MATERIAL INC",
+              "weight_pct": 1.6578
+            }
+          ]
+        },
+        {
+          "source_status": "legacy_unverified",
+          "source_asof": NaN,
+          "capture_date": "2026-12-04",
+          "top10": [
+            {
+              "ticker": "MU",
+              "name": "MICRON TECHNOLOGY",
+              "weight_pct": 5.01562
+            },
+            {
+              "ticker": "AMD",
+              "name": "ADVANCED MICRO DEVICES",
+              "weight_pct": 4.15423
+            },
+            {
+              "ticker": "XOM",
+              "name": "EXXONMOBIL HOLDINGS CORP",
+              "weight_pct": 2.84545
+            },
+            {
+              "ticker": "JNJ",
+              "name": "JOHNSON & JOHNSON",
+              "weight_pct": 2.70447
+            },
+            {
+              "ticker": "ASML",
+              "name": "ASML HOLDING",
+              "weight_pct": 2.55901
+            },
+            {
+              "ticker": "GOOGL",
+              "name": "ALPHABET CLASS A",
+              "weight_pct": 2.38417
+            },
+            {
+              "ticker": "CSCO",
+              "name": "CISCO SYSTEMS INC",
+              "weight_pct": 1.94807
+            },
+            {
+              "ticker": "GOOG",
+              "name": "ALPHABET CLASS C",
+              "weight_pct": 1.89803
+            },
+            {
+              "ticker": "INTC",
+              "name": "INTEL CORPORATION",
+              "weight_pct": 1.83507
+            },
+            {
+              "ticker": "AMAT",
+              "name": "APPLIED MATERIAL INC",
+              "weight_pct": 1.6578
+            }
+          ]
+        },
+        {
+          "source_status": "official_blackrock",
+          "source_asof": NaN,
+          "capture_date": "2026-12-05",
+          "top10": [
+            {
+              "ticker": "MU",
+              "name": "MICRON TECHNOLOGY",
+              "weight_pct": 5.23493
+            },
+            {
+              "ticker": "MU",
+              "name": "MICRON TECHNOLOGY",
+              "weight_pct": 5.23493
+            },
+            {
+              "ticker": "MU",
+              "name": "MICRON TECHNOLOGY",
+              "weight_pct": 5.23493
+            },
+            {
+              "ticker": "MU",
+              "name": "MICRON TECHNOLOGY",
+              "weight_pct": 5.23493
+            },
+            {
+              "ticker": "MU",
+              "name": "MICRON TECHNOLOGY",
+              "weight_pct": 5.23493
+            },
+            {
+              "ticker": "MU",
+              "name": "MICRON TECHNOLOGY",
+              "weight_pct": 5.23493
+            },
+            {
+              "ticker": "MU",
+              "name": "MICRON TECHNOLOGY",
+              "weight_pct": 5.23493
+            },
+            {
+              "ticker": "MU",
+              "name": "MICRON TECHNOLOGY",
+              "weight_pct": 5.23493
+            },
+            {
+              "ticker": "MU",
+              "name": "MICRON TECHNOLOGY",
+              "weight_pct": 5.23493
+            },
+            {
+              "ticker": "MU",
+              "name": "MICRON TECHNOLOGY",
+              "weight_pct": 5.23493
+            }
+          ]
+        },
+        {
+          "source_status": "official_blackrock_historical",
+          "source_asof": NaN,
+          "capture_date": "2026-12-05",
+          "top10": [
+            {
+              "ticker": "MU",
+              "name": "MICRON TECHNOLOGY",
+              "weight_pct": 5.540823340364534
+            },
+            {
+              "ticker": "AVGO",
+              "name": "BROADCOM INC",
+              "weight_pct": 4.887585274258308
+            },
+            {
+              "ticker": "AMD",
+              "name": "ADVANCED MICRO DEVICES",
+              "weight_pct": 4.61780422093924
+            },
+            {
+              "ticker": "NVDA",
+              "name": "NVIDIA CORP",
+              "weight_pct": 4.490433883449076
+            },
+            {
+              "ticker": "MSFT",
+              "name": "MICROSOFT CORP",
+              "weight_pct": 4.284245886130772
+            },
+            {
+              "ticker": "JPM",
+              "name": "JPMORGAN CHASE & CO",
+              "weight_pct": 3.882961239643009
+            },
+            {
+              "ticker": "PLTR",
+              "name": "PALANTIR TECHNOLOGIES INC CLASS A",
+              "weight_pct": 3.825492023715879
+            },
+            {
+              "ticker": "INTC",
+              "name": "INTEL CORPORATION",
+              "weight_pct": 3.092033101651141
+            },
+            {
+              "ticker": "ASML",
+              "name": "ASML HOLDING",
+              "weight_pct": 2.697885415162057
+            },
+            {
+              "ticker": "GOOGL",
+              "name": "ALPHABET CLASS A",
+              "weight_pct": 2.69552938454478
+            }
+          ]
+        }
       ]
     },
     {
@@ -541,54 +718,9 @@
           "JP3294460005",
           "INPEX",
           0.07512
-        ],
-        [
-          "19",
-          "HK0019000162",
-          "SWIRE PACIFIC LTD A",
-          0.02762
-        ],
-        [
-          "1997",
-          "KYG9593A1040",
-          "WHARF REAL ESTATE INVESTMENT COMPA",
-          0.0107
-        ],
-        [
-          "2299955D",
-          "CA21037X1345",
-          "CONSTELLATION SOFTWARE INC",
-          0
-        ],
-        [
-          "2388",
-          "HK2388011192",
-          "BOC HONG KONG HOLDINGS LTD",
-          0.09029
-        ],
-        [
-          "2503",
-          "JP3258000003",
-          "KIRIN HOLDINGS",
-          0.07542
-        ],
-        [
-          "2801",
-          "JP3240400006",
-          "KIKKOMAN CORP",
-          0.01623
-        ],
-        [
-          "285A",
-          "JP3236330001",
-          "KIOXIA HOLDINGS",
-          0.60918
         ]
       ],
-      "date_like_values": [
-        "US24703L2025",
-        "FR0000120271",
-        "NO0011202772",
+      "date_columns": [
         "2026-12-05"
       ]
     },
@@ -596,36 +728,31 @@
       "sheet": "Added",
       "rows": 0,
       "columns": 0,
-      "preview": [],
-      "date_like_values": []
+      "preview": []
     },
     {
       "sheet": "Removed",
       "rows": 0,
       "columns": 0,
-      "preview": [],
-      "date_like_values": []
+      "preview": []
     },
     {
       "sheet": "Weight changes",
       "rows": 0,
       "columns": 0,
-      "preview": [],
-      "date_like_values": []
+      "preview": []
     },
     {
       "sheet": "Quantity changes",
       "rows": 0,
       "columns": 0,
-      "preview": [],
-      "date_like_values": []
+      "preview": []
     },
     {
       "sheet": "Drift adjusted",
       "rows": 0,
       "columns": 0,
-      "preview": [],
-      "date_like_values": []
+      "preview": []
     },
     {
       "sheet": "Momentum method",
@@ -651,38 +778,7 @@
         [
           "12m momentum",
           "Adjusted-price return from approximately 274 to 22 trading sessions before the latest observation (excludes roughly one month)"
-        ],
-        [
-          "Volatility",
-          "Annualized standard deviation of weekly Friday returns over up to 156 weeks (3 years)"
-        ],
-        [
-          "Risk adjustment",
-          "Available 6m and 12m returns divided by the same trailing 3-year weekly volatility; if 12m is missing, use 6m alone per MSCI methodology"
-        ],
-        [
-          "Proxy score",
-          "Within-current-holdings z-scores of risk-adjusted 6m and 12m returns, averaged 50/50 when both exist; 6m-only when 12m is missing; final standardization, +/-3 winsorization and transformation; NOT official MSCI score"
-        ],
-        [
-          "Risk-free rate",
-          "Not deducted: local risk-free series are not integrated"
-        ],
-        [
-          "Ranking",
-          "Rank is calculated only among current IWMO equities with valid proxy data; not a Parent-index selection rank"
-        ],
-        [
-          "History",
-          "Raw history preserves third-party snapshots with source labels; weight-history pivot includes only verified BlackRock snapshots"
-        ],
-        [
-          "Limitations",
-          "Yahoo ticker matching, missing series, cross-currency effects, survivorship/selection bias and no historical Parent constituents or weights"
         ]
-      ],
-      "date_like_values": [
-        "2026-12-05T19:12:12.201934+00:00"
       ]
     }
   ]
