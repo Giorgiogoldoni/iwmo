@@ -560,3 +560,23 @@ Il workflow deve inoltre dimostrare di riuscire a:
 - pubblicare i dati e i limiti in modo trasparente.
 
 Se il proxy SWDA mostra scostamenti persistenti, il passaggio successivo è recuperare il file ufficiale MSCI Parent e le serie risk-free per valuta.
+### Primo confronto quantitativo con cap e buffer (snapshot 5 dicembre 2026)
+
+Il primo output del modello con cap 5% per emittente ha prodotto i seguenti risultati. La variante buffer è stata calcolata usando le partecipazioni IWMO correnti come proxy dei componenti precedenti; i numeri vanno quindi letti come sensibilità, non come replica storica MSCI.
+
+| Indicatore | Selezione pura top 347 | Buffer proxy |
+|---|---:|---:|
+| Titoli selezionati | 347 | 347 |
+| Titoli in comune con IWMO | 267 | 308 |
+| Quota dei 350 titoli IWMO riconosciuti | 76,3% | 88,0% |
+| Peso IWMO intercettato | 79,11% | 88,28% |
+| Peso modello assegnato ai titoli in comune | 85,37% | 90,61% |
+| Correlazione pesi modello/IWMO sui titoli in comune | 0,896 | 0,877 |
+| Errore assoluto medio (punti percentuali) | 0,107 | 0,106 |
+| RMSE (punti percentuali) | 0,276 | 0,289 |
+
+La selezione pura ha una buona coerenza dei pesi sui titoli che intercetta, ma lascia fuori circa un quinto del peso effettivo IWMO. La variante buffer migliora molto la copertura dei componenti e del peso, come ci si aspetta quando si considera la persistenza dei titoli già presenti; tuttavia usa la composizione IWMO corrente per simulare il precedente paniere e non è quindi un test predittivo indipendente.
+
+Tra le differenze più rilevanti: AMD è al rank proxy 388 e rientra nella variante buffer, mentre ASML è al rank 641 e resta fuori. Il confronto con i primi dieci del MSCI World Momentum pubblicati da MSCI al 30 novembre 2026 mostra che il modello puro non replica ancora la selezione ufficiale: intercetta alcuni nomi importanti, ma non AMD/ASML e non riproduce le stesse concentrazioni. I risultati sono coerenti con la necessità di introdurre tassi risk-free locali, pesi ufficiali del Parent Index e componenti ufficiali precedenti alla revisione.
+
+Il modello cap applica il limite del 5% raggruppando le classi tramite normalizzazione del nome dell'emittente. Questa aggregazione è una proxy tecnica e deve essere verificata su emittenti multi-classe prima di considerare definitivi i pesi.
