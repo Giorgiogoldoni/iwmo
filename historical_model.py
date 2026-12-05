@@ -190,7 +190,7 @@ def main():
       "actual_top10":[{"ticker":x.get("ticker"),"name":x.get("name"),"weight_pct":x.get("weight_pct")} for x in actual_top],
       "model_top10":[{"ticker":x.get("ticker"),"name":x.get("name"),"proxy_rank":x.get("proxy_rank"),
                       "model_weight_pct":x.get("model_weight_pct"),"actual_iwmo_weight_pct":x.get("actual_iwmo_weight_pct")} for x in model_top]}
-    output={"generated_at":datetime.now(timezone.utc).isoformat(),"as_of_date":AS_OF,
+    output={"generated_at":datetime.now(timezone.utc).isoformat(),"as_of_date":AS_OF,"price_basis":"unadjusted_local_close_auto_adjust_false",
       "source_url":source_url,"source_metadata":source_meta,"price_coverage":coverage,
       "method":"Historical point-in-time proxy: unadjusted local close-price returns (not total return) at 6m/12m excluding latest month; 3y weekly volatility; cross-sectional z-scores across historical SWDA holdings; 50/50 combination; winsorization +/-3; score transform; top N where N is historical IWMO equity count; weight = historical SWDA market-value weight x score.",
       "limitations":["SWDA is an optimized ETF proxy, not the official MSCI World Parent constituents/float-adjusted weights",
