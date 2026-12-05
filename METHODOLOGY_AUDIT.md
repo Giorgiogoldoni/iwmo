@@ -711,3 +711,10 @@ MSCI ha annunciato il 20 aprile 2026 che il MSCI World Momentum Index aveva sodd
 
 Questo evento è rilevante per interpretare il confronto 31/12/2025 → 30/09/2026: il turnover elevato in quel periodo non va attribuito soltanto alle tre revisioni trimestrali ordinarie. La ricostruzione novembre 2026 parte invece dallo snapshot del 30 settembre, successivo alla revisione di agosto, e modella il passaggio alla revisione ordinaria di novembre. Non abbiamo identificato in questa verifica un annuncio ad hoc analogo per settembre–novembre 2026; la pipeline non simula comunque il trigger di volatilità, che resta un controllo separato da implementare.
 Fonte: https://app2.msci.com/webapp/index_ann/DocGet?format=html&lang=en&pub_key=lBYJEVMXckc%3D
+
+ 
+### Correzione del price input (5 dicembre 2026)
+
+La verifica puntuale della metodologia MSCI luglio 2025 (sezioni 2.2.1–2.2.2) conferma che il momentum usa **local price returns**, non total returns. Le prime simulazioni Yahoo di questo audit usavano `auto_adjust=True`, che rettifica i prezzi per i dividendi. Questa impostazione non è coerente con il dato di prezzo locale descritto da MSCI.
+
+Sono stati corretti `monitor_holdings.py`, `parent_universe.py`, `historical_model.py` e `review_nov2026.py` per usare `auto_adjust=False` e la colonna Close non rettificata. Di conseguenza i risultati point-in-time al 30 settembre e della revisione novembre riportati sopra sono da considerare **preliminari e superseduti** finché i nuovi workflow non avranno rigenerato i file con prezzi non rettificati. Le metriche finali andranno aggiornate con i nuovi output.
