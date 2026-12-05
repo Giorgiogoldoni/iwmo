@@ -18,7 +18,7 @@ footer{margin-top:30px;padding-top:14px;border-top:1px solid var(--line);font-si
 <div class="panel"><span class="tag">Regole da agosto 2025</span><p><b>La selezione non è un semplice Top-N per rendimento.</b> MSCI combina momentum corretto per il rischio, universo Parent, copertura della capitalizzazione flottante, buffer di selezione, pesi e turnover graduale. IWMO replica il benchmark con metodologia fisica ottimizzata: il portafoglio del fondo non coincide necessariamente titolo per titolo con l'indice.</p></div>
 <h2>1. Calcolo del Momentum Score</h2>
 <ol>
-<li>Calcola i rendimenti locali a 6 e 12 mesi, escludendo l'ultimo mese: prezzi T-1, T-7 e T-13.</li>
+<li>Calcola i rendimenti locali a 6 e 12 mesi, escludendo l'ultimo mese: prezzi T-1, T-7 e T-13. Se manca il dato a 12 mesi, può usare il solo 6 mesi; se manca il 6 mesi, il titolo non è eleggibile.</li>
 <li>Sottrae il tasso a breve termine nella valuta locale indicato da MSCI per il paese.</li>
 <li>Divide ciascun rendimento in eccesso per la volatilità annualizzata dei rendimenti settimanali locali su 3 anni.</li>
 <li>Standardizza separatamente i valori a 6 e 12 mesi, li combina 50/50 e standardizza nuovamente il composito.</li>
@@ -31,11 +31,12 @@ footer{margin-top:30px;padding-top:14px;border-top:1px solid var(--line);font-si
 <div class="tile"><span class="muted">Combinazione</span><b>50 / 50</b><span class="muted">Z-score 6m e 12m</span></div>
 </div>
 <h2>2. Universo e selezione</h2>
-<p>L'universo è costituito dai componenti del <b>MSCI World Parent Index</b>, cioè titoli large e mid cap dei mercati sviluppati. Il ranking usa lo Z-score momentum <b>non winsorizzato</b>; il numero di componenti è definito con un algoritmo che mira inizialmente a una copertura del 30% della capitalizzazione flottante del Parent, con soglie e arrotondamenti MSCI.</p>
-<p>Il buffer riduce il turnover: i titoli più alti in classifica entrano con priorità; quelli già presenti possono restare anche oltre il rank obiettivo, fino al limite del buffer. La numerosità è rivalutata a ogni review trimestrale secondo le regole dell'Appendice I.</p>
+<p>L'universo è costituito dai componenti esistenti del <b>MSCI World Parent Index</b>: large e mid cap dei mercati sviluppati. MSCI adotta un <b>numero fisso di componenti</b>, non un Top-N ricalcolato liberamente a ogni trimestre. Il numero iniziale è scelto con l'algoritmo dell'Appendice I: obiettivo di copertura del 30% della capitalizzazione flottante, minimo di 25 titoli quando il Parent è sufficientemente ampio, soglia massima ordinaria del 40% dei titoli Parent e salvaguardia per mantenere almeno il 20% di copertura di capitalizzazione. L'algoritmo applica arrotondamenti per scaglioni di 10, 25 o 50 titoli.</p>
+<p><b>Numero fisso e frequenza di revisione sono due cose diverse.</b> Il rulebook MSCI di aprile 2025 descriveva la rivalutazione del numero fisso alle revisioni semestrali; l'annuncio del 25 luglio 2025 ha reso trimestrale il ribilanciamento da agosto 2025, ma non dettaglia da solo se e come sia cambiata la cadenza di rivalutazione del numero fisso. Non assumiamo che N venga ricalcolato ogni trimestre senza verificare il rulebook aggiornato.</p>
+<p>Con N componenti, il buffer è applicato tra i ranghi N/2+1 e 1,5N. I nuovi titoli entro il primo N/2 entrano con priorità; i componenti esistenti nel corridoio del buffer vengono mantenuti in ordine di ranking fino al raggiungimento di N; se mancano posti, si completa con i migliori titoli rimanenti. Esempio MSCI: N=500, nuovi titoli fino al rank 250, buffer per gli incumbent fino al rank 750.</p>
 <h2>3. Costruzione dei pesi</h2>
-<p><code>Peso teorico = Momentum Score × peso del titolo nel Parent Index</code>. I pesi vengono normalizzati, sottoposti al limite per emittente e quindi al turnover buffer.</p>
-<div class="panel"><b>Dal review di agosto 2025:</b> per i titoli che cambiano peso, MSCI applica solo metà della variazione verso il peso pro forma. Formula: <code>peso precedente + 0,5 × (peso teorico nuovo − peso precedente)</code>. Le cancellazioni non ricevono questo trattamento; dopo la transizione si rinormalizza e si riapplica il cap.</div>
+<p><code>Peso teorico = Momentum Score × peso di capitalizzazione flottante nel Parent Index</code>. Il Momentum Score usa lo Z finale winsorizzato; la graduatoria di selezione usa invece lo Z non winsorizzato. I pesi vengono normalizzati e sottoposti alle regole di cap applicabili al singolo indice.</p>
+<div class="panel"><b>Dal review di agosto 2025:</b> MSCI ha introdotto l'implementazione a turnover parziale. Per ogni titolo con variazione di peso, viene applicata soltanto metà della variazione designata; le cancellazioni sono escluse dal buffer. Dopo l'applicazione, i pesi sono normalizzati. Non codifichiamo un cap fisso del 5% per MSCI World Momentum: i factsheet ufficiali mostrano un peso massimo del 5,22% ad aprile 2026 e del 5,03% a ottobre 2026. La regola di cap va verificata sul rulebook aggiornato specifico per World Momentum.</div>
 <h2>4. Ribilanciamento straordinario</h2>
 <p>MSCI monitora mensilmente la volatilità del Parent Index. Un incremento mensile oltre il 95° percentile storico può attivare un ribilanciamento ad hoc. In quel caso il punteggio usa il solo momentum a 6 mesi, invece della combinazione 6/12 mesi.</p>
 <h2>5. Cosa dicono i dati IWMO</h2>
@@ -45,16 +46,19 @@ footer{margin-top:30px;padding-top:14px;border-top:1px solid var(--line);font-si
 <div class="tile"><span class="muted">Replica del fondo</span><b>Fisica ottimizzata</b><span class="muted">BlackRock non deve detenere ogni componente nella stessa proporzione</span></div>
 </div>
 <p class="muted">Questi conteggi non sono in contraddizione: il fondo utilizza campionamento ottimizzato e il portafoglio può differire dalla composizione dell'indice. Le 351 azioni non possono essere trattate come elenco ufficiale dei componenti MSCI.</p>
-<h2>6. Limiti della nostra ricostruzione</h2>
+<h2>6. Accesso ai dati Parent MSCI</h2>
+<p>Il profilo pubblico MSCI indica 1.248 componenti del Parent MSCI World al 30 ottobre 2026; il profilo pubblico del World Momentum indica 347 componenti al 30 novembre 2026. MSCI mette a disposizione una ricerca dei componenti azionari e dei relativi pesi di chiusura tramite Index Resources, ma la sua Index API dichiara che i dati Security Master sono restituiti solo per i dati ai quali il chiamante è abilitato. Non abbiamo quindi una fonte pubblica verificata che ci consegni in blocco l'intero storico dei componenti e dei pesi flottanti Parent alle date di review.</p>
+<p>La pagina pubblica dell'indice mostra inoltre i primi 10 componenti e i relativi pesi Parent; è un controllo parziale, non il dataset completo. Senza l'universo completo e la membership storica non possiamo calcolare in modo affidabile z-score cross-sectional, rank, selezione o pesi teorici per tutti i titoli.</p>
+<h2>7. Limiti della nostra ricostruzione</h2>
 <div class="scroll"><table><thead><tr><th>Dato necessario</th><th>Stato</th></tr></thead><tbody>
 <tr><td>Prezzi locali su almeno 3 anni per l'intero Parent</td><td>Parziale: AZIONARIO non copre ancora tutto il periodo; Asia/Nasdaq usa universi comparativi.</td></tr>
 <tr><td>Serie storiche dei tassi risk-free locali MSCI</td><td>Non ancora integrate.</td></tr>
-<tr><td>Membership storica e corrente del Parent MSCI World</td><td>Non disponibile nei nostri radar.</td></tr>
-<tr><td>Pesi di capitalizzazione flottante del Parent alle date di review</td><td>Non disponibili.</td></tr>
+<tr><td>Membership storica e corrente del Parent MSCI World</td><td>Il profilo pubblico mostra il numero di componenti; l'elenco completo e lo storico non sono stati ottenuti. L'Index API è soggetta a entitlement.</td></tr>
+<tr><td>Pesi di capitalizzazione flottante del Parent alle date di review</td><td>Solo top 10 e dati parziali nei factsheet; storico completo non disponibile.</td></tr>
 <tr><td>Composizione ufficiale completa MSCI World Momentum</td><td>La pagina pubblica mostra numero e principali componenti, non un dataset completo scaricabile nel nostro flusso.</td></tr>
 <tr><td>Portafoglio IWMO e pesi BlackRock</td><td>Disponibili da fonte ufficiale; descrivono il fondo, non sostituiscono i dati MSCI.</td></tr>
 </tbody></table></div>
-<h2>7. Come leggere i nostri radar</h2>
+<h2>8. Come leggere i nostri radar</h2>
 <ul>
 <li><a href="candidates.html">AZIONARIO</a>: ranking proxy di candidati Europa/USA e watchlist italiana.</li>
 <li><a href="asia.html">Asia + Nasdaq</a>: universi comparativi separati per mercato.</li>
@@ -66,7 +70,10 @@ footer{margin-top:30px;padding-top:14px;border-top:1px solid var(--line);font-si
 <li><a href="https://www.msci.com/indexes/documents/methodology/2_MSCI_Momentum_Indexes_Methodology_20250417.pdf">MSCI Momentum Indexes Methodology — PDF MSCI, aprile 2025</a> (fonte primaria per le formule di punteggio; le modifiche operative successive sono documentate dagli annunci MSCI).</li>
 <li><a href="https://app2.msci.com/webapp/index_ann/DocGet?format=html&amp;lang=en&amp;pub_key=kiUSObVqj%2Fs%3D">MSCI — annuncio del 25 luglio 2025: review trimestrali e turnover parziale</a>.</li>
 <li><a href="https://app2.msci.com/webapp/index_ann/DocGet?format=html&amp;lang=en&amp;pub_key=FWS5q6euxPk%3D">MSCI — aggiornamento del 19 agosto 2026 sui Momentum Tilt</a>.</li>
-<li><a href="https://www.msci.com/indexes/index/703755/msci-world-momentum-index">MSCI World Momentum Index — composizione pubblicata</a>.</li>\n<li><a href="https://www.indexmethodhub.com/i/msci/world-momentum/">Indice Methodology Hub — copia consultabile della versione 19 agosto 2026 (fonte secondaria, da confrontare con il documento MSCI).</a></li>
+<li><a href="https://www.msci.com/indexes/index/703755/msci-world-momentum-index">MSCI World Momentum Index — composizione pubblicata</a>.</li>
+<li><a href="https://www.msci.com/indexes/index/990100/msci-world-index">MSCI World Parent Index — profilo e numerosità</a>.</li>
+<li><a href="https://www.msci.com/indexes/index-resources">MSCI Index Resources — ricerca dei componenti e pesi di chiusura</a>.</li>
+<li><a href="https://developer.msci.com/apis/index-api">MSCI Index API — endpoint e condizioni di accesso ai dati</a>.</li>\n<li><a href="https://www.indexmethodhub.com/i/msci/world-momentum/">Indice Methodology Hub — copia consultabile della versione 19 agosto 2026 (fonte secondaria, da confrontare con il documento MSCI).</a></li>
 <li><a href="https://www.ishares.com/uk/individual/en/products/270051/">BlackRock — IWMO, benchmark e replica ottimizzata</a>.</li>
 </ul>
 <footer>Pagina informativa di audit. I radar AZIONARIO e Asia/Nasdaq sono proxy indipendenti e non costituiscono una replica ufficiale MSCI.</footer>
