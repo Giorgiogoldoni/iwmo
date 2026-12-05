@@ -214,7 +214,8 @@ def main():
              "source_policy":UNIVERSE["source_policy"],"membership_sources":source_status,
              "price_source":"Yahoo Finance via yfinance; daily adjusted close; 5-year request",
              "iwmo_snapshot_at":iwmo_snapshot,"iwmo_source":"BlackRock official IWMO holdings snapshot stored in holdings/latest.json",
-             "summary":summary,"total_symbols":len(results),\n             "momentum_proxy_method":"6m and 12m local-currency returns ending T-1 month, divided by 3y weekly volatility; equal-weight z-scores, winsorized at +/-3; ranks are calculated separately within each market and are not official MSCI scores.",
+             "summary":summary,"total_symbols":len(results),
+             "momentum_proxy_method":"6m and 12m local-currency returns ending T-1 month, divided by 3y weekly volatility; equal-weight z-scores, winsorized at +/-3; ranks are calculated separately within each market and are not official MSCI scores.",
              "us_nasdaq100":[r for r in results if r["region"]=="us_nasdaq100"],
              "developed_asia":[r for r in results if r["region"]=="developed_asia"],
              "emerging_china":[r for r in results if r["region"]=="emerging_china"]}
