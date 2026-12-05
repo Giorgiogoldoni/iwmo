@@ -214,6 +214,37 @@ Per il numero target, la ricostruzione usa provvisoriamente **347 componenti**, 
 
 **Conseguenza:** le metriche della prima esecuzione di settembre (precisione, recall, peso catturato e turnover) sono state scartate. Il workflow aggiornato con matching ISIN/exchange e prezzi senza fallback ambiguo è terminato con successo; i risultati validati nei limiti del proxy sono riportati nella sezione 7.7.
 
+## 7.7 Risultato ricostruzione settembre 2026 dopo correzione matching
+
+Il workflow aggiornato è terminato con successo il 05/12/2026. Parametri: data di osservazione 30/09/2026; Parent SWDA storico BlackRock (1.247 azioni); 1.144 titoli con momentum valido; combinazione 50/50 dei segnali 6 e 12 mesi; volatilità settimanale a 3 anni; 347 componenti come proxy provvisorio dal più vicino factsheet ufficiale MSCI (30/10/2026). Il numero esatto di componenti MSCI al 30/09 non è stato reperito.
+
+Il matching è stato corretto con ISIN arricchiti, ticker+exchange e alias non ambigui. Tre simboli restano senza prezzo affidabile (`MRK`, `ADP`, `SU`), quindi non sono stati forzati su un ticker Yahoo generico. Copertura dei tassi risk-free: 95,07% del peso Parent; 0,80% non coperto.
+
+| Scenario | Titoli selezionati | Match IWMO | Precisione | Peso IWMO catturato | Corr. pesi | MAE | Top 10 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Selezione pura | 347 | 245 | 70,61% | 82,16% | 0,961 | 0,088 p.p. | 6/10 |
+| Buffer di ranking | 347 | 274 | 78,96% | 90,41% | 0,959 | 0,088 p.p. | 8/10 |
+| Buffer + turnover parziale 50% | 347 | 274 | 78,96% | 90,41% | **0,991** | **0,038 p.p.** | **9/10** |
+
+La variante con turnover parziale 50% migliora soprattutto la ricostruzione dei pesi: correlazione 0,991 e MAE 0,0375 punti percentuali, contro 0,959 e 0,088 p.p. del solo buffer. La selezione con buffer cattura il 90,41% del peso effettivo IWMO, pur identificando 274 delle 349 posizioni azionarie uniche del fondo. La sovrapposizione fra i primi dieci pesi stimati e quelli effettivi IWMO è 9 su 10.
+
+| Titolo | Peso modello con turnover 50% | Peso IWMO 30/09 |
+|---|---:|---:|
+| MU | 5,00% | 5,54% |
+| AMD | 4,59% | 4,62% |
+| INTC | 3,34% | 3,09% |
+| ASML | 3,01% | 2,70% |
+| Alphabet A (GOOGL) | 2,81% | 2,70% |
+| Apple (AAPL) | 2,75% | non presente |
+| Lam Research (LRCX) | 2,55% | 2,01% |
+| Johnson & Johnson (JNJ) | 2,35% | 2,41% |
+| Applied Materials (AMAT) | 2,31% | 2,00% |
+| Alphabet C (GOOG) | 2,19% | 2,14% |
+
+Il buffer mantiene 233 posizioni del portafoglio IWMO precedente (30/06/2026) fra quelle selezionate; 177 sarebbero rientrate anche nella selezione pura. 114 posizioni precedenti rappresentate nel Parent non vengono mantenute dal buffer. I conteggi sono per chiave titolo e non per righe grezze.
+
+**Interpretazione:** è una buona evidenza a favore della combinazione buffer + partial turnover per spiegare i pesi osservati dell'ETF. Non è ancora una validazione definitiva della selezione MSCI: SWDA è un proxy del Parent, IWMO è a replica ottimizzata, il numero target 347 è provvisorio per la data settembre e i prezzi/tassi hanno copertura incompleta. Il modello non va presentato come replica esatta dell'indice o come previsione dei rendimenti futuri.
+
 ## 8. Decisione operativa
 
 Nessuna modifica ai pesi IWMO o ai portafogli dell'utente. Il lavoro prosegue sulla ricostruzione storica review-by-review, usando le formule MSCI correnti e tenendo distinti:
