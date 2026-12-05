@@ -64,6 +64,16 @@ def load_expanded_universes(rows):
             sources[code]={"status":"ok","count":len(members),"url":url,"classification":"external constituent dataset; not MSCI membership"}
         except Exception as exc:
             sources[code]={"status":"failed","error":str(exc)[:240],"url":url}
+    # Nasdaq 100 as a separate US comparison universe (not equivalent to MSCI World).
+    url="https://raw.githubusercontent.com/yfiua/index-constituents/main/docs/constituents-nasdaq100.json"
+    try:
+        data=requests.get(url,timeout=30,headers={"User-Agent":"Mozilla/5.0"}); data.raise_for_status()
+        items=data.json()
+        members=[(x.get("Symbol"),x.get("Name") or x.get("Symbol")) for x in items if x.get("Symbol")]
+        add_market_rows(rows,"Nasdaq 100","us_nasdaq100","NASDAQ","USD","","Nasdaq 100",members,url,"index_constituent_third_party")
+        sources["nasdaq100"]={"status":"ok","count":len(members),"url":url,"classification":"third-party current constituent dataset; comparison universe only, not MSCI World membership"}
+    except Exception as exc:
+        sources["nasdaq100"]={"status":"failed","error":str(exc)[:240],"url":url}
     # Nikkei 500 constituents, official Nikkei index component page.
     url="https://indexes.nikkei.co.jp/en/nkave/index/component?idx=nk500av"
     try:
@@ -127,6 +137,7 @@ def main():
              "source_policy":UNIVERSE["source_policy"],"membership_sources":source_status,
              "price_source":"Yahoo Finance via yfinance; daily adjusted close; 5-year request",
              "summary":summary,"total_symbols":len(results),
+             "us_nasdaq100":[r for r in results if r["region"]=="us_nasdaq100"],
              "developed_asia":[r for r in results if r["region"]=="developed_asia"],
              "emerging_china":[r for r in results if r["region"]=="emerging_china"]}
     (OUT/"asia_quotes.json").write_text(json.dumps(payload,ensure_ascii=False,indent=2),encoding="utf-8")
