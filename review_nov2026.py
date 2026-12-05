@@ -302,9 +302,9 @@ def main():
         """Apply a 5% cap by issuer and redistribute excess pro-rata."""
         def issuer_key(item):
             name=str(item.get("name") or item.get("Name") or item.get("ticker") or "").upper()
-            name=re.sub(r"\\bCLASS\\s+[A-Z0-9]+\\b"," ",name)
-            name=re.sub(r"\\bSERIES\\s+[A-Z0-9]+\\b"," ",name)
-            name=re.sub(r"\\b(ORDINARY SHARES|ORDINARY|SPONSORED ADR|ADR|ADS)\\b"," ",name)
+            name=re.sub(r"\bCLASS\s+[A-Z0-9]+\b"," ",name)
+            name=re.sub(r"\bSERIES\s+[A-Z0-9]+\b"," ",name)
+            name=re.sub(r"\b(ORDINARY SHARES|ORDINARY|SPONSORED ADR|ADR|ADS)\b"," ",name)
             return re.sub(r"\\s+"," ",re.sub(r"[^A-Z0-9]+"," ",name)).strip()
         groups={}
         for item in items:
