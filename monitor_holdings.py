@@ -228,7 +228,8 @@ def momentum_for(tickers):
     p12=close.iloc[-274] if len(close)>=274 else None
     ret6=float(endp/p6-1) if p6 is not None else None
     ret12=float(endp/p12-1) if p12 is not None else None
-    weekly=close.resample("W-FRI").last().dropna().pct_change().dropna()
+    vol_close=close.iloc[:-21]  # end the 3y volatility window at T-1 month, like price momentum
+    weekly=vol_close.resample("W-FRI").last().dropna().pct_change().dropna()
     vol3=float(weekly.iloc[-156:].std()*52**0.5) if len(weekly)>=156 else None
     ra6=ret6/vol3 if ret6 is not None and vol3 and vol3>0 else None
     ra12=ret12/vol3 if ret12 is not None and vol3 and vol3>0 else None
