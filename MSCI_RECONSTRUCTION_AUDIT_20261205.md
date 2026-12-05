@@ -1,7 +1,8 @@
 # IWMO — ricostruzione empirica MSCI World Momentum
 **Data:** 5 dicembre 2026  
-**Data indice di riferimento:** 30 novembre 2026  
+**Data indice di riferimento:** 30 novembre 2026 (benchmark ufficiale consultato)  
 **Fonte holdings IWMO:** snapshot BlackRock del 5 dicembre 2026  
+**Data prezzi del modello Parent:** fino al 5 novembre 2026 (quindi proxy aggiornato al 5 dicembre, non una ricostruzione perfettamente point-in-time al 30 novembre)  
 **Fonte proxy Parent:** SWDA, snapshot corrente  
 **Stato:** modello indipendente; non replica ufficiale MSCI.
 
@@ -26,7 +27,7 @@ Fonti metodologiche: [annuncio MSCI del 25 luglio 2025](https://app2.msci.com/we
 
 ## 3. Test indipendente già disponibile nel repository
 
-Il file `holdings/parent_universe.json` contiene una ricostruzione SWDA-come-proxy, basata su 1.214 azioni del Parent investibile; prezzi/momentum disponibili per 1.130. Non è il file ufficiale MSCI e non va presentato come tale.
+Il file `holdings/parent_universe.json` contiene una ricostruzione SWDA-come-proxy, basata su 1.214 azioni del Parent investibile; prezzi/momentum disponibili per 1.130. Non è il file ufficiale MSCI e non va presentato come tale. Inoltre, il modello corrente usa prezzi con data momentum massima 5 novembre: il confronto con la fotografia MSCI al 30 novembre è indicativo e non perfettamente sincronizzato.
 
 La variante con buffer di selezione e cap emittente al 5% produce:
 
@@ -69,6 +70,7 @@ Esempi del modello con buffer/cap rispetto al fondo: AAPL 5,00% stimato contro 2
 ## 6. Limiti e prossime verifiche
 
 - SWDA è un proxy investibile, non il file completo dei componenti e dei pesi float-adjusted MSCI World.
+- Il modello Parent corrente arriva al 5 novembre nei dati prezzo; non è sincronizzato esattamente con il benchmark MSCI al 30 novembre.
 - Il modello `parent_universe.py` non sottrae i tassi risk-free locali e non implementa il 50% di turnover parziale.
 - Il buffer usa i componenti IWMO correnti come proxy dei precedenti componenti dell'indice; non è il vero elenco ufficiale MSCI al review precedente.
 - La copertura prezzi e il mapping Yahoo vanno verificati, soprattutto per share class e listing multipli.
