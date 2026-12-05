@@ -1,8 +1,8 @@
 {
-  "as_of": "2026-12-05T18:35:19.681620+00:00",
+  "as_of": "2026-12-05T18:36:31.733329+00:00",
   "source": "https://www.ishares.com/varnish-api/blk-one01-product-data/product-data/api/v2/get-product-data?appSubType=ISHARES&appType=PRODUCT_PAGE&component=holdings.all&locale=en_GB&portfolioId=270051&targetSite=uk-ishares&userType=individual&excludeContent=true",
   "source_status": "official_blackrock",
-  "previous_snapshot": "2026-12-05T16:15:38.388396+00:00",
+  "previous_snapshot": "2026-12-05T18:35:19.681620+00:00",
   "comparison_status": "compared_with_previous_official",
   "holding_count": 384,
   "composition_changed": false,
