@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - "review_nov2026.py"
+      - "riskfree.py"
       - "monitor_holdings.py"
       - "holdings/parent_universe.json"
       - "holdings/latest.json"
