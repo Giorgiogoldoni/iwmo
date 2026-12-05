@@ -6,7 +6,7 @@ from datetime import datetime,timezone
 import requests,pandas as pd
 from monitor_holdings import HEADERS
 OUT=Path("holdings"); (OUT/"snapshots").mkdir(parents=True,exist_ok=True); (OUT/"parent_snapshots").mkdir(parents=True,exist_ok=True); (OUT/"raw_csv").mkdir(parents=True,exist_ok=True)
-ASOF="20260630"
+ASOF="20260630"\nASOF_DISPLAY="2026-06-30"
 BASE="https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document"
 def fetch(pid,label):
  params={"appType":"PRODUCT_PAGE","appSubType":"ISHARES","targetSite":"uk-ishares","locale":"en_GB","portfolioId":pid,"userType":"individual","asOfDate":ASOF,"component":"holdings"}
@@ -15,7 +15,7 @@ def fetch(pid,label):
  if "text/csv" not in ct: raise RuntimeError(f"{label}: expected CSV, got {ct}; body={r.text[:300]}")
  raw=r.content.decode("utf-8-sig",errors="replace")
  preview="\n".join(raw.splitlines()[:3])
- if ASOF not in preview: raise RuntimeError(f"{label}: API did not confirm {ASOF}: {preview}")
+ if ASOF_DISPLAY not in preview: raise RuntimeError(f"{label}: API did not confirm {ASOF_DISPLAY}: {preview}")
  df=pd.read_csv(io.StringIO(raw),skiprows=2).dropna(how="all")
  rows=[]
  for _,v in df.iterrows():
