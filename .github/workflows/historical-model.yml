@@ -1,0 +1,35 @@
+name: IWMO Historical Selection Audit
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "historical_model.py"
+      - "monitor_holdings.py"
+      - "holdings/parent_universe.json"
+      - "holdings/snapshots/20260930.json"
+      - ".github/workflows/historical-model.yml"
+permissions:
+  contents: write
+concurrency:
+  group: iwmo-historical-selection
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: pip install requests pandas numpy yfinance
+      - name: Build historical point-in-time selection model
+        run: python historical_model.py
+      - name: Commit historical audit data
+        run: |
+          git config user.name "IWMO Monitor Bot"
+          git config user.email "iwmo-monitor@noreply.github.com"
+          git add holdings/historical_model_20260930.json holdings/historical_model_20260930.csv
+          git diff --staged --quiet || git commit -m "Historical IWMO selection audit 2026-09-30"
+          git push
