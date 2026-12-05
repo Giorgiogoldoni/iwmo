@@ -72,17 +72,25 @@ def security_key(row):
     isin=str(row.get("isin") or row.get("ISIN") or "").strip().upper()
     if isin:
         return "ISIN:"+isin
-    ticker=normalized_name(row.get("ticker"))
+    ticker=normalized_name(row.get("ticker") or row.get("Issuer Ticker"))
+    exchange=normalized_name(row.get("exchange") or row.get("Exchange"))
+    name=normalized_name(row.get("name") or row.get("Name"))
+    if ticker and exchange:
+        return "TICKEREX:"+ticker+"|"+exchange
+    if ticker and name:
+        return "TICKERNAME:"+ticker+"|"+name
     if ticker:
         return "TICKER:"+ticker
-    return "NAME:"+normalized_name(row.get("name"))
+    return "NAME:"+name
 
 def alias_keys(row):
     isin=str(row.get("isin") or row.get("ISIN") or "").strip().upper()
     ticker=normalized_name(row.get("ticker") or row.get("Issuer Ticker"))
+    exchange=normalized_name(row.get("exchange") or row.get("Exchange"))
     name=normalized_name(row.get("name") or row.get("Name"))
     keys=[]
     if isin: keys.append("ISIN:"+isin)
+    if ticker and exchange: keys.append("TICKEREX:"+ticker+"|"+exchange)
     if ticker: keys.append("TICKER:"+ticker)
     if name: keys.append("NAME:"+name)
     return keys
@@ -120,23 +128,29 @@ def yahoo_map():
     current=json.loads(CURRENT_PARENT.read_text(encoding="utf-8"))
     by_isin={}
     by_ticker={}
+    by_ticker_exchange={}
     by_name={}
     for x in current.get("holdings",[]):
         if x.get("yahoo_symbol"):
             isin=str(x.get("isin") or "").upper()
+            ticker=normalized_name(x.get("ticker"))
+            exchange=normalized_name(x.get("exchange"))
             if isin: by_isin[isin]=x["yahoo_symbol"]
-            by_ticker.setdefault(str(x.get("ticker") or "").upper(),x["yahoo_symbol"])
+            if ticker:
+                if ticker not in by_ticker: by_ticker[ticker]=x["yahoo_symbol"]
+                elif by_ticker[ticker]!=x["yahoo_symbol"]: by_ticker[ticker]=None
+            if ticker and exchange: by_ticker_exchange[ticker+"|"+exchange]=x["yahoo_symbol"]
             by_name.setdefault(normalized_name(x.get("name")),x["yahoo_symbol"])
-    return by_isin,by_ticker,by_name
+    return by_isin,by_ticker,by_ticker_exchange,by_name
 
 def prices_asof(rows, as_of, rate_data, use_6m_only=False):
-    by_isin,by_ticker,by_name=yahoo_map()
+    by_isin,by_ticker,by_ticker_exchange,by_name=yahoo_map()
     symbol_rows={}
     unmapped=[]
     for row in rows:
-        ticker=str(row["ticker"]).upper()
+        ticker=normalized_name(row["ticker"])
         isin=str(row.get("isin") or "").upper()
-        sym=by_isin.get(isin) or by_ticker.get(ticker) or by_name.get(normalized_name(row["name"])) or yahoo_ticker(ticker)
+        sym=by_isin.get(isin) or by_ticker_exchange.get(ticker+"|"+normalized_name(row.get("exchange"))) or by_ticker.get(ticker) or by_name.get(normalized_name(row["name"])) or yahoo_ticker(ticker)
         if not sym:
             unmapped.append(ticker); continue
         row["yahoo_symbol"]=sym
@@ -379,9 +393,15 @@ def main():
     pure_metrics=scenario_metrics(pure,actual_by_id,actual_alias_index,"pure_proforma_weight_pct")
     buffer_metrics=scenario_metrics(buffered,actual_by_id,actual_alias_index,"buffer_proforma_weight_pct")
     partial_metrics=scenario_metrics(buffered,actual_by_id,actual_alias_index,"buffer_partial50_weight_pct")
-    prev_in_buffer=sum(1 for x in buffered if resolve_key(x,previous_alias_index) is not None)
-    prev_selected_pure=sum(1 for x in pure if resolve_key(x,previous_alias_index) is not None)
-    previous_deletions=len(previous_by_id)-prev_in_buffer
+    previous_in_parent={resolve_key(x,previous_alias_index) for x in rows}
+    previous_in_parent.discard(None)
+    prev_in_buffer_keys={resolve_key(x,previous_alias_index) for x in buffered}
+    prev_in_buffer_keys.discard(None)
+    prev_selected_pure_keys={resolve_key(x,previous_alias_index) for x in pure}
+    prev_selected_pure_keys.discard(None)
+    prev_in_buffer=len(prev_in_buffer_keys)
+    prev_selected_pure=len(prev_selected_pure_keys)
+    previous_deletions=len(previous_in_parent-prev_in_buffer_keys)
     valid_rate_rows=[x for x in rows if x.get("risk_free_status") is not None]
     rate_total=sum(float(x.get("parent_weight_pct") or 0) for x in valid_rate_rows)
     rate_ok=sum(float(x.get("parent_weight_pct") or 0) for x in valid_rate_rows if x.get("risk_free_status")=="ok")
@@ -399,7 +419,7 @@ def main():
     metrics={"as_of_date":AS_OF,"actual_holdings_as_of_date":actual_doc.get("as_of_date"),"actual_holdings_downloaded_at":actual_doc.get("downloaded_at"),
       "previous_holdings_date":"2026-06-30","parent_equities":len(rows),"momentum_valid":coverage["valid"],
       "positive_momentum_count":len(ranked),"target_constituents":target,"target_constituents_source":"351 constituents reported for 2026-09-30 index composition by Brokerexperte; external cross-check, not an MSCI primary factsheet","actual_iwmo_equities":len(actual_by_id),
-      "actual_iwmo_equity_rows":len(actual_eq),"previous_iwmo_equities":len(previous_by_id),
+      "actual_iwmo_equity_rows":len(actual_eq),"previous_iwmo_equities":len(previous_by_id),"previous_iwmo_matched_parent_equities":len(previous_in_parent),"previous_iwmo_unmatched_parent_equities":len(previous_by_id)-len(previous_in_parent),
       "previous_iwmo_equity_rows":len(previous_eq),"priority_band_count":priority_count,
       "buffer_rank_upper":buffer_upper,"previous_constituents_retained_in_buffer":prev_in_buffer,
       "previous_constituents_selected_pure":prev_selected_pure,"previous_constituents_deleted_by_buffer":previous_deletions,
