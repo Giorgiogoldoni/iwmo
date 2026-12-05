@@ -102,19 +102,19 @@ Il risultato storico di novembre sostiene una struttura a più stadi, non una se
 4. I buffer di ranking e il turnover parziale mantengono parte delle posizioni e dei pesi precedenti.
 5. La replica effettiva del fondo può differire dall'indice e può mostrare pesi ETF superiori al cap teorico dell'indice per effetto di campionamento e differenze di data/composizione.
 
-Esempi del modello storico con turnover parziale rispetto al fondo: AAPL 2,87% stimato contro 2,78% IWMO; MU 5,00% contro 5,23%; AMD 4,37% contro 4,11%; JNJ 3,03% contro 3,13%. Le differenze maggiori sono un invito a migliorare il Parent proxy e la ricostruzione del buffer, non a intervenire sui pesi reali.
+Esempi del modello storico di novembre con turnover parziale rispetto allo snapshot IWMO 30/11: AAPL 2,88% stimato contro 2,87%; MU 5,00% contro 4,80%; AMD 4,39% contro 3,62%; JNJ 3,04% contro 3,24%. Le differenze maggiori sono un invito a migliorare il Parent proxy e la ricostruzione del buffer, non a intervenire sui pesi reali.
 
 ## 7. Limiti e prossime verifiche
 
 - SWDA è un proxy investibile, non il file completo dei componenti e dei pesi float-adjusted MSCI World.
 - Il calcolo momentum usa prezzi fino al mese precedente al review; il Parent è uno snapshot SWDA proxy e non i dati ufficiali float-adjusted MSCI.
-- La ricostruzione esplorativa del 30 settembre non sottrae i tassi risk-free locali e non implementa buffer, cap o turnover parziale; non è quindi direttamente confrontabile con il modello di novembre.
-- Il buffer usa i componenti IWMO correnti come proxy dei precedenti componenti dell'indice; non è il vero elenco ufficiale MSCI al review precedente.
-- La copertura prezzi è di 1.128 su 1.211 titoli; il mapping Yahoo va ancora verificato, soprattutto per share class e listing multipli. I tassi risk-free coprono il 95,73% del peso Parent; per Giappone, Svizzera e Australia sono usate serie proxy.
+- La vecchia ricostruzione esplorativa del 30 settembre (file `historical_model_20260930.json`) non sottrae i tassi risk-free locali e non implementa buffer o turnover parziale; è stata superata dal nuovo `review_sep2026.json`.
+- Il buffer usa gli holdings IWMO del trimestre precedente come proxy dei componenti e dei pesi MSCI; non è il vero elenco ufficiale MSCI al review precedente.
+- La copertura prezzi è di 1.126 su 1.211 titoli nel modello di novembre; i tassi risk-free coprono il 95,99% del peso Parent, con 0,75% senza mapping. Per Giappone, Svizzera e Australia sono usate serie proxy. In settembre la copertura prezzi è stata 1.144 su 1.247 e quella dei tassi 95,07% del peso Parent.
 - Il confronto pesi fondo/modello di novembre è cross-sectional su una singola revisione e non è un backtest storico né una prova di causalità.
 - La ricostruzione `review_nov2026.py` è stata eseguita con successo; il matching ISIN/ticker/nome è stato corretto. Restano da verificare il mapping delle share class, il raggruppamento degli emittenti per il cap, i pesi flottanti Parent e il confronto con le constituent weights ufficiali MSCI.
 
-## 7.1 Controllo storico al 30 settembre 2026: risultato non omogeneo
+## 7.1 Controllo storico legacy al 30 settembre 2026: superato dalla ricostruzione corretta
 
 Nel repository è presente anche `holdings/historical_model_20260930.json`. È utile come controllo esplorativo, ma non costituisce una seconda validazione della metodologia aggiornata:
 
@@ -132,7 +132,7 @@ Nel repository è presente anche `holdings/historical_model_20260930.json`. È u
 
 Questa versione usa rendimenti di prezzo Yahoo, non sottrae il tasso risk-free locale e non applica issuer cap, buffer di ranking o turnover parziale. Inoltre il peso stimato di AAPL arriva al 10,07%, segnale che la ponderazione non è ancora vincolata dalle regole che stiamo cercando di ricostruire. Il buon valore di correlazione sui soli titoli abbinati non compensa la precisione di selezione più bassa né rende il test comparabile a novembre.
 
-**Conclusione:** settembre non conferma né smentisce il modello di novembre; dimostra invece che il modello semplificato precedente non era sufficiente. Non va aggregato alle metriche di novembre come se fosse una replica della stessa procedura.
+**Conclusione:** questa vecchia ricostruzione non è omogenea e non va usata come risultato di settembre. È stata superata dalla ricostruzione point-in-time corretta descritta nelle sezioni 7.4–7.7, che usa il Parent SWDA storico, il precedente snapshot IWMO, i tassi risk-free, il buffer e il turnover parziale.
 
 Al momento della prima stesura non risultava nel repository lo snapshot IWMO del 30 giugno 2026. È stato successivamente recuperato direttamente dall'endpoint storico BlackRock e archiviato in `holdings/snapshots/20260630.json`, insieme allo snapshot SWDA in `holdings/parent_snapshots/20260630.json`. Questo rende possibile una ricostruzione della revisione di settembre con componenti e pesi effettivi del trimestre precedente.
 
