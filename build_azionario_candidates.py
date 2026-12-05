@@ -164,14 +164,19 @@ def main():
                 if m:
                     results[ticker] = m
 
-    z6 = zscore({t: m["risk_adjusted_6m"] for t, m in results.items()})
-    z12 = zscore({t: m["risk_adjusted_12m"] for t, m in results.items()})
-    combined = {t: 0.5 * z6[t] + 0.5 * z12[t] for t in results}
-    zfinal = zscore(combined)
-    for ticker, m in results.items():
-        z = max(-3.0, min(3.0, zfinal[ticker]))
-        m["z_momentum_proxy"] = round(z, 4)
-        m["momentum_score_proxy"] = round(1 + z if z > 0 else 1 / (1 - z), 4)
+    row_by_ticker = {row["ticker"]: row for row in stocks}
+    # Keep the large/mid-cap index-like EU+US universe separate from the broader Italy watchlist.
+    for group_regions, group_name in (({"EU", "US"}, "core_eu_us"), ({"IT"}, "italy_extended")):
+        members = [t for t in results if row_by_ticker[t].get("regione") in group_regions]
+        z6 = zscore({t: results[t]["risk_adjusted_6m"] for t in members})
+        z12 = zscore({t: results[t]["risk_adjusted_12m"] for t in members})
+        combined = {t: 0.5 * z6[t] + 0.5 * z12[t] for t in members}
+        zfinal = zscore(combined)
+        for ticker in members:
+            z = max(-3.0, min(3.0, zfinal[ticker]))
+            results[ticker]["z_momentum_proxy"] = round(z, 4)
+            results[ticker]["momentum_score_proxy"] = round(1 + z if z > 0 else 1 / (1 - z), 4)
+            results[ticker]["ranking_universe"] = group_name
 
     output = []
     for row in stocks:
@@ -186,11 +191,18 @@ def main():
             "match_method": matched.get(t), "momentum": m,
             "data_error": errors.get(t),
         })
-    output.sort(key=lambda x: (x["momentum"] or {}).get("momentum_score_proxy", -999), reverse=True)
-    eligible = [x for x in output if x["momentum"] and not x["iwmo_match"]]
+    core_eligible = [x for x in output if x["region"] in {"EU", "US"} and x["momentum"] and not x["iwmo_match"]]
+    italy_eligible = [x for x in output if x["region"] == "IT" and x["momentum"] and not x["iwmo_match"]]
+    core_eligible.sort(key=lambda x: x["momentum"]["momentum_score_proxy"], reverse=True)
+    italy_eligible.sort(key=lambda x: x["momentum"]["momentum_score_proxy"], reverse=True)
+    eligible = core_eligible + italy_eligible
     held = [x for x in output if x["momentum"] and x["iwmo_match"]]
-    for i, row in enumerate(eligible, 1):
+    for i, row in enumerate(core_eligible, 1):
         row["candidate_rank"] = i
+        row["candidate_universe"] = "EU+US core"
+    for i, row in enumerate(italy_eligible, 1):
+        row["candidate_rank"] = i
+        row["candidate_universe"] = "Italy extended"
     for row in held:
         row["candidate_rank"] = None
 
@@ -205,6 +217,8 @@ def main():
         "iwmo_holdings_count": len(holdings),
         "matched_to_iwmo_count": len(matched),
         "unmatched_candidate_count": len(eligible),
+        "core_candidate_count": len(core_eligible),
+        "italy_extended_candidate_count": len(italy_eligible),
         "charts_calculated": len(results),
         "chart_errors": len(errors),
         "method": {
@@ -220,7 +234,9 @@ def main():
                 "Ticker/name matching is conservative and may leave unmatched holdings or candidates."
             ]
         },
-        "top_missing_candidates": eligible[:200],
+        "top_missing_candidates": core_eligible[:200],
+        "core_candidates": core_eligible[:200],
+        "italy_extended_candidates": italy_eligible[:200],
         "matched_iwmo_sample": held[:100],
         "all_equities": output,
         "chart_errors_sample": dict(list(errors.items())[:100]),
