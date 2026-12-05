@@ -72,39 +72,27 @@ Il calcolo esistente in `monitor_holdings.py` è esplicitamente un proxy basato 
 
 ## Integrazione AZIONARIO — radar candidati separato
 
-Il repository [Giorgiogoldoni/azionario](https://giorgiogoldoni.github.io/azionario/) è utilizzato come universo aggiuntivo di ricerca, non come sostituto dell'universo Parent MSCI World.
+Il repository [Giorgiogoldoni/azionario](https://giorgiogoldoni.github.io/azionario/) è usato come universo aggiuntivo di ricerca, non come sostituto dell'universo Parent MSCI World.
+
+### Perimetro e primo risultato — 5 dicembre 2026
 
 - Il processo legge soltanto le sezioni azionarie EU, IT e US; esclude ETF, leva, ETP e liste tematiche.
-- I ticker vengono confrontati con le partecipazioni IWMO ufficiali usando ticker esatto, nome normalizzato e, in modo conservativo, ticker-base più similarità del nome.
-- Per i titoli non abbinati vengono calcolati rendimenti a 6 e 12 mesi con esclusione approssimata dell'ultimo mese e volatilità stimata su circa un anno di prezzi giornalieri campionati settimanalmente.
-- Il ranking principale normalizza separatamente il gruppo Europa+USA; la watchlist italiana estesa ha una graduatoria autonoma, per non mescolare universi di ampiezza e liquidità molto diversi. In entrambi i gruppi si usano Z-score cross-sectional dei due rendimenti aggiustati per volatilità, combinati 50/50 e trasformati in un punteggio leggibile.
-- Output: `holdings/azionario_candidates.json`, `holdings/azionario_candidates.csv` e pagina `candidates.html`.
+- Universo AZIONARIO: 1.242 azioni (468 EU, 279 IT, 495 US).
+- Snapshot IWMO: 384 line item totali, di cui 351 classificati come azioni.
+- Matching conservativo: 176 titoli AZIONARIO associati a partecipazioni IWMO; il matching usa ticker esatto, nome normalizzato e ticker-base solo con similarità del nome elevata.
+- Storici calcolabili: 1.190 su 1.242; 47 storici non disponibili o insufficienti.
+- Candidati non abbinati con storico calcolabile: 757 nel gruppo principale Europa+USA e 260 nella watchlist italiana estesa.
 
-Questo radar è intenzionalmente chiamato **Momentum proxy AZIONARIO**. Non è un Momentum Score MSCI: non dispone di membership storica Parent MSCI World, risk-free locale, volatilità settimanale a 3 anni, pesi Parent, buffer o regole complete di turnover. I titoli non presenti in IWMO non vanno interpretati come esclusioni MSCI. La copertura e la data di ogni storico sono esposte nel file di output.
+### Calcolo e ranking
 
-
-## Integrazione AZIONARIO — primo audit del 5 dicembre 2026
-
-È stato aggiunto un motore separato che legge direttamente:
-- `azionario.json` dal repository `Giorgiogoldoni/azionario`;
-- gli storici giornalieri `data/charts/*.json` dello stesso repository;
-- `holdings/latest.json` per il confronto con le partecipazioni IWMO.
-
-Risultato della prima elaborazione:
-- 1.242 azioni nell'universo AZIONARIO EU + IT + US (le sezioni ETF, leva, temi e scanner sono escluse);
-- 384 righe nell'istantanea IWMO utilizzata dal confronto;
-- 176 corrispondenze individuate con matching conservativo di ticker/nome;
-- 1.190 storici utilizzabili su 1.242; 47 non disponibili o insufficienti;
-- 1.017 titoli non riconosciuti tra le partecipazioni IWMO e con storico calcolabile, inseriti nel radar esplorativo.
-
-### Calcolo del radar indipendente
-
-- Rendimenti 6 e 12 mesi con esclusione approssimativa dell'ultimo mese (offset di 22 sedute).
+- Rendimenti 6 e 12 mesi con esclusione approssimata dell'ultimo mese (offset di 22 sedute).
 - Volatilità stimata su circa un anno, campionando le chiusure giornaliere ogni cinque sedute e annualizzando.
 - Rendimenti corretti per la volatilità.
-- Z-score cross-sectional separati, combinazione 50/50, nuova standardizzazione, clipping a +/-3 e trasformazione in score.
-- I candidati sono ordinati per score proxy; sono mantenuti anche il segnale e lo score già pubblicati da AZIONARIO.
-
-Questa graduatoria NON è una replica MSCI: gli storici AZIONARIO disponibili sono circa 1,5 anni, non i 3 anni settimanali richiesti dalla metodologia MSCI; non sono applicati tassi risk-free locali, pesi del Parent Index, regole MSCI di eleggibilità, buffer, limiti per emittente o appartenenza storica. L'universo EU/IT/US non copre il mondo e comprende anche titoli italiani di dimensione inferiore all'universo MSCI World. La presenza in cima al radar segnala forza relativa nel campione AZIONARIO, non una probabile inclusione certa in IWMO.
+- Z-score separati per il gruppo Europa+USA e per il gruppo Italia; per ciascun gruppo i segnali a 6 e 12 mesi sono standardizzati separatamente, combinati 50/50, standardizzati nuovamente, limitati a +/-3 e trasformati in uno score leggibile.
+- Sono conservati anche il segnale e lo score già pubblicati da AZIONARIO.
 
 La pagina pubblica è `candidates.html`; il file dati completo è `holdings/azionario_candidates.json` e la graduatoria esportabile è `holdings/azionario_candidates.csv`. Il workflow `IWMO AZIONARIO Candidate Radar` aggiorna il radar nei giorni feriali e può essere lanciato manualmente.
+
+### Limiti che restano
+
+Questo radar è intenzionalmente chiamato **Momentum proxy AZIONARIO** e non è una replica MSCI. Gli storici AZIONARIO disponibili sono circa 1,5 anni, non i 3 anni settimanali richiesti dalla metodologia MSCI; non sono applicati tassi risk-free locali, pesi del Parent Index, regole MSCI di eleggibilità, buffer, limiti per emittente o appartenenza storica. L'universo EU/IT/US non copre il mondo: mancano in particolare mercati come Canada e Giappone. La watchlist italiana include società di dimensione inferiore all'universo tipico MSCI World ed è quindi separata dal ranking Europa+USA. La presenza in cima al radar segnala forza relativa nel campione AZIONARIO, non una probabile inclusione certa in IWMO. I titoli non presenti nell'ETF non vanno interpretati come esclusioni MSCI.
