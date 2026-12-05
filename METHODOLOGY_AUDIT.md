@@ -127,3 +127,32 @@ Il confronto è stato ricalcolato sul JSON pubblicato in `holdings/asia_quotes.j
 - **Cina A-shares:** resta fuori dal confronto di ammissibilità perché mercato emergente; il numero zero non è un risultato del ranking ma un'esclusione di perimetro deliberata.
 
 La pagina `asia.html` ora mostra l'audit per mercato e la colonna Rank proxy nella tabella titoli. La tabella usa gli stessi dati del JSON e calcola recall, precision e Spearman lato browser. L'aggiornamento HTML è stato committato; il deploy Pages non è stato ancora confermato da un run associato al commit.
+
+
+## Estensione quantitativa AZIONARIO — Europa, USA e Italia
+
+Snapshot dati: 5 dicembre 2026; holdings IWMO BlackRock ufficiali scaricati alle 09:11 UTC; serie AZIONARIO aggiornate il 5 dicembre. L'analisi usa i 1.190 titoli con score calcolabile, non solo i candidati non detenuti. I 176 match dichiarati dal processo includono tre titoli senza score utilizzabile: i match effettivamente confrontabili sono 173.
+
+| Universo | Titoli con score | Match IWMO con score | Top 10% recall / precision | Top 20% recall / precision | Top 30% recall / precision |
+|---|---:|---:|---:|---:|---:|
+| EU | 434 | 52 | 38,5% / 45,5% | 69,2% / 41,4% | 88,5% / 35,1% |
+| USA | 491 | 116 | 35,3% / 82,0% | 62,9% / 73,7% | 73,3% / 57,4% |
+| EU + USA core | 925 | 168 | 35,7% / 64,5% | 64,9% / 58,9% | 78,6% / 47,5% |
+| Italia estesa | 265 | 5 | 20,0% / 3,7% | 40,0% / 3,8% | 100,0% / 6,3% |
+
+Recall = percentuale di tutti i match IWMO intercettati nel gruppo top; precision = percentuale dei titoli del gruppo top che sono match IWMO. I gruppi sono normalizzati separatamente. L'Italia resta una watchlist estesa separata: il campione comprende società di dimensioni molto diverse e non rappresenta il sottoinsieme large/mid cap effettivamente presente nel Parent MSCI World.
+
+### Lettura dei risultati
+
+- **USA:** la precisione del top 10% è 82%; il proxy individua un gruppo molto concentrato di titoli già detenuti. Il risultato è descrittivo e influenzato dalla presenza di grandi società USA nell'universo IWMO.
+- **Europa:** il top 30% intercetta 46 dei 52 match (88,5%), ma la precisione scende al 35,1%. Il ranking ha capacità di recupero, ma non basta a distinguere con precisione i titoli selezionati.
+- **EU + USA:** il top 20% intercetta 109 dei 168 match con score (64,9%), con precisione 58,9%. È il miglior campione AZIONARIO utilizzabile per l'audit, ma resta limitato da storico breve e universo non coincidente con MSCI World.
+- **Italia:** non utilizzare il top ranking per inferire selezioni MSCI; la precisione molto bassa riflette soprattutto l'universo allargato di società italiane, non un giudizio sul mercato italiano.
+
+### Modifica al processo dati
+
+Il builder AZIONARIO è stato aggiornato per assegnare il rango all'intero universo calcolabile, inclusi i titoli già detenuti, e per conservare peso IWMO e nome della partecipazione abbinata. Il nuovo output calcolerà inoltre recall, precision e Spearman tra score proxy e peso IWMO. In precedenza i titoli già detenuti non avevano un rango completo e il peso BlackRock non era conservato nel radar: non era quindi possibile misurare correttamente la relazione score/peso. Il nuovo workflow deve terminare con successo prima che queste metriche aggiornate siano considerate verificate.
+
+### Limite ancora decisivo
+
+AZIONARIO dispone attualmente di circa 1,5 anni di storico; l'audit Asia/Nasdaq usa circa 3 anni di volatilità settimanale. I due punteggi non vanno uniti in un unico ranking globale finché non sono ricalcolati sullo stesso periodo di volatilità, sulla stessa convenzione di prezzi e con tassi risk-free locali. Inoltre mancano Canada, Nuova Zelanda, Singapore e altri segmenti del Parent MSCI World, nonché la membership storica del Parent Index. Il passo tecnico successivo è estendere a 3 anni la serie prezzi AZIONARIO e normalizzare le valute/tassi risk-free, senza presentare i panieri attuali come universo MSCI completo.
