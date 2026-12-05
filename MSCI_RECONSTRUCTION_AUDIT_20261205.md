@@ -179,6 +179,33 @@ Per il numero target di componenti è stato impostato **351**, valore riportato 
 
 Il workflow è in esecuzione; finché non termina con esito positivo e non viene verificato il JSON prodotto, non si riportano metriche di selezione o ponderazione per settembre. Questa sarà la prima prova storica con un vero portafoglio IWMO precedente disponibile, ma resta una ricostruzione proxy perché SWDA non coincide con i pesi float-adjusted ufficiali MSCI e il target count è provvisorio.
 
+## 7.4 Confronto effettivo IWMO: 30 giugno vs 30 settembre 2026
+
+Il recupero degli snapshot ufficiali BlackRock consente anche un confronto diretto del portafoglio del fondo (non dell'indice teorico):
+
+| Dato | 30/06/2026 | 30/09/2026 |
+|---|---:|---:|
+| Righe azionarie | 354 | 350 |
+| Ticker unici | 352 | 349 |
+| Peso delle azioni sul NAV, secondo i valori di mercato | 99,74% | 99,64% |
+
+Matching per ticker: 253 titoli comuni, 96 presenti a settembre ma non a giugno, 99 presenti a giugno ma non a settembre. Questi numeri descrivono il portafoglio effettivo dell'ETF a replica ottimizzata: **non sono il turnover dell'indice MSCI**, né provano che tutte le entrate/uscite siano state decise nella revisione trimestrale.
+
+Variazioni di peso più rilevanti fra i titoli comuni (punti percentuali del fondo):
+
+| Titolo | 30/06 | 30/09 | Variazione |
+|---|---:|---:|---:|
+| Micron (MU) | 7,35% | 5,54% | -1,81 |
+| AMD | 3,35% | 4,62% | +1,27 |
+| Caterpillar (CAT) | 2,62% | 1,79% | -0,84 |
+| Lam Research (LRCX) | 2,84% | 2,01% | -0,83 |
+| GE Vernova (GEV) | 2,03% | 1,38% | -0,65 |
+| Corning (GLW) | 1,33% | 0,67% | -0,65 |
+| Applied Materials (AMAT) | 2,49% | 2,00% | -0,49 |
+| Alphabet A (GOOGL) | 2,28% | 2,70% | +0,42 |
+
+L'osservazione è interessante: il peso di MU è sceso di circa 1,81 punti, mentre AMD è salito di circa 1,27 punti. Per interpretare questi movimenti occorre separare rendimento del titolo, variazione della capitalizzazione flottante, ribilanciamento dell'indice e ottimizzazione/negoziazione del fondo. La sola differenza dei pesi non permette di attribuire tutto al momentum o al turnover MSCI.
+
 ## 8. Decisione operativa
 
 Nessuna modifica ai pesi IWMO o ai portafogli dell'utente. Il lavoro prosegue sulla ricostruzione storica review-by-review, usando le formule MSCI correnti e tenendo distinti:
