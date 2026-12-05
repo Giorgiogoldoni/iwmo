@@ -267,7 +267,7 @@ def main():
         overlap_audit[group_name] = {
             "scored_universe": len(group),
             "iwmo_matches_with_score": len(matches_in_group),
-            "median_match_rank": sorted([x["momentum_rank_in_universe"] for x in matches_in_group])[len(matches_in_group)//2] if matches_in_group else None,
+            "median_match_rank": (lambda r: (r[(len(r)-1)//2] + r[len(r)//2]) / 2)(sorted(x["momentum_rank_in_universe"] for x in matches_in_group)) if matches_in_group else None,
             "top_buckets": buckets,
             "spearman_score_vs_iwmo_weight": spearman(
                 [x["momentum"]["z_momentum_proxy"] for x in weighted],
