@@ -148,3 +148,5 @@ def main():
         w=csv.DictWriter(f,fieldnames=fields,extrasaction="ignore"); w.writeheader(); w.writerows(results)
     print(json.dumps({"summary":summary,"total":len(results),"membership_sources":source_status},ensure_ascii=False))
 
+if __name__ == "__main__":
+    main()
