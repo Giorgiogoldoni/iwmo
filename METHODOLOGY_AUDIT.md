@@ -562,7 +562,9 @@ Il workflow deve inoltre dimostrare di riuscire a:
 - pubblicare i dati e i limiti in modo trasparente.
 
 Se il proxy SWDA mostra scostamenti persistenti, il passaggio successivo è recuperare il file ufficiale MSCI Parent e le serie risk-free per valuta.
-### Primo confronto quantitativo con cap e buffer (snapshot 5 dicembre 2026)
+### Primo confronto quantitativo con cap e buffer (snapshot 5 dicembre 2026) — storico preliminare
+
+**Attenzione:** questa tabella è stata calcolata con prezzi Yahoo rettificati per dividendi e con un cap ipotetico del 5%; non va usata come risultato finale della ricostruzione MSCI World. È conservata solo come confronto storico delle prime prove. La valutazione aggiornata è nelle sezioni point-in-time al 30 settembre e revisione novembre, calcolate con prezzi Close non rettificati e senza cap 5% nel modello principale.
 
 Il primo output ha prodotto i seguenti risultati, con scenario senza cap e scenario con cap ipotetico del 5%. La variante buffer è stata calcolata usando le partecipazioni IWMO correnti come proxy dei componenti precedenti; i numeri vanno quindi letti come sensibilità, non come replica storica MSCI. Nota: l'Appendice II MSCI April 2025 cita esplicitamente ACWI Momentum e USA Momentum come esempi di indici con cap 5%; non elenca esplicitamente MSCI World. Per IWMO non assumiamo quindi che il 5% sia confermato.
 
