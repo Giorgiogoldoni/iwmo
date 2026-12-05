@@ -182,7 +182,6 @@ YAHOO_OVERRIDES={
  # Existing special cases.
 
  "CH0012032113":"RO.SW",       # Roche participation certificate
- "NL0000226223":"STMMI.MI",       # STMicroelectronics, Paris line
  "CH1216478797":"DSFIR.AS",     # DSM-Firmenich, Amsterdam line
  "IE00BF0L3536":"A5G.IR",       # AIB Group
  "IE00BD1RP616":"BIRG.IR",      # Bank of Ireland
@@ -323,7 +322,7 @@ def main():
   r["yahoo_history_status"]=("available" if m.get("momentum_6m_pct") is not None and m.get("momentum_12m_pct") is not None and m.get("volatility_3y_weekly_pct") is not None else ("six_month_only" if m.get("momentum_6m_pct") is not None and m.get("volatility_3y_weekly_pct") is not None else ("partial_history" if m.get("momentum_6m_pct") is not None or m.get("momentum_12m_pct") is not None else "not_returned_by_yahoo")))
  ranked=sorted([(r.get("momentum_proxy"),r) for r in holdings if r.get("momentum_proxy") is not None],reverse=True,key=lambda x:x[0])
  for rank,(_,r) in enumerate(ranked,1):r["momentum_rank"]=rank
- snapshot["momentum_note"]="Yahoo-derived approximate proxy; not MSCI's official methodology."
+ snapshot["momentum_note"]="Yahoo-derived proxy on current IWMO holdings only; 6m-only fallback when 12m is missing; not official MSCI score."
  snapshot["momentum_coverage"]=len(mom);snapshot["momentum"]=mom
  snapshot["yahoo_symbol_mapping"]={"method":"ISIN country suffix with explicit primary-listing overrides","source_reference":"Yahoo Finance exchange suffix table","mapped_equities":len(equity_holdings),"history_available":sum(1 for r in equity_holdings if r.get("yahoo_history_status")=="available"),"six_month_only":sum(1 for r in equity_holdings if r.get("yahoo_history_status")=="six_month_only"),"partial_history":sum(1 for r in equity_holdings if r.get("yahoo_history_status")=="partial_history"),"no_history_returned":sum(1 for r in equity_holdings if r.get("yahoo_history_status")=="not_returned_by_yahoo")}
  (ROOT/"yahoo_symbol_map.json").write_text(json.dumps([{"ticker":r.get("ticker"),"name":r.get("name"),"isin":r.get("isin"),"yahoo_symbol":r.get("yahoo_symbol"),"weight_pct":r.get("weight_pct"),"history_status":r.get("yahoo_history_status"),"momentum_method_used":r.get("momentum_method_used"),"momentum_rank":r.get("momentum_rank")} for r in equity_holdings],ensure_ascii=False,indent=2))
