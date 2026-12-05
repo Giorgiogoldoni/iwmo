@@ -68,3 +68,16 @@ Il calcolo esistente in `monitor_holdings.py` è esplicitamente un proxy basato 
 - Regole e versione metodologica applicate in base alla data di revisione.
 - Confronto pesi teorici / pesi osservati con metriche di errore e copertura.
 - Nessuna conclusione sulle entrate/uscite finché l'universo dei candidati esclusi non è disponibile.
+
+
+## Integrazione AZIONARIO — radar candidati separato
+
+Il repository [Giorgiogoldoni/azionario](https://giorgiogoldoni.github.io/azionario/) è utilizzato come universo aggiuntivo di ricerca, non come sostituto dell'universo Parent MSCI World.
+
+- Il processo legge soltanto le sezioni azionarie EU, IT e US; esclude ETF, leva, ETP e liste tematiche.
+- I ticker vengono confrontati con le partecipazioni IWMO ufficiali usando ticker esatto, nome normalizzato e, in modo conservativo, ticker-base più similarità del nome.
+- Per i titoli non abbinati vengono calcolati rendimenti a 6 e 12 mesi con esclusione approssimata dell'ultimo mese e volatilità stimata su circa un anno di prezzi giornalieri campionati settimanalmente.
+- Il ranking separato usa Z-score cross-sectional dei due rendimenti aggiustati per volatilità, combinati 50/50 e trasformati in un punteggio leggibile.
+- Output: `holdings/azionario_candidates.json`, `holdings/azionario_candidates.csv` e pagina `candidates.html`.
+
+Questo radar è intenzionalmente chiamato **Momentum proxy AZIONARIO**. Non è un Momentum Score MSCI: non dispone di membership storica Parent MSCI World, risk-free locale, volatilità settimanale a 3 anni, pesi Parent, buffer o regole complete di turnover. I titoli non presenti in IWMO non vanno interpretati come esclusioni MSCI. La copertura e la data di ogni storico sono esposte nel file di output.
