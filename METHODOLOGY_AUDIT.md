@@ -58,7 +58,7 @@ Per ogni revisione trimestrale:
 
 Il solo storico delle partecipazioni IWMO non consente di ricostruire la selezione MSCI: mancano i candidati esclusi dal Parent Index, i pesi Parent storici e una serie storica completa di prezzi locali, valute e tassi risk-free. Un ranking calcolato solo sui titoli già detenuti è un proxy descrittivo, non una replica della selezione MSCI.
 
-Il calcolo esistente in `monitor_holdings.py` è esplicitamente un proxy basato sui titoli disponibili e sui dati Yahoo; non deve essere etichettato come Momentum Score ufficiale MSCI né usato per spiegare le esclusioni.
+Il calcolo in monitor_holdings.py è un proxy basato sui titoli disponibili e sui dati Yahoo; non è il Momentum Score ufficiale MSCI e non spiega le esclusioni dal Parent. Quando il 12 mesi è assente, il motore usa il solo 6 mesi, come previsto dalla metodologia MSCI; resta necessario avere una volatilità settimanale sufficientemente lunga per il risk adjustment.
 
 ## Criteri per dichiarare il motore validato
 
@@ -331,3 +331,19 @@ Dopo la correzione e il nuovo fetch ufficiale BlackRock:
 Il codice conserva le metriche parziali ma calcola il rank soltanto quando entrambi gli orizzonti 6m/12m e la volatilità sono disponibili. Questo evita di attribuire artificialmente metà punteggio a un orizzonte mancante. L'assenza di un rank per i tre casi sopra è quindi una scelta metodologica esplicita, non un errore di mapping.
 
 Run monitor #22: 47534821490, success. Run monitor #23: 47534885079, success. Pages build/deploy: 47534884900, success.
+
+
+## Audit movimenti e attribuzione peso — nuova fase operativa
+
+Dal successivo snapshot ufficiale il confronto non si limiterà al delta percentuale di peso. Il monitor calcola anche:
+
+1. **Variazione quantità:** confronto delle azioni detenute (campo BlackRock Nominal) tra due snapshot con lo stesso ISIN. La variazione di quantità è un proxy di attività del fondo, non una conferma di un ordine: può riflettere split, fusioni, conversioni o altri eventi societari.
+2. **Flusso stimato:** variazione quantità moltiplicata per il valore implicito corrente per azione (Market Value / Nominal). È una stima nella valuta di valorizzazione del feed, non un flusso contabile certificato.
+3. **Peso drift-only:** per i titoli azionari presenti in entrambi gli snapshot, il valore unitario implicito è usato per stimare il peso che si sarebbe osservato mantenendo invariate le quantità. Il confronto è normalizzato sul solo gruppo di azioni continuative.
+4. **Residuo attivo:** differenza tra peso osservato e peso drift-only normalizzati. Aiuta a distinguere la variazione dovuta al movimento del prezzo da quella associata a una variazione della quantità o ad altri fattori. Non è una misura perfetta di acquisto/vendita e non include gli ingressi/uscite nel denominatore del gruppo continuativo.
+
+I report e il workbook espongono separatamente delta peso, delta quantità e residuo oltre il drift. Nessuna inferenza di trading viene fatta se manca un precedente snapshot ufficiale comparabile. La prima serie ufficiale è iniziata il 5 dicembre 2026: gli snapshot Rebalix restano esclusi.
+
+## Regola del segnale a 6 mesi quando manca il 12 mesi
+
+La metodologia MSCI Momentum Indexes di aprile 2025, sezione 2.2, specifica che quando il rendimento a 12 mesi manca viene usato il solo rendimento a 6 mesi; se manca il 6 mesi, il Momentum Value non viene calcolato e il titolo non è eleggibile. Il proxy IWMO segue questa distinzione, ma resta limitato dalle quotazioni Yahoo, dal risk-free locale non integrato e dall'assenza del Parent storico. Fonte: https://www.msci.com/indexes/documents/methodology/2_MSCI_Momentum_Indexes_Methodology_20250417.pdf.
