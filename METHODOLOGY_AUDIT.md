@@ -230,3 +230,10 @@ Il workflow ha generato i dati corretti, ma il primo tentativo di commit ha inco
 - MSCI, [chiarimento del 19 agosto 2026 sui Momentum Tilt](https://app2.msci.com/webapp/index_ann/DocGet?format=html&lang=en&pub_key=FWS5q6euxPk%3D).
 - MSCI, [MSCI World Momentum Index — composizione e caratteristiche](https://www.msci.com/indexes/index/703755/msci-world-momentum-index).
 - BlackRock, [IWMO — caratteristiche ufficiali, replica ottimizzata e holdings](https://www.ishares.com/uk/individual/en/products/270051/).
+
+
+### Precisazione sulle versioni documentali e sul fondo
+
+La versione più recente del rulebook MSCI World Momentum risulta indicizzata come **19 agosto 2026** dal catalogo secondario Index Methodology Hub; l'annuncio primario MSCI della stessa data conferma che l'aggiornamento riguarda il trattamento dei punteggi mancanti negli indici Momentum Tilt. La copia consultabile non segnala ulteriori cambiamenti alle regole del World Momentum standard. La usiamo come controllo secondario, mentre le regole di costruzione qui riportate restano ancorate al testo metodologico MSCI e agli annunci primari.
+
+BlackRock indica espressamente per IWMO: benchmark MSCI World Momentum Index (Net), struttura fisica e metodologia ottimizzata. Pertanto la differenza tra 347 componenti dell'indice MSCI (30/11/2026) e 351 posizioni azionarie del fondo (05/12/2026) è compatibile con il campionamento ottimizzato e con date diverse. Le metriche calcolate contro il CSV BlackRock misurano quindi **ETF holdings overlap**, non precisione/recall della selezione MSCI.
