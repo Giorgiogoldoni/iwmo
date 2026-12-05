@@ -118,7 +118,7 @@ YAHOO_OVERRIDES={
  "GB00BDSFG982":"FTI",
  "NL0009434992":"LYB",
  # Correct European listing symbols.
- "NL0000226223":"STM.PA",
+ "NL0000226223":"STMMI.MI",
  "NL0006294274":"ENX.PA",
  "NL0015002SN0":"QIA.DE",
  # Canadian listings.
@@ -131,10 +131,17 @@ YAHOO_OVERRIDES={
  "CA1367178326":"CU.TO",
  "CA9611485090":"WN.TO",
  "CA21037X1345":"CSU.TO",
+ # Hong Kong listings: Yahoo requires four-digit zero-padded exchange symbols.
+ "KYG217651051":"0001.HK",      # CK Hutchison
+ "HK0669013440":"0669.HK",      # Techtronic Industries
+ "HK0019000162":"0019.HK",      # Swire Pacific A
+ "KYG8187G1055":"1308.HK",      # SITC International
+ "KYG9593A1040":"1997.HK",      # Wharf Real Estate
+ "BMG2178K1009":"1038.HK",      # CK Infrastructure
  # Existing special cases.
 
- "CH0012032113":"ROG.SW",       # Roche participation certificate
- "NL0000226223":"STM.PA",       # STMicroelectronics, Paris line
+ "CH0012032113":"RO.SW",       # Roche participation certificate
+ "NL0000226223":"STMMI.MI",       # STMicroelectronics, Paris line
  "CH1216478797":"DSFIR.AS",     # DSM-Firmenich, Amsterdam line
  "IE00BF0L3536":"A5G.IR",       # AIB Group
  "IE00BD1RP616":"BIRG.IR",      # Bank of Ireland
