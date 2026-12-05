@@ -109,7 +109,7 @@ def prices_asof(rows, as_of, rate_data, use_6m_only=False):
                 p_end,p6,p12=float(close.iloc[-22]),float(close.iloc[-148]),float(close.iloc[-274])
                 r6,r12=p_end/p6-1,p_end/p12-1
                 vol_close=close.iloc[:-21]  # end the 3y volatility window at T-1 month, like price momentum
-    weekly=vol_close.resample("W-FRI").last().dropna().pct_change().dropna()
+                weekly=vol_close.resample("W-FRI").last().dropna().pct_change().dropna()
                 if len(weekly)<156: continue
                 vol=float(weekly.iloc[-156:].std()*math.sqrt(52))
                 if not vol or not np.isfinite(vol): continue
