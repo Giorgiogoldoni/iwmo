@@ -179,7 +179,7 @@ def main():
         summary[k]["no_history"]+=r["status"]=="no_history"
         summary[k]["history_ge_3y"]+=r.get("history_sessions",0)>=757
     payload={"generated_at":datetime.now(timezone.utc).isoformat(),
-             "source_note":"Expanded index coverage. Nikkei 500 is the official Japan large-cap reference; Australia list is a third-party proxy derived from SPDR STW holdings; HSI and CSI 300 use an independent constituent dataset. These universes are not identical to the MSCI World country universes or MSCI membership.",
+             "source_note":"Expanded index coverage: TOPIX 500 constituent snapshot (third-party CSV transcribed from JPX source PDF, 2026-10); ASX 200 proxy snapshot (third-party list, 2026-05); Hang Seng Index and CSI 300 from independent constituent dataset; Nasdaq 100 as US comparison universe. These are current or dated index proxies, not historical MSCI World membership.",
              "source_policy":UNIVERSE["source_policy"],"membership_sources":source_status,
              "price_source":"Yahoo Finance via yfinance; daily adjusted close; 5-year request",\n             "iwmo_snapshot_at":iwmo_snapshot,"iwmo_source":"BlackRock official IWMO holdings snapshot stored in holdings/latest.json",
              "summary":summary,"total_symbols":len(results),
