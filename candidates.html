@@ -30,6 +30,11 @@ a{color:var(--blue)}
 <main>
 <div class="notice"><b>Radar indipendente, non selezione MSCI.</b> Confronta le azioni nelle sezioni Europa, Italia e USA di AZIONARIO con le partecipazioni IWMO e ordina i titoli non presenti secondo un proxy momentum. Un titolo assente da IWMO non è necessariamente eleggibile nell'MSCI World né un titolo rifiutato dall'indice.</div>
 <div class="kpis" id="kpis"><div class="card">Caricamento…</div></div>
+<div class="card" style="margin-bottom:14px">
+ <div class="label">Audit sovrapposizione con IWMO</div>
+ <p class="small">Recall = quota dei match IWMO intercettati nel gruppo top. Precisione = quota del gruppo top effettivamente presente in IWMO. I ranking EU+USA e Italia sono calcolati separatamente.</p>
+ <div class="scroll"><table style="min-width:760px"><thead><tr><th>Universo</th><th>Titoli con score</th><th>Match IWMO</th><th>Rank mediano match</th><th>Top 10% recall / precisione</th><th>Top 20% recall / precisione</th><th>Top 30% recall / precisione</th><th>Spearman score/peso</th></tr></thead><tbody id="overlapRows"><tr><td colspan="8">Calcolo audit…</td></tr></tbody></table></div>
+</div>
 <div class="card">
  <div class="label">Cerca e filtra i candidati</div>
  <div class="controls">
@@ -54,6 +59,8 @@ function render(){
 fetch("./holdings/azionario_candidates.json").then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json()}).then(d=>{
  data=d;coreRows=d.core_candidates||d.top_missing_candidates||[];italyRows=d.italy_extended_candidates||[];rows=coreRows;const k=[["Universo AZIONARIO",d.universe_count],["Azioni IWMO",d.iwmo_holdings_count],["Righe totali IWMO",d.iwmo_total_line_items_count],["Corrispondenze",d.matched_to_iwmo_count],["Candidati Europa + USA",d.core_candidate_count??coreRows.length],["Watchlist Italia",d.italy_extended_candidate_count??italyRows.length],["Storici calcolati",d.charts_calculated],["Errori dati",d.chart_errors]];
  document.getElementById("kpis").innerHTML=k.map(x=>"<div class='card'><div class='label'>"+x[0]+"</div><div class='value'>"+x[1]+"</div></div>").join("");
+ const audit=d.overlap_audit||{},fmtPct=x=>x==null?"—":fmt(x,1)+"%",bucket=(a,p)=>{const b=a?.top_buckets?.[String(p)];return b?fmtPct(b.recall_pct)+" / "+fmtPct(b.precision_pct):"—"};
+ document.getElementById("overlapRows").innerHTML=[["Europa + USA",audit.core_eu_us],["Italia estesa",audit.italy_extended]].map(([name,a])=>a?"<tr><td>"+name+"</td><td>"+a.scored_universe+"</td><td>"+a.iwmo_matches_with_score+"</td><td>"+(a.median_match_rank??"—")+"</td><td>"+bucket(a,10)+"</td><td>"+bucket(a,20)+"</td><td>"+bucket(a,30)+"</td><td>"+(a.spearman_score_vs_iwmo_weight==null?"—":fmt(a.spearman_score_vs_iwmo_weight,3))+"</td></tr>":"").join("")||"<tr><td colspan='8'>Audit non ancora disponibile</td></tr>";
  const sectors=[...new Set([...(d.core_candidates||[]),...(d.italy_extended_candidates||[])].map(x=>x.sector).filter(Boolean))].sort();document.getElementById("sector").innerHTML='<option value="">Tutti i settori</option>'+sectors.map(x=>'<option>'+x+'</option>').join("");
  document.getElementById("method").textContent="AZIONARIO aggiornato: "+(d.azionario_generated_at||"—")+" · Snapshot IWMO: "+(d.iwmo_snapshot_at||"—")+" · Prezzi al: "+(rows[0]?.momentum?.price_asof||"—")+". "+d.method.description+" "+d.method.risk_adjustment+" "+d.method.limitations.join(" ");
  document.getElementById("q").addEventListener("input",render);document.getElementById("sector").addEventListener("change",render);document.getElementById("sort").addEventListener("change",render);document.getElementById("region").addEventListener("change",e=>{rows=e.target.value==="IT"?italyRows:coreRows;render()});render();
