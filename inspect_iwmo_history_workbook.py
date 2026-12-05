@@ -16,7 +16,7 @@ for sheet in book.sheet_names:
         df.columns=[str(x) for x in df.iloc[0].tolist()]
         df=df.iloc[1:].copy()
         def asof(url):
-            m=re.search(r"asOfDate=(\\d{8})",str(url))
+            m=re.search(r"asOfDate=(\d{8})",str(url))
             return m.group(1) if m else None
         df["source_asof"]=df["source_url"].map(asof)
         df["date"]=df["date"].astype(str)
