@@ -8,6 +8,7 @@ import pandas as pd
 import numpy as np
 import yfinance as yf
 from monitor_holdings import HEADERS, yahoo_ticker
+from riskfree import load_local_rate_series, risk_free_for_location
 
 AS_OF = "2026-11-30"
 SWDA_PRODUCT_ID = "251882"
@@ -68,7 +69,7 @@ def yahoo_map():
             by_name[normalized_name(x.get("name"))]=x["yahoo_symbol"]
     return by_ticker,by_name
 
-def prices_asof(rows, as_of):
+def prices_asof(rows, as_of, rate_data):
     by_ticker,by_name=yahoo_map()
     symbol_rows={}
     unmapped=[]
@@ -101,6 +102,7 @@ def prices_asof(rows, as_of):
                     else: continue
                 else:
                     close=data["Close"].dropna()
+                if isinstance(close,pd.DataFrame): close=close.iloc[:,0]
                 close.index=pd.to_datetime(close.index).tz_localize(None)
                 close=close[close.index<=pd.Timestamp(as_of)]
                 if len(close)<274: continue
@@ -111,34 +113,54 @@ def prices_asof(rows, as_of):
                 vol=float(weekly.iloc[-156:].std()*math.sqrt(52))
                 if not vol or not np.isfinite(vol): continue
                 raw[sym]={"momentum_6m_pct":r6*100,"momentum_12m_pct":r12*100,
-                          "volatility_3y_pct":vol*100,"risk_adjusted_6m":r6/vol,
-                          "risk_adjusted_12m":r12/vol,"momentum_price_date":str(close.index[-22].date())}
+                          "volatility_3y_pct":vol*100,"momentum_price_date":str(close.index[-22].date())}
             except Exception:
                 continue
         print("Historical Yahoo coverage",as_of,pos+len(chunk),"/",len(syms),"valid",len(raw))
-    def zmap(field):
-        vals={k:v[field] for k,v in raw.items() if v.get(field) is not None and np.isfinite(v[field])}
-        if len(vals)<2: return {}
-        arr=np.array(list(vals.values()),dtype=float)
-        mu=float(arr.mean());sd=float(arr.std(ddof=0))
-        return {k:((v-mu)/sd if sd else 0.0) for k,v in vals.items()}
-    z6,z12=zmap("risk_adjusted_6m"),zmap("risk_adjusted_12m")
-    combined={}
-    for sym in raw:
-        if sym in z6 and sym in z12: combined[sym]=.5*z6[sym]+.5*z12[sym]
-        elif sym in z6: combined[sym]=z6[sym]
+    valid_rows=[]
+    for row in rows:
+        base=raw.get(row.get("yahoo_symbol"))
+        if not base: continue
+        rf=risk_free_for_location(row.get("location"),rate_data,as_of)
+        r6=float(base["momentum_6m_pct"])/100.0
+        r12=float(base["momentum_12m_pct"])/100.0
+        vol=float(base["volatility_3y_pct"])/100.0
+        adj6=(r6-float(rf["rf_6m"]))/vol
+        adj12=(r12-float(rf["rf_12m"]))/vol
+        row.update(base)
+        row.update({"risk_free_6m_pct":float(rf["rf_6m"])*100,
+                    "risk_free_12m_pct":float(rf["rf_12m"])*100,
+                    "risk_free_country":rf.get("country"),
+                    "risk_free_series_id":rf.get("series_id"),
+                    "risk_free_source_type":rf.get("source_type"),
+                    "risk_free_status":rf.get("status"),
+                    "risk_free_avg_6m_annual_pct":rf.get("avg_rate_6m_annual_pct"),
+                    "risk_free_avg_12m_annual_pct":rf.get("avg_rate_12m_annual_pct"),
+                    "price_momentum_6m_excess_pct":(r6-float(rf["rf_6m"]))*100,
+                    "price_momentum_12m_excess_pct":(r12-float(rf["rf_12m"]))*100,
+                    "risk_adjusted_6m":adj6,"risk_adjusted_12m":adj12})
+        valid_rows.append(row)
+    def zscore(field):
+        vals=np.array([float(x[field]) for x in valid_rows if x.get(field) is not None and np.isfinite(x[field])],dtype=float)
+        if len(vals)<2: return
+        mean=float(vals.mean());sd=float(vals.std(ddof=0))
+        for row in valid_rows:
+            value=row.get(field)
+            row["z_"+field]=(float(value)-mean)/sd if value is not None and sd else 0.0
+    zscore("risk_adjusted_6m")
+    zscore("risk_adjusted_12m")
+    combined_rows=[x for x in valid_rows if x.get("z_risk_adjusted_6m") is not None and x.get("z_risk_adjusted_12m") is not None]
+    combined=[0.5*x["z_risk_adjusted_6m"]+0.5*x["z_risk_adjusted_12m"] for x in combined_rows]
     if combined:
-        arr=np.array(list(combined.values()),dtype=float)
-        mu=float(arr.mean());sd=float(arr.std(ddof=0))
-        for sym,value in combined.items():
+        arr=np.array(combined,dtype=float);mu=float(arr.mean());sd=float(arr.std(ddof=0))
+        for row,value in zip(combined_rows,combined):
             z=(value-mu)/sd if sd else 0.0
             zcap=max(-3.0,min(3.0,z))
             score=1+zcap if zcap>0 else 1/(1-zcap)
-            raw[sym].update(momentum_combined_raw=value,momentum_z=z,
-                            momentum_z_winsorized=zcap,momentum_score_proxy=score)
-    for row in rows:
-        row.update(raw.get(row.get("yahoo_symbol"),{}))
-    return raw, {"symbols":len(syms),"valid":len(raw),"unmapped":unmapped[:100]}
+            row.update(momentum_combined_raw=value,momentum_z=z,
+                       momentum_z_winsorized=zcap,momentum_score_proxy=score)
+    return raw, {"symbols":len(syms),"valid":len(valid_rows),"unmapped":unmapped[:100],
+                 "valid_parent_rows":len(valid_rows)}
 
 def scenario_metrics(selected, actual_by_ticker, field):
     matched=[x for x in selected if x["ticker"].upper() in actual_by_ticker]
@@ -172,7 +194,8 @@ def main():
     actual_by_ticker={str(x.get("ticker") or "").upper():x for x in actual_eq}
     previous_by_ticker={str(x.get("ticker") or "").upper():x for x in previous_eq}
     rows,source_url,source_meta=get_historical_swda(AS_OF)
-    mom,coverage=prices_asof(rows,AS_OF)
+    rates,rate_series_meta=load_local_rate_series("2025-10-01","2026-10-31")
+    mom,coverage=prices_asof(rows,AS_OF,rates)
     ranked=sorted([x for x in rows if x.get("momentum_z") is not None and x["momentum_z"]>0],
                   key=lambda x:x["momentum_z"],reverse=True)
     for i,x in enumerate(ranked,1): x["proxy_rank"]=i
