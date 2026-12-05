@@ -90,7 +90,7 @@ def download_prices(rows):
     for start in range(0, len(syms), CHUNK_SIZE):
         chunk = syms[start:start+CHUNK_SIZE]
         try:
-            data = yf.download(chunk, period="5y", interval="1d", auto_adjust=True,
+            data = yf.download(chunk, period="5y", interval="1d", auto_adjust=False,
                                group_by="ticker", threads=True, progress=False)
         except Exception as e:
             print("Yahoo batch failed", start, repr(e))
