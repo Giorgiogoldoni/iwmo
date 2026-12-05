@@ -718,3 +718,15 @@ Fonte: https://app2.msci.com/webapp/index_ann/DocGet?format=html&lang=en&pub_key
 La verifica puntuale della metodologia MSCI luglio 2025 (sezioni 2.2.1–2.2.2) conferma che il momentum usa **local price returns**, non total returns. Le prime simulazioni Yahoo di questo audit usavano `auto_adjust=True`, che rettifica i prezzi per i dividendi. Questa impostazione non è coerente con il dato di prezzo locale descritto da MSCI. I risultati storici al 30 settembre sono stati ricalcolati su Close non rettificata e la tabella precedente riporta già i nuovi valori.
 
 Sono stati corretti `monitor_holdings.py`, `parent_universe.py`, `historical_model.py` e `review_nov2026.py` per usare `auto_adjust=False` e la colonna Close non rettificata. I risultati point-in-time al 30 settembre sono stati ricalcolati con Close non rettificata e sono riportati nella tabella aggiornata. I risultati della revisione novembre sono stati calcolati con la stessa correzione, ma l'archivio JSON/CSV e la pagina pubblica sono ancora in fase di aggiornamento a causa di un conflitto Git nel passaggio di commit.
+
+ 
+### Verifica del ribilanciamento condizionale per novembre 2026
+
+L'Appendice III MSCI prevede un controllo mensile: confronto della volatilità annualizzata a 3 mesi del Parent Index con il mese precedente; il trigger scatta se la variazione supera il 95° percentile storico. In caso di trigger si usa soltanto il momentum a 6 mesi, anziché la combinazione 6m/12m.
+
+È stato calcolato un controllo proxy con URTH (ETF iShares MSCI World), Close non rettificata, dal 2012 al 30 novembre 2026:
+- soglia 95° percentile delle variazioni mensili di volatilità: **36,26%**;
+- variazione novembre 2026: **-5,55%**, quindi **nessun trigger**;
+- verifica aprile 2026: **+39,12%**, sopra soglia, coerente con l'annuncio ufficiale MSCI del ribilanciamento condizionale di aprile.
+
+Il test sostiene l'uso della combinazione ordinaria 6m/12m nella ricostruzione di novembre. URTH resta un proxy con storico più breve dell'indice MSCI World; la verifica definitiva richiederebbe la serie ufficiale dell'indice.
