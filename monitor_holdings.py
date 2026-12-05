@@ -159,7 +159,7 @@ def write_workbook(snapshot,snapshots,mom):
   current[field]=current["yahoo_symbol"].map(lambda s:mom.get(s,{}).get(field))
  current["momentum_rank"]=current["momentum_proxy"].rank(ascending=False,method="min")
  ch=snapshot.get("changes",{})
- hist=[{"date":s.get("downloaded_at","")[:10],"source_status":s.get("source_status","legacy_unverified"),"source_url":s.get("source_url",""),"ticker":r.get("ticker"),"isin":r.get("isin"),"name":r.get("name"),"weight_pct":r.get("weight_pct"),"sector":r.get("Sector")} for s in snapshots for r in s.get("holdings",[])]
+ hist=[{"date":s.get("downloaded_at","")[:10],"snapshot_timestamp":s.get("downloaded_at",""),"source_status":s.get("source_status","legacy_unverified"),"source_url":s.get("source_url",""),"ticker":r.get("ticker"),"isin":r.get("isin"),"name":r.get("name"),"weight_pct":r.get("weight_pct"),"sector":r.get("Sector")} for s in snapshots for r in s.get("holdings",[])]
  hist=pd.DataFrame(hist)
  official_hist=hist[hist["source_status"]=="official_blackrock"] if not hist.empty else pd.DataFrame()
  pivot=official_hist.pivot_table(index=["ticker","isin","name"],columns="date",values="weight_pct",aggfunc="last").reset_index() if not official_hist.empty else pd.DataFrame()
@@ -184,7 +184,7 @@ def main():
  raw,url=get_csv()
  if not any(host in url.lower() for host in ("ishares.com","blackrock.com")):
   raise RuntimeError(f"Refusing non-BlackRock holdings source: {url}")
- holdings=parse(raw);now=datetime.now(timezone.utc);stamp=now.strftime("%Y%m%d")
+ holdings=parse(raw);now=datetime.now(timezone.utc);stamp=now.strftime("%Y%m%d_%H%M%S")
  SNAP.mkdir(parents=True,exist_ok=True);RAW.mkdir(parents=True,exist_ok=True)
  (RAW/f"{stamp}.csv").write_text(raw,encoding="utf-8")
  snapshot={"downloaded_at":now.isoformat(),"source_url":url,"source_status":"official_blackrock","ticker":"IWMO","isin":"IE00BP3QZ825","count":len(holdings),"holdings":holdings}
@@ -210,7 +210,8 @@ def main():
  report={"as_of":now.isoformat(),"source":url,"source_status":"official_blackrock","previous_snapshot":snapshot["comparison_date"],"comparison_status":snapshot["comparison_status"],"holding_count":len(holdings),"composition_changed":bool(diff["added"] or diff["removed"]),"added":[{"ticker":r.get("ticker"),"name":r.get("name"),"weight":pct(r)} for r in diff["added"]],"removed":[{"ticker":r.get("ticker"),"name":r.get("name"),"weight":pct(r)} for r in diff["removed"]],"weight_changes":diff["weight_changes"]}
  (ROOT/"changes.json").write_text(json.dumps(report,ensure_ascii=False,indent=2))
  print("Fetching approximate momentum metrics for constituents…")
- mom=momentum_for([r.get("ticker") for r in holdings])
+ equity_holdings=[r for r in holdings if (r.get("Asset Class") or r.get("assetClass") or "").strip().lower()=="equity"]
+ mom=momentum_for([r.get("ticker") for r in equity_holdings])
  for r in holdings:
   m=mom.get(yahoo_ticker(r.get("ticker")),{});r.update(m)
  ranked=sorted([(r.get("momentum_proxy"),r) for r in holdings if r.get("momentum_proxy") is not None],reverse=True,key=lambda x:x[0])
@@ -220,5 +221,5 @@ def main():
  path.write_text(json.dumps(snapshot,ensure_ascii=False,indent=2));(ROOT/"latest.json").write_text(json.dumps(snapshot,ensure_ascii=False,indent=2))
  all_snaps=[json.loads(p.read_text()) for p in sorted(SNAP.glob("*.json"))]
  write_workbook(snapshot,all_snaps,mom)
- print(f"Archived {len(holdings)} holdings; momentum data for {len(mom)} symbols; {len(diff['added'])} additions, {len(diff['removed'])} removals.")
+ print(f"Archived {len(holdings)} holdings in {path.name}; momentum data for {len(mom)} equity symbols; {len(diff['added'])} additions, {len(diff['removed'])} removals.")
 if __name__=="__main__":main()
