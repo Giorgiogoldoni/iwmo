@@ -274,7 +274,9 @@ def write_workbook(snapshot,snapshots,mom):
   pivot.to_excel(w,index=False,sheet_name="Weight history")
   pd.DataFrame(ch.get("added",[])).to_excel(w,index=False,sheet_name="Added")
   pd.DataFrame(ch.get("removed",[])).to_excel(w,index=False,sheet_name="Removed")
-  pd.DataFrame(ch.get("weight_changes",[])).to_excel(w,index=False,sheet_name="Weight changes")\n  pd.DataFrame(ch.get("quantity_changes",[])).to_excel(w,index=False,sheet_name="Quantity changes")\n  pd.DataFrame(ch.get("drift_adjusted_weight_changes",[])).to_excel(w,index=False,sheet_name="Drift adjusted")
+  pd.DataFrame(ch.get("weight_changes",[])).to_excel(w,index=False,sheet_name="Weight changes")
+  pd.DataFrame(ch.get("quantity_changes",[])).to_excel(w,index=False,sheet_name="Quantity changes")
+  pd.DataFrame(ch.get("drift_adjusted_weight_changes",[])).to_excel(w,index=False,sheet_name="Drift adjusted")
   method.to_excel(w,index=False,sheet_name="Momentum method")
   for ws in w.book.worksheets:
    ws.freeze_panes="A2";ws.auto_filter.ref=ws.dimensions
