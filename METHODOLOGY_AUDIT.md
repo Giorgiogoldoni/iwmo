@@ -681,3 +681,25 @@ Fonte metodologia: https://www.msci.com/indexes/documents/methodology/2_MSCI_Mom
 | Sovrapposizione Top 10 | 7/10 |
 
 La ricostruzione è promettente sui pesi e intercetta oltre l'84% del peso effettivo, ma manca ancora circa il 31% dei titoli. Non è un test predittivo: confronta modello e portafoglio alla stessa data. Il nuovo test novembre 2026, che usa il paniere precedente di settembre e applica il buffer di rank e il turnover parziale del 50%, è la prova più importante per misurare la capacità di ricostruire una revisione.
+
+ 
+### Ricostruzione della revisione di novembre 2026 con entrambe le regole MSCI
+
+Il calcolo point-in-time è riuscito con Parent SWDA storico al 30 novembre 2026 e prezzi fino a T-1 mese. Sono stati usati 1.213 titoli Parent, 1.099 con momentum calcolabile e 516 con Z-score positivo. Il target è 347 componenti, come pubblicato da MSCI al 30 novembre. Per il paniere precedente è stato usato l'ETF IWMO al 30 settembre (350 azioni); per il confronto finale l'ETF al 5 dicembre (351 azioni).
+
+| Indicatore | Selezione pura | Buffer rank | Buffer rank + turnover 50% |
+|---|---:|---:|---:|
+| Titoli in comune con IWMO | 290 | 314 | 314 |
+| Precisione | 83,57% | 90,49% | 90,49% |
+| Copertura dei titoli IWMO | 82,86% | 89,71% | 89,71% |
+| Peso IWMO intercettato | 89,11% | 95,05% | 95,05% |
+| Correlazione pesi | 0,679 | 0,676 | 0,880 |
+| Errore assoluto medio | 0,139 pp | 0,137 pp | 0,059 pp |
+| RMSE | 0,727 pp | 0,716 pp | 0,353 pp |
+| Top 10 comune | 7/10 | 7/10 | 8/10 |
+
+Il rank buffer recupera 24 titoli rispetto alla selezione pura. Dei 350 componenti azionari precedenti, 236 rientrano nella selezione buffer e 114 sono esclusi. La regola di turnover parziale migliora sensibilmente l'allineamento dei pesi: la correlazione sale a 0,880 e l'errore assoluto medio scende a 0,059 punti.
+
+Resta un errore evidente: Apple pesa circa 8,67% nel modello post-buffer contro 2,78% nel fondo effettivo. Il modello sovrastima quindi alcuni titoli a grande capitalizzazione e non replica ancora i pesi ufficiali. Possibili cause residue: peso SWDA invece di float-adjusted MSCI, assenza dei tassi risk-free locali, proxy ETF per il paniere e pesi precedenti, campionamento/ottimizzazione di iShares.
+
+Il risultato è la prova più forte finora a favore della metodologia combinata: il solo momentum non basta; il buffer di rank spiega la permanenza dei titoli e il turnover parziale del 50% spiega una parte importante della variazione dei pesi. Non è ancora una replica MSCI perché il Parent, il paniere precedente e i pesi precedenti non sono quelli ufficiali dell'indice.
