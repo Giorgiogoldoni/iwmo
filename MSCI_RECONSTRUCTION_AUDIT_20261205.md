@@ -33,7 +33,7 @@ Il workflow `IWMO November 2026 Review Reconstruction` è terminato con esito **
 - Parent SWDA storico: 1.211 azioni; prezzi/momentum validi per 1.126 titoli.
 - Numero target: 347, corrispondente al factsheet ufficiale MSCI World Momentum al 30/11/2026.
 - Tassi risk-free: copertura del 95,99% del peso Parent; 0,75% senza mapping.
-- Portafoglio IWMO precedente 30/09: 350 posizioni azionarie uniche; 342 trovano corrispondenza nel Parent storico, 8 restano fuori dal Parent proxy.
+- Portafoglio IWMO precedente 30/09: 349 posizioni azionarie uniche dopo arricchimento ISIN; 342 trovano corrispondenza nel Parent storico, 7 restano fuori dal Parent proxy.
 
 ### Confronto delle tre varianti
 
