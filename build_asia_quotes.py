@@ -3,6 +3,7 @@
 import csv, json, time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
+from difflib import SequenceMatcher
 from pathlib import Path
 import yfinance as yf
 import pandas as pd
@@ -118,6 +119,57 @@ def main():
         futures=[pool.submit(probe,r) for r in rows]
         for f in as_completed(futures): results.append(f.result())
     results.sort(key=lambda x:(x["region"],x["market"],x["name"]))
+    # Cross-check current constituents against the official BlackRock IWMO snapshot.
+    # China A-shares are deliberately excluded: they are emerging-market securities,
+    # outside the MSCI World developed-market parent universe.
+    iwmo_path=OUT/"latest.json"
+    iwmo_holdings=[]
+    iwmo_snapshot=None
+    if iwmo_path.exists():
+        try:
+            iwmo_payload=json.loads(iwmo_path.read_text(encoding="utf-8"))
+            iwmo_snapshot=iwmo_payload.get("downloaded_at")
+            iwmo_holdings=[h for h in iwmo_payload.get("holdings",[]) if h.get("Asset Class")=="Equity"]
+        except Exception:
+            iwmo_holdings=[]
+    def clean_name(value):
+        import re
+        s=re.sub(r"[^A-Z0-9 ]"," ",str(value or "").upper())
+        tokens=[t for t in s.split() if t not in {"LTD","LIMITED","INC","CORP","CORPORATION","PLC","CO","COMPANY","GROUP","HOLDINGS"}]
+        return " ".join(tokens)
+    iwmo_by_ticker={str(h.get("ticker") or h.get("Issuer Ticker") or "").upper():h for h in iwmo_holdings}
+    for row in results:
+        row["iwmo_match"]="not_checked"
+        row["iwmo_weight_pct"]=None
+        row["iwmo_match_method"]=None
+        row["iwmo_match_name"]=None
+        if row["region"]=="emerging_china":
+            row["iwmo_match"]="excluded_emerging_market"
+            continue
+        local=str(row.get("local_code") or "").upper().replace(".T","").replace(".AX","").replace(".HK","")
+        hit=None
+        method=None
+        if row["market"] in {"Nasdaq 100","Japan","Hong Kong"}:
+            hit=iwmo_by_ticker.get(local)
+            if hit:
+                method="exact_ticker"
+        if not hit and row["market"]=="Australia":
+            target=clean_name(row.get("name"))
+            best=(0,None)
+            for h in iwmo_holdings:
+                score=SequenceMatcher(None,target,clean_name(h.get("name") or h.get("Name"))).ratio()
+                if score>best[0]:
+                    best=(score,h)
+            if best[0]>=0.88:
+                hit=best[1]
+                method="company_name_similarity"
+        if hit:
+            row["iwmo_match"]="yes"
+            row["iwmo_weight_pct"]=hit.get("weight_pct")
+            row["iwmo_match_method"]=method
+            row["iwmo_match_name"]=hit.get("name") or hit.get("Name")
+        else:
+            row["iwmo_match"]="no"
     summary={}
     for r in results:
         k=r["market"]; summary.setdefault(k,{"universe":0,"quotes_ok":0,"errors":0,"no_history":0,"history_ge_3y":0})
@@ -129,13 +181,13 @@ def main():
     payload={"generated_at":datetime.now(timezone.utc).isoformat(),
              "source_note":"Expanded index coverage. Nikkei 500 is the official Japan large-cap reference; Australia list is a third-party proxy derived from SPDR STW holdings; HSI and CSI 300 use an independent constituent dataset. These universes are not identical to the MSCI World country universes or MSCI membership.",
              "source_policy":UNIVERSE["source_policy"],"membership_sources":source_status,
-             "price_source":"Yahoo Finance via yfinance; daily adjusted close; 5-year request",
+             "price_source":"Yahoo Finance via yfinance; daily adjusted close; 5-year request",\n             "iwmo_snapshot_at":iwmo_snapshot,"iwmo_source":"BlackRock official IWMO holdings snapshot stored in holdings/latest.json",
              "summary":summary,"total_symbols":len(results),
              "us_nasdaq100":[r for r in results if r["region"]=="us_nasdaq100"],
              "developed_asia":[r for r in results if r["region"]=="developed_asia"],
              "emerging_china":[r for r in results if r["region"]=="emerging_china"]}
     (OUT/"asia_quotes.json").write_text(json.dumps(payload,ensure_ascii=False,indent=2),encoding="utf-8")
-    fields=["market","region","name","local_code","yahoo_ticker","exchange","currency","index_reference","membership_status","membership_source","status","last_close","price_asof","history_sessions","history_start","history_years_approx","return_6m_pct","return_12m_pct","return_3y_pct","error"]
+    fields=["market","region","name","local_code","yahoo_ticker","exchange","currency","index_reference","membership_status","membership_source","iwmo_match","iwmo_weight_pct","iwmo_match_method","iwmo_match_name","status","last_close","price_asof","history_sessions","history_start","history_years_approx","return_6m_pct","return_12m_pct","return_3y_pct","error"]
     with (OUT/"asia_quotes.csv").open("w",newline="",encoding="utf-8-sig") as f:
         w=csv.DictWriter(f,fieldnames=fields,extrasaction="ignore"); w.writeheader(); w.writerows(results)
     print(json.dumps({"summary":summary,"total":len(results),"membership_sources":source_status},ensure_ascii=False))
