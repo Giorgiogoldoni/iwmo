@@ -4,10 +4,12 @@ on:
   push:
     paths:
       - "review_nov2026.py"
+      - "fetch_iwmo_historical_20261130.py"
       - "riskfree.py"
       - "monitor_holdings.py"
       - "holdings/parent_universe.json"
       - "holdings/latest.json"
+      - "holdings/snapshots/20261130.json"
       - "holdings/snapshots/20260930.json"
       - ".github/workflows/review-nov2026.yml"
 permissions:
@@ -26,13 +28,15 @@ jobs:
           python-version: "3.11"
       - name: Install dependencies
         run: pip install requests pandas numpy yfinance
+      - name: Retrieve official IWMO snapshot as of 2026-11-30
+        run: python fetch_iwmo_historical_20261130.py
       - name: Reconstruct November 2026 index review
         run: python review_nov2026.py
       - name: Commit review reconstruction
         run: |
           git config user.name "IWMO Monitor Bot"
           git config user.email "iwmo-monitor@noreply.github.com"
-          git add holdings/review_nov2026.json holdings/review_nov2026.csv
+          git add holdings/review_nov2026.json holdings/review_nov2026.csv holdings/snapshots/20261130.json holdings/raw_csv/20261130.csv holdings/parent_snapshots/20261130.json
           git diff --staged --quiet || git commit -m "Reconstruct MSCI World Momentum November 2026 review"
           git fetch origin main
           git rebase -X theirs origin/main
