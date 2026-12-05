@@ -243,7 +243,9 @@ def main():
  equity_holdings=[r for r in holdings if (r.get("Asset Class") or r.get("assetClass") or "").strip().lower()=="equity"]
  mom=momentum_for([yahoo_ticker(r.get("ticker"),r.get("isin")) for r in equity_holdings])
  for r in holdings:
-  ys=yahoo_ticker(r.get("ticker"),r.get("isin"));r["yahoo_symbol"]=ys\n  m=mom.get(ys,{});r.update(m)\n  r["yahoo_history_status"]="available" if m.get("momentum_6m_pct") is not None and m.get("momentum_12m_pct") is not None else "not_returned_by_yahoo"
+  ys=yahoo_ticker(r.get("ticker"),r.get("isin"));r["yahoo_symbol"]=ys
+  m=mom.get(ys,{});r.update(m)
+  r["yahoo_history_status"]="available" if m.get("momentum_6m_pct") is not None and m.get("momentum_12m_pct") is not None else "not_returned_by_yahoo"
  ranked=sorted([(r.get("momentum_proxy"),r) for r in holdings if r.get("momentum_proxy") is not None],reverse=True,key=lambda x:x[0])
  for rank,(_,r) in enumerate(ranked,1):r["momentum_rank"]=rank
  snapshot["momentum_note"]="Yahoo-derived approximate proxy; not MSCI's official methodology."
