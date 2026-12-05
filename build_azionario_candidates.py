@@ -121,7 +121,8 @@ def main():
     iwmo = json.loads(latest_path.read_text(encoding="utf-8"))
     if iwmo.get("source_status") != "official_blackrock":
         raise RuntimeError("Latest IWMO holdings are not verified as official BlackRock; candidate comparison stopped.")
-    holdings = iwmo.get("holdings", [])
+    all_holdings = iwmo.get("holdings", [])
+    holdings = [h for h in all_holdings if (h.get("Asset Class") or "Equity").strip().lower() == "equity"]
     held_names = [(norm_name(h.get("name") or h.get("Name")), ticker_key(h.get("ticker") or h.get("Issuer Ticker"))) for h in holdings]
 
     def match(row):
@@ -150,7 +151,7 @@ def main():
         if method:
             matched[row["ticker"]] = method
 
-    print(f"AZIONARIO equities: {len(stocks)}; IWMO official holdings: {len(holdings)}; matched: {len(matched)}")
+    print(f"AZIONARIO equities: {len(stocks)}; IWMO equity holdings: {len(holdings)} of {len(all_holdings)} line items; matched: {len(matched)}")
     results = {}
     errors = {}
     with ThreadPoolExecutor(max_workers=16) as pool:
@@ -215,6 +216,7 @@ def main():
         "universe": "AZIONARIO region EU + IT + US; equity tabs only; deduplicated by ticker",
         "universe_count": len(stocks),
         "iwmo_holdings_count": len(holdings),
+        "iwmo_total_line_items_count": len(all_holdings),
         "matched_to_iwmo_count": len(matched),
         "unmatched_candidate_count": len(eligible),
         "core_candidate_count": len(core_eligible),
