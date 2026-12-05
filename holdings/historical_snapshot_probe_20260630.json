@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T20:10:13.029091+00:00",
+  "generated_at": "2026-12-05T20:11:09.541072+00:00",
   "results": [
     {
       "label": "IWMO",
@@ -7,7 +7,7 @@
       "as_of_date": "2026-06-30",
       "rows": 398,
       "equity_rows": 354,
-      "weight_sum_pct": 66.0
+      "source_weight_sum_pct_rounded": 66.0
     },
     {
       "label": "SWDA",
@@ -15,7 +15,7 @@
       "as_of_date": "2026-06-30",
       "rows": 1316,
       "equity_rows": 1283,
-      "weight_sum_pct": 39.0
+      "source_weight_sum_pct_rounded": 39.0
     }
   ]
 }

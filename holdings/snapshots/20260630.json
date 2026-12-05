@@ -1,296 +1,321 @@
 {
-  "downloaded_at": "2026-12-05T20:10:11.877997+00:00",
+  "downloaded_at": "2026-12-05T20:11:08.314544+00:00",
   "source_status": "official_blackrock_historical",
   "source_url": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=uk-ishares&locale=en_GB&portfolioId=270051&userType=individual&asOfDate=20260630&component=holdings",
   "as_of_date": "2026-06-30",
+  "weight_basis": "Market Value / total portfolio Market Value; rounded source Weight (%) retained separately",
   "holdings": [
     {
       "ticker": "MU",
       "name": "MICRON TECHNOLOGY INC",
-      "isin": "",
+      "isin": "US5951121038",
       "Sector": "Information Technology",
       "Asset Class": "Equity",
       "Market Value": "426684453",
-      "weight_pct": 7.0,
+      "weight_pct": 7.352353926359579,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "NASDAQ"
+      "Exchange": "NASDAQ",
+      "source_weight_pct_rounded": 7.0
     },
     {
       "ticker": "AMD",
       "name": "ADVANCED MICRO DEVICES INC",
-      "isin": "",
+      "isin": "US0079031078",
       "Sector": "Information Technology",
       "Asset Class": "Equity",
       "Market Value": "194367839",
-      "weight_pct": 3.0,
+      "weight_pct": 3.349222438694471,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "NASDAQ"
+      "Exchange": "NASDAQ",
+      "source_weight_pct_rounded": 3.0
     },
     {
       "ticker": "INTC",
       "name": "INTEL CORPORATION",
-      "isin": "",
+      "isin": "US4581401001",
       "Sector": "Information Technology",
       "Asset Class": "Equity",
       "Market Value": "181521234",
-      "weight_pct": 3.0,
+      "weight_pct": 3.127857947797165,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "NASDAQ"
+      "Exchange": "NASDAQ",
+      "source_weight_pct_rounded": 3.0
     },
     {
       "ticker": "LRCX",
       "name": "LAM RESEARCH CORP",
-      "isin": "",
+      "isin": "US5128073062",
       "Sector": "Information Technology",
       "Asset Class": "Equity",
       "Market Value": "164785432",
-      "weight_pct": 3.0,
+      "weight_pct": 2.8394772986304693,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "NASDAQ"
+      "Exchange": "NASDAQ",
+      "source_weight_pct_rounded": 3.0
     },
     {
       "ticker": "ASML",
       "name": "ASML HOLDING NV",
-      "isin": "",
+      "isin": "NL0010273215",
       "Sector": "Information Technology",
       "Asset Class": "Equity",
       "Market Value": "164716205",
-      "weight_pct": 3.0,
+      "weight_pct": 2.838284423188954,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Euronext Amsterdam"
+      "Exchange": "Euronext Amsterdam",
+      "source_weight_pct_rounded": 3.0
     },
     {
       "ticker": "CAT",
       "name": "CATERPILLAR INC",
-      "isin": "",
+      "isin": "US1491231015",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "152264727",
-      "weight_pct": 3.0,
+      "weight_pct": 2.6237285083469386,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 3.0
     },
     {
       "ticker": "AMAT",
       "name": "APPLIED MATERIAL INC",
-      "isin": "",
+      "isin": "US0382221051",
       "Sector": "Information Technology",
       "Asset Class": "Equity",
       "Market Value": "144386715",
-      "weight_pct": 2.0,
+      "weight_pct": 2.4879796380685364,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "NASDAQ"
+      "Exchange": "NASDAQ",
+      "source_weight_pct_rounded": 2.0
     },
     {
       "ticker": "JNJ",
       "name": "JOHNSON & JOHNSON",
-      "isin": "",
+      "isin": "US4781601046",
       "Sector": "Health Care",
       "Asset Class": "Equity",
       "Market Value": "136448938",
-      "weight_pct": 2.0,
+      "weight_pct": 2.3512009354882557,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 2.0
     },
     {
       "ticker": "GOOGL",
       "name": "ALPHABET INC CLASS A",
-      "isin": "",
+      "isin": "US02079K3059",
       "Sector": "Communication",
       "Asset Class": "Equity",
       "Market Value": "132271929",
-      "weight_pct": 2.0,
+      "weight_pct": 2.279225384690324,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "NASDAQ"
+      "Exchange": "NASDAQ",
+      "source_weight_pct_rounded": 2.0
     },
     {
       "ticker": "XOM",
       "name": "EXXON MOBIL CORP",
-      "isin": "",
+      "isin": "US30233Q1085",
       "Sector": "Energy",
       "Asset Class": "Equity",
       "Market Value": "129336983",
-      "weight_pct": 2.0,
+      "weight_pct": 2.2286522700735762,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 2.0
     },
     {
       "ticker": "GEV",
       "name": "GE VERNOVA INC",
-      "isin": "",
+      "isin": "US36828A1016",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "117958294",
-      "weight_pct": 2.0,
+      "weight_pct": 2.0325819699776537,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 2.0
     },
     {
       "ticker": "GOOG",
       "name": "ALPHABET INC CLASS C",
-      "isin": "",
+      "isin": "US02079K1079",
       "Sector": "Communication",
       "Asset Class": "Equity",
       "Market Value": "105446039",
-      "weight_pct": 2.0,
+      "weight_pct": 1.816978784696229,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "NASDAQ"
+      "Exchange": "NASDAQ",
+      "source_weight_pct_rounded": 2.0
     },
     {
       "ticker": "WDC",
       "name": "WESTERN DIGITAL CORP",
-      "isin": "",
+      "isin": "US9581021055",
       "Sector": "Information Technology",
       "Asset Class": "Equity",
       "Market Value": "98340525",
-      "weight_pct": 2.0,
+      "weight_pct": 1.6945411064790128,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "NASDAQ"
+      "Exchange": "NASDAQ",
+      "source_weight_pct_rounded": 2.0
     },
     {
       "ticker": "KLAC",
       "name": "KLA CORP",
-      "isin": "",
+      "isin": "US4824801009",
       "Sector": "Information Technology",
       "Asset Class": "Equity",
       "Market Value": "87939112",
-      "weight_pct": 2.0,
+      "weight_pct": 1.5153106021272698,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "NASDAQ"
+      "Exchange": "NASDAQ",
+      "source_weight_pct_rounded": 2.0
     },
     {
       "ticker": "CSCO",
       "name": "CISCO SYSTEMS INC",
-      "isin": "",
+      "isin": "US17275R1023",
       "Sector": "Information Technology",
       "Asset Class": "Equity",
       "Market Value": "86820676",
-      "weight_pct": 1.0,
+      "weight_pct": 1.4960384274366632,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "NASDAQ"
+      "Exchange": "NASDAQ",
+      "source_weight_pct_rounded": 1.0
     },
     {
       "ticker": "STX",
       "name": "SEAGATE TECHNOLOGY HOLDINGS PLC",
-      "isin": "",
+      "isin": "IE00BKVD2N49",
       "Sector": "Information Technology",
       "Asset Class": "Equity",
       "Market Value": "86316355",
-      "weight_pct": 1.0,
+      "weight_pct": 1.4873482901269366,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "NASDAQ"
+      "Exchange": "NASDAQ",
+      "source_weight_pct_rounded": 1.0
     },
     {
       "ticker": "GLW",
       "name": "CORNING INC",
-      "isin": "",
+      "isin": "US2193501051",
       "Sector": "Information Technology",
       "Asset Class": "Equity",
       "Market Value": "76976129",
-      "weight_pct": 1.0,
+      "weight_pct": 1.3264034822686905,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 1.0
     },
     {
       "ticker": "HSBA",
       "name": "HSBC HOLDINGS PLC",
-      "isin": "",
+      "isin": "GB0005405286",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "63672724",
-      "weight_pct": 1.0,
+      "weight_pct": 1.0971677055770528,
       "Nominal": "",
       "Market Currency": "GBP",
-      "Exchange": "London Stock Exchange"
+      "Exchange": "London Stock Exchange",
+      "source_weight_pct_rounded": 1.0
     },
     {
       "ticker": "285A",
       "name": "KIOXIA HOLDINGS CORP",
-      "isin": "",
+      "isin": "JP3236330001",
       "Sector": "Information Technology",
       "Asset Class": "Equity",
       "Market Value": "59814256",
-      "weight_pct": 1.0,
+      "weight_pct": 1.030681049805855,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 1.0
     },
     {
       "ticker": "RY",
       "name": "ROYAL BANK OF CANADA",
-      "isin": "",
+      "isin": "CA7800871021",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "59252256",
-      "weight_pct": 1.0,
+      "weight_pct": 1.0209970248137044,
       "Nominal": "",
       "Market Currency": "CAD",
-      "Exchange": "Toronto Stock Exchange"
+      "Exchange": "Toronto Stock Exchange",
+      "source_weight_pct_rounded": 1.0
     },
     {
       "ticker": "MRK",
       "name": "MERCK & CO INC",
-      "isin": "",
+      "isin": "DE0006599905",
       "Sector": "Health Care",
       "Asset Class": "Equity",
       "Market Value": "50214973",
-      "weight_pct": 1.0,
+      "weight_pct": 0.8652723372102574,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 1.0
     },
     {
       "ticker": "TD",
       "name": "TORONTO DOMINION",
-      "isin": "",
+      "isin": "CA8911605092",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "50027715",
-      "weight_pct": 1.0,
+      "weight_pct": 0.8620456269754173,
       "Nominal": "",
       "Market Currency": "CAD",
-      "Exchange": "Toronto Stock Exchange"
+      "Exchange": "Toronto Stock Exchange",
+      "source_weight_pct_rounded": 1.0
     },
     {
       "ticker": "NOVN",
       "name": "NOVARTIS AG",
-      "isin": "",
+      "isin": "CH0012005267",
       "Sector": "Health Care",
       "Asset Class": "Equity",
       "Market Value": "49379617",
-      "weight_pct": 1.0,
+      "weight_pct": 0.8508780162470139,
       "Nominal": "",
       "Market Currency": "CHF",
-      "Exchange": "SIX Swiss Exchange"
+      "Exchange": "SIX Swiss Exchange",
+      "source_weight_pct_rounded": 1.0
     },
     {
       "ticker": "CVX",
       "name": "CHEVRON CORP",
-      "isin": "",
+      "isin": "US1667641005",
       "Sector": "Energy",
       "Asset Class": "Equity",
       "Market Value": "49155133",
-      "weight_pct": 1.0,
+      "weight_pct": 0.8470098513602915,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 1.0
     },
     {
       "ticker": "USD",
@@ -299,862 +324,934 @@
       "Sector": "Cash and/or Derivatives",
       "Asset Class": "Cash",
       "Market Value": "47224369",
-      "weight_pct": 1.0,
+      "weight_pct": 0.8137401594920628,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "-"
+      "Exchange": "-",
+      "source_weight_pct_rounded": 1.0
     },
     {
       "ticker": "ROP",
       "name": "ROCHE PS PAR AG",
-      "isin": "",
+      "isin": "US7766961061",
       "Sector": "Health Care",
       "Asset Class": "Equity",
       "Market Value": "47145257",
-      "weight_pct": 1.0,
+      "weight_pct": 0.8123769520451251,
       "Nominal": "",
       "Market Currency": "CHF",
-      "Exchange": "SIX Swiss Exchange"
+      "Exchange": "SIX Swiss Exchange",
+      "source_weight_pct_rounded": 1.0
     },
     {
       "ticker": "WMT",
       "name": "WALMART INC",
-      "isin": "",
+      "isin": "US9311421039",
       "Sector": "Consumer Staples",
       "Asset Class": "Equity",
       "Market Value": "46949781",
-      "weight_pct": 1.0,
+      "weight_pct": 0.8090086344839763,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "NASDAQ"
+      "Exchange": "NASDAQ",
+      "source_weight_pct_rounded": 1.0
     },
     {
       "ticker": "ADI",
       "name": "ANALOG DEVICES INC",
-      "isin": "",
+      "isin": "US0326541051",
       "Sector": "Information Technology",
       "Asset Class": "Equity",
       "Market Value": "43301062",
-      "weight_pct": 1.0,
+      "weight_pct": 0.7461362394922778,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "NASDAQ"
+      "Exchange": "NASDAQ",
+      "source_weight_pct_rounded": 1.0
     },
     {
       "ticker": "SAN",
       "name": "BANCO SANTANDER SA",
-      "isin": "",
+      "isin": "ES0113900J37",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "42814273",
-      "weight_pct": 1.0,
+      "weight_pct": 0.7377482024070394,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Bolsa De Madrid"
+      "Exchange": "Bolsa De Madrid",
+      "source_weight_pct_rounded": 1.0
     },
     {
       "ticker": "C",
       "name": "CITIGROUP INC",
-      "isin": "",
+      "isin": "US1729674242",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "41903744",
-      "weight_pct": 1.0,
+      "weight_pct": 0.7220585483286092,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 1.0
     },
     {
       "ticker": "8035",
       "name": "TOKYO ELECTRON LTD",
-      "isin": "",
+      "isin": "JP3571400005",
       "Sector": "Information Technology",
       "Asset Class": "Equity",
       "Market Value": "39352315",
-      "weight_pct": 1.0,
+      "weight_pct": 0.6780939536636666,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 1.0
     },
     {
       "ticker": "TTE",
       "name": "TOTALENERGIES",
-      "isin": "",
+      "isin": "FR0000120271",
       "Sector": "Energy",
       "Asset Class": "Equity",
       "Market Value": "38942083",
-      "weight_pct": 1.0,
+      "weight_pct": 0.6710250978975102,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Nyse Euronext - Euronext Paris"
+      "Exchange": "Nyse Euronext - Euronext Paris",
+      "source_weight_pct_rounded": 1.0
     },
     {
       "ticker": "IBE",
       "name": "IBERDROLA SA",
-      "isin": "",
+      "isin": "ES0144580Y14",
       "Sector": "Utilities",
       "Asset Class": "Equity",
       "Market Value": "37725179",
-      "weight_pct": 1.0,
+      "weight_pct": 0.6500561855326562,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Bolsa De Madrid"
+      "Exchange": "Bolsa De Madrid",
+      "source_weight_pct_rounded": 1.0
     },
     {
       "ticker": "6857",
       "name": "ADVANTEST CORP",
-      "isin": "",
+      "isin": "JP3122400009",
       "Sector": "Information Technology",
       "Asset Class": "Equity",
       "Market Value": "37608122",
-      "weight_pct": 1.0,
+      "weight_pct": 0.6480391340851364,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 1.0
     },
     {
       "ticker": "AZN",
       "name": "ASTRAZENECA PLC",
-      "isin": "",
+      "isin": "GB0009895292",
       "Sector": "Health Care",
       "Asset Class": "Equity",
       "Market Value": "37444357",
-      "weight_pct": 1.0,
+      "weight_pct": 0.6452172402188738,
       "Nominal": "",
       "Market Currency": "GBP",
-      "Exchange": "London Stock Exchange"
+      "Exchange": "London Stock Exchange",
+      "source_weight_pct_rounded": 1.0
     },
     {
       "ticker": "ENR",
       "name": "SIEMENS ENERGY N AG",
-      "isin": "",
+      "isin": "DE000ENER6Y0",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "37155677",
-      "weight_pct": 1.0,
+      "weight_pct": 0.6402428908688133,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Xetra"
+      "Exchange": "Xetra",
+      "source_weight_pct_rounded": 1.0
     },
     {
       "ticker": "TXN",
       "name": "TEXAS INSTRUMENT INC",
-      "isin": "",
+      "isin": "US8825081040",
       "Sector": "Information Technology",
       "Asset Class": "Equity",
       "Market Value": "35530838",
-      "weight_pct": 1.0,
+      "weight_pct": 0.6122447031744701,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "NASDAQ"
+      "Exchange": "NASDAQ",
+      "source_weight_pct_rounded": 1.0
     },
     {
       "ticker": "SHEL",
       "name": "SHELL PLC",
-      "isin": "",
+      "isin": "GB00BP6MXD84",
       "Sector": "Energy",
       "Asset Class": "Equity",
       "Market Value": "34532543",
-      "weight_pct": 1.0,
+      "weight_pct": 0.5950427214493118,
       "Nominal": "",
       "Market Currency": "GBP",
-      "Exchange": "London Stock Exchange"
+      "Exchange": "London Stock Exchange",
+      "source_weight_pct_rounded": 1.0
     },
     {
       "ticker": "ABBN",
       "name": "ABB LTD",
-      "isin": "",
+      "isin": "CH0012221716",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "34501406",
-      "weight_pct": 1.0,
+      "weight_pct": 0.5945061885557521,
       "Nominal": "",
       "Market Currency": "CHF",
-      "Exchange": "SIX Swiss Exchange"
+      "Exchange": "SIX Swiss Exchange",
+      "source_weight_pct_rounded": 1.0
     },
     {
       "ticker": "BHP",
       "name": "BHP GROUP LTD",
-      "isin": "",
+      "isin": "AU000000BHP4",
       "Sector": "Materials",
       "Asset Class": "Equity",
       "Market Value": "32428316",
-      "weight_pct": 1.0,
+      "weight_pct": 0.5587840259739418,
       "Nominal": "",
       "Market Currency": "AUD",
-      "Exchange": "Asx - All Markets"
+      "Exchange": "Asx - All Markets",
+      "source_weight_pct_rounded": 1.0
     },
     {
       "ticker": "8306",
       "name": "MITSUBISHI UFJ FINANCIAL GROUP INC",
-      "isin": "",
+      "isin": "JP3902900004",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "30381898",
-      "weight_pct": 1.0,
+      "weight_pct": 0.5235214582579512,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 1.0
     },
     {
       "ticker": "CIEN",
       "name": "CIENA CORP",
-      "isin": "",
+      "isin": "US1717793095",
       "Sector": "Information Technology",
       "Asset Class": "Equity",
       "Market Value": "30188572",
-      "weight_pct": 1.0,
+      "weight_pct": 0.5201901881233738,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 1.0
     },
     {
       "ticker": "WELL",
       "name": "WELLTOWER INC",
-      "isin": "",
+      "isin": "US95040Q1040",
       "Sector": "Real Estate",
       "Asset Class": "Equity",
       "Market Value": "28865591",
-      "weight_pct": 0.0,
+      "weight_pct": 0.4973934246569319,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "CM",
       "name": "CANADIAN IMPERIAL BANK OF COMMERCE",
-      "isin": "",
+      "isin": "CA1360691010",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "28510981",
-      "weight_pct": 0.0,
+      "weight_pct": 0.4912830116632193,
       "Nominal": "",
       "Market Currency": "CAD",
-      "Exchange": "Toronto Stock Exchange"
+      "Exchange": "Toronto Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "BE",
       "name": "BLOOM ENERGY CLASS A CORP",
-      "isin": "",
+      "isin": "US0937121079",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "28340590",
-      "weight_pct": 0.0,
+      "weight_pct": 0.4883469427976721,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "PWR",
       "name": "QUANTA SERVICES INC",
-      "isin": "",
+      "isin": "US74762E1029",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "28192446",
-      "weight_pct": 0.0,
+      "weight_pct": 0.4857942200246523,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "MRVL",
       "name": "MARVELL TECHNOLOGY INC",
-      "isin": "",
+      "isin": "US5738741041",
       "Sector": "Information Technology",
       "Asset Class": "Equity",
       "Market Value": "27899186",
-      "weight_pct": 0.0,
+      "weight_pct": 0.48074095104031406,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "NASDAQ"
+      "Exchange": "NASDAQ",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "BBVA",
       "name": "BANCO BILBAO VIZCAYA ARGENTARIA SA",
-      "isin": "",
+      "isin": "ES0113211835",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "27838421",
-      "weight_pct": 0.0,
+      "weight_pct": 0.4796938873772393,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Bolsa De Madrid"
+      "Exchange": "Bolsa De Madrid",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "VRT",
       "name": "VERTIV HOLDINGS CLASS A",
-      "isin": "",
+      "isin": "US92537N1081",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "27505128",
-      "weight_pct": 0.0,
+      "weight_pct": 0.4739507953101417,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "CMI",
       "name": "CUMMINS INC",
-      "isin": "",
+      "isin": "US2310211063",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "26850930",
-      "weight_pct": 0.0,
+      "weight_pct": 0.4626780732784426,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "TER",
       "name": "TERADYNE INC",
-      "isin": "",
+      "isin": "US8807701029",
       "Sector": "Information Technology",
       "Asset Class": "Equity",
       "Market Value": "26615555",
-      "weight_pct": 0.0,
+      "weight_pct": 0.4586222416369347,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "NASDAQ"
+      "Exchange": "NASDAQ",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "6981",
       "name": "MURATA MANUFACTURING LTD",
-      "isin": "",
+      "isin": "JP3914400001",
       "Sector": "Information Technology",
       "Asset Class": "Equity",
       "Market Value": "25885458",
-      "weight_pct": 0.0,
+      "weight_pct": 0.44604167652182064,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "8316",
       "name": "SUMITOMO MITSUI FINANCIAL GROUP IN",
-      "isin": "",
+      "isin": "JP3890350006",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "24583551",
-      "weight_pct": 0.0,
+      "weight_pct": 0.4236080467612232,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "LITE",
       "name": "LUMENTUM HOLDINGS INC",
-      "isin": "",
+      "isin": "US55024U1097",
       "Sector": "Information Technology",
       "Asset Class": "Equity",
       "Market Value": "24503619",
-      "weight_pct": 0.0,
+      "weight_pct": 0.42223070959810477,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "NASDAQ"
+      "Exchange": "NASDAQ",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "RIO",
       "name": "RIO TINTO PLC",
-      "isin": "",
+      "isin": "GB0007188757",
       "Sector": "Materials",
       "Asset Class": "Equity",
       "Market Value": "23268893",
-      "weight_pct": 0.0,
+      "weight_pct": 0.40095469991401567,
       "Nominal": "",
       "Market Currency": "GBP",
-      "Exchange": "London Stock Exchange"
+      "Exchange": "London Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "8411",
       "name": "MIZUHO FINANCIAL GROUP INC",
-      "isin": "",
+      "isin": "JP3885780001",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "23139671",
-      "weight_pct": 0.0,
+      "weight_pct": 0.3987280289575465,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "FIX",
       "name": "COMFORT SYSTEMS USA INC",
-      "isin": "",
+      "isin": "US1999081045",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "22869721",
-      "weight_pct": 0.0,
+      "weight_pct": 0.39407642300268697,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "NEM",
       "name": "NEWMONT",
-      "isin": "",
+      "isin": "DE0006452907",
       "Sector": "Materials",
       "Asset Class": "Equity",
       "Market Value": "22212481",
-      "weight_pct": 0.0,
+      "weight_pct": 0.38275128317022966,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "5802",
       "name": "SUMITOMO ELECTRIC INDUSTRIES LTD",
-      "isin": "",
+      "isin": "JP3407400005",
       "Sector": "Consumer Discretionary",
       "Asset Class": "Equity",
       "Market Value": "22018460",
-      "weight_pct": 0.0,
+      "weight_pct": 0.379408037239621,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "5803",
       "name": "FUJIKURA LTD",
-      "isin": "",
+      "isin": "JP3811000003",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "21996602",
-      "weight_pct": 0.0,
+      "weight_pct": 0.3790313941465989,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "COP",
       "name": "CONOCOPHILLIPS",
-      "isin": "",
+      "isin": "US20825C1045",
       "Sector": "Energy",
       "Asset Class": "Equity",
       "Market Value": "21938263",
-      "weight_pct": 0.0,
+      "weight_pct": 0.37802613376578564,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "BATS",
       "name": "BRITISH AMERICAN TOBACCO",
-      "isin": "",
+      "isin": "GB0002875804",
       "Sector": "Consumer Staples",
       "Asset Class": "Equity",
       "Market Value": "21928971",
-      "weight_pct": 0.0,
+      "weight_pct": 0.3778660199575524,
       "Nominal": "",
       "Market Currency": "GBP",
-      "Exchange": "London Stock Exchange"
+      "Exchange": "London Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "HWM",
       "name": "HOWMET AEROSPACE INC",
-      "isin": "",
+      "isin": "US4432011082",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "21643230",
-      "weight_pct": 0.0,
+      "weight_pct": 0.3729423135780469,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "NOKIA",
       "name": "NOKIA",
-      "isin": "",
+      "isin": "FI0009000681",
       "Sector": "Information Technology",
       "Asset Class": "Equity",
       "Market Value": "21182406",
-      "weight_pct": 0.0,
+      "weight_pct": 0.3650016887862626,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Nasdaq Omx Helsinki Ltd."
+      "Exchange": "Nasdaq Omx Helsinki Ltd.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "8058",
       "name": "MITSUBISHI CORP",
-      "isin": "",
+      "isin": "JP3898400001",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "21004148",
-      "weight_pct": 0.0,
+      "weight_pct": 0.36193006080218654,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "BNS",
       "name": "BANK OF NOVA SCOTIA",
-      "isin": "",
+      "isin": "CA0641491075",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "20548360",
-      "weight_pct": 0.0,
+      "weight_pct": 0.35407621314538523,
       "Nominal": "",
       "Market Currency": "CAD",
-      "Exchange": "Toronto Stock Exchange"
+      "Exchange": "Toronto Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "BNY",
       "name": "BANK OF NEW YORK MELLON CORP",
-      "isin": "",
+      "isin": "US0640581007",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "20477065",
-      "weight_pct": 0.0,
+      "weight_pct": 0.3528477032489166,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "COHR",
       "name": "COHERENT CORP",
-      "isin": "",
+      "isin": "US19247G1076",
       "Sector": "Information Technology",
       "Asset Class": "Equity",
       "Market Value": "20358597",
-      "weight_pct": 0.0,
+      "weight_pct": 0.3508063383507492,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "D05",
       "name": "DBS GROUP HOLDINGS LTD",
-      "isin": "",
+      "isin": "SG1L01001701",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "18758669",
-      "weight_pct": 0.0,
+      "weight_pct": 0.32323740109515947,
       "Nominal": "",
       "Market Currency": "SGD",
-      "Exchange": "Singapore Exchange"
+      "Exchange": "Singapore Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "JCI",
       "name": "JOHNSON CONTROLS INTERNATIONAL PLC",
-      "isin": "",
+      "isin": "IE00BY7QL619",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "18208959",
-      "weight_pct": 0.0,
+      "weight_pct": 0.3137651495321077,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "8031",
       "name": "MITSUI LTD",
-      "isin": "",
+      "isin": "JP3893600001",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "17974165",
-      "weight_pct": 0.0,
+      "weight_pct": 0.3097193293114547,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "SU",
       "name": "SUNCOR ENERGY INC",
-      "isin": "",
+      "isin": "FR0000121972",
       "Sector": "Energy",
       "Asset Class": "Equity",
       "Market Value": "17864660",
-      "weight_pct": 0.0,
+      "weight_pct": 0.30783240910368703,
       "Nominal": "",
       "Market Currency": "CAD",
-      "Exchange": "Toronto Stock Exchange"
+      "Exchange": "Toronto Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "GLEN",
       "name": "GLENCORE PLC",
-      "isin": "",
+      "isin": "JE00B4T3BW64",
       "Sector": "Materials",
       "Asset Class": "Equity",
       "Market Value": "17079452",
-      "weight_pct": 0.0,
+      "weight_pct": 0.2943022064417003,
       "Nominal": "",
       "Market Currency": "GBP",
-      "Exchange": "London Stock Exchange"
+      "Exchange": "London Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "BP.",
       "name": "BP PLC",
-      "isin": "",
+      "isin": "GB0007980591",
       "Sector": "Energy",
       "Asset Class": "Equity",
       "Market Value": "17015597",
-      "weight_pct": 0.0,
+      "weight_pct": 0.29320189787252987,
       "Nominal": "",
       "Market Currency": "GBP",
-      "Exchange": "London Stock Exchange"
+      "Exchange": "London Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "BMY",
       "name": "BRISTOL MYERS SQUIBB",
-      "isin": "",
+      "isin": "US1101221083",
       "Sector": "Health Care",
       "Asset Class": "Equity",
       "Market Value": "16787184",
-      "weight_pct": 0.0,
+      "weight_pct": 0.2892660309676685,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "CNQ",
       "name": "CANADIAN NATURAL RESOURCES LTD",
-      "isin": "",
+      "isin": "CA1363851017",
       "Sector": "Energy",
       "Asset Class": "Equity",
       "Market Value": "16722910",
-      "weight_pct": 0.0,
+      "weight_pct": 0.288158502458157,
       "Nominal": "",
       "Market Currency": "CAD",
-      "Exchange": "Toronto Stock Exchange"
+      "Exchange": "Toronto Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "6503",
       "name": "MITSUBISHI ELECTRIC CORP",
-      "isin": "",
+      "isin": "JP3902400005",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "16591272",
-      "weight_pct": 0.0,
+      "weight_pct": 0.28589020053303826,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "6752",
       "name": "PANASONIC HOLDINGS CORP",
-      "isin": "",
+      "isin": "JP3866800000",
       "Sector": "Consumer Discretionary",
       "Asset Class": "Equity",
       "Market Value": "16487251",
-      "weight_pct": 0.0,
+      "weight_pct": 0.28409777711006945,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "ENGI",
       "name": "ENGIE SA",
-      "isin": "",
+      "isin": "FR0010208488",
       "Sector": "Utilities",
       "Asset Class": "Equity",
       "Market Value": "16414494",
-      "weight_pct": 0.0,
+      "weight_pct": 0.28284407496353225,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Nyse Euronext - Euronext Paris"
+      "Exchange": "Nyse Euronext - Euronext Paris",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "ROST",
       "name": "ROSS STORES INC",
-      "isin": "",
+      "isin": "US7782961038",
       "Sector": "Consumer Discretionary",
       "Asset Class": "Equity",
       "Market Value": "16289836",
-      "weight_pct": 0.0,
+      "weight_pct": 0.2806960479395616,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "NASDAQ"
+      "Exchange": "NASDAQ",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "FDX",
       "name": "FEDEX CORP",
-      "isin": "",
+      "isin": "US31428X1063",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "16274305",
-      "weight_pct": 0.0,
+      "weight_pct": 0.2804284276688266,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "AEM",
       "name": "AGNICO EAGLE MINES LTD",
-      "isin": "",
+      "isin": "CA0084741085",
       "Sector": "Materials",
       "Asset Class": "Equity",
       "Market Value": "15619272",
-      "weight_pct": 0.0,
+      "weight_pct": 0.26914131745052877,
       "Nominal": "",
       "Market Currency": "CAD",
-      "Exchange": "Toronto Stock Exchange"
+      "Exchange": "Toronto Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "FCX",
       "name": "FREEPORT MCMORAN INC",
-      "isin": "",
+      "isin": "US35671D8570",
       "Sector": "Materials",
       "Asset Class": "Equity",
       "Market Value": "15618291",
-      "weight_pct": 0.0,
+      "weight_pct": 0.2691244134851955,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "O39",
       "name": "OVERSEA-CHINESE BANKING LTD",
-      "isin": "",
+      "isin": "SG1S04926220",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "15474464",
-      "weight_pct": 0.0,
+      "weight_pct": 0.2666460784984588,
       "Nominal": "",
       "Market Currency": "SGD",
-      "Exchange": "Singapore Exchange"
+      "Exchange": "Singapore Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "LLOY",
       "name": "LLOYDS BANKING GROUP PLC",
-      "isin": "",
+      "isin": "GB0008706128",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "15325151",
-      "weight_pct": 0.0,
+      "weight_pct": 0.26407321226420083,
       "Nominal": "",
       "Market Currency": "GBP",
-      "Exchange": "London Stock Exchange"
+      "Exchange": "London Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "9983",
       "name": "FAST RETAILING LTD",
-      "isin": "",
+      "isin": "JP3802300008",
       "Sector": "Consumer Discretionary",
       "Asset Class": "Equity",
       "Market Value": "15234696",
-      "weight_pct": 0.0,
+      "weight_pct": 0.2625145494872169,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "nan",
       "name": "NATIONAL BANK OF CANADA",
-      "isin": "",
+      "isin": "CA6330671034",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "15129293",
-      "weight_pct": 0.0,
+      "weight_pct": 0.26069831232307517,
       "Nominal": "",
       "Market Currency": "CAD",
-      "Exchange": "Toronto Stock Exchange"
+      "Exchange": "Toronto Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "VLO",
       "name": "VALERO ENERGY CORP",
-      "isin": "",
+      "isin": "US91913Y1001",
       "Sector": "Energy",
       "Asset Class": "Equity",
       "Market Value": "14673971",
-      "weight_pct": 0.0,
+      "weight_pct": 0.25285249448059127,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "EQIX",
       "name": "EQUINIX REIT INC",
-      "isin": "",
+      "isin": "US29444U7000",
       "Sector": "Real Estate",
       "Asset Class": "Equity",
       "Market Value": "14256768",
-      "weight_pct": 0.0,
+      "weight_pct": 0.24566351889553753,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "NASDAQ"
+      "Exchange": "NASDAQ",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "KEYS",
       "name": "KEYSIGHT TECHNOLOGIES INC",
-      "isin": "",
+      "isin": "US49338L1035",
       "Sector": "Information Technology",
       "Asset Class": "Equity",
       "Market Value": "14148079",
-      "weight_pct": 0.0,
+      "weight_pct": 0.24379065947850578,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "1299",
       "name": "AIA GROUP LTD",
-      "isin": "",
+      "isin": "HK0000069689",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "14023864",
-      "weight_pct": 0.0,
+      "weight_pct": 0.24165026594754496,
       "Nominal": "",
       "Market Currency": "HKD",
-      "Exchange": "Hong Kong Exchanges And Clearing Ltd"
+      "Exchange": "Hong Kong Exchanges And Clearing Ltd",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "IFX",
       "name": "INFINEON TECHNOLOGIES AG",
-      "isin": "",
+      "isin": "DE0006231004",
       "Sector": "Information Technology",
       "Asset Class": "Equity",
       "Market Value": "13744085",
-      "weight_pct": 0.0,
+      "weight_pct": 0.23682929294349,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Xetra"
+      "Exchange": "Xetra",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "ENEL",
       "name": "ENEL",
-      "isin": "",
+      "isin": "IT0003128367",
       "Sector": "Utilities",
       "Asset Class": "Equity",
       "Market Value": "13548538",
-      "weight_pct": 0.0,
+      "weight_pct": 0.2334597519556963,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Borsa Italiana"
+      "Exchange": "Borsa Italiana",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "MAR",
       "name": "MARRIOTT INTERNATIONAL INC CLASS A",
-      "isin": "",
+      "isin": "US5719032022",
       "Sector": "Consumer Discretionary",
       "Asset Class": "Equity",
       "Market Value": "13396458",
-      "weight_pct": 0.0,
+      "weight_pct": 0.230839206545009,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "NASDAQ"
+      "Exchange": "NASDAQ",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "ABX",
       "name": "BARRICK MINING CORP",
-      "isin": "",
+      "isin": "CA06849F1080",
       "Sector": "Materials",
       "Asset Class": "Equity",
       "Market Value": "12997563",
-      "weight_pct": 0.0,
+      "weight_pct": 0.22396570272073163,
       "Nominal": "",
       "Market Currency": "CAD",
-      "Exchange": "Toronto Stock Exchange"
+      "Exchange": "Toronto Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "SLB",
       "name": "SLB NV",
-      "isin": "",
+      "isin": "AN8068571086",
       "Sector": "Energy",
       "Asset Class": "Equity",
       "Market Value": "12806554",
-      "weight_pct": 0.0,
+      "weight_pct": 0.22067435765004537,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "WBD",
@@ -1163,1666 +1260,1805 @@
       "Sector": "Communication",
       "Asset Class": "Equity",
       "Market Value": "12756570",
-      "weight_pct": 0.0,
+      "weight_pct": 0.21981306529202463,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "NASDAQ"
+      "Exchange": "NASDAQ",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "4063",
       "name": "SHIN ETSU CHEMICAL LTD",
-      "isin": "",
+      "isin": "JP3371200001",
       "Sector": "Materials",
       "Asset Class": "Equity",
       "Market Value": "12694387",
-      "weight_pct": 0.0,
+      "weight_pct": 0.21874156755877391,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "GLE",
       "name": "SOCIETE GENERALE SA",
-      "isin": "",
+      "isin": "FR0000130809",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "12606290",
-      "weight_pct": 0.0,
+      "weight_pct": 0.21722353633149014,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Nyse Euronext - Euronext Paris"
+      "Exchange": "Nyse Euronext - Euronext Paris",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "AEP",
       "name": "AMERICAN ELECTRIC POWER INC",
-      "isin": "",
+      "isin": "US0255371017",
       "Sector": "Utilities",
       "Asset Class": "Equity",
       "Market Value": "12378295",
-      "weight_pct": 0.0,
+      "weight_pct": 0.21329487213560872,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "NASDAQ"
+      "Exchange": "NASDAQ",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "ENI",
       "name": "ENI",
-      "isin": "",
+      "isin": "IT0003132476",
       "Sector": "Energy",
       "Asset Class": "Equity",
       "Market Value": "12348717",
-      "weight_pct": 0.0,
+      "weight_pct": 0.21278520293415348,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Borsa Italiana"
+      "Exchange": "Borsa Italiana",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "FLEX",
       "name": "FLEX LTD",
-      "isin": "",
+      "isin": "SG9999000020",
       "Sector": "Information Technology",
       "Asset Class": "Equity",
       "Market Value": "12000311",
-      "weight_pct": 0.0,
+      "weight_pct": 0.20678169330530083,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "NASDAQ"
+      "Exchange": "NASDAQ",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "8002",
       "name": "MARUBENI CORP",
-      "isin": "",
+      "isin": "JP3877600001",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "11993010",
-      "weight_pct": 0.0,
+      "weight_pct": 0.20665588713720884,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "TRGP",
       "name": "TARGA RESOURCES CORP",
-      "isin": "",
+      "isin": "US87612G1013",
       "Sector": "Energy",
       "Asset Class": "Equity",
       "Market Value": "11695731",
-      "weight_pct": 0.0,
+      "weight_pct": 0.20153336531222393,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "GM",
       "name": "GENERAL MOTORS",
-      "isin": "",
+      "isin": "US37045V1008",
       "Sector": "Consumer Discretionary",
       "Asset Class": "Equity",
       "Market Value": "11678391",
-      "weight_pct": 0.0,
+      "weight_pct": 0.20123457350908533,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "MPWR",
       "name": "MONOLITHIC POWER SYSTEMS INC",
-      "isin": "",
+      "isin": "US6098391054",
       "Sector": "Information Technology",
       "Asset Class": "Equity",
       "Market Value": "11614589",
-      "weight_pct": 0.0,
+      "weight_pct": 0.2001351782020583,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "NASDAQ"
+      "Exchange": "NASDAQ",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "RWE",
       "name": "RWE AG",
-      "isin": "",
+      "isin": "DE0007037129",
       "Sector": "Utilities",
       "Asset Class": "Equity",
       "Market Value": "11550748",
-      "weight_pct": 0.0,
+      "weight_pct": 0.19903511087194464,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Xetra"
+      "Exchange": "Xetra",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "TSEM",
       "name": "TOWER SEMICONDUCTOR LTD",
-      "isin": "",
+      "isin": "IL0010823792",
       "Sector": "Information Technology",
       "Asset Class": "Equity",
       "Market Value": "11543031",
-      "weight_pct": 0.0,
+      "weight_pct": 0.19890213645759514,
       "Nominal": "",
       "Market Currency": "ILS",
-      "Exchange": "Tel Aviv Stock Exchange"
+      "Exchange": "Tel Aviv Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "CABK",
       "name": "CAIXABANK SA",
-      "isin": "",
+      "isin": "ES0140609019",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "11197759",
-      "weight_pct": 0.0,
+      "weight_pct": 0.19295262991473072,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Bolsa De Madrid"
+      "Exchange": "Bolsa De Madrid",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "ACS",
       "name": "ACS ACTIVIDADES DE CONSTRUCCION Y",
-      "isin": "",
+      "isin": "ES0167050915",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "11173135",
-      "weight_pct": 0.0,
+      "weight_pct": 0.19252832487664048,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Bolsa De Madrid"
+      "Exchange": "Bolsa De Madrid",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "BAYN",
       "name": "BAYER AG",
-      "isin": "",
+      "isin": "DE000BAY0017",
       "Sector": "Health Care",
       "Asset Class": "Equity",
       "Market Value": "11142932",
-      "weight_pct": 0.0,
+      "weight_pct": 0.19200788607443778,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Xetra"
+      "Exchange": "Xetra",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "4062",
       "name": "IBIDEN LTD",
-      "isin": "",
+      "isin": "JP3148800000",
       "Sector": "Information Technology",
       "Asset Class": "Equity",
       "Market Value": "10901929",
-      "weight_pct": 0.0,
+      "weight_pct": 0.18785507633211881,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "PRY",
       "name": "PRYSMIAN",
-      "isin": "",
+      "isin": "IT0004176001",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "10880015",
-      "weight_pct": 0.0,
+      "weight_pct": 0.1874774682828697,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Borsa Italiana"
+      "Exchange": "Borsa Italiana",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "INVE B",
       "name": "INVESTOR CLASS B",
-      "isin": "",
+      "isin": "SE0015811963",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "10850048",
-      "weight_pct": 0.0,
+      "weight_pct": 0.18696109608190925,
       "Nominal": "",
       "Market Currency": "SEK",
-      "Exchange": "Nasdaq Omx Nordic"
+      "Exchange": "Nasdaq Omx Nordic",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "RKLB",
       "name": "ROCKET LAB CORP",
-      "isin": "",
+      "isin": "US7731211089",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "10842802",
-      "weight_pct": 0.0,
+      "weight_pct": 0.18683623763868307,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "NASDAQ"
+      "Exchange": "NASDAQ",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "SAND",
       "name": "SANDVIK",
-      "isin": "",
+      "isin": "SE0000667891",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "10565617",
-      "weight_pct": 0.0,
+      "weight_pct": 0.18205996278557052,
       "Nominal": "",
       "Market Currency": "SEK",
-      "Exchange": "Nasdaq Omx Nordic"
+      "Exchange": "Nasdaq Omx Nordic",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "CLS",
       "name": "CELESTICA INC",
-      "isin": "",
+      "isin": "CA15101Q2071",
       "Sector": "Information Technology",
       "Asset Class": "Equity",
       "Market Value": "10342248",
-      "weight_pct": 0.0,
+      "weight_pct": 0.17821101086658178,
       "Nominal": "",
       "Market Currency": "CAD",
-      "Exchange": "Toronto Stock Exchange"
+      "Exchange": "Toronto Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "PSX",
       "name": "PHILLIPS 66",
-      "isin": "",
+      "isin": "US7185461040",
       "Sector": "Energy",
       "Asset Class": "Equity",
       "Market Value": "10184755",
-      "weight_pct": 0.0,
+      "weight_pct": 0.17549719209774056,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "4502",
       "name": "TAKEDA PHARMACEUTICAL LTD",
-      "isin": "",
+      "isin": "JP3463000004",
       "Sector": "Health Care",
       "Asset Class": "Equity",
       "Market Value": "10159339",
-      "weight_pct": 0.0,
+      "weight_pct": 0.17505923982158308,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "WPM",
       "name": "WHEATON PRECIOUS METALS CORP",
-      "isin": "",
+      "isin": "CA9628791027",
       "Sector": "Materials",
       "Asset Class": "Equity",
       "Market Value": "10016807",
-      "weight_pct": 0.0,
+      "weight_pct": 0.17260321944759519,
       "Nominal": "",
       "Market Currency": "CAD",
-      "Exchange": "Toronto Stock Exchange"
+      "Exchange": "Toronto Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "EOG",
       "name": "EOG RESOURCES INC",
-      "isin": "",
+      "isin": "US26875P1012",
       "Sector": "Energy",
       "Asset Class": "Equity",
       "Market Value": "9888540",
-      "weight_pct": 0.0,
+      "weight_pct": 0.1703930044410682,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "7741",
       "name": "HOYA CORP",
-      "isin": "",
+      "isin": "JP3837800006",
       "Sector": "Health Care",
       "Asset Class": "Equity",
       "Market Value": "9851500",
-      "weight_pct": 0.0,
+      "weight_pct": 0.16975475482236843,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "CCO",
       "name": "CAMECO CORP",
-      "isin": "",
+      "isin": "CA13321L1085",
       "Sector": "Energy",
       "Asset Class": "Equity",
       "Market Value": "9802875",
-      "weight_pct": 0.0,
+      "weight_pct": 0.16891687988421306,
       "Nominal": "",
       "Market Currency": "CAD",
-      "Exchange": "Toronto Stock Exchange"
+      "Exchange": "Toronto Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "8053",
       "name": "SUMITOMO CORP",
-      "isin": "",
+      "isin": "JP3404600003",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "9532748",
-      "weight_pct": 0.0,
+      "weight_pct": 0.16426222397842188,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "8591",
       "name": "ORIX CORP",
-      "isin": "",
+      "isin": "JP3200450009",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "9526646",
-      "weight_pct": 0.0,
+      "weight_pct": 0.1641570782124039,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "CSX",
       "name": "CSX CORP",
-      "isin": "",
+      "isin": "US1264081035",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "9272960",
-      "weight_pct": 0.0,
+      "weight_pct": 0.15978572311603612,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "NASDAQ"
+      "Exchange": "NASDAQ",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "LHX",
       "name": "L3HARRIS TECHNOLOGIES INC",
-      "isin": "",
+      "isin": "US5024311095",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "9254420",
-      "weight_pct": 0.0,
+      "weight_pct": 0.15946625367946232,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "EOAN",
       "name": "E.ON N",
-      "isin": "",
+      "isin": "DE000ENAG999",
       "Sector": "Utilities",
       "Asset Class": "Equity",
       "Market Value": "9205029",
-      "weight_pct": 0.0,
+      "weight_pct": 0.1586151795186308,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Xetra"
+      "Exchange": "Xetra",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "NDA FI",
       "name": "NORDEA BANK",
-      "isin": "",
+      "isin": "FI4000297767",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "9168269",
-      "weight_pct": 0.0,
+      "weight_pct": 0.15798175468106593,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Nasdaq Omx Helsinki Ltd."
+      "Exchange": "Nasdaq Omx Helsinki Ltd.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "TEVA",
       "name": "TEVA PHARMACEUTICAL INDUSTRIES ADR",
-      "isin": "",
+      "isin": "IL0006290147",
       "Sector": "Health Care",
       "Asset Class": "Equity",
       "Market Value": "9077231",
-      "weight_pct": 0.0,
+      "weight_pct": 0.15641304602050474,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "ASM",
       "name": "ASM INTERNATIONAL NV",
-      "isin": "",
+      "isin": "NL0000334118",
       "Sector": "Information Technology",
       "Asset Class": "Equity",
       "Market Value": "8988543",
-      "weight_pct": 0.0,
+      "weight_pct": 0.1548848310587541,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Euronext Amsterdam"
+      "Exchange": "Euronext Amsterdam",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "ORA",
       "name": "ORANGE SA",
-      "isin": "",
+      "isin": "FR0000133308",
       "Sector": "Communication",
       "Asset Class": "Equity",
       "Market Value": "8946988",
-      "weight_pct": 0.0,
+      "weight_pct": 0.15416878184425445,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Nyse Euronext - Euronext Paris"
+      "Exchange": "Nyse Euronext - Euronext Paris",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "SSE",
       "name": "SSE PLC",
-      "isin": "",
+      "isin": "GB0007908733",
       "Sector": "Utilities",
       "Asset Class": "Equity",
       "Market Value": "8944822",
-      "weight_pct": 0.0,
+      "weight_pct": 0.15413145871590392,
       "Nominal": "",
       "Market Currency": "GBP",
-      "Exchange": "London Stock Exchange"
+      "Exchange": "London Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "7182",
       "name": "JAPAN POST BANK LTD",
-      "isin": "",
+      "isin": "JP3946750001",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "8921853",
-      "weight_pct": 0.0,
+      "weight_pct": 0.15373567158059304,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "8001",
       "name": "ITOCHU CORP",
-      "isin": "",
+      "isin": "JP3143600009",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "8878438",
-      "weight_pct": 0.0,
+      "weight_pct": 0.15298757203426883,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "TGT",
       "name": "TARGET CORP",
-      "isin": "",
+      "isin": "US87612E1064",
       "Sector": "Consumer Staples",
       "Asset Class": "Equity",
       "Market Value": "8743425",
-      "weight_pct": 0.0,
+      "weight_pct": 0.1506611142651136,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "2914",
       "name": "JAPAN TOBACCO INC",
-      "isin": "",
+      "isin": "JP3726800000",
       "Sector": "Consumer Staples",
       "Asset Class": "Equity",
       "Market Value": "8667046",
-      "weight_pct": 0.0,
+      "weight_pct": 0.14934500012832452,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "DVN",
       "name": "DEVON ENERGY CORP",
-      "isin": "",
+      "isin": "US25179M1036",
       "Sector": "Energy",
       "Asset Class": "Equity",
       "Market Value": "8661953",
-      "weight_pct": 0.0,
+      "weight_pct": 0.1492572408057533,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "JBL",
       "name": "JABIL INC",
-      "isin": "",
+      "isin": "US4663131039",
       "Sector": "Information Technology",
       "Asset Class": "Equity",
       "Market Value": "8441627",
-      "weight_pct": 0.0,
+      "weight_pct": 0.14546072391888398,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "RVMD",
       "name": "REVOLUTION MEDICINES INC",
-      "isin": "",
+      "isin": "US76155X1000",
       "Sector": "Health Care",
       "Asset Class": "Equity",
       "Market Value": "8353250",
-      "weight_pct": 0.0,
+      "weight_pct": 0.14393786791046534,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "NASDAQ"
+      "Exchange": "NASDAQ",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "RIO",
       "name": "RIO TINTO LTD",
-      "isin": "",
+      "isin": "GB0007188757",
       "Sector": "Materials",
       "Asset Class": "Equity",
       "Market Value": "8228961",
-      "weight_pct": 0.0,
+      "weight_pct": 0.141796199258776,
       "Nominal": "",
       "Market Currency": "AUD",
-      "Exchange": "Asx - All Markets"
+      "Exchange": "Asx - All Markets",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "REP",
       "name": "REPSOL SA",
-      "isin": "",
+      "isin": "ES0173516115",
       "Sector": "Energy",
       "Asset Class": "Equity",
       "Market Value": "7893076",
-      "weight_pct": 0.0,
+      "weight_pct": 0.13600844350345842,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Bolsa De Madrid"
+      "Exchange": "Bolsa De Madrid",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "SDZ",
       "name": "SANDOZ GROUP AG",
-      "isin": "",
+      "isin": "CH1243598427",
       "Sector": "Health Care",
       "Asset Class": "Equity",
       "Market Value": "7865759",
-      "weight_pct": 0.0,
+      "weight_pct": 0.13553773440966735,
       "Nominal": "",
       "Market Currency": "CHF",
-      "Exchange": "SIX Swiss Exchange"
+      "Exchange": "SIX Swiss Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "CVE",
       "name": "CENOVUS ENERGY",
-      "isin": "",
+      "isin": "CA15135U1093",
       "Sector": "Energy",
       "Asset Class": "Equity",
       "Market Value": "7768985",
-      "weight_pct": 0.0,
+      "weight_pct": 0.13387018666128592,
       "Nominal": "",
       "Market Currency": "CAD",
-      "Exchange": "Toronto Stock Exchange"
+      "Exchange": "Toronto Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "EBS",
       "name": "ERSTE GROUP BANK AG",
-      "isin": "",
+      "isin": "AT0000652011",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "7741100",
-      "weight_pct": 0.0,
+      "weight_pct": 0.13338969015433552,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Wiener Boerse Ag"
+      "Exchange": "Wiener Boerse Ag",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "ETR",
       "name": "ENTERGY CORP",
-      "isin": "",
+      "isin": "US29364G1031",
       "Sector": "Utilities",
       "Asset Class": "Equity",
       "Market Value": "7631413",
-      "weight_pct": 0.0,
+      "weight_pct": 0.13149963383883015,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "GALD",
       "name": "GALDERMA GROUP N AG",
-      "isin": "",
+      "isin": "CH1335392721",
       "Sector": "Health Care",
       "Asset Class": "Equity",
       "Market Value": "7598571",
-      "weight_pct": 0.0,
+      "weight_pct": 0.1309337214744312,
       "Nominal": "",
       "Market Currency": "CHF",
-      "Exchange": "SIX Swiss Exchange"
+      "Exchange": "SIX Swiss Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "6954",
       "name": "FANUC CORP",
-      "isin": "",
+      "isin": "JP3802400006",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "7521311",
-      "weight_pct": 0.0,
+      "weight_pct": 0.12960242650842843,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "AAL",
       "name": "ANGLO AMERICAN PLC",
-      "isin": "",
+      "isin": "GB00BTK05J60",
       "Sector": "Materials",
       "Asset Class": "Equity",
       "Market Value": "7434015",
-      "weight_pct": 0.0,
+      "weight_pct": 0.12809819760146265,
       "Nominal": "",
       "Market Currency": "GBP",
-      "Exchange": "London Stock Exchange"
+      "Exchange": "London Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "EME",
       "name": "EMCOR GROUP INC",
-      "isin": "",
+      "isin": "US29084Q1004",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "7239873",
-      "weight_pct": 0.0,
+      "weight_pct": 0.12475286667614932,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "STMPA",
       "name": "STMICROELECTRONICS NV",
-      "isin": "",
+      "isin": "NL0000226223",
       "Sector": "Information Technology",
       "Asset Class": "Equity",
       "Market Value": "7232610",
-      "weight_pct": 0.0,
+      "weight_pct": 0.1246277152997828,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Nyse Euronext - Euronext Paris"
+      "Exchange": "Nyse Euronext - Euronext Paris",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "POW",
       "name": "POWER CORPORATION OF CANADA",
-      "isin": "",
+      "isin": "CA7392391016",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "7109560",
-      "weight_pct": 0.0,
+      "weight_pct": 0.12250739630461531,
       "Nominal": "",
       "Market Currency": "CAD",
-      "Exchange": "Toronto Stock Exchange"
+      "Exchange": "Toronto Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "FNV",
       "name": "FRANCO NEVADA CORP",
-      "isin": "",
+      "isin": "CA3518581051",
       "Sector": "Materials",
       "Asset Class": "Equity",
       "Market Value": "6993230",
-      "weight_pct": 0.0,
+      "weight_pct": 0.12050287205668493,
       "Nominal": "",
       "Market Currency": "CAD",
-      "Exchange": "Toronto Stock Exchange"
+      "Exchange": "Toronto Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "WAB",
       "name": "WESTINGHOUSE AIR BRAKE TECHNOLOGIE",
-      "isin": "",
+      "isin": "US9297401088",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "6942470",
-      "weight_pct": 0.0,
+      "weight_pct": 0.11962820816237611,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "WDS",
       "name": "WOODSIDE ENERGY GROUP LTD",
-      "isin": "",
+      "isin": "AU0000224040",
       "Sector": "Energy",
       "Asset Class": "Equity",
       "Market Value": "6822889",
-      "weight_pct": 0.0,
+      "weight_pct": 0.11756766475919754,
       "Nominal": "",
       "Market Currency": "AUD",
-      "Exchange": "Asx - All Markets"
+      "Exchange": "Asx - All Markets",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "TRP",
       "name": "TC ENERGY CORP",
-      "isin": "",
+      "isin": "CA87807B1076",
       "Sector": "Energy",
       "Asset Class": "Equity",
       "Market Value": "6613027",
-      "weight_pct": 0.0,
+      "weight_pct": 0.11395145683588313,
       "Nominal": "",
       "Market Currency": "CAD",
-      "Exchange": "Toronto Stock Exchange"
+      "Exchange": "Toronto Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "K",
       "name": "KINROSS GOLD CORP",
-      "isin": "",
+      "isin": "CA4969024047",
       "Sector": "Materials",
       "Asset Class": "Equity",
       "Market Value": "6559337",
-      "weight_pct": 0.0,
+      "weight_pct": 0.11302630505327003,
       "Nominal": "",
       "Market Currency": "CAD",
-      "Exchange": "Toronto Stock Exchange"
+      "Exchange": "Toronto Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "8630",
       "name": "SOMPO HOLDINGS INC",
-      "isin": "",
+      "isin": "JP3165000005",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "6559447",
-      "weight_pct": 0.0,
+      "weight_pct": 0.1130282005030016,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "ESLT",
       "name": "ELBIT SYSTEMS LTD",
-      "isin": "",
+      "isin": "IL0010811243",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "6522593",
-      "weight_pct": 0.0,
+      "weight_pct": 0.1123931559174843,
       "Nominal": "",
       "Market Currency": "ILS",
-      "Exchange": "Tel Aviv Stock Exchange"
+      "Exchange": "Tel Aviv Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "FER",
       "name": "FERROVIAL NV",
-      "isin": "",
+      "isin": "NL0015001FS8",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "6372344",
-      "weight_pct": 0.0,
+      "weight_pct": 0.1098041611291469,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Bolsa De Madrid"
+      "Exchange": "Bolsa De Madrid",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "TPR",
       "name": "TAPESTRY INC",
-      "isin": "",
+      "isin": "US8760301072",
       "Sector": "Consumer Discretionary",
       "Asset Class": "Equity",
       "Market Value": "6333423",
-      "weight_pct": 0.0,
+      "weight_pct": 0.10913349932003748,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "OXY",
       "name": "OCCIDENTAL PETROLEUM CORP",
-      "isin": "",
+      "isin": "US6745991058",
       "Sector": "Energy",
       "Asset Class": "Equity",
       "Market Value": "6313420",
-      "weight_pct": 0.0,
+      "weight_pct": 0.10878882040203394,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "5016",
       "name": "JX ADVANCED METALS CORP",
-      "isin": "",
+      "isin": "JP3379550001",
       "Sector": "Materials",
       "Asset Class": "Equity",
       "Market Value": "6307791",
-      "weight_pct": 0.0,
+      "weight_pct": 0.10869182506986168,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "ODFL",
       "name": "OLD DOMINION FREIGHT LINE INC",
-      "isin": "",
+      "isin": "US6795801009",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "6265588",
-      "weight_pct": 0.0,
+      "weight_pct": 0.10796460993330699,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "NASDAQ"
+      "Exchange": "NASDAQ",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "8802",
       "name": "MITSUBISHI ESTATE CO LTD",
-      "isin": "",
+      "isin": "JP3899600005",
       "Sector": "Real Estate",
       "Asset Class": "Equity",
       "Market Value": "6248423",
-      "weight_pct": 0.0,
+      "weight_pct": 0.1076688336183777,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "BKR",
       "name": "BAKER HUGHES CLASS A",
-      "isin": "",
+      "isin": "US05722G1004",
       "Sector": "Energy",
       "Asset Class": "Equity",
       "Market Value": "6154118",
-      "weight_pct": 0.0,
+      "weight_pct": 0.10604383010078916,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "NASDAQ"
+      "Exchange": "NASDAQ",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "MT",
       "name": "ARCELORMITTAL SA",
-      "isin": "",
+      "isin": "LU1598757687",
       "Sector": "Materials",
       "Asset Class": "Equity",
       "Market Value": "6149370",
-      "weight_pct": 0.0,
+      "weight_pct": 0.10596201559783057,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Euronext Amsterdam"
+      "Exchange": "Euronext Amsterdam",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "8015",
       "name": "TOYOTA TSUSHO CORP",
-      "isin": "",
+      "isin": "JP3635000007",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "6091105",
-      "weight_pct": 0.0,
+      "weight_pct": 0.10495803033774578,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "VWS",
       "name": "VESTAS WIND SYSTEMS",
-      "isin": "",
+      "isin": "DK0061539921",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "5937411",
-      "weight_pct": 0.0,
+      "weight_pct": 0.10230967351008816,
       "Nominal": "",
       "Market Currency": "DKK",
-      "Exchange": "Omx Nordic Exchange Copenhagen A/S"
+      "Exchange": "Omx Nordic Exchange Copenhagen A/S",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "CASY",
       "name": "CASEYS GENERAL STORES INC",
-      "isin": "",
+      "isin": "US1475281036",
       "Sector": "Consumer Staples",
       "Asset Class": "Equity",
       "Market Value": "5853628",
-      "weight_pct": 0.0,
+      "weight_pct": 0.1008659783750039,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "NASDAQ"
+      "Exchange": "NASDAQ",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "STLD",
       "name": "STEEL DYNAMICS INC",
-      "isin": "",
+      "isin": "US8581191009",
       "Sector": "Materials",
       "Asset Class": "Equity",
       "Market Value": "5813369",
-      "weight_pct": 0.0,
+      "weight_pct": 0.10017226100461424,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "NASDAQ"
+      "Exchange": "NASDAQ",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "POLI",
       "name": "BANK HAPOALIM BM",
-      "isin": "",
+      "isin": "IL0006625771",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "5715707",
-      "weight_pct": 0.0,
+      "weight_pct": 0.09848941180749074,
       "Nominal": "",
       "Market Currency": "ILS",
-      "Exchange": "Tel Aviv Stock Exchange"
+      "Exchange": "Tel Aviv Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "VACN",
       "name": "VAT GROUP AG",
-      "isin": "",
+      "isin": "CH0311864901",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "5680942",
-      "weight_pct": 0.0,
+      "weight_pct": 0.09789036353551189,
       "Nominal": "",
       "Market Currency": "CHF",
-      "Exchange": "SIX Swiss Exchange"
+      "Exchange": "SIX Swiss Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "6971",
       "name": "KYOCERA CORP",
-      "isin": "",
+      "isin": "JP3249600002",
       "Sector": "Information Technology",
       "Asset Class": "Equity",
       "Market Value": "5674813",
-      "weight_pct": 0.0,
+      "weight_pct": 0.09778475252274163,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "DANSKE",
       "name": "DANSKE BANK",
-      "isin": "",
+      "isin": "DK0010274414",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "5660031",
-      "weight_pct": 0.0,
+      "weight_pct": 0.0975300385415424,
       "Nominal": "",
       "Market Currency": "DKK",
-      "Exchange": "Omx Nordic Exchange Copenhagen A/S"
+      "Exchange": "Omx Nordic Exchange Copenhagen A/S",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "4503",
       "name": "ASTELLAS PHARMA INC",
-      "isin": "",
+      "isin": "JP3942400007",
       "Sector": "Health Care",
       "Asset Class": "Equity",
       "Market Value": "5639409",
-      "weight_pct": 0.0,
+      "weight_pct": 0.09717469341095854,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "CW",
       "name": "CURTISS WRIGHT CORP",
-      "isin": "",
+      "isin": "US2315611010",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "5632430",
-      "weight_pct": 0.0,
+      "weight_pct": 0.09705443574117167,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "NUE",
       "name": "NUCOR CORP",
-      "isin": "",
+      "isin": "US6703461052",
       "Sector": "Materials",
       "Asset Class": "Equity",
       "Market Value": "5605949",
-      "weight_pct": 0.0,
+      "weight_pct": 0.09659813206534046,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "RPRX",
       "name": "ROYALTY PHARMA PLC CLASS A",
-      "isin": "",
+      "isin": "GB00BMVP7Y09",
       "Sector": "Health Care",
       "Asset Class": "Equity",
       "Market Value": "5594609",
-      "weight_pct": 0.0,
+      "weight_pct": 0.09640272842937785,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "NASDAQ"
+      "Exchange": "NASDAQ",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "HAL",
       "name": "HALLIBURTON",
-      "isin": "",
+      "isin": "US4062161017",
       "Sector": "Energy",
       "Asset Class": "Equity",
       "Market Value": "5460891",
-      "weight_pct": 0.0,
+      "weight_pct": 0.09409858527297146,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "6723",
       "name": "RENESAS ELECTRONICS CORP",
-      "isin": "",
+      "isin": "JP3164720009",
       "Sector": "Information Technology",
       "Asset Class": "Equity",
       "Market Value": "5424420",
-      "weight_pct": 0.0,
+      "weight_pct": 0.09347014029879225,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "1605",
       "name": "INPEX CORP",
-      "isin": "",
+      "isin": "JP3294460005",
       "Sector": "Energy",
       "Asset Class": "Equity",
       "Market Value": "5361812",
-      "weight_pct": 0.0,
+      "weight_pct": 0.09239131923703324,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "6920",
       "name": "LASERTEC CORP",
-      "isin": "",
+      "isin": "JP3979200007",
       "Sector": "Information Technology",
       "Asset Class": "Equity",
       "Market Value": "5351484",
-      "weight_pct": 0.0,
+      "weight_pct": 0.09221335373860098,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "FANG",
       "name": "DIAMONDBACK ENERGY INC",
-      "isin": "",
+      "isin": "US25278X1090",
       "Sector": "Energy",
       "Asset Class": "Equity",
       "Market Value": "5281134",
-      "weight_pct": 0.0,
+      "weight_pct": 0.09100112747846256,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "NASDAQ"
+      "Exchange": "NASDAQ",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "EQNR",
       "name": "EQUINOR",
-      "isin": "",
+      "isin": "NO0010096985",
       "Sector": "Energy",
       "Asset Class": "Equity",
       "Market Value": "5221737",
-      "weight_pct": 0.0,
+      "weight_pct": 0.08997763631750391,
       "Nominal": "",
       "Market Currency": "NOK",
-      "Exchange": "Oslo Bors Asa"
+      "Exchange": "Oslo Bors Asa",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "ON",
       "name": "ON SEMICONDUCTOR CORP",
-      "isin": "",
+      "isin": "US6821891057",
       "Sector": "Information Technology",
       "Asset Class": "Equity",
       "Market Value": "5164626",
-      "weight_pct": 0.0,
+      "weight_pct": 0.0889935360482393,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "NASDAQ"
+      "Exchange": "NASDAQ",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "FTAI",
       "name": "FTAI AVIATION LTD",
-      "isin": "",
+      "isin": "KYG3730V1059",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "5105713",
-      "weight_pct": 0.0,
+      "weight_pct": 0.0879783848660995,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "NASDAQ"
+      "Exchange": "NASDAQ",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "16",
       "name": "SUN HUNG KAI PROPERTIES LTD",
-      "isin": "",
+      "isin": "HK0016000132",
       "Sector": "Real Estate",
       "Asset Class": "Equity",
       "Market Value": "5047883",
-      "weight_pct": 0.0,
+      "weight_pct": 0.08698189524813497,
       "Nominal": "",
       "Market Currency": "HKD",
-      "Exchange": "Hong Kong Exchanges And Clearing Ltd"
+      "Exchange": "Hong Kong Exchanges And Clearing Ltd",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "BESI",
       "name": "BE SEMICONDUCTOR INDUSTRIES NV",
-      "isin": "",
+      "isin": "NL0012866412",
       "Sector": "Information Technology",
       "Asset Class": "Equity",
       "Market Value": "5040475",
-      "weight_pct": 0.0,
+      "weight_pct": 0.08685424532439502,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Euronext Amsterdam"
+      "Exchange": "Euronext Amsterdam",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "WOW",
       "name": "WOOLWORTHS GROUP LTD",
-      "isin": "",
+      "isin": "AU000000WOW2",
       "Sector": "Consumer Staples",
       "Asset Class": "Equity",
       "Market Value": "5026955",
-      "weight_pct": 0.0,
+      "weight_pct": 0.08662127732102513,
       "Nominal": "",
       "Market Currency": "AUD",
-      "Exchange": "Asx - All Markets"
+      "Exchange": "Asx - All Markets",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "STT",
       "name": "STATE STREET CORP",
-      "isin": "",
+      "isin": "US8574771031",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "5023891",
-      "weight_pct": 0.0,
+      "weight_pct": 0.0865684804303206,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "5020",
       "name": "ENEOS HOLDINGS INC",
-      "isin": "",
+      "isin": "JP3386450005",
       "Sector": "Energy",
       "Asset Class": "Equity",
       "Market Value": "5011897",
-      "weight_pct": 0.0,
+      "weight_pct": 0.08636180748413581,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "4578",
       "name": "OTSUKA HOLDINGS LTD",
-      "isin": "",
+      "isin": "JP3188220002",
       "Sector": "Health Care",
       "Asset Class": "Equity",
       "Market Value": "4972860",
-      "weight_pct": 0.0,
+      "weight_pct": 0.08568914683712765,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "A5G",
       "name": "AIB GROUP PLC",
-      "isin": "",
+      "isin": "IE00BF0L3536",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "4802035",
-      "weight_pct": 0.0,
+      "weight_pct": 0.0827455995608214,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Irish Stock Exchange - All Market"
+      "Exchange": "Irish Stock Exchange - All Market",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "Z74",
       "name": "SINGAPORE TELECOMMUNICATIONS LTD",
-      "isin": "",
+      "isin": "SG1T75931496",
       "Sector": "Communication",
       "Asset Class": "Equity",
       "Market Value": "4751460",
-      "weight_pct": 0.0,
+      "weight_pct": 0.08187412346833384,
       "Nominal": "",
       "Market Currency": "SGD",
-      "Exchange": "Singapore Exchange"
+      "Exchange": "Singapore Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "NN",
       "name": "NN GROUP NV",
-      "isin": "",
+      "isin": "NL0010773842",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "4748276",
-      "weight_pct": 0.0,
+      "weight_pct": 0.08181925881428578,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Euronext Amsterdam"
+      "Exchange": "Euronext Amsterdam",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "VOD",
       "name": "VODAFONE GROUP PLC",
-      "isin": "",
+      "isin": "GB00BH4HKS39",
       "Sector": "Communication",
       "Asset Class": "Equity",
       "Market Value": "4712433",
-      "weight_pct": 0.0,
+      "weight_pct": 0.08120163513493764,
       "Nominal": "",
       "Market Currency": "GBP",
-      "Exchange": "London Stock Exchange"
+      "Exchange": "London Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "SWED A",
       "name": "SWEDBANK",
-      "isin": "",
+      "isin": "SE0000242455",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "4673012",
-      "weight_pct": 0.0,
+      "weight_pct": 0.08052235764523023,
       "Nominal": "",
       "Market Currency": "SEK",
-      "Exchange": "Nasdaq Omx Nordic"
+      "Exchange": "Nasdaq Omx Nordic",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "LUN",
       "name": "LUNDIN MINING CORP",
-      "isin": "",
+      "isin": "CA5503721063",
       "Sector": "Materials",
       "Asset Class": "Equity",
       "Market Value": "4653780",
-      "weight_pct": 0.0,
+      "weight_pct": 0.08019096410670881,
       "Nominal": "",
       "Market Currency": "CAD",
-      "Exchange": "Toronto Stock Exchange"
+      "Exchange": "Toronto Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "JBHT",
       "name": "JB HUNT TRANSPORT SERVICES INC",
-      "isin": "",
+      "isin": "US4456581077",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "4646799",
-      "weight_pct": 0.0,
+      "weight_pct": 0.08007067197419955,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "NASDAQ"
+      "Exchange": "NASDAQ",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "BPE",
       "name": "BPER BANCA",
-      "isin": "",
+      "isin": "IT0000066123",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "4628582",
-      "weight_pct": 0.0,
+      "weight_pct": 0.07975676826729207,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Borsa Italiana"
+      "Exchange": "Borsa Italiana",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "BBD.B",
       "name": "BOMBARDIER INC CLASS B",
-      "isin": "",
+      "isin": "CA0977518616",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "4587786",
-      "weight_pct": 0.0,
+      "weight_pct": 0.07905379765594016,
       "Nominal": "",
       "Market Currency": "CAD",
-      "Exchange": "Toronto Stock Exchange"
+      "Exchange": "Toronto Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "DOW",
       "name": "DOW INC",
-      "isin": "",
+      "isin": "US2605571031",
       "Sector": "Materials",
       "Asset Class": "Equity",
       "Market Value": "4512375",
-      "weight_pct": 0.0,
+      "weight_pct": 0.0777543634767888,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "NTR",
       "name": "NUTRIEN LTD",
-      "isin": "",
+      "isin": "CA67077M1086",
       "Sector": "Materials",
       "Asset Class": "Equity",
       "Market Value": "4489574",
-      "weight_pct": 0.0,
+      "weight_pct": 0.07736147121015886,
       "Nominal": "",
       "Market Currency": "CAD",
-      "Exchange": "Toronto Stock Exchange"
+      "Exchange": "Toronto Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "WRT1V",
       "name": "WARTSILA",
-      "isin": "",
+      "isin": "FI0009003727",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "4333716",
-      "weight_pct": 0.0,
+      "weight_pct": 0.07467582571687309,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Nasdaq Omx Helsinki Ltd."
+      "Exchange": "Nasdaq Omx Helsinki Ltd.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "BIIB",
       "name": "BIOGEN INC",
-      "isin": "",
+      "isin": "US09062X1037",
       "Sector": "Health Care",
       "Asset Class": "Equity",
       "Market Value": "4333083",
-      "weight_pct": 0.0,
+      "weight_pct": 0.07466491826523602,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "NASDAQ"
+      "Exchange": "NASDAQ",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "CHRW",
       "name": "CH ROBINSON WORLDWIDE INC",
-      "isin": "",
+      "isin": "US12541W2098",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "4312609",
-      "weight_pct": 0.0,
+      "weight_pct": 0.07431212337610918,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "NASDAQ"
+      "Exchange": "NASDAQ",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "DOV",
       "name": "DOVER CORP",
-      "isin": "",
+      "isin": "US2600031080",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "4261993",
-      "weight_pct": 0.0,
+      "weight_pct": 0.07343994079781258,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "FTI",
       "name": "TECHNIPFMC PLC",
-      "isin": "",
+      "isin": "GB00BDSFG982",
       "Sector": "Energy",
       "Asset Class": "Equity",
       "Market Value": "4258913",
-      "weight_pct": 0.0,
+      "weight_pct": 0.0733868682053289,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "UTHR",
       "name": "UNITED THERAPEUTICS CORP",
-      "isin": "",
+      "isin": "US91307C1027",
       "Sector": "Health Care",
       "Asset Class": "Equity",
       "Market Value": "4243071",
-      "weight_pct": 0.0,
+      "weight_pct": 0.07311388898126191,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "NASDAQ"
+      "Exchange": "NASDAQ",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "AER",
       "name": "AERCAP HOLDINGS NV",
-      "isin": "",
+      "isin": "NL0000687663",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "4239720",
-      "weight_pct": 0.0,
+      "weight_pct": 0.07305614668989412,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "1",
       "name": "CK HUTCHISON HOLDINGS LTD",
-      "isin": "",
+      "isin": "KYG217651051",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "4215575",
-      "weight_pct": 0.0,
+      "weight_pct": 0.07264009547381677,
       "Nominal": "",
       "Market Currency": "HKD",
-      "Exchange": "Hong Kong Exchanges And Clearing Ltd"
+      "Exchange": "Hong Kong Exchanges And Clearing Ltd",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "EIX",
       "name": "EDISON INTERNATIONAL",
-      "isin": "",
+      "isin": "US2810201077",
       "Sector": "Utilities",
       "Asset Class": "Equity",
       "Market Value": "4194215",
-      "weight_pct": 0.0,
+      "weight_pct": 0.07227203359867027,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "6146",
       "name": "DISCO CORP",
-      "isin": "",
+      "isin": "JP3548600000",
       "Sector": "Information Technology",
       "Asset Class": "Equity",
       "Market Value": "4149872",
-      "weight_pct": 0.0,
+      "weight_pct": 0.07150794334915615,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "1801",
       "name": "TAISEI CORP",
-      "isin": "",
+      "isin": "JP3443600006",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "4138440",
-      "weight_pct": 0.0,
+      "weight_pct": 0.07131095442796351,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "1812",
       "name": "KAJIMA CORP",
-      "isin": "",
+      "isin": "JP3210200006",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "4136865",
-      "weight_pct": 0.0,
+      "weight_pct": 0.07128381503407981,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "4004",
       "name": "RESONAC HOLDINGS",
-      "isin": "",
+      "isin": "JP3368000000",
       "Sector": "Materials",
       "Asset Class": "Equity",
       "Market Value": "4116659",
-      "weight_pct": 0.0,
+      "weight_pct": 0.07093563814975348,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "8308",
       "name": "RESONA HOLDINGS INC",
-      "isin": "",
+      "isin": "JP3500610005",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "4066222",
-      "weight_pct": 0.0,
+      "weight_pct": 0.07006653998511096,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "TECK.B",
       "name": "TECK RESOURCES SUBORDINATE VOTING",
-      "isin": "",
+      "isin": "CA8787422044",
       "Sector": "Materials",
       "Asset Class": "Equity",
       "Market Value": "4049321",
-      "weight_pct": 0.0,
+      "weight_pct": 0.06977531274953741,
       "Nominal": "",
       "Market Currency": "CAD",
-      "Exchange": "Toronto Stock Exchange"
+      "Exchange": "Toronto Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "2388",
       "name": "BOC HONG KONG HOLDINGS LTD",
-      "isin": "",
+      "isin": "HK2388011192",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "4036937",
-      "weight_pct": 0.0,
+      "weight_pct": 0.06956191957248618,
       "Nominal": "",
       "Market Currency": "HKD",
-      "Exchange": "Hong Kong Exchanges And Clearing Ltd"
+      "Exchange": "Hong Kong Exchanges And Clearing Ltd",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "MTZ",
       "name": "MASTEC INC",
-      "isin": "",
+      "isin": "US5763231090",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "4001665",
-      "weight_pct": 0.0,
+      "weight_pct": 0.06895413500038096,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "5801",
       "name": "FURUKAWA ELECTRIC LTD",
-      "isin": "",
+      "isin": "JP3827200001",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "3981320",
-      "weight_pct": 0.0,
+      "weight_pct": 0.06860356295684839,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "AD",
       "name": "KONINKLIJKE AHOLD DELHAIZE NV",
-      "isin": "",
+      "isin": "NL0011794037",
       "Sector": "Consumer Staples",
       "Asset Class": "Equity",
       "Market Value": "3958329",
-      "weight_pct": 0.0,
+      "weight_pct": 0.06820739673159122,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Euronext Amsterdam"
+      "Exchange": "Euronext Amsterdam",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "FDXF",
       "name": "FEDEX FREIGHT HOLDING COMPANY INC",
-      "isin": "",
+      "isin": "US3143521058",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "3934305",
-      "weight_pct": 0.0,
+      "weight_pct": 0.06779343051021858,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "ERIC B",
       "name": "ERICSSON B",
-      "isin": "",
+      "isin": "SE0000108656",
       "Sector": "Information Technology",
       "Asset Class": "Equity",
       "Market Value": "3915242",
-      "weight_pct": 0.0,
+      "weight_pct": 0.06746494907173928,
       "Nominal": "",
       "Market Currency": "SEK",
-      "Exchange": "Nasdaq Omx Nordic"
+      "Exchange": "Nasdaq Omx Nordic",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "8309",
       "name": "SUMITOMO MITSUI TRUST GROUP INC",
-      "isin": "",
+      "isin": "JP3892100003",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "3853523",
-      "weight_pct": 0.0,
+      "weight_pct": 0.06640144669008351,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "8604",
       "name": "NOMURA HOLDINGS INC",
-      "isin": "",
+      "isin": "JP3762600009",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "3851956",
-      "weight_pct": 0.0,
+      "weight_pct": 0.06637444514708939,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "S68",
       "name": "SINGAPORE EXCHANGE LTD",
-      "isin": "",
+      "isin": "SG1J26887955",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "3786673",
-      "weight_pct": 0.0,
+      "weight_pct": 0.06524953019413109,
       "Nominal": "",
       "Market Currency": "SGD",
-      "Exchange": "Singapore Exchange"
+      "Exchange": "Singapore Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "ANTO",
       "name": "ANTOFAGASTA PLC",
-      "isin": "",
+      "isin": "GB0000456144",
       "Sector": "Materials",
       "Asset Class": "Equity",
       "Market Value": "3771745",
-      "weight_pct": 0.0,
+      "weight_pct": 0.06499230043419724,
       "Nominal": "",
       "Market Currency": "GBP",
-      "Exchange": "London Stock Exchange"
+      "Exchange": "London Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "DD",
       "name": "DUPONT DE NEMOURS INC",
-      "isin": "",
+      "isin": "US26614N2018",
       "Sector": "Materials",
       "Asset Class": "Equity",
       "Market Value": "3738238",
-      "weight_pct": 0.0,
+      "weight_pct": 0.06441492921460296,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "6273",
       "name": "SMC (JAPAN) CORP",
-      "isin": "",
+      "isin": "JP3162600005",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "3727919",
-      "weight_pct": 0.0,
+      "weight_pct": 0.06423711879842145,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "ELE",
       "name": "ENDESA SA",
-      "isin": "",
+      "isin": "ES0130670112",
       "Sector": "Utilities",
       "Asset Class": "Equity",
       "Market Value": "3690398",
-      "weight_pct": 0.0,
+      "weight_pct": 0.06359058089498644,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Bolsa De Madrid"
+      "Exchange": "Bolsa De Madrid",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "1802",
       "name": "OBAYASHI CORP",
-      "isin": "",
+      "isin": "JP3190000004",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "3657299",
-      "weight_pct": 0.0,
+      "weight_pct": 0.06302024007076011,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "NESTE",
       "name": "NESTE",
-      "isin": "",
+      "isin": "FI0009013296",
       "Sector": "Energy",
       "Asset Class": "Equity",
       "Market Value": "3638558",
-      "weight_pct": 0.0,
+      "weight_pct": 0.06269730713058592,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Nasdaq Omx Helsinki Ltd."
+      "Exchange": "Nasdaq Omx Helsinki Ltd.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "SCMN",
       "name": "SWISSCOM AG",
-      "isin": "",
+      "isin": "CH0008742519",
       "Sector": "Communication",
       "Asset Class": "Equity",
       "Market Value": "3638275",
-      "weight_pct": 0.0,
+      "weight_pct": 0.06269243065536746,
       "Nominal": "",
       "Market Currency": "CHF",
-      "Exchange": "SIX Swiss Exchange"
+      "Exchange": "SIX Swiss Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "TIT",
@@ -2831,130 +3067,141 @@
       "Sector": "Communication",
       "Asset Class": "Equity",
       "Market Value": "3629599",
-      "weight_pct": 0.0,
+      "weight_pct": 0.062542931365631,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Borsa Italiana"
+      "Exchange": "Borsa Italiana",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "PHOE",
       "name": "PHOENIX FINANCIAL LTD",
-      "isin": "",
+      "isin": "IL0007670123",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "3622697",
-      "weight_pct": 0.0,
+      "weight_pct": 0.06242400051065621,
       "Nominal": "",
       "Market Currency": "ILS",
-      "Exchange": "Tel Aviv Stock Exchange"
+      "Exchange": "Tel Aviv Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "ECHO",
       "name": "ECHOSTAR CORP CLASS A",
-      "isin": "",
+      "isin": "US2787681061",
       "Sector": "Communication",
       "Asset Class": "Equity",
       "Market Value": "3605991",
-      "weight_pct": 0.0,
+      "weight_pct": 0.06213613339051588,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "NASDAQ"
+      "Exchange": "NASDAQ",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "SRG",
       "name": "SNAM",
-      "isin": "",
+      "isin": "IT0003153415",
       "Sector": "Utilities",
       "Asset Class": "Equity",
       "Market Value": "3566565",
-      "weight_pct": 0.0,
+      "weight_pct": 0.061456769744002486,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Borsa Italiana"
+      "Exchange": "Borsa Italiana",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "GWO",
       "name": "GREAT WEST LIFECO INC",
-      "isin": "",
+      "isin": "CA39138C1068",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "3520847",
-      "weight_pct": 0.0,
+      "weight_pct": 0.060668986372843875,
       "Nominal": "",
       "Market Currency": "CAD",
-      "Exchange": "Toronto Stock Exchange"
+      "Exchange": "Toronto Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "5713",
       "name": "SUMITOMO METAL MINING LTD",
-      "isin": "",
+      "isin": "JP3402600005",
       "Sector": "Materials",
       "Asset Class": "Equity",
       "Market Value": "3520230",
-      "weight_pct": 0.0,
+      "weight_pct": 0.060658354622985945,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "IMO",
       "name": "IMPERIAL OIL LTD",
-      "isin": "",
+      "isin": "CA4530384086",
       "Sector": "Energy",
       "Asset Class": "Equity",
       "Market Value": "3501980",
-      "weight_pct": 0.0,
+      "weight_pct": 0.06034388228115899,
       "Nominal": "",
       "Market Currency": "CAD",
-      "Exchange": "Toronto Stock Exchange"
+      "Exchange": "Toronto Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "7735",
       "name": "SCREEN HOLDINGS LTD",
-      "isin": "",
+      "isin": "JP3494600004",
       "Sector": "Information Technology",
       "Asset Class": "Equity",
       "Market Value": "3494721",
-      "weight_pct": 0.0,
+      "weight_pct": 0.06021879983023725,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "6361",
       "name": "EBARA CORP",
-      "isin": "",
+      "isin": "JP3166000004",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "3487424",
-      "weight_pct": 0.0,
+      "weight_pct": 0.060093062587590056,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "PAAS",
       "name": "PAN AMERICAN SILVER CORP",
-      "isin": "",
+      "isin": "CA6979001089",
       "Sector": "Materials",
       "Asset Class": "Equity",
       "Market Value": "3468073",
-      "weight_pct": 0.0,
+      "weight_pct": 0.05975961851708631,
       "Nominal": "",
       "Market Currency": "CAD",
-      "Exchange": "Toronto Stock Exchange"
+      "Exchange": "Toronto Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "SPSN",
       "name": "SWISS PRIME SITE AG",
-      "isin": "",
+      "isin": "CH0008038389",
       "Sector": "Real Estate",
       "Asset Class": "Equity",
       "Market Value": "3454271",
-      "weight_pct": 0.0,
+      "weight_pct": 0.05952179126985915,
       "Nominal": "",
       "Market Currency": "CHF",
-      "Exchange": "SIX Swiss Exchange"
+      "Exchange": "SIX Swiss Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "ASTS",
@@ -2963,442 +3210,479 @@
       "Sector": "Communication",
       "Asset Class": "Equity",
       "Market Value": "3441192",
-      "weight_pct": 0.0,
+      "weight_pct": 0.0592964222967767,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "NASDAQ"
+      "Exchange": "NASDAQ",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "S63",
       "name": "SINGAPORE TECHNOLOGIES ENGINEERING",
-      "isin": "",
+      "isin": "SG1F60858221",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "3369751",
-      "weight_pct": 0.0,
+      "weight_pct": 0.05806539662157345,
       "Nominal": "",
       "Market Currency": "SGD",
-      "Exchange": "Singapore Exchange"
+      "Exchange": "Singapore Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "EXPD",
       "name": "EXPEDITORS INTERNATIONAL OF WASHIN",
-      "isin": "",
+      "isin": "US3021301094",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "3369612",
-      "weight_pct": 0.0,
+      "weight_pct": 0.05806300146236721,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "6178",
       "name": "JAPAN POST HOLDINGS LTD",
-      "isin": "",
+      "isin": "JP3752900005",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "3329737",
-      "weight_pct": 0.0,
+      "weight_pct": 0.057375900934676816,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "TIH",
       "name": "TOROMONT INDUSTRIES LTD",
-      "isin": "",
+      "isin": "CA8911021050",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "3304450",
-      "weight_pct": 0.0,
+      "weight_pct": 0.05694017150411363,
       "Nominal": "",
       "Market Currency": "CAD",
-      "Exchange": "Toronto Stock Exchange"
+      "Exchange": "Toronto Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "HBAN",
       "name": "HELVETIA BALOISE HOLDING N AG",
-      "isin": "",
+      "isin": "US4461501045",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "3281122",
-      "weight_pct": 0.0,
+      "weight_pct": 0.0565381983101334,
       "Nominal": "",
       "Market Currency": "CHF",
-      "Exchange": "SIX Swiss Exchange"
+      "Exchange": "SIX Swiss Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "HOT",
       "name": "HOCHTIEF AG",
-      "isin": "",
+      "isin": "DE0006070006",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "3267505",
-      "weight_pct": 0.0,
+      "weight_pct": 0.0563035588647275,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Xetra"
+      "Exchange": "Xetra",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "NVMI",
       "name": "NOVA LTD",
-      "isin": "",
+      "isin": "IL0010845571",
       "Sector": "Information Technology",
       "Asset Class": "Equity",
       "Market Value": "3162211",
-      "weight_pct": 0.0,
+      "weight_pct": 0.05448919991895615,
       "Nominal": "",
       "Market Currency": "ILS",
-      "Exchange": "Tel Aviv Stock Exchange"
+      "Exchange": "Tel Aviv Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "TPL",
       "name": "TEXAS PACIFIC LAND CORP",
-      "isin": "",
+      "isin": "US88262P1021",
       "Sector": "Energy",
       "Asset Class": "Equity",
       "Market Value": "3126938",
-      "weight_pct": 0.0,
+      "weight_pct": 0.05388139811548973,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "BIRG",
       "name": "BANK OF IRELAND GROUP PLC",
-      "isin": "",
+      "isin": "IE00BD1RP616",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "3123312",
-      "weight_pct": 0.0,
+      "weight_pct": 0.05381891719979305,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Irish Stock Exchange - All Market"
+      "Exchange": "Irish Stock Exchange - All Market",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "NTRS",
       "name": "NORTHERN TRUST CORP",
-      "isin": "",
+      "isin": "US6658591044",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "3098003",
-      "weight_pct": 0.0,
+      "weight_pct": 0.05338280867928355,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "NASDAQ"
+      "Exchange": "NASDAQ",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "ICSUAGD",
       "name": "BLK ICS USD LIQ AGENCY DIS",
-      "isin": "",
+      "isin": "IE00B50QMP13",
       "Sector": "Cash and/or Derivatives",
       "Asset Class": "Money Market",
       "Market Value": "3053080",
-      "weight_pct": 0.0,
+      "weight_pct": 0.05260872424027576,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "-"
+      "Exchange": "-",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "3407",
       "name": "ASAHI KASEI CORP",
-      "isin": "",
+      "isin": "JP3111200006",
       "Sector": "Materials",
       "Asset Class": "Equity",
       "Market Value": "3007315",
-      "weight_pct": 0.0,
+      "weight_pct": 0.05182013099514094,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "BG",
       "name": "BUNGE GLOBAL SA",
-      "isin": "",
+      "isin": "CH1300646267",
       "Sector": "Consumer Staples",
       "Asset Class": "Equity",
       "Market Value": "3000821",
-      "weight_pct": 0.0,
+      "weight_pct": 0.05170823053553413,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "CF",
       "name": "CF INDUSTRIES HOLDINGS INC",
-      "isin": "",
+      "isin": "US1252691001",
       "Sector": "Materials",
       "Asset Class": "Equity",
       "Market Value": "2941532",
-      "weight_pct": 0.0,
+      "weight_pct": 0.05068660036158464,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "5706",
       "name": "MITSUI KINZOKU LIMITED LTD",
-      "isin": "",
+      "isin": "JP3888400003",
       "Sector": "Materials",
       "Asset Class": "Equity",
       "Market Value": "2932226",
-      "weight_pct": 0.0,
+      "weight_pct": 0.05052624531429469,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "L",
       "name": "LOBLAW COMPANIES LTD",
-      "isin": "",
+      "isin": "US5404241086",
       "Sector": "Consumer Staples",
       "Asset Class": "Equity",
       "Market Value": "2929596",
-      "weight_pct": 0.0,
+      "weight_pct": 0.05048092683434922,
       "Nominal": "",
       "Market Currency": "CAD",
-      "Exchange": "Toronto Stock Exchange"
+      "Exchange": "Toronto Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "6383",
       "name": "DAIFUKU LTD",
-      "isin": "",
+      "isin": "JP3497400006",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "2910937",
-      "weight_pct": 0.0,
+      "weight_pct": 0.0501594068657931,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "9532",
       "name": "OSAKA GAS LTD",
-      "isin": "",
+      "isin": "JP3180400008",
       "Sector": "Utilities",
       "Asset Class": "Equity",
       "Market Value": "2910538",
-      "weight_pct": 0.0,
+      "weight_pct": 0.0501525315526759,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "6326",
       "name": "KUBOTA CORP",
-      "isin": "",
+      "isin": "JP3266400005",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "2847018",
-      "weight_pct": 0.0,
+      "weight_pct": 0.049057995489506144,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "BN4",
       "name": "KEPPEL LTD",
-      "isin": "",
+      "isin": "SG1U68934629",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "2832584",
-      "weight_pct": 0.0,
+      "weight_pct": 0.04880927802200311,
       "Nominal": "",
       "Market Currency": "SGD",
-      "Exchange": "Singapore Exchange"
+      "Exchange": "Singapore Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "BG",
       "name": "BAWAG GROUP AG",
-      "isin": "",
+      "isin": "CH1300646267",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "2778830",
-      "weight_pct": 0.0,
+      "weight_pct": 0.04788302343227347,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Wiener Boerse Ag"
+      "Exchange": "Wiener Boerse Ag",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "WCP",
       "name": "WHITECAP RESOURCES INC",
-      "isin": "",
+      "isin": "CA96467A2002",
       "Sector": "Energy",
       "Asset Class": "Equity",
       "Market Value": "2767849",
-      "weight_pct": 0.0,
+      "weight_pct": 0.047693805854980224,
       "Nominal": "",
       "Market Currency": "CAD",
-      "Exchange": "Toronto Stock Exchange"
+      "Exchange": "Toronto Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "8830",
       "name": "SUMITOMO REALTY & DEVELOPMENT LTD",
-      "isin": "",
+      "isin": "JP3409000001",
       "Sector": "Real Estate",
       "Asset Class": "Equity",
       "Market Value": "2748349",
-      "weight_pct": 0.0,
+      "weight_pct": 0.04735779431165828,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "4507",
       "name": "SHIONOGI LTD",
-      "isin": "",
+      "isin": "JP3347200002",
       "Sector": "Health Care",
       "Asset Class": "Equity",
       "Market Value": "2695905",
-      "weight_pct": 0.0,
+      "weight_pct": 0.046454112805095385,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "ENLT",
       "name": "ENLIGHT RENEWABLE ENERGY LTD",
-      "isin": "",
+      "isin": "IL0007200111",
       "Sector": "Utilities",
       "Asset Class": "Equity",
       "Market Value": "2652024",
-      "weight_pct": 0.0,
+      "weight_pct": 0.045697983444453825,
       "Nominal": "",
       "Market Currency": "ILS",
-      "Exchange": "Tel Aviv Stock Exchange"
+      "Exchange": "Tel Aviv Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "BOL",
       "name": "BOLIDEN",
-      "isin": "",
+      "isin": "SE0020050417",
       "Sector": "Materials",
       "Asset Class": "Equity",
       "Market Value": "2590452",
-      "weight_pct": 0.0,
+      "weight_pct": 0.044637014072893874,
       "Nominal": "",
       "Market Currency": "SEK",
-      "Exchange": "Nasdaq Omx Nordic"
+      "Exchange": "Nasdaq Omx Nordic",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "9531",
       "name": "TOKYO GAS LTD",
-      "isin": "",
+      "isin": "JP3573000001",
       "Sector": "Utilities",
       "Asset Class": "Equity",
       "Market Value": "2572308",
-      "weight_pct": 0.0,
+      "weight_pct": 0.04432436825535369,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "EMA",
       "name": "EMERA INC",
-      "isin": "",
+      "isin": "CA2908761018",
       "Sector": "Utilities",
       "Asset Class": "Equity",
       "Market Value": "2509911",
-      "weight_pct": 0.0,
+      "weight_pct": 0.043249183010807046,
       "Nominal": "",
       "Market Currency": "CAD",
-      "Exchange": "Toronto Stock Exchange"
+      "Exchange": "Toronto Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "7012",
       "name": "KAWASAKI HEAVY INDUSTRIES LTD",
-      "isin": "",
+      "isin": "JP3224200000",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "2504872",
-      "weight_pct": 0.0,
+      "weight_pct": 0.043162354181740414,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "LYB",
       "name": "LYONDELLBASELL INDUSTRIES CLASS A",
-      "isin": "",
+      "isin": "NL0009434992",
       "Sector": "Materials",
       "Asset Class": "Equity",
       "Market Value": "2470233",
-      "weight_pct": 0.0,
+      "weight_pct": 0.04256547706127226,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "EDV",
       "name": "ENDEAVOUR MINING",
-      "isin": "",
+      "isin": "GB00BL6K5J42",
       "Sector": "Materials",
       "Asset Class": "Equity",
       "Market Value": "2458903",
-      "weight_pct": 0.0,
+      "weight_pct": 0.04237024573892161,
       "Nominal": "",
       "Market Currency": "GBP",
-      "Exchange": "London Stock Exchange"
+      "Exchange": "London Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "KPN",
       "name": "KONINKLIJKE KPN NV",
-      "isin": "",
+      "isin": "NL0000009082",
       "Sector": "Communication",
       "Asset Class": "Equity",
       "Market Value": "2442697",
-      "weight_pct": 0.0,
+      "weight_pct": 0.04209099429937928,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Euronext Amsterdam"
+      "Exchange": "Euronext Amsterdam",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "EN",
       "name": "BOUYGUES SA",
-      "isin": "",
+      "isin": "FR0000120503",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "2410251",
-      "weight_pct": 0.0,
+      "weight_pct": 0.04153190555401394,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Nyse Euronext - Euronext Paris"
+      "Exchange": "Nyse Euronext - Euronext Paris",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "NHY",
       "name": "NORSK HYDRO",
-      "isin": "",
+      "isin": "NO0005052605",
       "Sector": "Materials",
       "Asset Class": "Equity",
       "Market Value": "2352496",
-      "weight_pct": 0.0,
+      "weight_pct": 0.040536708288139114,
       "Nominal": "",
       "Market Currency": "NOK",
-      "Exchange": "Oslo Bors Asa"
+      "Exchange": "Oslo Bors Asa",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "AGI",
       "name": "ALAMOS GOLD INC CLASS A",
-      "isin": "",
+      "isin": "CA0115321089",
       "Sector": "Materials",
       "Asset Class": "Equity",
       "Market Value": "2324410",
-      "weight_pct": 0.0,
+      "weight_pct": 0.040052748277588326,
       "Nominal": "",
       "Market Currency": "CAD",
-      "Exchange": "Toronto Stock Exchange"
+      "Exchange": "Toronto Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "2503",
       "name": "KIRIN HOLDINGS LTD",
-      "isin": "",
+      "isin": "JP3258000003",
       "Sector": "Consumer Staples",
       "Asset Class": "Equity",
       "Market Value": "2322413",
-      "weight_pct": 0.0,
+      "weight_pct": 0.040018337249279924,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "FN",
@@ -3407,250 +3691,271 @@
       "Sector": "Information Technology",
       "Asset Class": "Equity",
       "Market Value": "2292724",
-      "weight_pct": 0.0,
+      "weight_pct": 0.039506755366731955,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "New York Stock Exchange Inc."
+      "Exchange": "New York Stock Exchange Inc.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "TELIA",
       "name": "TELIA COMPANY",
-      "isin": "",
+      "isin": "SE0000667925",
       "Sector": "Communication",
       "Asset Class": "Equity",
       "Market Value": "2258957",
-      "weight_pct": 0.0,
+      "weight_pct": 0.03892490399322671,
       "Nominal": "",
       "Market Currency": "SEK",
-      "Exchange": "Nasdaq Omx Nordic"
+      "Exchange": "Nasdaq Omx Nordic",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "FRES",
       "name": "FRESNILLO PLC",
-      "isin": "",
+      "isin": "GB00B2QPKJ12",
       "Sector": "Materials",
       "Asset Class": "Equity",
       "Market Value": "2245478",
-      "weight_pct": 0.0,
+      "weight_pct": 0.03869264247566586,
       "Nominal": "",
       "Market Currency": "GBP",
-      "Exchange": "London Stock Exchange"
+      "Exchange": "London Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "S32",
       "name": "SOUTH32 LTD",
-      "isin": "",
+      "isin": "AU000000S320",
       "Sector": "Materials",
       "Asset Class": "Equity",
       "Market Value": "2240829",
-      "weight_pct": 0.0,
+      "weight_pct": 0.038612533877465674,
       "Nominal": "",
       "Market Currency": "AUD",
-      "Exchange": "Asx - All Markets"
+      "Exchange": "Asx - All Markets",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "9502",
       "name": "CHUBU ELECTRIC POWER INC",
-      "isin": "",
+      "isin": "JP3526600006",
       "Sector": "Utilities",
       "Asset Class": "Equity",
       "Market Value": "2204744",
-      "weight_pct": 0.0,
+      "weight_pct": 0.0379907402087081,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "TEN",
       "name": "TENARIS SA",
-      "isin": "",
+      "isin": "LU2598331598",
       "Sector": "Energy",
       "Asset Class": "Equity",
       "Market Value": "2184477",
-      "weight_pct": 0.0,
+      "weight_pct": 0.03764151221134882,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Borsa Italiana"
+      "Exchange": "Borsa Italiana",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "LYC",
       "name": "LYNAS RARE EARTHS LTD",
-      "isin": "",
+      "isin": "AU000000LYC6",
       "Sector": "Materials",
       "Asset Class": "Equity",
       "Market Value": "2110669",
-      "weight_pct": 0.0,
+      "weight_pct": 0.03636969990419465,
       "Nominal": "",
       "Market Currency": "AUD",
-      "Exchange": "Asx - All Markets"
+      "Exchange": "Asx - All Markets",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "8601",
       "name": "DAIWA SECURITIES GROUP INC",
-      "isin": "",
+      "isin": "JP3502200003",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "2088066",
-      "weight_pct": 0.0,
+      "weight_pct": 0.03598021944708152,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "TEL2 B",
       "name": "TELE2 B",
-      "isin": "",
+      "isin": "SE0005190238",
       "Sector": "Communication",
       "Asset Class": "Equity",
       "Market Value": "1933642",
-      "weight_pct": 0.0,
+      "weight_pct": 0.03331928372575082,
       "Nominal": "",
       "Market Currency": "SEK",
-      "Exchange": "Nasdaq Omx Nordic"
+      "Exchange": "Nasdaq Omx Nordic",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "CNA",
       "name": "CENTRICA PLC",
-      "isin": "",
+      "isin": "GB00B033F229",
       "Sector": "Utilities",
       "Asset Class": "Equity",
       "Market Value": "1932949",
-      "weight_pct": 0.0,
+      "weight_pct": 0.03330734239244199,
       "Nominal": "",
       "Market Currency": "GBP",
-      "Exchange": "London Stock Exchange"
+      "Exchange": "London Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "H78",
       "name": "HONGKONG LAND HOLDINGS LTD",
-      "isin": "",
+      "isin": "BMG4587L1090",
       "Sector": "Real Estate",
       "Asset Class": "Equity",
       "Market Value": "1925248",
-      "weight_pct": 0.0,
+      "weight_pct": 0.033174643679871614,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "Singapore Exchange"
+      "Exchange": "Singapore Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "FORTUM",
       "name": "FORTUM",
-      "isin": "",
+      "isin": "FI0009007132",
       "Sector": "Utilities",
       "Asset Class": "Equity",
       "Market Value": "1853276",
-      "weight_pct": 0.0,
+      "weight_pct": 0.031934468151873285,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Nasdaq Omx Helsinki Ltd."
+      "Exchange": "Nasdaq Omx Helsinki Ltd.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "SAP",
       "name": "SAPUTO INC",
-      "isin": "",
+      "isin": "CA8029121057",
       "Sector": "Consumer Staples",
       "Asset Class": "Equity",
       "Market Value": "1830829",
-      "weight_pct": 0.0,
+      "weight_pct": 0.03154767578710673,
       "Nominal": "",
       "Market Currency": "CAD",
-      "Exchange": "Toronto Stock Exchange"
+      "Exchange": "Toronto Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "J36",
       "name": "JARDINE MATHESON HOLDINGS LTD",
-      "isin": "",
+      "isin": "BMG507361001",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "1801950",
-      "weight_pct": 0.0,
+      "weight_pct": 0.031050051307127527,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "Singapore Exchange"
+      "Exchange": "Singapore Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "ANA",
       "name": "ACCIONA SA",
-      "isin": "",
+      "isin": "ES0125220311",
       "Sector": "Utilities",
       "Asset Class": "Equity",
       "Market Value": "1791247",
-      "weight_pct": 0.0,
+      "weight_pct": 0.030865624048246765,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Bolsa De Madrid"
+      "Exchange": "Bolsa De Madrid",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "AKRBP",
       "name": "AKER BP",
-      "isin": "",
+      "isin": "NO0010345853",
       "Sector": "Energy",
       "Asset Class": "Equity",
       "Market Value": "1778602",
-      "weight_pct": 0.0,
+      "weight_pct": 0.030647733485923378,
       "Nominal": "",
       "Market Currency": "NOK",
-      "Exchange": "Oslo Bors Asa"
+      "Exchange": "Oslo Bors Asa",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "IG",
       "name": "ITALGAS",
-      "isin": "",
+      "isin": "IT0005211237",
       "Sector": "Utilities",
       "Asset Class": "Equity",
       "Market Value": "1746028",
-      "weight_pct": 0.0,
+      "weight_pct": 0.030086439126324957,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Borsa Italiana"
+      "Exchange": "Borsa Italiana",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "CA",
       "name": "CARREFOUR SA",
-      "isin": "",
+      "isin": "FR0000120172",
       "Sector": "Consumer Staples",
       "Asset Class": "Equity",
       "Market Value": "1719786",
-      "weight_pct": 0.0,
+      "weight_pct": 0.029634253745819593,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Nyse Euronext - Euronext Paris"
+      "Exchange": "Nyse Euronext - Euronext Paris",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "7186",
       "name": "YOKOHAMA FINANCIAL GROUP INC",
-      "isin": "",
+      "isin": "JP3305990008",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "1718376",
-      "weight_pct": 0.0,
+      "weight_pct": 0.029609957526533236,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "RBI",
       "name": "RAIFFEISEN BANK INTERNATIONAL AG",
-      "isin": "",
+      "isin": "AT0000606306",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "1691666",
-      "weight_pct": 0.0,
+      "weight_pct": 0.029149707868988146,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Wiener Boerse Ag"
+      "Exchange": "Wiener Boerse Ag",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "UNI",
       "name": "UNIPOL ASSICURAZIONI SPA",
-      "isin": "",
+      "isin": "IT0004810054",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "1690217",
-      "weight_pct": 0.0,
+      "weight_pct": 0.02912473962661515,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Borsa Italiana"
+      "Exchange": "Borsa Italiana",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "IREN",
@@ -3659,142 +3964,154 @@
       "Sector": "Information Technology",
       "Asset Class": "Equity",
       "Market Value": "1689175",
-      "weight_pct": 0.0,
+      "weight_pct": 0.02910678454824892,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "NASDAQ"
+      "Exchange": "NASDAQ",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "9104",
       "name": "MITSUI OSK LINES LTD",
-      "isin": "",
+      "isin": "JP3362700001",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "1687148",
-      "weight_pct": 0.0,
+      "weight_pct": 0.029071856579104632,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "1803",
       "name": "SHIMIZU CORP",
-      "isin": "",
+      "isin": "JP3358800005",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "1672215",
-      "weight_pct": 0.0,
+      "weight_pct": 0.0288145406623648,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "6",
       "name": "POWER ASSETS HOLDINGS LTD",
-      "isin": "",
+      "isin": "HK0006000050",
       "Sector": "Utilities",
       "Asset Class": "Equity",
       "Market Value": "1667408",
-      "weight_pct": 0.0,
+      "weight_pct": 0.028731709509095642,
       "Nominal": "",
       "Market Currency": "HKD",
-      "Exchange": "Hong Kong Exchanges And Clearing Ltd"
+      "Exchange": "Hong Kong Exchanges And Clearing Ltd",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "1113",
       "name": "CK ASSET HOLDINGS LTD",
-      "isin": "",
+      "isin": "KYG2177B1014",
       "Sector": "Real Estate",
       "Asset Class": "Equity",
       "Market Value": "1664768",
-      "weight_pct": 0.0,
+      "weight_pct": 0.028686218715538208,
       "Nominal": "",
       "Market Currency": "HKD",
-      "Exchange": "Hong Kong Exchanges And Clearing Ltd"
+      "Exchange": "Hong Kong Exchanges And Clearing Ltd",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "BCP",
       "name": "BANCO COMERCIAL PORTUGUES SA",
-      "isin": "",
+      "isin": "PTBCP0AM0015",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "1662112",
-      "weight_pct": 0.0,
+      "weight_pct": 0.02864045222020164,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Nyse Euronext - Euronext Lisbon"
+      "Exchange": "Nyse Euronext - Euronext Lisbon",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "CCH",
       "name": "COCA COLA HBC AG",
-      "isin": "",
+      "isin": "CH0198251305",
       "Sector": "Consumer Staples",
       "Asset Class": "Equity",
       "Market Value": "1575641",
-      "weight_pct": 0.0,
+      "weight_pct": 0.02715043918622255,
       "Nominal": "",
       "Market Currency": "GBP",
-      "Exchange": "London Stock Exchange"
+      "Exchange": "London Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "INDU C",
       "name": "INDUSTRIVARDEN SERIES",
-      "isin": "",
+      "isin": "SE0000107203",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "1562884",
-      "weight_pct": 0.0,
+      "weight_pct": 0.026930618711445208,
       "Nominal": "",
       "Market Currency": "SEK",
-      "Exchange": "Nasdaq Omx Nordic"
+      "Exchange": "Nasdaq Omx Nordic",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "H",
       "name": "HYDRO ONE LTD",
-      "isin": "",
+      "isin": "CA4488112083",
       "Sector": "Utilities",
       "Asset Class": "Equity",
       "Market Value": "1544111",
-      "weight_pct": 0.0,
+      "weight_pct": 0.02660713436771275,
       "Nominal": "",
       "Market Currency": "CAD",
-      "Exchange": "Toronto Stock Exchange"
+      "Exchange": "Toronto Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "OMV",
       "name": "OMV AG",
-      "isin": "",
+      "isin": "AT0000743059",
       "Sector": "Energy",
       "Asset Class": "Equity",
       "Market Value": "1542528",
-      "weight_pct": 0.0,
+      "weight_pct": 0.026579857122939487,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Wiener Boerse Ag"
+      "Exchange": "Wiener Boerse Ag",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "ABVX",
       "name": "ABIVAX SA",
-      "isin": "",
+      "isin": "FR0012333284",
       "Sector": "Health Care",
       "Asset Class": "Equity",
       "Market Value": "1531265",
-      "weight_pct": 0.0,
+      "weight_pct": 0.026385780301788966,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Nyse Euronext - Euronext Paris"
+      "Exchange": "Nyse Euronext - Euronext Paris",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "8331",
       "name": "CHIBA BANK LTD",
-      "isin": "",
+      "isin": "JP3511800009",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "1520956",
-      "weight_pct": 0.0,
+      "weight_pct": 0.02620814219921943,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "TIGO",
@@ -3803,22 +4120,24 @@
       "Sector": "Communication",
       "Asset Class": "Equity",
       "Market Value": "1495089",
-      "weight_pct": 0.0,
+      "weight_pct": 0.025762418579162564,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "NASDAQ"
+      "Exchange": "NASDAQ",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "RO",
       "name": "ROCHE HOLDING AG",
-      "isin": "",
+      "isin": "CH0012032113",
       "Sector": "Health Care",
       "Asset Class": "Equity",
       "Market Value": "1473027",
-      "weight_pct": 0.0,
+      "weight_pct": 0.02538226028845647,
       "Nominal": "",
       "Market Currency": "CHF",
-      "Exchange": "SIX Swiss Exchange"
+      "Exchange": "SIX Swiss Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "PLS",
@@ -3827,94 +4146,102 @@
       "Sector": "Materials",
       "Asset Class": "Equity",
       "Market Value": "1465308",
-      "weight_pct": 0.0,
+      "weight_pct": 0.025249251411384566,
       "Nominal": "",
       "Market Currency": "AUD",
-      "Exchange": "Asx - All Markets"
+      "Exchange": "Asx - All Markets",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "MNG",
       "name": "M&G PLC",
-      "isin": "",
+      "isin": "GB00BKFB1C65",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "1446378",
-      "weight_pct": 0.0,
+      "weight_pct": 0.024923061743944337,
       "Nominal": "",
       "Market Currency": "GBP",
-      "Exchange": "London Stock Exchange"
+      "Exchange": "London Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "RXL",
       "name": "REXEL SA",
-      "isin": "",
+      "isin": "FR0010451203",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "1417157",
-      "weight_pct": 0.0,
+      "weight_pct": 0.024419544138436094,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Nyse Euronext - Euronext Paris"
+      "Exchange": "Nyse Euronext - Euronext Paris",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "YAR",
       "name": "YARA INTERNATIONAL",
-      "isin": "",
+      "isin": "NO0010208051",
       "Sector": "Materials",
       "Asset Class": "Equity",
       "Market Value": "1368306",
-      "weight_pct": 0.0,
+      "weight_pct": 0.023577774912650427,
       "Nominal": "",
       "Market Currency": "NOK",
-      "Exchange": "Oslo Bors Asa"
+      "Exchange": "Oslo Bors Asa",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "KNIN",
       "name": "KUEHNE UND NAGEL INTERNATIONAL AG",
-      "isin": "",
+      "isin": "CH0025238863",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "1367630",
-      "weight_pct": 0.0,
+      "weight_pct": 0.02356612651248193,
       "Nominal": "",
       "Market Currency": "CHF",
-      "Exchange": "SIX Swiss Exchange"
+      "Exchange": "SIX Swiss Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "288",
       "name": "WH GROUP LTD",
-      "isin": "",
+      "isin": "KYG960071028",
       "Sector": "Consumer Staples",
       "Asset Class": "Equity",
       "Market Value": "1367387",
-      "weight_pct": 0.0,
+      "weight_pct": 0.023561939291711305,
       "Nominal": "",
       "Market Currency": "HKD",
-      "Exchange": "Hong Kong Exchanges And Clearing Ltd"
+      "Exchange": "Hong Kong Exchanges And Clearing Ltd",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "IGM",
       "name": "IGM FINANCIAL INC",
-      "isin": "",
+      "isin": "CA4495861060",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "1363319",
-      "weight_pct": 0.0,
+      "weight_pct": 0.023491842114365988,
       "Nominal": "",
       "Market Currency": "CAD",
-      "Exchange": "Toronto Stock Exchange"
+      "Exchange": "Toronto Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "ELI",
       "name": "ELIA GROUP SA",
-      "isin": "",
+      "isin": "BE0003822393",
       "Sector": "Utilities",
       "Asset Class": "Equity",
       "Market Value": "1346596",
-      "weight_pct": 0.0,
+      "weight_pct": 0.023203682061085324,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Nyse Euronext - Euronext Brussels"
+      "Exchange": "Nyse Euronext - Euronext Brussels",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "SDR",
@@ -3923,202 +4250,219 @@
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "1334176",
-      "weight_pct": 0.0,
+      "weight_pct": 0.022989668555031036,
       "Nominal": "",
       "Market Currency": "GBP",
-      "Exchange": "London Stock Exchange"
+      "Exchange": "London Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "5201",
       "name": "AGC INC",
-      "isin": "",
+      "isin": "JP3112000009",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "1307076",
-      "weight_pct": 0.0,
+      "weight_pct": 0.022522698666619507,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "ORSTED",
       "name": "ORSTED A/S",
-      "isin": "",
+      "isin": "DK0060094928",
       "Sector": "Utilities",
       "Asset Class": "Equity",
       "Market Value": "1299735",
-      "weight_pct": 0.0,
+      "weight_pct": 0.022396203244079687,
       "Nominal": "",
       "Market Currency": "DKK",
-      "Exchange": "Omx Nordic Exchange Copenhagen A/S"
+      "Exchange": "Omx Nordic Exchange Copenhagen A/S",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "6841",
       "name": "YOKOGAWA ELECTRIC CORP",
-      "isin": "",
+      "isin": "JP3955000009",
       "Sector": "Information Technology",
       "Asset Class": "Equity",
       "Market Value": "1227374",
-      "weight_pct": 0.0,
+      "weight_pct": 0.02114932471657612,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "TFII",
       "name": "TFI INTERNATIONAL INC",
-      "isin": "",
+      "isin": "CA87241L1094",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "1223677",
-      "weight_pct": 0.0,
+      "weight_pct": 0.021085620374234518,
       "Nominal": "",
       "Market Currency": "CAD",
-      "Exchange": "Toronto Stock Exchange"
+      "Exchange": "Toronto Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "IPN",
       "name": "IPSEN SA",
-      "isin": "",
+      "isin": "FR0010259150",
       "Sector": "Health Care",
       "Asset Class": "Equity",
       "Market Value": "1195181",
-      "weight_pct": 0.0,
+      "weight_pct": 0.020594595505593376,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Nyse Euronext - Euronext Paris"
+      "Exchange": "Nyse Euronext - Euronext Paris",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "SOBI",
       "name": "SWEDISH ORPHAN BIOVITRUM",
-      "isin": "",
+      "isin": "SE0000872095",
       "Sector": "Health Care",
       "Asset Class": "Equity",
       "Market Value": "1192360",
-      "weight_pct": 0.0,
+      "weight_pct": 0.020545985835659468,
       "Nominal": "",
       "Market Currency": "SEK",
-      "Exchange": "Nasdaq Omx Nordic"
+      "Exchange": "Nasdaq Omx Nordic",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "8593",
       "name": "MITSUBISHI HC CAPITAL INC",
-      "isin": "",
+      "isin": "JP3499800005",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "1168270",
-      "weight_pct": 0.0,
+      "weight_pct": 0.02013088234444789,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "OPCE",
       "name": "OPC ENERGY LTD",
-      "isin": "",
+      "isin": "IL0011415713",
       "Sector": "Utilities",
       "Asset Class": "Equity",
       "Market Value": "1146218",
-      "weight_pct": 0.0,
+      "weight_pct": 0.019750896367353755,
       "Nominal": "",
       "Market Currency": "ILS",
-      "Exchange": "Tel Aviv Stock Exchange"
+      "Exchange": "Tel Aviv Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "CU",
       "name": "CANADIAN UTILITIES LTD CLASS A",
-      "isin": "",
+      "isin": "CA1367178326",
       "Sector": "Utilities",
       "Asset Class": "Equity",
       "Market Value": "1043364",
-      "weight_pct": 0.0,
+      "weight_pct": 0.017978581942900636,
       "Nominal": "",
       "Market Currency": "CAD",
-      "Exchange": "Toronto Stock Exchange"
+      "Exchange": "Toronto Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "GALP",
       "name": "GALP ENERGIA SGPS SA CLASS B",
-      "isin": "",
+      "isin": "PTGAL0AM0009",
       "Sector": "Energy",
       "Asset Class": "Equity",
       "Market Value": "1009927",
-      "weight_pct": 0.0,
+      "weight_pct": 0.017402416918590072,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Nyse Euronext - Euronext Lisbon"
+      "Exchange": "Nyse Euronext - Euronext Lisbon",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "7181",
       "name": "JAPAN POST INSURANCE LTD",
-      "isin": "",
+      "isin": "JP3233250004",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "1008744",
-      "weight_pct": 0.0,
+      "weight_pct": 0.017382032218295207,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "5019",
       "name": "IDEMITSU KOSAN LTD",
-      "isin": "",
+      "isin": "JP3142500002",
       "Sector": "Energy",
       "Asset Class": "Equity",
       "Market Value": "987737",
-      "weight_pct": 0.0,
+      "weight_pct": 0.01702005301365089,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "BS6",
       "name": "YANGZIJIANG SHIPBUILDING (HOLDINGS",
-      "isin": "",
+      "isin": "SG1U76934819",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "969588",
-      "weight_pct": 0.0,
+      "weight_pct": 0.016707321039304734,
       "Nominal": "",
       "Market Currency": "SGD",
-      "Exchange": "Singapore Exchange"
+      "Exchange": "Singapore Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "BCVN",
       "name": "BC VAUD N",
-      "isin": "",
+      "isin": "CH0531751755",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "964491",
-      "weight_pct": 0.0,
+      "weight_pct": 0.016619492791288736,
       "Nominal": "",
       "Market Currency": "CHF",
-      "Exchange": "SIX Swiss Exchange"
+      "Exchange": "SIX Swiss Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "66",
       "name": "MTR CORPORATION CORP LTD",
-      "isin": "",
+      "isin": "HK0066009694",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "945097",
-      "weight_pct": 0.0,
+      "weight_pct": 0.01628530777225356,
       "Nominal": "",
       "Market Currency": "HKD",
-      "Exchange": "Hong Kong Exchanges And Clearing Ltd"
+      "Exchange": "Hong Kong Exchanges And Clearing Ltd",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "F34",
       "name": "WILMAR INTERNATIONAL LTD",
-      "isin": "",
+      "isin": "SG1T56930848",
       "Sector": "Consumer Staples",
       "Asset Class": "Equity",
       "Market Value": "937492",
-      "weight_pct": 0.0,
+      "weight_pct": 0.016154263270358,
       "Nominal": "",
       "Market Currency": "SGD",
-      "Exchange": "Singapore Exchange"
+      "Exchange": "Singapore Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "AAF",
@@ -4127,70 +4471,76 @@
       "Sector": "Communication",
       "Asset Class": "Equity",
       "Market Value": "917391",
-      "weight_pct": 0.0,
+      "weight_pct": 0.015807895678957257,
       "Nominal": "",
       "Market Currency": "GBP",
-      "Exchange": "London Stock Exchange"
+      "Exchange": "London Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "83",
       "name": "SINO LAND LTD",
-      "isin": "",
+      "isin": "HK0083000502",
       "Sector": "Real Estate",
       "Asset Class": "Equity",
       "Market Value": "899265",
-      "weight_pct": 0.0,
+      "weight_pct": 0.015495560025918608,
       "Nominal": "",
       "Market Currency": "HKD",
-      "Exchange": "Hong Kong Exchanges And Clearing Ltd"
+      "Exchange": "Hong Kong Exchanges And Clearing Ltd",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "HARL",
       "name": "HAREL INSURANCE INVESTMENTS & FINA",
-      "isin": "",
+      "isin": "IL0005850180",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "899145",
-      "weight_pct": 0.0,
+      "weight_pct": 0.015493492262575088,
       "Nominal": "",
       "Market Currency": "ILS",
-      "Exchange": "Tel Aviv Stock Exchange"
+      "Exchange": "Tel Aviv Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "3003",
       "name": "HULIC LTD",
-      "isin": "",
+      "isin": "JP3360800001",
       "Sector": "Real Estate",
       "Asset Class": "Equity",
       "Market Value": "865598",
-      "weight_pct": 0.0,
+      "weight_pct": 0.014915431788532963,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "Tokyo Stock Exchange"
+      "Exchange": "Tokyo Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "INDU A",
       "name": "INDUSTRIVARDEN A",
-      "isin": "",
+      "isin": "SE0000190126",
       "Sector": "Financials",
       "Asset Class": "Equity",
       "Market Value": "807881",
-      "weight_pct": 0.0,
+      "weight_pct": 0.01392088931438358,
       "Nominal": "",
       "Market Currency": "SEK",
-      "Exchange": "Nasdaq Omx Nordic"
+      "Exchange": "Nasdaq Omx Nordic",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "GET",
       "name": "GETLINK",
-      "isin": "",
+      "isin": "FR0010533075",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "761556",
-      "weight_pct": 0.0,
+      "weight_pct": 0.013122646506979,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Nyse Euronext - Euronext Paris"
+      "Exchange": "Nyse Euronext - Euronext Paris",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "BZFUT",
@@ -4199,22 +4549,24 @@
       "Sector": "Cash and/or Derivatives",
       "Asset Class": "Cash Collateral and Margins",
       "Market Value": "710000",
-      "weight_pct": 0.0,
+      "weight_pct": 0.012234266449158157,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "-"
+      "Exchange": "-",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "AZRG",
       "name": "AZRIELI GROUP LTD",
-      "isin": "",
+      "isin": "IL0011194789",
       "Sector": "Real Estate",
       "Asset Class": "Equity",
       "Market Value": "578201",
-      "weight_pct": 0.0,
+      "weight_pct": 0.009963190274886896,
       "Nominal": "",
       "Market Currency": "ILS",
-      "Exchange": "Tel Aviv Stock Exchange"
+      "Exchange": "Tel Aviv Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "INPST",
@@ -4223,22 +4575,24 @@
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "559133",
-      "weight_pct": 0.0,
+      "weight_pct": 0.009634622679601617,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Euronext Amsterdam"
+      "Exchange": "Euronext Amsterdam",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "1038",
       "name": "CHEUNG KONG INFRASTRUCTURE HOLDING",
-      "isin": "",
+      "isin": "BMG2178K1009",
       "Sector": "Utilities",
       "Asset Class": "Equity",
       "Market Value": "483413",
-      "weight_pct": 0.0,
+      "weight_pct": 0.008329864009840694,
       "Nominal": "",
       "Market Currency": "HKD",
-      "Exchange": "Hong Kong Exchanges And Clearing Ltd"
+      "Exchange": "Hong Kong Exchanges And Clearing Ltd",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "-",
@@ -4247,22 +4601,24 @@
       "Sector": "Information Technology",
       "Asset Class": "Equity",
       "Market Value": "436860",
-      "weight_pct": 0.0,
+      "weight_pct": 0.007527692452083427,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "NO MARKET (E.G. UNLISTED)"
+      "Exchange": "NO MARKET (E.G. UNLISTED)",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "19",
       "name": "SWIRE PACIFIC LTD A",
-      "isin": "",
+      "isin": "HK0019000162",
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "390682",
-      "weight_pct": 0.0,
+      "weight_pct": 0.006731982654774658,
       "Nominal": "",
       "Market Currency": "HKD",
-      "Exchange": "Hong Kong Exchanges And Clearing Ltd"
+      "Exchange": "Hong Kong Exchanges And Clearing Ltd",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "ACS.D",
@@ -4271,10 +4627,11 @@
       "Sector": "Industrials",
       "Asset Class": "Equity",
       "Market Value": "158951",
-      "weight_pct": 0.0,
+      "weight_pct": 0.0027389420934649834,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "Bolsa De Madrid"
+      "Exchange": "Bolsa De Madrid",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "DKK",
@@ -4283,10 +4640,11 @@
       "Sector": "Cash and/or Derivatives",
       "Asset Class": "Cash",
       "Market Value": "114312",
-      "weight_pct": 0.0,
+      "weight_pct": 0.0019697513610368554,
       "Nominal": "",
       "Market Currency": "DKK",
-      "Exchange": "-"
+      "Exchange": "-",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "NZD",
@@ -4295,10 +4653,11 @@
       "Sector": "Cash and/or Derivatives",
       "Asset Class": "Cash",
       "Market Value": "48097",
-      "weight_pct": 0.0,
+      "weight_pct": 0.0008287767794438872,
       "Nominal": "",
       "Market Currency": "NZD",
-      "Exchange": "-"
+      "Exchange": "-",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "ETD_EUR",
@@ -4307,10 +4666,11 @@
       "Sector": "Cash and/or Derivatives",
       "Asset Class": "Cash",
       "Market Value": "-3",
-      "weight_pct": 0.0,
+      "weight_pct": -5.1694083587992216e-08,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "-"
+      "Exchange": "-",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "ETD_HKD",
@@ -4322,7 +4682,8 @@
       "weight_pct": 0.0,
       "Nominal": "",
       "Market Currency": "HKD",
-      "Exchange": "-"
+      "Exchange": "-",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "JPY",
@@ -4331,10 +4692,11 @@
       "Sector": "Cash and/or Derivatives",
       "Asset Class": "FX",
       "Market Value": "-101",
-      "weight_pct": 0.0,
+      "weight_pct": -1.740367480795738e-06,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "-"
+      "Exchange": "-",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "EUR",
@@ -4343,10 +4705,11 @@
       "Sector": "Cash and/or Derivatives",
       "Asset Class": "FX",
       "Market Value": "-96",
-      "weight_pct": 0.0,
+      "weight_pct": -1.654210674815751e-06,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "-"
+      "Exchange": "-",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "CAD",
@@ -4355,10 +4718,11 @@
       "Sector": "Cash and/or Derivatives",
       "Asset Class": "FX",
       "Market Value": "-56",
-      "weight_pct": 0.0,
+      "weight_pct": -9.649562269758547e-07,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "-"
+      "Exchange": "-",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "GBP",
@@ -4367,10 +4731,11 @@
       "Sector": "Cash and/or Derivatives",
       "Asset Class": "FX",
       "Market Value": "-36",
-      "weight_pct": 0.0,
+      "weight_pct": -6.203290030559066e-07,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "-"
+      "Exchange": "-",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "CHF",
@@ -4379,10 +4744,11 @@
       "Sector": "Cash and/or Derivatives",
       "Asset Class": "FX",
       "Market Value": "-26",
-      "weight_pct": 0.0,
+      "weight_pct": -4.4801539109593254e-07,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "-"
+      "Exchange": "-",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "JPY",
@@ -4391,10 +4757,11 @@
       "Sector": "Cash and/or Derivatives",
       "Asset Class": "FX",
       "Market Value": "-17",
-      "weight_pct": 0.0,
+      "weight_pct": -2.929331403319559e-07,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "-"
+      "Exchange": "-",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "EUR",
@@ -4403,10 +4770,11 @@
       "Sector": "Cash and/or Derivatives",
       "Asset Class": "FX",
       "Market Value": "-16",
-      "weight_pct": 0.0,
+      "weight_pct": -2.757017791359585e-07,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "-"
+      "Exchange": "-",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "CAD",
@@ -4415,10 +4783,11 @@
       "Sector": "Cash and/or Derivatives",
       "Asset Class": "FX",
       "Market Value": "-9",
-      "weight_pct": 0.0,
+      "weight_pct": -1.5508225076397665e-07,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "-"
+      "Exchange": "-",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "SEK",
@@ -4427,10 +4796,11 @@
       "Sector": "Cash and/or Derivatives",
       "Asset Class": "FX",
       "Market Value": "-7",
-      "weight_pct": 0.0,
+      "weight_pct": -1.2061952837198184e-07,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "-"
+      "Exchange": "-",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "GBP",
@@ -4439,10 +4809,11 @@
       "Sector": "Cash and/or Derivatives",
       "Asset Class": "FX",
       "Market Value": "-6",
-      "weight_pct": 0.0,
+      "weight_pct": -1.0338816717598443e-07,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "-"
+      "Exchange": "-",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "AUD",
@@ -4451,10 +4822,11 @@
       "Sector": "Cash and/or Derivatives",
       "Asset Class": "FX",
       "Market Value": "-6",
-      "weight_pct": 0.0,
+      "weight_pct": -1.0338816717598443e-07,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "-"
+      "Exchange": "-",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "ILS",
@@ -4463,10 +4835,11 @@
       "Sector": "Cash and/or Derivatives",
       "Asset Class": "FX",
       "Market Value": "-5",
-      "weight_pct": 0.0,
+      "weight_pct": -8.615680597998703e-08,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "-"
+      "Exchange": "-",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "SGD",
@@ -4475,10 +4848,11 @@
       "Sector": "Cash and/or Derivatives",
       "Asset Class": "FX",
       "Market Value": "-5",
-      "weight_pct": 0.0,
+      "weight_pct": -8.615680597998703e-08,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "-"
+      "Exchange": "-",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "CHF",
@@ -4487,10 +4861,11 @@
       "Sector": "Cash and/or Derivatives",
       "Asset Class": "FX",
       "Market Value": "-4",
-      "weight_pct": 0.0,
+      "weight_pct": -6.892544478398962e-08,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "-"
+      "Exchange": "-",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "DKK",
@@ -4499,10 +4874,11 @@
       "Sector": "Cash and/or Derivatives",
       "Asset Class": "FX",
       "Market Value": "-2",
-      "weight_pct": 0.0,
+      "weight_pct": -3.446272239199481e-08,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "-"
+      "Exchange": "-",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "NOK",
@@ -4511,10 +4887,11 @@
       "Sector": "Cash and/or Derivatives",
       "Asset Class": "FX",
       "Market Value": "-2",
-      "weight_pct": 0.0,
+      "weight_pct": -3.446272239199481e-08,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "-"
+      "Exchange": "-",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "SEK",
@@ -4523,10 +4900,11 @@
       "Sector": "Cash and/or Derivatives",
       "Asset Class": "FX",
       "Market Value": "-1",
-      "weight_pct": 0.0,
+      "weight_pct": -1.7231361195997405e-08,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "-"
+      "Exchange": "-",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "AUD",
@@ -4535,10 +4913,11 @@
       "Sector": "Cash and/or Derivatives",
       "Asset Class": "FX",
       "Market Value": "-1",
-      "weight_pct": 0.0,
+      "weight_pct": -1.7231361195997405e-08,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "-"
+      "Exchange": "-",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "ILS",
@@ -4547,10 +4926,11 @@
       "Sector": "Cash and/or Derivatives",
       "Asset Class": "FX",
       "Market Value": "-1",
-      "weight_pct": 0.0,
+      "weight_pct": -1.7231361195997405e-08,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "-"
+      "Exchange": "-",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "SGD",
@@ -4559,10 +4939,11 @@
       "Sector": "Cash and/or Derivatives",
       "Asset Class": "FX",
       "Market Value": "-1",
-      "weight_pct": 0.0,
+      "weight_pct": -1.7231361195997405e-08,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "-"
+      "Exchange": "-",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "DKK",
@@ -4574,7 +4955,8 @@
       "weight_pct": 0.0,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "-"
+      "Exchange": "-",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "NOK",
@@ -4586,7 +4968,8 @@
       "weight_pct": 0.0,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "-"
+      "Exchange": "-",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "HKD",
@@ -4595,10 +4978,11 @@
       "Sector": "Cash and/or Derivatives",
       "Asset Class": "FX",
       "Market Value": "10",
-      "weight_pct": 0.0,
+      "weight_pct": 1.7231361195997405e-07,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "-"
+      "Exchange": "-",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "HKD",
@@ -4607,22 +4991,24 @@
       "Sector": "Cash and/or Derivatives",
       "Asset Class": "FX",
       "Market Value": "59",
-      "weight_pct": 0.0,
+      "weight_pct": 1.0166503105638469e-06,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "-"
+      "Exchange": "-",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "2299955D",
       "name": "CONSTELLATION SOFTWARE INC",
-      "isin": "",
+      "isin": "CA21037X1345",
       "Sector": "Information Technology",
       "Asset Class": "Equity",
       "Market Value": "",
       "weight_pct": 0.0,
       "Nominal": "",
       "Market Currency": "CAD",
-      "Exchange": "Toronto Stock Exchange"
+      "Exchange": "Toronto Stock Exchange",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "MFSU6",
@@ -4634,7 +5020,8 @@
       "weight_pct": 0.0,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "Ice Futures U.S."
+      "Exchange": "Ice Futures U.S.",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "NQU6",
@@ -4646,7 +5033,8 @@
       "weight_pct": 0.0,
       "Nominal": "",
       "Market Currency": "USD",
-      "Exchange": "Index And Options Market"
+      "Exchange": "Index And Options Market",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "NOK",
@@ -4655,10 +5043,11 @@
       "Sector": "Cash and/or Derivatives",
       "Asset Class": "Cash",
       "Market Value": "-43497",
-      "weight_pct": 0.0,
+      "weight_pct": -0.0007495125179422991,
       "Nominal": "",
       "Market Currency": "NOK",
-      "Exchange": "-"
+      "Exchange": "-",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "ILS",
@@ -4667,10 +5056,11 @@
       "Sector": "Cash and/or Derivatives",
       "Asset Class": "Cash",
       "Market Value": "-326998",
-      "weight_pct": 0.0,
+      "weight_pct": -0.00563462064836876,
       "Nominal": "",
       "Market Currency": "ILS",
-      "Exchange": "-"
+      "Exchange": "-",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "HKD",
@@ -4679,10 +5069,11 @@
       "Sector": "Cash and/or Derivatives",
       "Asset Class": "Cash",
       "Market Value": "-373256",
-      "weight_pct": 0.0,
+      "weight_pct": -0.006431708954573207,
       "Nominal": "",
       "Market Currency": "HKD",
-      "Exchange": "-"
+      "Exchange": "-",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "SGD",
@@ -4691,10 +5082,11 @@
       "Sector": "Cash and/or Derivatives",
       "Asset Class": "Cash",
       "Market Value": "-381090",
-      "weight_pct": 0.0,
+      "weight_pct": -0.006566699438182651,
       "Nominal": "",
       "Market Currency": "SGD",
-      "Exchange": "-"
+      "Exchange": "-",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "SEK",
@@ -4703,10 +5095,11 @@
       "Sector": "Cash and/or Derivatives",
       "Asset Class": "Cash",
       "Market Value": "-611865",
-      "weight_pct": 0.0,
+      "weight_pct": -0.010543266818188953,
       "Nominal": "",
       "Market Currency": "SEK",
-      "Exchange": "-"
+      "Exchange": "-",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "AUD",
@@ -4715,10 +5108,11 @@
       "Sector": "Cash and/or Derivatives",
       "Asset Class": "Cash",
       "Market Value": "-950612",
-      "weight_pct": 0.0,
+      "weight_pct": -0.016380338729249485,
       "Nominal": "",
       "Market Currency": "AUD",
-      "Exchange": "-"
+      "Exchange": "-",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "CHF",
@@ -4727,10 +5121,11 @@
       "Sector": "Cash and/or Derivatives",
       "Asset Class": "Cash",
       "Market Value": "-2953095",
-      "weight_pct": 0.0,
+      "weight_pct": -0.05088584659109396,
       "Nominal": "",
       "Market Currency": "CHF",
-      "Exchange": "-"
+      "Exchange": "-",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "GBP",
@@ -4739,10 +5134,11 @@
       "Sector": "Cash and/or Derivatives",
       "Asset Class": "Cash",
       "Market Value": "-3808330",
-      "weight_pct": 0.0,
+      "weight_pct": -0.0656227097835528,
       "Nominal": "",
       "Market Currency": "GBP",
-      "Exchange": "-"
+      "Exchange": "-",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "CAD",
@@ -4751,10 +5147,11 @@
       "Sector": "Cash and/or Derivatives",
       "Asset Class": "Cash",
       "Market Value": "-5863658",
-      "weight_pct": 0.0,
+      "weight_pct": -0.10103880892779976,
       "Nominal": "",
       "Market Currency": "CAD",
-      "Exchange": "-"
+      "Exchange": "-",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "JPY",
@@ -4763,10 +5160,11 @@
       "Sector": "Cash and/or Derivatives",
       "Asset Class": "Cash",
       "Market Value": "-10170364",
-      "weight_pct": 0.0,
+      "weight_pct": -0.17524921557876896,
       "Nominal": "",
       "Market Currency": "JPY",
-      "Exchange": "-"
+      "Exchange": "-",
+      "source_weight_pct_rounded": 0.0
     },
     {
       "ticker": "EUR",
@@ -4775,10 +5173,11 @@
       "Sector": "Cash and/or Derivatives",
       "Asset Class": "Cash",
       "Market Value": "-10294239",
-      "weight_pct": 0.0,
+      "weight_pct": -0.17738375044692314,
       "Nominal": "",
       "Market Currency": "EUR",
-      "Exchange": "-"
+      "Exchange": "-",
+      "source_weight_pct_rounded": 0.0
     }
   ]
 }
