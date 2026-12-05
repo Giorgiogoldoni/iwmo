@@ -93,14 +93,55 @@ def parse(text):
 
 def key(r): return r.get("isin") or r.get("ticker") or r.get("name")
 def pct(r): return r.get("weight_pct") or 0
+def num(r,*fields):
+ for field in fields:
+  value=r.get(field)
+  if value is None or value=="": continue
+  try:return float(str(value).replace(",",""))
+  except (TypeError,ValueError):continue
+ return None
+def is_equity(r):
+ return (r.get("Asset Class") or r.get("assetClass") or "").strip().lower()=="equity"
 def compare(old,new):
  a={key(r):r for r in old};b={key(r):r for r in new}
+ common=a.keys()&b.keys()
  adds=[b[k] for k in b.keys()-a.keys()];removes=[a[k] for k in a.keys()-b.keys()];changes=[]
- for k in a.keys()&b.keys():
-  delta=pct(b[k])-pct(a[k])
-  if abs(delta)>=0.01: changes.append({"ticker":b[k].get("ticker"),"name":b[k].get("name"),"old_weight":pct(a[k]),"new_weight":pct(b[k]),"delta_pp":round(delta,4)})
+ quantity_changes=[];drift_rows=[];drift_base={}
+ for k in common:
+  before,after=a[k],b[k]
+  delta=pct(after)-pct(before)
+  if abs(delta)>=0.01:
+   changes.append({"ticker":after.get("ticker"),"name":after.get("name"),"old_weight":pct(before),"new_weight":pct(after),"delta_pp":round(delta,4)})
+  if not (is_equity(before) and is_equity(after)): continue
+  q0=num(before,"Nominal","unitsHeld","units");q1=num(after,"Nominal","unitsHeld","units")
+  mv0=num(before,"Market Value","marketValue");mv1=num(after,"Market Value","marketValue")
+  if q0 is None or q1 is None or q0==0 or q1==0: continue
+  dq=q1-q0
+  trade_value=(dq*(mv1/q1)) if mv1 is not None else None
+  if abs(dq)>max(0.0001,abs(q0)*1e-7):
+   quantity_changes.append({"ticker":after.get("ticker"),"name":after.get("name"),"isin":key(after),"old_units":round(q0,6),"new_units":round(q1,6),"delta_units":round(dq,6),"delta_units_pct":round(dq/q0*100,4),"estimated_flow_value":round(trade_value,2) if trade_value is not None else None,"old_weight":pct(before),"new_weight":pct(after),"delta_weight_pp":round(delta,4),"note":"Variazione quantità: proxy di attività, da verificare per corporate action e operazioni tecniche"})
+  if mv0 is not None and mv1 is not None and mv0>0 and mv1>0:
+   old_unit_value=mv0/q0;new_unit_value=mv1/q1
+   if old_unit_value>0:
+    price_ratio=new_unit_value/old_unit_value
+    drift_base[k]=max(0,pct(before))*price_ratio
+    drift_rows.append({"ticker":after.get("ticker"),"name":after.get("name"),"old_weight":pct(before),"actual_weight":pct(after),"price_value_change_pct":round((price_ratio-1)*100,4),"expected_drift_weight_raw":drift_base[k]})
  changes.sort(key=lambda x:abs(x["delta_pp"]),reverse=True)
- return {"added":sorted(adds,key=pct,reverse=True),"removed":sorted(removes,key=pct,reverse=True),"weight_changes":changes}
+ quantity_changes.sort(key=lambda x:abs(x["estimated_flow_value"] or 0),reverse=True)
+ base_total=sum(drift_base.values())
+ actual_total=sum(max(0,pct(b[k])) for k in drift_base)
+ adjusted=[]
+ if base_total>0 and actual_total>0:
+  for row in drift_rows:
+   k=next((x for x in drift_base if b[x].get("ticker")==row["ticker"] and b[x].get("name")==row["name"]),None)
+   if k is None:continue
+   expected=drift_base[k]/base_total*100
+   actual=max(0,pct(b[k]))/actual_total*100
+   residual=actual-expected
+   if abs(residual)>=0.01:
+    adjusted.append({"ticker":row["ticker"],"name":row["name"],"expected_drift_weight":round(expected,4),"actual_weight_normalized":round(actual,4),"active_residual_pp":round(residual,4),"price_value_change_pct":row["price_value_change_pct"]})
+ adjusted.sort(key=lambda x:abs(x["active_residual_pp"]),reverse=True)
+ return {"added":sorted(adds,key=pct,reverse=True),"removed":sorted(removes,key=pct,reverse=True),"weight_changes":changes,"quantity_changes":quantity_changes,"drift_adjusted_weight_changes":adjusted,"quantity_change_count":len(quantity_changes),"drift_adjusted_count":len(adjusted),"drift_method":"Equity continuing holdings only; estimated unit value = Market Value / Nominal. Actual and drift-only weights normalized within the continuing matched equity cohort. Quantity changes can include corporate actions, not only trades."}
 
 # Yahoo Finance exchange suffixes. The ISIN country prefix supplies the default
 # primary-market venue; explicit overrides handle non-obvious listings/share classes.
@@ -189,7 +230,7 @@ def momentum_for(tickers):
     ret6=float(endp/p6-1) if p6 is not None else None
     ret12=float(endp/p12-1) if p12 is not None else None
     weekly=close.resample("W-FRI").last().dropna().pct_change().dropna()
-    vol3=float(weekly.iloc[-156:].std()*52**0.5) if len(weekly)>=130 else None
+    vol3=float(weekly.iloc[-156:].std()*52**0.5) if len(weekly)>=156 else None
     ra6=ret6/vol3 if ret6 is not None and vol3 and vol3>0 else None
     ra12=ret12/vol3 if ret12 is not None and vol3 and vol3>0 else None
     raw[sym]={"momentum_6m_pct":round(ret6*100,2) if ret6 is not None else None,
@@ -203,12 +244,12 @@ def momentum_for(tickers):
    mean=float(np.mean(list(vals.values())));std=float(np.std(list(vals.values()),ddof=0))
    return {k:((v-mean)/std if std else 0.0) for k,v in vals.items()}
   z6=zvals("risk_adjusted_6m");z12=zvals("risk_adjusted_12m")
-  combined={k:0.5*z6[k]+0.5*z12[k] for k in raw if k in z6 and k in z12}
+  combined={k:(0.5*z6[k]+0.5*z12[k] if k in z12 else z6[k]) for k in raw if k in z6}
   if combined:
    mean=float(np.mean(list(combined.values())));std=float(np.std(list(combined.values()),ddof=0))
    for k,v in combined.items():
     z=max(-3,min(3,(v-mean)/std if std else 0));score=1+z if z>0 else 1/(1-z)
-    raw[k].update({"momentum_z":round(z,4),"momentum_proxy":round(score,4)})
+    raw[k].update({"momentum_z":round(z,4),"momentum_proxy":round(score,4),"momentum_method_used":"6m+12m" if k in z12 else "6m_only"})
   result=raw
  except Exception as e:print("Momentum fetch unavailable:",repr(e))
  return result
@@ -225,7 +266,7 @@ def write_workbook(snapshot,snapshots,mom):
  hist=pd.DataFrame(hist)
  official_hist=hist[hist["source_status"]=="official_blackrock"] if not hist.empty else pd.DataFrame()
  pivot=official_hist.pivot_table(index=["ticker","isin","name"],columns="date",values="weight_pct",aggfunc="last").reset_index() if not official_hist.empty else pd.DataFrame()
- method=pd.DataFrame([["Holdings source","Current holdings from BlackRock/iShares API; legacy Rebalix files retained as unverified third-party history"],["Momentum universe","Only current IWMO equity holdings with usable Yahoo Finance history; not the MSCI World Parent universe"],["6m momentum","Adjusted-price return from approximately 148 to 22 trading sessions before the latest observation (excludes roughly one month)"],["12m momentum","Adjusted-price return from approximately 274 to 22 trading sessions before the latest observation (excludes roughly one month)"],["Volatility","Annualized standard deviation of weekly Friday returns over up to 156 weeks (3 years)"],["Risk adjustment","6m and 12m returns divided by the same trailing 3-year weekly volatility"],["Proxy score","Within-current-holdings z-scores of risk-adjusted 6m and 12m returns, averaged 50/50, standardized and clipped to +/-3, then transformed; NOT official MSCI score"],["Risk-free rate","Not deducted: local risk-free series are not integrated"],["Ranking","Rank is calculated only among current IWMO equities with valid proxy data; not a Parent-index selection rank"],["History","Raw history preserves third-party snapshots with source labels; weight-history pivot includes only verified BlackRock snapshots"],["Limitations","Yahoo ticker matching, missing series, cross-currency effects, survivorship/selection bias and no historical Parent constituents or weights"],["Snapshot",snapshot.get("downloaded_at","")]],columns=["Item","Definition / limitation"])
+ method=pd.DataFrame([["Holdings source","Current holdings from BlackRock/iShares API; legacy Rebalix files retained as unverified third-party history"],["Momentum universe","Only current IWMO equity holdings with usable Yahoo Finance history; not the MSCI World Parent universe"],["6m momentum","Adjusted-price return from approximately 148 to 22 trading sessions before the latest observation (excludes roughly one month)"],["12m momentum","Adjusted-price return from approximately 274 to 22 trading sessions before the latest observation (excludes roughly one month)"],["Volatility","Annualized standard deviation of weekly Friday returns over up to 156 weeks (3 years)"],["Risk adjustment","Available 6m and 12m returns divided by the same trailing 3-year weekly volatility; if 12m is missing, use 6m alone per MSCI methodology"],["Proxy score","Within-current-holdings z-scores of risk-adjusted 6m and 12m returns, averaged 50/50 when both exist; 6m-only when 12m is missing; final standardization, +/-3 winsorization and transformation; NOT official MSCI score"],["Risk-free rate","Not deducted: local risk-free series are not integrated"],["Ranking","Rank is calculated only among current IWMO equities with valid proxy data; not a Parent-index selection rank"],["History","Raw history preserves third-party snapshots with source labels; weight-history pivot includes only verified BlackRock snapshots"],["Limitations","Yahoo ticker matching, missing series, cross-currency effects, survivorship/selection bias and no historical Parent constituents or weights"],["Snapshot",snapshot.get("downloaded_at","")]],columns=["Item","Definition / limitation"])
  out=ROOT/"IWMO_holdings_history.xlsx"
  with pd.ExcelWriter(out,engine="openpyxl") as w:
   current.to_excel(w,index=False,sheet_name="Current holdings")
@@ -233,7 +274,7 @@ def write_workbook(snapshot,snapshots,mom):
   pivot.to_excel(w,index=False,sheet_name="Weight history")
   pd.DataFrame(ch.get("added",[])).to_excel(w,index=False,sheet_name="Added")
   pd.DataFrame(ch.get("removed",[])).to_excel(w,index=False,sheet_name="Removed")
-  pd.DataFrame(ch.get("weight_changes",[])).to_excel(w,index=False,sheet_name="Weight changes")
+  pd.DataFrame(ch.get("weight_changes",[])).to_excel(w,index=False,sheet_name="Weight changes")\n  pd.DataFrame(ch.get("quantity_changes",[])).to_excel(w,index=False,sheet_name="Quantity changes")\n  pd.DataFrame(ch.get("drift_adjusted_weight_changes",[])).to_excel(w,index=False,sheet_name="Drift adjusted")
   method.to_excel(w,index=False,sheet_name="Momentum method")
   for ws in w.book.worksheets:
    ws.freeze_panes="A2";ws.auto_filter.ref=ws.dimensions
@@ -269,7 +310,7 @@ def main():
  snapshot["changes"]=diff
  path.write_text(json.dumps(snapshot,ensure_ascii=False,indent=2))
  (ROOT/"latest.json").write_text(json.dumps(snapshot,ensure_ascii=False,indent=2))
- report={"as_of":now.isoformat(),"source":url,"source_status":"official_blackrock","previous_snapshot":snapshot["comparison_date"],"comparison_status":snapshot["comparison_status"],"holding_count":len(holdings),"composition_changed":bool(diff["added"] or diff["removed"]),"added":[{"ticker":r.get("ticker"),"name":r.get("name"),"weight":pct(r)} for r in diff["added"]],"removed":[{"ticker":r.get("ticker"),"name":r.get("name"),"weight":pct(r)} for r in diff["removed"]],"weight_changes":diff["weight_changes"]}
+ report={"as_of":now.isoformat(),"source":url,"source_status":"official_blackrock","previous_snapshot":snapshot["comparison_date"],"comparison_status":snapshot["comparison_status"],"holding_count":len(holdings),"composition_changed":bool(diff["added"] or diff["removed"]),"added":[{"ticker":r.get("ticker"),"name":r.get("name"),"weight":pct(r)} for r in diff["added"]],"removed":[{"ticker":r.get("ticker"),"name":r.get("name"),"weight":pct(r)} for r in diff["removed"]],"weight_changes":diff["weight_changes"],"quantity_changes":diff.get("quantity_changes",[]),"drift_adjusted_weight_changes":diff.get("drift_adjusted_weight_changes",[]),"quantity_change_count":diff.get("quantity_change_count",0),"drift_adjusted_count":diff.get("drift_adjusted_count",0),"drift_method":diff.get("drift_method","Not available")}
  (ROOT/"changes.json").write_text(json.dumps(report,ensure_ascii=False,indent=2))
  print("Fetching approximate momentum metrics for constituents…")
  equity_holdings=[r for r in holdings if (r.get("Asset Class") or r.get("assetClass") or "").strip().lower()=="equity"]
@@ -277,12 +318,12 @@ def main():
  for r in holdings:
   ys=yahoo_ticker(r.get("ticker"),r.get("isin"));r["yahoo_symbol"]=ys
   m=mom.get(ys,{});r.update(m)
-  r["yahoo_history_status"]=("available" if m.get("momentum_6m_pct") is not None and m.get("momentum_12m_pct") is not None else ("partial_history" if m.get("momentum_6m_pct") is not None or m.get("momentum_12m_pct") is not None else "not_returned_by_yahoo"))
+  r["yahoo_history_status"]=("available" if m.get("momentum_6m_pct") is not None and m.get("momentum_12m_pct") is not None and m.get("volatility_3y_weekly_pct") is not None else ("six_month_only" if m.get("momentum_6m_pct") is not None and m.get("volatility_3y_weekly_pct") is not None else ("partial_history" if m.get("momentum_6m_pct") is not None or m.get("momentum_12m_pct") is not None else "not_returned_by_yahoo")))
  ranked=sorted([(r.get("momentum_proxy"),r) for r in holdings if r.get("momentum_proxy") is not None],reverse=True,key=lambda x:x[0])
  for rank,(_,r) in enumerate(ranked,1):r["momentum_rank"]=rank
  snapshot["momentum_note"]="Yahoo-derived approximate proxy; not MSCI's official methodology."
  snapshot["momentum_coverage"]=len(mom);snapshot["momentum"]=mom
- snapshot["yahoo_symbol_mapping"]={"method":"ISIN country suffix with explicit primary-listing overrides","source_reference":"Yahoo Finance exchange suffix table","mapped_equities":len(equity_holdings),"history_available":sum(1 for r in equity_holdings if r.get("yahoo_history_status")=="available"),"partial_history":sum(1 for r in equity_holdings if r.get("yahoo_history_status")=="partial_history"),"no_history_returned":sum(1 for r in equity_holdings if r.get("yahoo_history_status")=="not_returned_by_yahoo")}
+ snapshot["yahoo_symbol_mapping"]={"method":"ISIN country suffix with explicit primary-listing overrides","source_reference":"Yahoo Finance exchange suffix table","mapped_equities":len(equity_holdings),"history_available":sum(1 for r in equity_holdings if r.get("yahoo_history_status")=="available"),"six_month_only":sum(1 for r in equity_holdings if r.get("yahoo_history_status")=="six_month_only"),"partial_history":sum(1 for r in equity_holdings if r.get("yahoo_history_status")=="partial_history"),"no_history_returned":sum(1 for r in equity_holdings if r.get("yahoo_history_status")=="not_returned_by_yahoo")}
  (ROOT/"yahoo_symbol_map.json").write_text(json.dumps([{"ticker":r.get("ticker"),"name":r.get("name"),"isin":r.get("isin"),"yahoo_symbol":r.get("yahoo_symbol"),"weight_pct":r.get("weight_pct"),"history_status":r.get("yahoo_history_status")} for r in equity_holdings],ensure_ascii=False,indent=2))
  path.write_text(json.dumps(snapshot,ensure_ascii=False,indent=2));(ROOT/"latest.json").write_text(json.dumps(snapshot,ensure_ascii=False,indent=2))
  all_snaps=[json.loads(p.read_text()) for p in sorted(SNAP.glob("*.json"))]
