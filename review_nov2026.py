@@ -241,7 +241,7 @@ def main():
       "previous_constituents_selected_pure":prev_selected_pure,"previous_constituents_deleted_by_buffer":previous_deletions,
       "pure_selection":pure_metrics,"rank_buffer_selection":buffer_metrics,
       "rank_buffer_plus_partial_turnover_50":partial_metrics}
-    output={"generated_at":datetime.now(timezone.utc).isoformat(),"as_of_date":AS_OF,
+    output={"generated_at":datetime.now(timezone.utc).isoformat(),"as_of_date":AS_OF,"price_basis":"unadjusted_local_close_auto_adjust_false",
       "source_url":source_url,"source_metadata":source_meta,"price_coverage":coverage,
       "method":"MSCI July 2025 structure: 6m/12m unadjusted local close-price returns excluding latest month, 3y weekly volatility, z-score combination and score transformation; select top N by positive un-winsorized Momentum Z; rank buffer: top 50% prioritized, previous constituents within ranks 50%-150% of N retained, then fill by rank; weight = Parent market-cap proxy x Momentum Score; partial turnover: effective weight = previous weight + (pro-forma - previous weight)/2 for retained/additional securities; deletions are not buffered; normalize to 100%.",
       "limitations":["Historical SWDA holdings and market values are a proxy, not official MSCI World Parent constituents/float-adjusted weights",
