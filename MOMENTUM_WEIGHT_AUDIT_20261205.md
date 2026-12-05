@@ -1,3 +1,5 @@
+> **Aggiornamento metodologico (5 dicembre 2026):** questa è una prima analisi esplorativa, non la ricostruzione completa MSCI. La correlazione +0,133 riportata sotto confronta il proxy momentum dei soli titoli IWMO correnti con i pesi del fondo e non misura l'effetto del momentum sui pesi dell'indice Parent. Per la ricostruzione che usa universo SWDA, cap emittente e buffer, consultare [MSCI_RECONSTRUCTION_AUDIT_20261205.md](MSCI_RECONSTRUCTION_AUDIT_20261205.md). L'analisi successiva trova una correlazione di 0,884 tra pesi stimati e pesi IWMO sui 316 titoli abbinati, con limiti esplicitati nel nuovo audit.
+
 # IWMO — audit empirico del momentum e dei pesi
 **Data analisi:** 5 dicembre 2026  
 **Snapshot holdings:** 5 dicembre 2026, 19:12 UTC  
