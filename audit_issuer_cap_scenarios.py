@@ -86,6 +86,14 @@ def run_case(case):
     if len(selected)!=review["metrics"]["rank_buffer_plus_partial_turnover_50"]["selected_count"]:
         raise RuntimeError(f"{case['tag']}: selected rows do not match model metrics")
     prev_equities=[x for x in previous.get("holdings",[]) if str(x.get("Asset Class") or "").lower()=="equity"]
+    current=json.loads((ROOT/"parent_universe.json").read_text(encoding="utf-8"))
+    isin_by_tn={}
+    for x in current.get("holdings",[]):
+        if x.get("isin"):
+            isin_by_tn[normalized_name(x.get("ticker"))+"|"+normalized_name(x.get("name"))]=str(x.get("isin")).strip().upper()
+    for x in prev_equities:
+        if not x.get("isin"):
+            x["isin"]=isin_by_tn.get(normalized_name(x.get("ticker"))+"|"+normalized_name(x.get("name")),"")
     prev_by_id={}
     for x in prev_equities:prev_by_id[security_key(x)]=x
     previous_total=sum(float(x.get("weight_pct") or 0) for x in prev_by_id.values())
@@ -125,7 +133,7 @@ def run_case(case):
     actual_count=int(review["metrics"]["actual_iwmo_equities"])
     return {
       "as_of_date":case["tag"],"target_constituents":review["metrics"]["target_constituents"],
-      "issuer_cap_pct":5.0,"previous_equity_weight_total_pct":previous_total,
+      "issuer_cap_pct":5.0,"previous_equity_weight_total_pct":previous_total,"previous_isin_mapped_count":sum(1 for x in prev_equities if x.get("isin")),
       "stored_cap_vs_recalculated_max_abs_diff_pp":max_diff,
       "no_cap":metrics(selected,no_cap,actual_count,actual_top),
       "cap_5pct":metrics(selected,cap_5,actual_count,actual_top)
