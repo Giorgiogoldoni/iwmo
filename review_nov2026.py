@@ -69,7 +69,7 @@ def yahoo_map():
             by_name[normalized_name(x.get("name"))]=x["yahoo_symbol"]
     return by_ticker,by_name
 
-def prices_asof(rows, as_of, rate_data):
+def prices_asof(rows, as_of, rate_data, use_6m_only=False):
     by_ticker,by_name=yahoo_map()
     symbol_rows={}
     unmapped=[]
@@ -150,7 +150,7 @@ def prices_asof(rows, as_of, rate_data):
     zscore("risk_adjusted_6m")
     zscore("risk_adjusted_12m")
     combined_rows=[x for x in valid_rows if x.get("z_risk_adjusted_6m") is not None and x.get("z_risk_adjusted_12m") is not None]
-    combined=[0.5*x["z_risk_adjusted_6m"]+0.5*x["z_risk_adjusted_12m"] for x in combined_rows]
+    combined=[x["z_risk_adjusted_6m"] if use_6m_only else 0.5*x["z_risk_adjusted_6m"]+0.5*x["z_risk_adjusted_12m"] for x in combined_rows]
     if combined:
         arr=np.array(combined,dtype=float);mu=float(arr.mean());sd=float(arr.std(ddof=0))
         for row,value in zip(combined_rows,combined):
@@ -195,7 +195,10 @@ def main():
     previous_by_ticker={str(x.get("ticker") or "").upper():x for x in previous_eq}
     rows,source_url,source_meta=get_historical_swda(AS_OF)
     rates,rate_series_meta=load_local_rate_series("2025-10-01","2026-10-31")
-    mom,coverage=prices_asof(rows,AS_OF,rates)
+    trigger_path=Path("holdings/conditional_rebalance_2026.json")
+    trigger_doc=json.loads(trigger_path.read_text(encoding="utf-8")) if trigger_path.exists() else None
+    use_6m_only=bool(trigger_doc and trigger_doc.get("november_2026",{}).get("trigger_proxy"))
+    mom,coverage=prices_asof(rows,AS_OF,rates,use_6m_only=use_6m_only)
     ranked=sorted([x for x in rows if x.get("momentum_z") is not None and x["momentum_z"]>0],
                   key=lambda x:x["momentum_z"],reverse=True)
     for i,x in enumerate(ranked,1): x["proxy_rank"]=i
@@ -256,25 +259,39 @@ def main():
     prev_in_buffer=sum(1 for x in buffered if x["ticker"].upper() in previous_by_ticker)
     prev_selected_pure=sum(1 for x in pure if x["ticker"].upper() in previous_by_ticker)
     previous_deletions=len(previous_eq)-prev_in_buffer
+    valid_rate_rows=[x for x in rows if x.get("risk_free_status") is not None]
+    rate_total=sum(float(x.get("parent_weight_pct") or 0) for x in valid_rate_rows)
+    rate_ok=sum(float(x.get("parent_weight_pct") or 0) for x in valid_rate_rows if x.get("risk_free_status")=="ok")
+    rate_partial=sum(float(x.get("parent_weight_pct") or 0) for x in valid_rate_rows if x.get("risk_free_status")=="partial")
+    rate_missing=max(0.0,rate_total-rate_ok-rate_partial)
+    rate_country={}
+    for x in valid_rate_rows:
+        key=x.get("risk_free_country") or "No rate mapping"
+        entry=rate_country.setdefault(key,{"count":0,"parent_weight_pct":0.0,"status":x.get("risk_free_status"),"series_id":x.get("risk_free_series_id"),"source_type":x.get("risk_free_source_type")})
+        entry["count"]+=1;entry["parent_weight_pct"]+=float(x.get("parent_weight_pct") or 0)
+    risk_free_coverage={"eligible_parent_weight_pct":rate_total,"covered_ok_weight_pct":rate_ok,
+      "covered_partial_weight_pct":rate_partial,"missing_weight_pct":rate_missing,
+      "covered_pct_of_eligible_weight":(rate_ok+rate_partial)/rate_total*100 if rate_total else 0,
+      "countries":rate_country,"series_metadata":rate_series_meta}
     metrics={"as_of_date":AS_OF,"actual_holdings_date":actual_doc.get("downloaded_at"),
       "previous_holdings_date":"2026-09-30","parent_equities":len(rows),"momentum_valid":coverage["valid"],
       "positive_momentum_count":len(ranked),"target_constituents":target,"actual_iwmo_equities":len(actual_eq),
       "previous_iwmo_equities":len(previous_eq),"priority_band_count":priority_count,
       "buffer_rank_upper":buffer_upper,"previous_constituents_retained_in_buffer":prev_in_buffer,
-      "previous_constituents_selected_pure":prev_selected_pure,"previous_constituents_deleted_by_buffer":previous_deletions,
+      "previous_constituents_selected_pure":prev_selected_pure,"previous_constituents_deleted_by_buffer":previous_deletions,"risk_free_covered_weight_pct":rate_ok+rate_partial,"risk_free_missing_weight_pct":rate_missing,
       "pure_selection":pure_metrics,"rank_buffer_selection":buffer_metrics,
       "rank_buffer_plus_partial_turnover_50":partial_metrics}
     output={"generated_at":datetime.now(timezone.utc).isoformat(),"as_of_date":AS_OF,"price_basis":"unadjusted_local_close_auto_adjust_false",
-      "source_url":source_url,"source_metadata":source_meta,"price_coverage":coverage,
-      "method":"MSCI July 2025 structure: 6m/12m unadjusted local close-price returns excluding latest month, 3y weekly volatility, z-score combination and score transformation; select top N by positive un-winsorized Momentum Z; rank buffer: top 50% prioritized, previous constituents within ranks 50%-150% of N retained, then fill by rank; weight = Parent market-cap proxy x Momentum Score; partial turnover: effective weight = previous weight + (pro-forma - previous weight)/2 for retained/additional securities; deletions are not buffered; normalize to 100%.",
+      "source_url":source_url,"source_metadata":source_meta,"price_coverage":coverage,"risk_free_rate_coverage":risk_free_coverage,"conditional_rebalance_diagnostic":trigger_doc,"momentum_horizon":"6m_only" if use_6m_only else "50_50_6m_12m",
+      "method":"MSCI July 2025 structure: unadjusted local close-price returns excluding latest month, local risk-free return subtraction (6m/12m averages of annualized short-term rates converted to cumulative horizon returns), 3y weekly volatility, z-score combination and score transformation; select top N by positive un-winsorized Momentum Z; rank buffer: top 50% prioritized, previous constituents within ranks 50%-150% of N retained, then fill by rank; weight = Parent market-cap proxy x Momentum Score; partial turnover: effective weight = previous weight + (pro-forma - previous weight)/2 for retained/additional securities; deletions are not buffered; normalize to 100%.",
       "limitations":["Historical SWDA holdings and market values are a proxy, not official MSCI World Parent constituents/float-adjusted weights",
        "Historical CSV does not provide ISIN; ticker and normalized-name mapping used for Yahoo symbols",
-       "No local currency risk-free rate subtraction",
+       "Risk-free series are exact for the US, UK, Canada and Eurozone; Japan, Switzerland, Australia and smaller markets use short-term-rate proxies or may have incomplete coverage. The average annualized rate is converted to cumulative 6m/12m returns as an approximation",
        "The previous constituent set and weights are IWMO ETF holdings from 2026-09-30, not the official MSCI index constituents/weights; representative sampling can differ",
        "The official 347 constituent count is used from MSCI 2026-11-30 data; the ETF has 351 equity holdings",
        "Issuer cap is not imposed in the primary MSCI World model; the July 2025 methodology Appendix II names ACWI Momentum and USA Momentum for the 5% cap, not MSCI World",
-       "Yahoo Finance adjusted prices may be missing or mismapped for some historical securities",
-       "No ad-hoc volatility-triggered rebalancing test; this models the scheduled November 2026 review"],
+       "Yahoo Finance unadjusted Close prices may be missing or mismapped for some historical securities",
+       "Conditional-rebalance trigger uses URTH as a proxy for MSCI World; November 2026 shows no trigger, but the official index series is not available in this model"],
       "metrics":metrics,"holdings":rows}
     OUT_JSON.write_text(json.dumps(output,ensure_ascii=False,indent=2),encoding="utf-8")
     fields=list(dict.fromkeys(k for x in rows for k in x))
