@@ -236,6 +236,23 @@ Il buffer mantiene 233 posizioni del portafoglio IWMO precedente (30/06/2026) fr
 
 **Interpretazione:** è una buona evidenza a favore della combinazione buffer + partial turnover per spiegare i pesi osservati dell'ETF. Non è ancora una validazione definitiva della selezione MSCI: SWDA è un proxy del Parent, IWMO è a replica ottimizzata, il numero target 347 è provvisorio per la data settembre e i prezzi/tassi hanno copertura incompleta. Il modello non va presentato come replica esatta dell'indice o come previsione dei rendimenti futuri.
 
+## 7.8 Confronto tra le due revisioni storiche ricostruite
+
+| Indicatore — buffer + turnover 50% | 30/09/2026 | 30/11/2026 |
+|---|---:|---:|
+| Componenti target usati | 347* | 347 |
+| Match con IWMO effettivo | 274 | 324 |
+| Precisione | 78,96% | 93,37% |
+| Recall | 78,51% | 92,05% |
+| Peso IWMO catturato | 90,41% | 96,31% |
+| Correlazione dei pesi | 0,9907 | 0,9858 |
+| MAE | 0,0375 p.p. | 0,0326 p.p. |
+| Top-10 in comune con IWMO | 9/10 | 9/10 |
+
+*Per settembre, 347 è un proxy dal factsheet ufficiale MSCI del 30/10/2026; il numero esatto del 30/09 non è stato reperito. Per novembre, 347 è il dato ufficiale MSCI del 30/11/2026.
+
+**Lettura complessiva:** in due revisioni distinte il modello buffer + turnover parziale spiega oltre il 90% del peso dell'ETF, con correlazione dei pesi vicina a 0,99 e MAE inferiore a 0,04 punti percentuali. La precisione e il peso catturato sono migliori a novembre, quando il conteggio ufficiale è disponibile e il matching ISIN è più completo. È un'evidenza replicata su due date a favore della struttura a più stadi, non una validazione statistica definitiva: restano proxy Parent, replica ottimizzata dell'ETF, copertura prezzi/tassi incompleta e l'ipotesi del cap emittente al 5%.
+
 ## 8. Decisione operativa
 
 Nessuna modifica ai pesi IWMO o ai portafogli dell'utente. Il lavoro prosegue sulla ricostruzione storica review-by-review, usando le formule MSCI correnti e tenendo distinti:
