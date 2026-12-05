@@ -606,3 +606,12 @@ Questa è una prima validazione di rotazione e pesi della fascia più importante
 La documentazione MSCI descrive il servizio Constituent History come dataset storico ampio, ma è un prodotto su licenza; l'Index API permette di richiedere i componenti storici solo nei limiti dei diritti concessi al cliente. Non va quindi simulata una disponibilità pubblica di tutti i componenti storici. Per il fondo IWMO, la pagina iShares mostra invece date storiche selezionabili (tra cui 31 dicembre 2025 e 30 settembre 2026). Il vecchio endpoint AJAX provato dal workflow restituisce HTML, non i dati storici. È stato quindi aggiunto un tentativo sul nuovo endpoint documentale BlackRock (`get-fund-document`) per il workbook storico; il risultato deve essere verificato dal log e dalla presenza del file `holdings/snapshots/20251231.json`.
 
 Fonti: MSCI factsheet 30 aprile 2026 (`https://www.msci.com/documents/10199/255599/msci-world-momentum-index-usd-gross.pdf`); MSCI factsheet 30 ottobre 2026 (`https://www.msci.com/documents/10199/904e031c-94e4-4dbc-a314-7c373446dffa`); MSCI index page (`https://www.msci.com/indexes/index/703755/msci-world-momentum-index`); MSCI Constituent History (`https://www.msci.com/www/product-documentation/msci-constituent-history/0163808536`).
+
+ 
+### Controllo incrociato: Top 10 ufficiale MSCI 30 novembre vs rank Parent proxy 5 dicembre
+
+La pagina `reviews.html` ora abbina i dieci componenti ufficiali MSCI del 30 novembre al ranking proxy SWDA calcolato il 5 dicembre. Il modello top-347 intercetta solo 5 dei 10 nomi:
+- intercettati: Micron (rank 69), Johnson & Johnson (43), ExxonMobil (174), Cisco (337), Royal Bank of Canada (42);
+- non intercettati: AMD (388), ASML (641), Intel (935), Alphabet A (1.057), Alphabet C (1.061).
+
+È un risultato insufficiente per usare oggi il ranking proxy come previsione delle prossime revisioni. La mancata selezione di AMD e ASML è particolarmente rilevante perché sono rispettivamente il secondo e il sesto peso del Top 10 MSCI al 30 novembre. Le differenze possono derivare da SWDA proxy vs Parent MSCI ufficiale, assenza del risk-free locale, ricostruzione delle serie prezzo/valuta e differenze di universo o data di osservazione. Il modello va migliorato prima di essere usato per anticipare ingressi/uscite.
