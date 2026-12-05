@@ -1,12 +1,17 @@
 {
-  "as_of": "2026-12-05T15:13:11.100232+00:00",
+  "as_of": "2026-12-05T15:18:06.082484+00:00",
   "source": "https://www.ishares.com/varnish-api/blk-one01-product-data/product-data/api/v2/get-product-data?appSubType=ISHARES&appType=PRODUCT_PAGE&component=holdings.all&locale=en_GB&portfolioId=270051&targetSite=uk-ishares&userType=individual&excludeContent=true",
   "source_status": "official_blackrock",
-  "previous_snapshot": "2026-12-05T15:12:29.786694+00:00",
+  "previous_snapshot": "2026-12-05T15:13:11.100232+00:00",
   "comparison_status": "compared_with_previous_official",
   "holding_count": 384,
   "composition_changed": false,
   "added": [],
   "removed": [],
-  "weight_changes": []
+  "weight_changes": [],
+  "quantity_changes": [],
+  "drift_adjusted_weight_changes": [],
+  "quantity_change_count": 0,
+  "drift_adjusted_count": 0,
+  "drift_method": "Equity continuing holdings only; estimated unit value = Market Value / Nominal. Actual and drift-only weights normalized within the continuing matched equity cohort. Quantity changes can include corporate actions, not only trades."
 }

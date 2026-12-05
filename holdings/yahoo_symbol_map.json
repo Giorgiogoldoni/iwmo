@@ -229,7 +229,7 @@
     "isin": "US80004C2008",
     "yahoo_symbol": "SNDK",
     "weight_pct": 0.74999,
-    "history_status": "available"
+    "history_status": "partial_history"
   },
   {
     "ticker": "ADI",
@@ -253,7 +253,7 @@
     "isin": "JP3970300004",
     "yahoo_symbol": "6098.T",
     "weight_pct": 0.728,
-    "history_status": "available"
+    "history_status": "not_returned_by_yahoo"
   },
   {
     "ticker": "COP",
@@ -333,7 +333,7 @@
     "isin": "JP3236330001",
     "yahoo_symbol": "285A.T",
     "weight_pct": 0.60918,
-    "history_status": "available"
+    "history_status": "partial_history"
   },
   {
     "ticker": "BNS",
@@ -1013,7 +1013,7 @@
     "isin": "CH1335392721",
     "yahoo_symbol": "GALD.SW",
     "weight_pct": 0.16657,
-    "history_status": "available"
+    "history_status": "partial_history"
   },
   {
     "ticker": "SPG",
@@ -1397,7 +1397,7 @@
     "isin": "US04626A1034",
     "yahoo_symbol": "ALAB",
     "weight_pct": 0.10324,
-    "history_status": "available"
+    "history_status": "partial_history"
   },
   {
     "ticker": "ABN",
