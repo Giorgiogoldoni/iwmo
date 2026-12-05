@@ -75,7 +75,7 @@ Fonte: [MSCI World Momentum Index — composizione al 30 novembre 2026](https://
 
 Top-10 overlap: **9 su 10** rispetto ai primi dieci pesi IWMO. Le stime principali si avvicinano sensibilmente ai pesi effettivi: AAPL 2,87% contro 2,78%; MU 5,00% contro 5,23%; AMD 4,37% contro 4,11%. Resta comunque una ricostruzione dell'ETF, non una replica ufficiale dei pesi MSCI.
 
-## 6. Test indipendente già disponibile nel repository
+## 5. Test indipendente già disponibile nel repository
 
 Il file `holdings/parent_universe.json` contiene una ricostruzione SWDA-come-proxy, basata su 1.214 azioni del Parent investibile; prezzi/momentum disponibili per 1.130. Non è il file ufficiale MSCI e non va presentato come tale. Inoltre, il modello corrente usa prezzi con data momentum massima 5 novembre: il confronto con la fotografia MSCI al 30 novembre è indicativo e non perfettamente sincronizzato.
 
@@ -101,7 +101,7 @@ Il modello storico con turnover parziale condivide **7/10** titoli con i primi d
 
 La lista ufficiale MSCI resta il controllo esterno più importante; per validare i pesi completi occorrono le constituent weights ufficiali e non soltanto i primi dieci.
 
-## 7. Cosa spiega i pesi
+## 6. Cosa spiega i pesi
 
 Il risultato storico di novembre sostiene una struttura a più stadi, non una semplice ponderazione per momentum:
 
@@ -113,7 +113,7 @@ Il risultato storico di novembre sostiene una struttura a più stadi, non una se
 
 Esempi del modello storico con turnover parziale rispetto al fondo: AAPL 2,87% stimato contro 2,78% IWMO; MU 5,00% contro 5,23%; AMD 4,37% contro 4,11%; JNJ 3,03% contro 3,13%. Le differenze maggiori sono un invito a migliorare il Parent proxy e la ricostruzione del buffer, non a intervenire sui pesi reali.
 
-## 8. Limiti e prossime verifiche
+## 7. Limiti e prossime verifiche
 
 - SWDA è un proxy investibile, non il file completo dei componenti e dei pesi float-adjusted MSCI World.
 - Il calcolo momentum usa prezzi fino al mese precedente al review; il Parent è uno snapshot SWDA proxy e non i dati ufficiali float-adjusted MSCI.
@@ -123,7 +123,7 @@ Esempi del modello storico con turnover parziale rispetto al fondo: AAPL 2,87% s
 - Il confronto pesi fondo/modello è cross-sectional e non è un backtest storico né una prova di causalità.
 - La ricostruzione `review_nov2026.py` è stata eseguita con successo; il matching ISIN/ticker/nome è stato corretto. Restano da verificare il mapping delle share class, il raggruppamento degli emittenti per il cap, i pesi flottanti Parent e il confronto con le constituent weights ufficiali MSCI.
 
-## 9. Decisione operativa
+## 8. Decisione operativa
 
 Nessuna modifica ai pesi IWMO o ai portafogli dell'utente. Il lavoro prosegue sulla ricostruzione storica review-by-review, usando le formule MSCI correnti e tenendo distinti:
 - selezione dell'indice;
