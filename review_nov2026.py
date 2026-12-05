@@ -184,6 +184,17 @@ def scenario_metrics(selected, actual_by_ticker, field):
       "model_top10":[{"ticker":x["ticker"],"name":x["name"],"rank":x["proxy_rank"],
         "weight_pct":x.get(field),"actual_iwmo_weight_pct":x.get("actual_iwmo_weight_pct")} for x in model_top]}
 
+def clean_json(value):
+    if isinstance(value, dict):
+        return {str(k):clean_json(v) for k,v in value.items()}
+    if isinstance(value, list):
+        return [clean_json(v) for v in value]
+    if isinstance(value, (float, np.floating)):
+        return float(value) if np.isfinite(value) else None
+    if isinstance(value, (int, np.integer)):
+        return int(value)
+    return value
+
 def main():
     if not IWMO_SNAPSHOT.exists() or not PREVIOUS_SNAPSHOT.exists():
         raise FileNotFoundError("Required IWMO current/previous snapshots missing")
@@ -293,7 +304,7 @@ def main():
        "Yahoo Finance unadjusted Close prices may be missing or mismapped for some historical securities",
        "Conditional-rebalance trigger uses URTH as a proxy for MSCI World; November 2026 shows no trigger, but the official index series is not available in this model"],
       "metrics":metrics,"holdings":rows}
-    OUT_JSON.write_text(json.dumps(output,ensure_ascii=False,indent=2),encoding="utf-8")
+    OUT_JSON.write_text(json.dumps(clean_json(output),ensure_ascii=False,indent=2,allow_nan=False),encoding="utf-8")
     fields=list(dict.fromkeys(k for x in rows for k in x))
     with OUT_CSV.open("w",encoding="utf-8",newline="") as f:
         w=csv.DictWriter(f,fieldnames=fields);w.writeheader();w.writerows(rows)
