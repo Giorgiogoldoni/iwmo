@@ -703,3 +703,11 @@ Il rank buffer recupera 24 titoli rispetto alla selezione pura. Dei 350 componen
 Resta un errore evidente: Apple pesa circa 8,67% nel modello post-buffer contro 2,78% nel fondo effettivo. Il modello sovrastima quindi alcuni titoli a grande capitalizzazione e non replica ancora i pesi ufficiali. Possibili cause residue: peso SWDA invece di float-adjusted MSCI, assenza dei tassi risk-free locali, proxy ETF per il paniere e pesi precedenti, campionamento/ottimizzazione di iShares.
 
 Il risultato è la prova più forte finora a favore della metodologia combinata: il solo momentum non basta; il buffer di rank spiega la permanenza dei titoli e il turnover parziale del 50% spiega una parte importante della variazione dei pesi. Non è ancora una replica MSCI perché il Parent, il paniere precedente e i pesi precedenti non sono quelli ufficiali dell'indice.
+
+ 
+### Evento straordinario da considerare nello storico 2026
+
+MSCI ha annunciato il 20 aprile 2026 che il MSCI World Momentum Index aveva soddisfatto le condizioni per un ribilanciamento condizionale ad hoc. L'annuncio riguarda direttamente il parent index del MSCI World Momentum EU PAB Index, il cui ribilanciamento condizionale è diventato effettivo il 1° maggio 2026; per l'indice EU PAB è stato inoltre modificato il turnover budget a 40% per evitare infeasibility nell'ottimizzazione.
+
+Questo evento è rilevante per interpretare il confronto 31/12/2025 → 30/09/2026: il turnover elevato in quel periodo non va attribuito soltanto alle tre revisioni trimestrali ordinarie. La ricostruzione novembre 2026 parte invece dallo snapshot del 30 settembre, successivo alla revisione di agosto, e modella il passaggio alla revisione ordinaria di novembre. Non abbiamo identificato in questa verifica un annuncio ad hoc analogo per settembre–novembre 2026; la pipeline non simula comunque il trigger di volatilità, che resta un controllo separato da implementare.
+Fonte: https://app2.msci.com/webapp/index_ann/DocGet?format=html&lang=en&pub_key=lBYJEVMXckc%3D
