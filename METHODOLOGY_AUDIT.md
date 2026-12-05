@@ -169,7 +169,7 @@ Il nuovo run ha completato la generazione e la scrittura dei campi aggiuntivi:
 
 | Universo | Rank mediano dei match | Spearman score/peso IWMO |
 |---|---:|---:|
-| EU + USA core | 135 su 925 | +0,1231 |
+| EU + USA core | 134,5 su 925 | +0,1231 |
 | Italia estesa | 74 su 265 | +0,1000 |
 
 La correlazione EU+USA è positiva ma molto debole: il punteggio proxy non spiega il peso finale IWMO. Questo conferma che il peso del Parent Index e le regole di costruzione/replica sono determinanti. MRNA è al rango 3 su 925 nel proxy AZIONARIO, ma pesa 0,32145% nell'ETF: è un esempio concreto del fatto che una posizione molto alta nel momentum non comporta automaticamente un peso elevato.
