@@ -182,7 +182,7 @@ def momentum_for(tickers):
   for sym in symbols:
    try:
     close=data[sym]["Close"].dropna() if len(symbols)>1 else data["Close"].dropna()
-    if len(close)<300:continue
+    if len(close)<148:continue
     endp=close.iloc[-22] # approximately T-1 month
     p6=close.iloc[-148] if len(close)>=148 else None
     p12=close.iloc[-274] if len(close)>=274 else None
@@ -203,7 +203,7 @@ def momentum_for(tickers):
    mean=float(np.mean(list(vals.values())));std=float(np.std(list(vals.values()),ddof=0))
    return {k:((v-mean)/std if std else 0.0) for k,v in vals.items()}
   z6=zvals("risk_adjusted_6m");z12=zvals("risk_adjusted_12m")
-  combined={k:0.5*z6.get(k,0)+0.5*z12.get(k,0) for k in raw if k in z6 or k in z12}
+  combined={k:0.5*z6[k]+0.5*z12[k] for k in raw if k in z6 and k in z12}
   if combined:
    mean=float(np.mean(list(combined.values())));std=float(np.std(list(combined.values()),ddof=0))
    for k,v in combined.items():
@@ -277,12 +277,12 @@ def main():
  for r in holdings:
   ys=yahoo_ticker(r.get("ticker"),r.get("isin"));r["yahoo_symbol"]=ys
   m=mom.get(ys,{});r.update(m)
-  r["yahoo_history_status"]="available" if m.get("momentum_6m_pct") is not None and m.get("momentum_12m_pct") is not None else "not_returned_by_yahoo"
+  r["yahoo_history_status"]=("available" if m.get("momentum_6m_pct") is not None and m.get("momentum_12m_pct") is not None else ("partial_history" if m.get("momentum_6m_pct") is not None or m.get("momentum_12m_pct") is not None else "not_returned_by_yahoo"))
  ranked=sorted([(r.get("momentum_proxy"),r) for r in holdings if r.get("momentum_proxy") is not None],reverse=True,key=lambda x:x[0])
  for rank,(_,r) in enumerate(ranked,1):r["momentum_rank"]=rank
  snapshot["momentum_note"]="Yahoo-derived approximate proxy; not MSCI's official methodology."
  snapshot["momentum_coverage"]=len(mom);snapshot["momentum"]=mom
- snapshot["yahoo_symbol_mapping"]={"method":"ISIN country suffix with explicit primary-listing overrides","source_reference":"Yahoo Finance exchange suffix table","mapped_equities":len(equity_holdings),"history_available":sum(1 for r in equity_holdings if r.get("yahoo_history_status")=="available"),"no_history_returned":sum(1 for r in equity_holdings if r.get("yahoo_history_status")!="available")}
+ snapshot["yahoo_symbol_mapping"]={"method":"ISIN country suffix with explicit primary-listing overrides","source_reference":"Yahoo Finance exchange suffix table","mapped_equities":len(equity_holdings),"history_available":sum(1 for r in equity_holdings if r.get("yahoo_history_status")=="available"),"partial_history":sum(1 for r in equity_holdings if r.get("yahoo_history_status")=="partial_history"),"no_history_returned":sum(1 for r in equity_holdings if r.get("yahoo_history_status")=="not_returned_by_yahoo")}
  (ROOT/"yahoo_symbol_map.json").write_text(json.dumps([{"ticker":r.get("ticker"),"name":r.get("name"),"isin":r.get("isin"),"yahoo_symbol":r.get("yahoo_symbol"),"weight_pct":r.get("weight_pct"),"history_status":r.get("yahoo_history_status")} for r in equity_holdings],ensure_ascii=False,indent=2))
  path.write_text(json.dumps(snapshot,ensure_ascii=False,indent=2));(ROOT/"latest.json").write_text(json.dumps(snapshot,ensure_ascii=False,indent=2))
  all_snaps=[json.loads(p.read_text()) for p in sorted(SNAP.glob("*.json"))]
