@@ -46,3 +46,12 @@ Sono universi/proxy di copertura, non membership storica MSCI World e non vanno 
 - Il ranking AZIONARIO EU/IT/US e il basket Asia non sono sostituti dell'universo Parent.
 - Non usare Rebalix come fonte ufficiale e non modificare il portafoglio IWMO sulla base di questa diagnosi.
 - Il cap emittente 5% resta uno scenario da verificare, non una regola MSCI World Momentum qui dimostrata.
+
+
+## Stato esecuzione intervento — 5 dicembre 2026, 20:36 UTC
+- Implementato in `review_nov2026.py` un resolver exchange-aware: usa la borsa della linea detenuta per scegliere il simbolo Yahoo, conserva gli override ISIN espliciti e usa il resolver legacy solo come fallback.
+- Correzioni coperte: listing USA senza suffisso per emittenti con ISIN IE; suffissi distinti per Tokyo, Hong Kong (zero-padding numerico), Australia, Londra, Parigi, Milano, Bruxelles, Amsterdam, Svizzera, Toronto, Singapore e altri mercati.
+- Commit: `f219b99daddc01adbb02e7782feef8632eb90cb7`.
+- Verifica file: blob `0b25f32b5deb9c3bc72cbde84ab8a8f8a40949d9`.
+- Workflow di verifica automatica #24, run ID `47566332771`: avviato automaticamente dal push; al momento dell'aggiornamento è in esecuzione. Non sono ancora disponibili metriche post-fix.
+- Nessun holdings o peso del portafoglio è stato modificato. La valutazione del fix dipenderà dal confronto tra copertura e metriche pre/post.
