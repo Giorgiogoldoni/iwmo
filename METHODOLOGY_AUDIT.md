@@ -175,3 +175,58 @@ Il nuovo run ha completato la generazione e la scrittura dei campi aggiuntivi:
 La correlazione EU+USA è positiva ma molto debole: il punteggio proxy non spiega il peso finale IWMO. Questo conferma che il peso del Parent Index e le regole di costruzione/replica sono determinanti. MRNA è al rango 3 su 925 nel proxy AZIONARIO, ma pesa 0,32145% nell'ETF: è un esempio concreto del fatto che una posizione molto alta nel momentum non comporta automaticamente un peso elevato.
 
 Il workflow ha generato i dati corretti, ma il primo tentativo di commit ha incontrato un conflitto perché un'altra esecuzione aveva aggiornato contemporaneamente il JSON. È stato aggiunto un passaggio di sincronizzazione del branch prima del calcolo; il run successivo è riuscito. L'ultimo run di generazione è quindi riuscito, non va confuso con il tentativo precedente fallito.
+
+
+---
+
+## Ricostruzione delle regole MSCI — versione luglio 2025 e chiarimento agosto 2026
+
+### Stato delle fonti
+
+- Il libro MSCI Momentum Indexes Methodology di luglio 2025 documenta le regole applicate dal review di agosto 2025: revisione trimestrale e turnover parziale.
+- L'annuncio MSCI del 19 agosto 2026 comunica un chiarimento sul trattamento dei titoli senza Momentum Score negli indici **Momentum Tilt**. Non estendere tale chiarimento all'indice standard MSCI World Momentum seguito da IWMO senza una disposizione esplicita.
+- La pagina MSCI del World Momentum Index riporta 347 componenti al 30 novembre 2026. La fotografia BlackRock/IWMO acquisita il 5 dicembre 2026 contiene invece 351 righe Equity. Non sono due universi intercambiabili: IWMO usa replica fisica ottimizzata e può detenere un campione che non coincide uno-a-uno con i componenti dell'indice.
+
+### Regole ufficiali ricostruite
+
+1. **Universo ammissibile:** componenti correnti del Parent Index MSCI World (large e mid cap dei mercati sviluppati). Non l'intero universo delle azioni quotate nei paesi sviluppati.
+2. **Prezzi e orizzonti:** rendimenti locali a 6 e 12 mesi, con ultimo mese escluso: prezzo a T-1 rispetto a T-7 e T-13.
+3. **Tasso privo di rischio:** sottrazione del tasso monetario a breve termine nella valuta locale, con la serie prevista nell'Appendice IV MSCI per ciascun paese. Per esempio: Euribor 3 mesi per i paesi euro, TONA overnight per il Giappone, Treasury bill 3 mesi per gli USA, AONIA per l'Australia, SARON overnight per la Svizzera e SONIA overnight per il Regno Unito.
+4. **Aggiustamento per rischio:** ciascun rendimento in eccesso è diviso per la deviazione standard annualizzata dei rendimenti settimanali locali degli ultimi 3 anni.
+5. **Standardizzazione:** z-score separato per 6 e 12 mesi; media 50/50; nuova standardizzazione del composito; winsorization del solo Z finale a +/-3. Il Momentum Score è 1 + Z se Z > 0 e 1 / (1 - Z) se Z < 0.
+6. **Selezione:** ranking discendente sullo Z momentum non winsorizzato. Il numero obiettivo di titoli è determinato con l'algoritmo MSCI di copertura della capitalizzazione flottante: riferimento iniziale 30% del Parent, arrotondamenti e soglie minime/massime; il numero è rivalutato trimestralmente secondo le condizioni dell'Appendice I.
+7. **Buffer di selezione:** con N titoli obiettivo, priorità ai nuovi titoli entro il primo 50% del ranking; i componenti già presenti sono mantenuti nel buffer fino al rank 1,5N; poi si completa N con i migliori titoli rimanenti.
+8. **Pesi teorici:** Momentum Score × peso di capitalizzazione flottante nel Parent Index, normalizzato al 100%, con cap per emittente.
+9. **Turnover parziale dal review agosto 2025:** per le posizioni che cambiano peso, il nuovo peso effettivo è peso precedente + 50% × (peso teorico nuovo - peso precedente). Il buffer non si applica alle cancellazioni; dopo l'applicazione si rinormalizza e si riapplica il cap.
+10. **Ribilanciamento condizionale:** ogni mese MSCI controlla la volatilità annualizzata del Parent, calcolata sui rendimenti giornalieri degli ultimi 3 mesi. Se l'incremento mensile supera il 95° percentile storico delle variazioni mensili, può scattare un ribilanciamento ad hoc; in quel caso il Momentum usa il solo orizzonte 6 mesi.
+11. **Eventi e revisioni Parent:** le cancellazioni dal Parent sono recepite; le nuove aggiunte al Parent in genere non entrano subito nel Momentum Index. Le variazioni del Parent tra review Momentum possono essere neutralizzate secondo la metodologia.
+
+### Cosa possiamo e non possiamo verificare con IWMO
+
+| Elemento | Evidenza disponibile | Valutazione |
+|---|---|---|
+| Numero componenti indice MSCI World Momentum | 347 al 30/11/2026, pagina MSCI | Ufficiale |
+| Holdings del fondo IWMO | 351 Equity nel CSV BlackRock del 05/12/2026 | Ufficiale per il fondo, non per l'indice |
+| Metodo del fondo | Replica fisica ottimizzata, benchmark MSCI World Momentum Net | Ufficiale BlackRock |
+| Pesi Parent per ogni titolo | Non disponibili nel CSV del fondo | Non ricostruibile dal solo IWMO |
+| Membership storica Parent MSCI World | Non disponibile nei nostri panieri AZIONARIO/Asia | Non verificabile |
+| Tassi risk-free storici paese per paese | Appendice MSCI identifica i tassi, ma non abbiamo ancora serie storiche complete e sincronizzate | Da acquisire |
+| Momentum Score ufficiale per l'intero Parent | Non disponibile nel CSV del fondo | Non ricostruibile integralmente |
+| Pesi teorici MSCI e buffer trimestrale | Richiedono universo Parent, pesi flottanti e composizione ufficiale pre/post review | Non verificabili con le sole holdings IWMO |
+
+**Correzione interpretativa fondamentale:** i precedenti valori di recall, precision e Spearman calcolati sui 351 titoli del fondo misurano la sovrapposizione del proxy con il portafoglio fisico IWMO, non la capacità di replicare la selezione o i pesi dell'indice MSCI. La replica ottimizzata può produrre differenze. Da ora in avanti le metriche devono essere denominate ETF holdings overlap, non MSCI index selection accuracy.
+
+### Conseguenze per il progetto
+
+- Conservare il radar AZIONARIO e quello Asia/Nasdaq come strumenti di ricerca candidati, non come replica dell'universo MSCI.
+- Non combinare ranking costruiti con storici differenti: il builder AZIONARIO usa al momento circa un anno di volatilità settimanale; il radar Asia usa circa tre anni. Entrambi restano proxy e non sottraggono ancora il risk-free locale.
+- Per una replica seria servono: membership storica e corrente del Parent MSCI World, pesi flottanti Parent alla data di review, serie prezzi locali di almeno tre anni, serie dei tassi Appendix IV e date effettive dei review.
+- Il dataset BlackRock resta essenziale per verificare la replica del fondo, ma non può sostituire i dati dell'indice MSCI.
+
+### Fonti primarie e documentazione
+
+- MSCI, [Momentum Indexes Methodology — July 2025](https://www.msci.com/indexes/documents/methodology/2_MSCI_Momentum_Indexes_Methodology_20250417.pdf) (versione precedente; utile per le regole di punteggio; annuncio ufficiale MSCI del 25 luglio 2025).
+- MSCI, [annuncio ufficiale sulle modifiche da agosto 2025](https://app2.msci.com/webapp/index_ann/DocGet?format=html&lang=en&pub_key=kiUSObVqj%2Fs%3D).
+- MSCI, [chiarimento del 19 agosto 2026 sui Momentum Tilt](https://app2.msci.com/webapp/index_ann/DocGet?format=html&lang=en&pub_key=FWS5q6euxPk%3D).
+- MSCI, [MSCI World Momentum Index — composizione e caratteristiche](https://www.msci.com/indexes/index/703755/msci-world-momentum-index).
+- BlackRock, [IWMO — caratteristiche ufficiali, replica ottimizzata e holdings](https://www.ishares.com/uk/individual/en/products/270051/).
