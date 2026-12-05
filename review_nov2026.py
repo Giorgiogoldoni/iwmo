@@ -7,7 +7,7 @@ import requests
 import pandas as pd
 import numpy as np
 import yfinance as yf
-from monitor_holdings import HEADERS, yahoo_ticker
+from monitor_holdings import HEADERS, yahoo_ticker, YAHOO_OVERRIDES
 from riskfree import load_local_rate_series, risk_free_for_location
 
 AS_OF = "2026-11-30"
@@ -153,6 +153,48 @@ def yahoo_map():
                 elif by_name[name_key]!=x["yahoo_symbol"]: by_name[name_key]=None
     return by_isin,by_ticker,by_ticker_exchange,by_name
 
+def yahoo_symbol_for_listing(row):
+    """Resolve the actual traded line from BlackRock Exchange, not issuer ISIN domicile."""
+    isin=str(row.get("isin") or "").strip().upper()
+    if isin in YAHOO_OVERRIDES:
+        return YAHOO_OVERRIDES[isin]
+    ticker=str(row.get("ticker") or "").strip()
+    if not ticker:
+        return None
+    symbol=ticker.replace(" ","-")
+    ex=normalized_name(row.get("exchange"))
+    # US-listed lines must not inherit .IR merely because the issuer is Irish-domiciled.
+    if any(x in ex for x in ("NASDAQ","NEWYORKSTOCKEXCHANGE","NYSE","NYSEARCA","NYSEAMERICAN")):
+        return symbol
+    suffixes=[
+        (("TOKYOSTOCKEXCHANGE","TOKYO"),".T"),
+        (("HONGKONG","HONGKONGEXCHANGES"),".HK"),
+        (("AUSTRALIANSECURITIESEXCHANGE","ASX"),".AX"),
+        (("LONDONSTOCKEXCHANGE","LONDON"),".L"),
+        (("EURONEXTPARIS","PARIS"),".PA"),
+        (("BORSAITALIANA","MILAN"),".MI"),
+        (("EURONEXTBRUSSELS","BRUSSELS"),".BR"),
+        (("EURONEXTAMSTERDAM","AMSTERDAM"),".AS"),
+        (("SIXSWISSEXCHANGE","SWISS"),".SW"),
+        (("TORONTOSTOCKEXCHANGE","TSX","CANADIANSECURITIES"),".TO"),
+        (("SINGAPOREEXCHANGE","SINGAPORE"),".SI"),
+        (("BOLSADEMADRID","MADRID"),".MC"),
+        (("NASDAQOMXHELSINKI","HELSINKI"),".HE"),
+        (("NASDAQOMXSTOCKHOLM","STOCKHOLM"),".ST"),
+        (("OSLOBORS","OSLO"),".OL"),
+        (("COPENHAGEN","NASDAQOMXCOPENHAGEN"),".CO"),
+        (("TELAVIV","TELAVIVSTOCKEXCHANGE"),".TA"),
+        (("NEWZEALANDX","NEWZEALANDSTOCKEXCHANGE"),".NZ"),
+        (("EURONEXTLISBON","LISBON"),".LS"),
+    ]
+    for needles,suffix in suffixes:
+        if any(n in ex for n in needles):
+            if suffix==".HK" and symbol.isdigit():
+                symbol=symbol.zfill(4)
+            return symbol+suffix
+    # Fallback to the legacy ISIN resolver only when the exchange is not recognized.
+    return yahoo_ticker(ticker,isin)
+
 def prices_asof(rows, as_of, rate_data, use_6m_only=False):
     by_isin,by_ticker,by_ticker_exchange,by_name=yahoo_map()
     symbol_rows={}
@@ -161,9 +203,7 @@ def prices_asof(rows, as_of, rate_data, use_6m_only=False):
         ticker=normalized_name(row["ticker"])
         isin=str(row.get("isin") or "").upper()
         exchange_key=ticker+"|"+normalized_name(row.get("exchange"))
-        sym=by_isin.get(isin) or by_ticker_exchange.get(exchange_key) or by_ticker.get(ticker) or by_name.get(normalized_name(row["name"]))
-        if not sym and ticker not in by_ticker:
-            sym=yahoo_ticker(ticker)
+        sym=yahoo_symbol_for_listing(row) or by_isin.get(isin) or by_ticker_exchange.get(exchange_key) or by_ticker.get(ticker) or by_name.get(normalized_name(row["name"]))
         if not sym:
             unmapped.append(ticker); continue
         row["yahoo_symbol"]=sym
