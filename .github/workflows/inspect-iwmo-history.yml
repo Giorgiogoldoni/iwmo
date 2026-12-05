@@ -1,0 +1,29 @@
+name: Inspect IWMO Archived Holdings Workbook
+on:
+  push:
+    paths:
+      - "inspect_iwmo_history_workbook.py"
+      - "holdings/IWMO_holdings_history.xlsx"
+      - ".github/workflows/inspect-iwmo-history.yml"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install pandas openpyxl
+      - run: python inspect_iwmo_history_workbook.py
+      - name: Save audit
+        run: |
+          git config user.name "IWMO Monitor Bot"
+          git config user.email "iwmo-monitor@noreply.github.com"
+          git add holdings/iwmo_history_workbook_audit.json
+          git diff --staged --quiet || git commit -m "Inspect archived IWMO holdings history workbook"
+          git fetch origin main
+          git rebase origin/main
+          git push
