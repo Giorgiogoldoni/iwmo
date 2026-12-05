@@ -9,7 +9,6 @@ on:
       - "monitor_holdings.py"
       - "holdings/parent_universe.json"
       - "holdings/latest.json"
-      - "holdings/snapshots/20261130.json"
       - "holdings/snapshots/20260930.json"
       - ".github/workflows/review-nov2026.yml"
 permissions:
