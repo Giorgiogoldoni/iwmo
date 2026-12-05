@@ -1,4 +1,5 @@
 name: IWMO September 2026 Review Reconstruction
+# Re-run on ticker identity safeguards and historical ISIN enrichment
 on:
   push:
     paths:
