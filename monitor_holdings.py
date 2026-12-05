@@ -106,8 +106,33 @@ def compare(old,new):
 # primary-market venue; explicit overrides handle non-obvious listings/share classes.
 YAHOO_SUFFIX={"CH":".SW","ES":".MC","GB":".L","SE":".ST","IT":".MI","DE":".DE",
  "NL":".AS","FR":".PA","DK":".CO","FI":".HE","IE":".IR","NO":".OL",
- "AT":".VI","BE":".BR","PT":".LS"}
+ "AT":".VI","BE":".BR","PT":".LS","JP":".T","AU":".AX","CA":".TO","HK":".HK","SG":".SI"}
 YAHOO_OVERRIDES={
+ # Foreign-domiciled issuers whose IWMO line is primarily traded in the US.
+ "IE00BKVD2N49":"STX",
+ "IE00BY7QL619":"JCI",
+ "CH0044328745":"CB",
+ "GB00BMVP7Y09":"RPRX",
+ "CH0114405324":"GRMN",
+ "NL0000687663":"AER",
+ "GB00BDSFG982":"FTI",
+ "NL0009434992":"LYB",
+ # Correct European listing symbols.
+ "NL0000226223":"STM.PA",
+ "NL0006294274":"ENX.PA",
+ "NL0015002SN0":"QIA.DE",
+ # Canadian listings.
+ "CA7392391016":"POW.TO",
+ "CA39138C1068":"GWO.TO",
+ "CA0977518616":"BBD-B.TO",
+ "CA8787422044":"TECK-B.TO",
+ "CA96467A2002":"WCP.TO",
+ "CA0213611001":"ALA.TO",
+ "CA1367178326":"CU.TO",
+ "CA9611485090":"WN.TO",
+ "CA21037X1345":"CSU.TO",
+ # Existing special cases.
+
  "CH0012032113":"ROG.SW",       # Roche participation certificate
  "NL0000226223":"STM.PA",       # STMicroelectronics, Paris line
  "CH1216478797":"DSFIR.AS",     # DSM-Firmenich, Amsterdam line
