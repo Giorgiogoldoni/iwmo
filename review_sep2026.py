@@ -150,7 +150,10 @@ def prices_asof(rows, as_of, rate_data, use_6m_only=False):
     for row in rows:
         ticker=normalized_name(row["ticker"])
         isin=str(row.get("isin") or "").upper()
-        sym=by_isin.get(isin) or by_ticker_exchange.get(ticker+"|"+normalized_name(row.get("exchange"))) or by_ticker.get(ticker) or by_name.get(normalized_name(row["name"])) or yahoo_ticker(ticker)
+        exchange_key=ticker+"|"+normalized_name(row.get("exchange"))
+        sym=by_isin.get(isin) or by_ticker_exchange.get(exchange_key) or by_ticker.get(ticker) or by_name.get(normalized_name(row["name"]))
+        if not sym and ticker not in by_ticker:
+            sym=yahoo_ticker(ticker)
         if not sym:
             unmapped.append(ticker); continue
         row["yahoo_symbol"]=sym
@@ -433,10 +436,11 @@ def main():
       "momentum_horizon":"6m_only" if use_6m_only else "50_50_6m_12m",
       "method":"MSCI July 2025 structure: unadjusted local close-price returns excluding latest month, local risk-free return subtraction (6m/12m averages of annualized short-term rates converted to cumulative horizon returns), 3y weekly volatility ending T-1 month, z-score combination and score transformation; select top N by positive un-winsorized Momentum Z; rank buffer: top 50% prioritized, previous constituents within ranks 50%-150% of N retained, then fill by rank; weight = Parent market-cap proxy x Momentum Score; apply 5% issuer cap with pro-rata redistribution; partial turnover: effective weight = previous weight + (pro-forma - previous weight)/2 for retained/additional securities; deletions are not buffered; normalize and reapply issuer cap.",
       "limitations":["Historical SWDA holdings and market values are a proxy, not official MSCI World Parent constituents/float-adjusted weights",
-       "Security matching is by ISIN; Yahoo symbol mapping uses ISIN first and ticker/name only as fallback",
+       "Security matching uses ISIN, ticker+exchange, and only unambiguous ticker/name aliases; duplicate global tickers are explicitly disambiguated",
+       "Yahoo symbol mapping uses ISIN, ticker+exchange, unambiguous ticker, then exact normalized name; ambiguous tickers are not blindly assigned a generic Yahoo symbol",
        "Risk-free series are exact for the US, UK, Canada and Eurozone; Japan, Switzerland, Australia and smaller markets use short-term-rate proxies or may have incomplete coverage. The average annualized rate is converted to cumulative 6m/12m returns as an approximation",
-       "The previous constituent set and weights are IWMO ETF holdings from 2026-09-30, not the official MSCI index constituents/weights; representative sampling can differ",
-       "The official 347 constituent count is used from MSCI 2026-11-30 data; the ETF has 351 equity holdings",
+       "The previous holdings used by the buffer proxy are IWMO ETF holdings from 2026-06-30, not official MSCI index constituents/weights; representative sampling can differ",
+       "The 351 target constituents for 2026-09-30 is a third-party cross-check, not an MSCI primary factsheet; the ETF snapshot contains 350 equity rows and is not the index constituent list",
        "5% issuer cap is implemented as a working assumption based on the SEC product filing; issuer grouping is inferred from normalized company names and requires validation",
        "Yahoo Finance unadjusted Close prices may be missing or mismapped for some historical securities",
        "Conditional-rebalance trigger uses URTH as a proxy for MSCI World; November 2026 shows no trigger, but the official index series is not available in this model"],
@@ -445,7 +449,7 @@ def main():
     fields=list(dict.fromkeys(k for x in rows for k in x))
     with OUT_CSV.open("w",encoding="utf-8",newline="") as f:
         w=csv.DictWriter(f,fieldnames=fields);w.writeheader();w.writerows(rows)
-    print("November 2026 review reconstruction:",json.dumps(clean_json(metrics),ensure_ascii=False,allow_nan=False))
+    print("September 2026 review reconstruction:",json.dumps(clean_json(metrics),ensure_ascii=False,allow_nan=False))
     print("Saved",OUT_JSON,"and",OUT_CSV)
 
 if __name__=="__main__":
