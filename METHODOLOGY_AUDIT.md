@@ -274,3 +274,8 @@ Non possiamo ancora produrre una ricostruzione quantitativa ufficiale del Parent
 - MSCI Index Resources: https://www.msci.com/indexes/index-resources
 - MSCI Index API: https://developer.msci.com/apis/index-api
 - BlackRock IWMO: https://www.ishares.com/uk/individual/en/products/270051/
+
+
+### Vincolo di licenza del portale pubblico MSCI Constituents
+
+Il portale MSCI Equity Index Constituents è accessibile per consultare i pesi di chiusura, ma il testo legale visibile sulla pagina specifica che i dati sono forniti solo per finalità informative e che l'utente può visualizzarli soltanto nella forma presentata. Il testo vieta di usare le informazioni per trading, per verificare/correggere altri dataset o per creare indici; precisa inoltre che la visualizzazione non sostituisce una sottoscrizione ai dati MSCI. Pertanto il portale non è una fonte da automatizzare o riutilizzare per il motore IWMO. Per procedere alla replica quantitativa occorre una licenza/subscription MSCI o un dataset con diritti d'uso equivalenti. Fonti: https://www-cdn.msci.com/web/msci/index-tools/constituents e https://developer.msci.com/apis/index-api.
