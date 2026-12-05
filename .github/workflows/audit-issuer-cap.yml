@@ -1,0 +1,37 @@
+name: IWMO Issuer Cap Scenario Audit
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "audit_issuer_cap_scenarios.py"
+      - "holdings/review_sep2026.json"
+      - "holdings/review_nov2026.json"
+      - "holdings/snapshots/20260630.json"
+      - "holdings/snapshots/20260930.json"
+      - "holdings/snapshots/20261130.json"
+      - ".github/workflows/audit-issuer-cap.yml"
+permissions:
+  contents: write
+concurrency:
+  group: iwmo-issuer-cap-scenario-audit
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run issuer cap sensitivity audit
+        run: python audit_issuer_cap_scenarios.py
+      - name: Commit scenario results
+        run: |
+          git config user.name "IWMO Monitor Bot"
+          git config user.email "iwmo-monitor@noreply.github.com"
+          git add holdings/issuer_cap_scenario_audit.json
+          git diff --staged --quiet || git commit -m "Audit IWMO issuer cap scenarios"
+          git fetch origin main
+          git rebase -X theirs origin/main
+          git push
