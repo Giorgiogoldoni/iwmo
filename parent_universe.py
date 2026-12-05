@@ -172,19 +172,87 @@ def main():
                     key=lambda x:x["momentum_combined_raw"], reverse=True)
     for i,x in enumerate(ranked,1):
         x["parent_proxy_rank"] = i
-    selected = [x for x in ranked if x.get("momentum_z",0) > 0][:TARGET_CONSTITUENTS]
-    # Provisional theoretical weights: Parent proxy weight x Momentum Score, normalized.
-    # No issuer aggregation/cap, buffer or official MSCI risk-free adjustment is applied.
-    raw_weights = [max(0,x["weight_pct"]) * x["momentum_score_proxy"] for x in selected]
-    denom = sum(raw_weights)
-    for x,w in zip(selected,raw_weights):
-        x["selected_proxy"] = True
-        x["model_weight_pre_cap_pct"] = (w/denom*100) if denom else None
+    selected = ranked[:TARGET_CONSTITUENTS]
+    # Buffer diagnostic: treat current IWMO constituents as a proxy for prior index members.
+    # This is NOT an exact MSCI buffer reconstruction because prior official index constituents are unavailable.
+    buffer_limit = int(math.ceil(TARGET_CONSTITUENTS * 1.5))
+    retained = [x for x in ranked if x.get("actual_iwmo_weight_pct") is not None
+                and x["parent_proxy_rank"] <= buffer_limit]
+    buffer_selected = retained[:TARGET_CONSTITUENTS]
+    buffer_ids = {x.get("isin") for x in buffer_selected}
+    for x in ranked:
+        if len(buffer_selected) >= TARGET_CONSTITUENTS:
+            break
+        if x.get("isin") not in buffer_ids:
+            buffer_selected.append(x)
+            buffer_ids.add(x.get("isin"))
+
+    def capped_issuer_weights(items):
+        """Apply a 5% issuer cap and redistribute excess pro-rata across uncapped issuers."""
+        if not items:
+            return {}
+        def issuer_key(item):
+            name = str(item.get("name") or item.get("ticker") or "").upper()
+            name = re.sub(r"\bCLASS\s+[A-Z0-9]+\b", " ", name)
+            name = re.sub(r"\bSERIES\s+[A-Z0-9]+\b", " ", name)
+            name = re.sub(r"\b(ORDINARY SHARES|ORDINARY|SPONSORED ADR|ADR|ADS)\b", " ", name)
+            name = re.sub(r"[^A-Z0-9]+", " ", name)
+            return re.sub(r"\s+", " ", name).strip()
+        groups = {}
+        for item in items:
+            raw = max(0.0, float(item.get("_raw_weight") or 0.0))
+            key = issuer_key(item)
+            groups.setdefault(key, []).append((item, raw))
+        totals = {k:sum(v for _,v in members) for k,members in groups.items()}
+        allocated, active, remaining = {}, set(totals), 100.0
+        cap = 5.0
+        while active:
+            denom = sum(totals[k] for k in active)
+            if denom <= 0:
+                break
+            scale = remaining / denom
+            over = [k for k in active if totals[k] * scale > cap + 1e-10]
+            if not over:
+                for k in active:
+                    allocated[k] = totals[k] * scale
+                break
+            for k in over:
+                allocated[k] = cap
+                remaining -= cap
+                active.remove(k)
+        out = {}
+        for key,members in groups.items():
+            total = totals[key]
+            issuer_weight = allocated.get(key, 0.0)
+            for item,raw in members:
+                out[item.get("isin")] = issuer_weight * raw / total if total else 0.0
+        return out
+
+    def assign_weights(items, pre_field, cap_field):
+        raw = [max(0.0, float(x.get("weight_pct") or 0.0)) *
+               max(0.0, float(x.get("momentum_score_proxy") or 0.0)) for x in items]
+        denom = sum(raw)
+        for x,w in zip(items,raw):
+            x["_raw_weight"] = (w/denom*100.0) if denom else 0.0
+            x[pre_field] = x["_raw_weight"]
+        capped = capped_issuer_weights(items)
+        for x in items:
+            x[cap_field] = capped.get(x.get("isin"))
+            x.pop("_raw_weight",None)
+
+    assign_weights(selected,"model_weight_pre_cap_pct","model_weight_capped_pct")
+    assign_weights(buffer_selected,"buffer_model_weight_pre_cap_pct","buffer_model_weight_capped_pct")
     selected_isins = {x.get("isin") for x in selected}
+    buffer_isins = {x.get("isin") for x in buffer_selected}
     for x in rows:
         x["selected_proxy"] = x.get("isin") in selected_isins
+        x["buffer_selected_proxy"] = x.get("isin") in buffer_isins
         x.setdefault("model_weight_pre_cap_pct", None)
-        x["active_weight_vs_iwmo_pp"] = (x["model_weight_pre_cap_pct"] - x["actual_iwmo_weight_pct"]) if x["model_weight_pre_cap_pct"] is not None and x["actual_iwmo_weight_pct"] is not None else None
+        x.setdefault("model_weight_capped_pct", None)
+        x.setdefault("buffer_model_weight_pre_cap_pct", None)
+        x.setdefault("buffer_model_weight_capped_pct", None)
+        x["active_weight_vs_iwmo_pp"] = (x["model_weight_capped_pct"] - x["actual_iwmo_weight_pct"]) if x["model_weight_capped_pct"] is not None and x["actual_iwmo_weight_pct"] is not None else None
+        x["buffer_active_weight_vs_iwmo_pp"] = (x["buffer_model_weight_capped_pct"] - x["actual_iwmo_weight_pct"]) if x["buffer_model_weight_capped_pct"] is not None and x["actual_iwmo_weight_pct"] is not None else None
     rows.sort(key=lambda x:(x.get("parent_proxy_rank") or 99999))
     current_date = max((x.get("momentum_data_date") for x in rows if x.get("momentum_data_date")), default=None)
     matched = [x for x in rows if x.get("in_iwmo")]
@@ -201,9 +269,16 @@ def main():
       "momentum_data_date":current_date,
       "target_constituents":TARGET_CONSTITUENTS,
       "selected_count":len(selected),
-      "selected_match_iwmo_count":len(selected_matched),
+      "selected_match_iwmo_count":len([x for x in selected if x.get("in_iwmo")]),
+      "selected_match_iwmo_weight_pct":round(sum(x.get("actual_iwmo_weight_pct") or 0 for x in selected if x.get("in_iwmo")),4),
+      "selected_model_weight_matched_pct":round(sum(x.get("model_weight_capped_pct") or 0 for x in selected if x.get("in_iwmo")),4),
+      "selected_model_weight_sum_pct":round(sum(x.get("model_weight_capped_pct") or 0 for x in selected),4),
+      "buffer_selected_count":len(buffer_selected),
+      "buffer_selected_match_iwmo_count":len([x for x in buffer_selected if x.get("in_iwmo")]),
+      "buffer_selected_match_iwmo_weight_pct":round(sum(x.get("actual_iwmo_weight_pct") or 0 for x in buffer_selected if x.get("in_iwmo")),4),
+      "buffer_model_weight_matched_pct":round(sum(x.get("buffer_model_weight_capped_pct") or 0 for x in buffer_selected if x.get("in_iwmo")),4),
+      "buffer_model_weight_sum_pct":round(sum(x.get("buffer_model_weight_capped_pct") or 0 for x in buffer_selected),4),
       "parent_match_iwmo_count":len(matched),
-      "selected_match_iwmo_weight_pct":round(sum(x.get("actual_iwmo_weight_pct") or 0 for x in selected_matched),4),
       "method":"6m/12m local-price return excluding latest month; 3y weekly volatility adjustment; cross-sectional z-scores across available SWDA universe; equal 50/50; final standardization and +/-3 winsorization; score transformation; top positive-score 347; provisional weight = SWDA parent proxy weight x score, normalized.",
       "limitations":["No local risk-free-rate subtraction","SWDA holdings and weights are a proxy, not the official MSCI World constituent file","No MSCI issuer-level aggregation or 5% issuer cap","No MSCI buffer rules or 50% partial-turnover implementation","Yahoo symbols and adjusted price histories may be incomplete or mismatched","Current cross-section only; no historical parent constituents, so no survivorship-free backtest"],
       "holdings":rows
