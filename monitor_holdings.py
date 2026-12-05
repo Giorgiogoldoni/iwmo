@@ -313,11 +313,28 @@ def fetch_historical_blackrock_20251231():
       "Price":v.get("Price"),"Location":v.get("Location"),"Exchange":v.get("Exchange"),
       "Market Currency":v.get("Market Currency"),"isin":""})
    weight_sum=sum(pct(x) for x in historical_rows)
-   print("Historical CSV parsed diagnostics:",len(historical_rows),"rows; weight sum",round(weight_sum,4),
-         "first tickers",[x["ticker"] for x in historical_rows[:5]],"weight samples",[x.get("Weight (%)") for x in historical_rows[:12]])
-   if len(historical_rows)>=100 and 95<=weight_sum<=105:
-    print("Historical BlackRock CSV parsed:",len(historical_rows),"rows; weight sum",round(weight_sum,4))
-    return historical_rows,rr.url,{"source":"BlackRock product-document historical CSV","as_of_date":"2025-12-31","preview":preview[:1200],"weight_sum_pct":round(weight_sum,4)}
+   market_value_sum=sum(float(str(x.get("Market Value") or 0).replace(",","")) for x in historical_rows
+                        if str(x.get("Market Value") or "").replace(",","").replace(".","",1).isdigit())
+   weight_basis="reported_weight"
+   if not (95<=weight_sum<=105) and market_value_sum>0:
+    for x in historical_rows:
+     try:
+      mv=float(str(x.get("Market Value") or 0).replace(",",""))
+      x["weight_pct_reported"]=x.get("weight_pct")
+      x["weight_pct"]=100*mv/market_value_sum
+      x["weight_basis"]="market_value_normalized_to_listed_holdings"
+     except Exception:
+      x["weight_pct"]=0.0
+    weight_basis="market_value_normalized_to_listed_holdings"
+   print("Historical CSV parsed diagnostics:",len(historical_rows),"reported weight sum",round(weight_sum,4),
+         "market value sum",round(market_value_sum,2),"weight basis",weight_basis,
+         "first tickers",[x["ticker"] for x in historical_rows[:5]],
+         "reported samples",[x.get("weight_pct_reported",x.get("weight_pct")) for x in historical_rows[:12]])
+   if len(historical_rows)>=100 and (95<=weight_sum<=105 or market_value_sum>0):
+    print("Historical BlackRock CSV parsed:",len(historical_rows),"rows; weight basis",weight_basis)
+    return historical_rows,rr.url,{"source":"BlackRock product-document historical CSV","as_of_date":"2025-12-31",
+       "preview":preview[:1200],"reported_weight_sum_pct":round(weight_sum,4),
+       "market_value_sum":round(market_value_sum,2),"weight_basis":weight_basis}
   if rr.status_code==200 and rr.content.startswith(b"PK"):
    book=pd.ExcelFile(io.BytesIO(rr.content))
    print("Historical workbook sheets:",book.sheet_names)
@@ -413,7 +430,9 @@ def main():
   old_holdings,old_url,old_payload=fetch_historical_blackrock_20251231()
   baseline={"as_of_date":"2025-12-31","downloaded_at":now.isoformat(),"source_url":old_url,
             "source_status":"official_blackrock_historical","ticker":"IWMO","isin":"IE00BP3QZ825",
-            "count":len(old_holdings),"holdings":old_holdings}
+            "count":len(old_holdings),"weight_basis":old_payload.get("weight_basis","reported_weight"),
+            "reported_weight_sum_pct":old_payload.get("reported_weight_sum_pct"),
+            "holdings":old_holdings}
   (SNAP/"20251231.json").write_text(json.dumps(baseline,ensure_ascii=False,indent=2))
   buf=io.StringIO();writer=csv.DictWriter(buf,fieldnames=list(old_holdings[0].keys()));writer.writeheader();writer.writerows(old_holdings)
   (RAW/"20251231.csv").write_text(buf.getvalue(),encoding="utf-8")
