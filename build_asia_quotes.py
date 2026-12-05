@@ -39,7 +39,7 @@ def add_market_rows(rows, market, region, exchange, currency, suffix, index_refe
         code=str(item[0]).strip()
         name=str(item[1]).strip()
         if not code or not name: continue
-        ticker=code if code.endswith((".SS",".SZ")) else code+suffix
+        ticker=code if code.endswith((".SS",".SZ",".HK",".T",".AX")) else code+suffix
         if ticker in seen: continue
         seen.add(ticker)
         rows.append({"name":name,"local_code":code,"yahoo_ticker":ticker,
@@ -76,36 +76,28 @@ def load_expanded_universes(rows):
         sources["nasdaq100"]={"status":"ok","count":len(members),"url":url,"classification":"third-party current constituent dataset; comparison universe only, not MSCI World membership"}
     except Exception as exc:
         sources["nasdaq100"]={"status":"failed","error":str(exc)[:240],"url":url}
-    # Nikkei 500 constituents, official Nikkei index component page.
-    url="https://indexes.nikkei.co.jp/en/nkave/index/component?idx=nk500av"
+    # TOPIX 500 constituent snapshot sourced from a CSV built from JPX's official Oct-2026 PDF.
+    url="https://raw.githubusercontent.com/stock-forecast-lab/Predictions/main/data/universes/JP/topix500_from_20261030.csv"
     try:
-        tables=pd.read_html(requests.get(url,timeout=30,headers={"User-Agent":"Mozilla/5.0"}).text)
+        raw=requests.get(url,timeout=30,headers={"User-Agent":"Mozilla/5.0"}); raw.raise_for_status()
         members=[]
-        for table in tables:
-            cols={str(c).strip().lower():c for c in table.columns}
-            code_col=next((v for k,v in cols.items() if "code" in k),None)
-            name_col=next((v for k,v in cols.items() if "company" in k or "name" in k),None)
-            if code_col is not None and name_col is not None:
-                members.extend([(str(a).split(".")[0],str(b)) for a,b in zip(table[code_col],table[name_col]) if pd.notna(a) and pd.notna(b)])
-        if not members: raise ValueError("Nikkei 500 table not detected")
-        add_market_rows(rows,"Japan","developed_asia","Tokyo Stock Exchange","JPY",".T","Nikkei 500",members,url)
-        sources["nikkei500"]={"status":"ok","count":len(members),"url":url,"classification":"official Nikkei 500 constituents"}
+        for item in csv.DictReader(raw.text.splitlines()):
+            ticker=(item.get("ticker") or "").strip()
+            code=(item.get("code") or ticker.replace(".T","")).strip()
+            if ticker: members.append((ticker,code or ticker))
+        if not members: raise ValueError("TOPIX 500 CSV empty")
+        add_market_rows(rows,"Japan","developed_asia","Tokyo Stock Exchange","JPY",".T","TOPIX 500",members,url)
+        sources["topix500"]={"status":"ok","count":len(members),"url":url,"source_document_date":"2026-10-07","classification":"third-party CSV transcribed from official JPX TOPIX 500 source PDF; current snapshot"}
     except Exception as exc:
-        sources["nikkei500"]={"status":"failed","error":str(exc)[:240],"url":url}
-    # ASX 200 list derived from SPDR STW holdings; explicitly marked as a proxy source.
-    url="https://stockanalysis.com/list/asx-200-stocks/"
+        sources["topix500"]={"status":"failed","error":str(exc)[:240],"url":url}
+    # ASX 200 snapshot (198 active constituents, May 2026) from a public screening dataset.
+    url="https://raw.githubusercontent.com/siifmelbourne/ASX200_Screener/main/asx200.csv"
     try:
-        tables=pd.read_html(requests.get(url,timeout=30,headers={"User-Agent":"Mozilla/5.0"}).text)
-        members=[]
-        for table in tables:
-            cols={str(c).strip().lower():c for c in table.columns}
-            code_col=next((v for k,v in cols.items() if k in ("symbol","ticker")),None)
-            name_col=next((v for k,v in cols.items() if "company" in k or "name" in k),None)
-            if code_col is not None and name_col is not None:
-                members.extend([(str(a).strip(),str(b).strip()) for a,b in zip(table[code_col],table[name_col]) if pd.notna(a) and pd.notna(b)])
-        if not members: raise ValueError("ASX 200 table not detected")
-        add_market_rows(rows,"Australia","developed_asia","Australian Securities Exchange","AUD",".AX","S&P/ASX 200 (STW holdings proxy)",members,url,"constituent_proxy")
-        sources["asx200"]={"status":"ok","count":len(members),"url":url,"classification":"third-party list derived from SPDR STW holdings; not official S&P file"}
+        raw=requests.get(url,timeout=30,headers={"User-Agent":"Mozilla/5.0"}); raw.raise_for_status()
+        members=[(line.strip(),line.strip()) for line in raw.text.lstrip("\\ufeff").splitlines()[1:] if line.strip()]
+        if not members: raise ValueError("ASX200 CSV empty")
+        add_market_rows(rows,"Australia","developed_asia","Australian Securities Exchange","AUD",".AX","S&P/ASX 200 (May 2026 snapshot)",members,url,"constituent_proxy")
+        sources["asx200"]={"status":"ok","count":len(members),"url":url,"source_document_date":"2026-05-05","classification":"third-party ASX200 snapshot; not official S&P file, verify current changes"}
     except Exception as exc:
         sources["asx200"]={"status":"failed","error":str(exc)[:240],"url":url}
     return sources
