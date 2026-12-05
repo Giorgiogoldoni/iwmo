@@ -143,7 +143,7 @@ Questa versione usa rendimenti di prezzo Yahoo, non sottrae il tasso risk-free l
 
 **Conclusione:** settembre non conferma né smentisce il modello di novembre; dimostra invece che il modello semplificato precedente non era sufficiente. Non va aggregato alle metriche di novembre come se fosse una replica della stessa procedura.
 
-Al momento non risulta nel percorso `holdings/snapshots/` uno snapshot IWMO del 30 giugno 2026: senza i componenti e i pesi del trimestre precedente non possiamo ricostruire correttamente il buffer e il turnover parziale per settembre. Per una verifica storica omogenea servono, per ciascuna data, snapshot Parent e IWMO point-in-time, prezzi disponibili alla data, tassi locali e constituent count ufficiale.
+Al momento della prima stesura non risultava nel repository lo snapshot IWMO del 30 giugno 2026. È stato successivamente recuperato direttamente dall'endpoint storico BlackRock e archiviato in `holdings/snapshots/20260630.json`, insieme allo snapshot SWDA in `holdings/parent_snapshots/20260630.json`. Questo rende possibile una ricostruzione della revisione di settembre con componenti e pesi effettivi del trimestre precedente.
 
 ## 7.2 Cap emittente: ipotesi ancora aperta
 
@@ -161,11 +161,23 @@ La prossima verifica deve quindi confrontare almeno tre scenari — nessun cap, 
 | BlackRock corrente ufficiale | 8.832 | acquisizioni del 05/12/2026, ripetute durante la giornata; non sono snapshot trimestrali storici distinti |
 | Legacy non verificato | 1.905 | cinque fotografie 27/11, 30/11, 02/12, 03/12 e 04/12/2026; fonte terza parte, non utilizzabile come storico ufficiale |
 
-Le due fotografie storiche ufficiali coprono rispettivamente il 99,96% e il 99,99% del peso, con 367 e 369 ticker unici. Il foglio `Weight history` contiene una sola colonna data (05/12/2026): non è un archivio di pesi trimestrali. L'Excel quindi **non contiene lo snapshot ufficiale IWMO del 30/06/2026** che servirebbe per ricostruire il buffer e il turnover della revisione di settembre 2026.
+Le due fotografie storiche ufficiali contenute nel workbook coprono rispettivamente il 99,96% e il 99,99% del peso, con 367 e 369 ticker unici. Il foglio `Weight history` contiene una sola colonna data (05/12/2026): non è un archivio di pesi trimestrali. Lo snapshot 30/06/2026 è stato quindi recuperato separatamente dall'endpoint storico BlackRock, non dal workbook.
 
 L'audit del workbook è salvato in `holdings/iwmo_history_workbook_audit.json`; lo script ripetibile è `inspect_iwmo_history_workbook.py`. Il controllo della query `asOfDate` nelle URL BlackRock ha confermato che le uniche date storiche ufficiali archiviate sono `20251231` e `20260930`.
 
-**Conseguenza metodologica:** non sostituire le date mancanti con le cinque fotografie legacy. Non usare il 31/12/2025 come se fosse il precedente portafoglio trimestrale del 30/06/2026. Per una validazione corretta al 30/09/2026 manca ancora il precedente snapshot IWMO (30/06/2026) e il relativo Parent MSCI point-in-time.
+**Conseguenza metodologica:** non sostituire le date mancanti con le cinque fotografie legacy e non usare il 31/12/2025 come se fosse il precedente portafoglio trimestrale del 30/06/2026. Il dato mancante è stato recuperato: IWMO 30/06/2026 contiene 354 azioni, con peso azionario 99,735% ricalcolato dal valore di mercato e 342 ISIN mappati; SWDA 30/06/2026 contiene 1.283 azioni, con pesi Parent normalizzati sul valore di mercato e 1.196 ISIN mappati. I pesi `Weight (%)` originari del CSV sono arrotondati all'intero e sono conservati separatamente, non usati per il modello.
+
+## 7.4 Avvio ricostruzione della revisione di settembre 2026
+
+Con gli snapshot ufficiali del 30/06/2026 e 30/09/2026 disponibili, è stato creato `review_sep2026.py` e il workflow GitHub Actions `IWMO September 2026 Review Reconstruction`. Il test usa:
+- IWMO al 30/09/2026 come portafoglio da spiegare;
+- IWMO al 30/06/2026 come insieme e pesi precedenti per buffer e turnover;
+- SWDA storico al 30/09/2026 come proxy del Parent, recuperato dallo stesso endpoint BlackRock;
+- prezzi locali disponibili fino al mese precedente il review e tassi risk-free con finestra storica adeguata.
+
+Per il numero target di componenti è stato impostato **351**, valore riportato per la composizione dell'indice al 30/09/2026 da una fonte esterna che riprende la composizione del benchmark; non è stato trovato un factsheet primario MSCI completo per quella specifica data. Il numero va quindi considerato un parametro provvisorio e il confronto con l'indice ufficiale resta da verificare. IWMO aveva 354 righe azionarie nel proprio snapshot, differenza compatibile con scostamenti tra fondo e indice ma da non assumere automaticamente come replica perfetta.
+
+Il workflow è in esecuzione; finché non termina con esito positivo e non viene verificato il JSON prodotto, non si riportano metriche di selezione o ponderazione per settembre. Questa sarà la prima prova storica con un vero portafoglio IWMO precedente disponibile, ma resta una ricostruzione proxy perché SWDA non coincide con i pesi float-adjusted ufficiali MSCI e il target count è provvisorio.
 
 ## 8. Decisione operativa
 
