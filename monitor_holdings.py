@@ -16,7 +16,7 @@ ROOT=Path("holdings"); SNAP=ROOT/"snapshots"; RAW=ROOT/"raw_csv"
 def api_csv():
  # BlackRock's current product-data JSON plane; fallback IDs are product ID and known fund portfolio IDs.
  for pid in ("270051","270050","270052"):
-  params={"appSubType":"ISHARES","appType":"PRODUCT_PAGE","component":"holdings.all","locale":"en_US","portfolioId":pid,"targetSite":"uk-ishares","userType":"individual","excludeContent":"true"}
+  params={"appSubType":"ISHARES","appType":"PRODUCT_PAGE","component":"holdings.all","locale":"en_GB","portfolioId":pid,"targetSite":"uk-ishares","userType":"individual","excludeContent":"true"}
   try:
    r=requests.get(API_URL,params=params,headers=HEADERS,timeout=40);r.raise_for_status(); j=r.json()
    dp=j.get("componentsByNameMap",{}).get("holdings",{}).get("containersByNameMap",{}).get("all",{}).get("dataPointsByNameMap",{})
