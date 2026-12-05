@@ -176,9 +176,17 @@ def main():
     # Buffer diagnostic: treat current IWMO constituents as a proxy for prior index members.
     # This is NOT an exact MSCI buffer reconstruction because prior official index constituents are unavailable.
     buffer_limit = int(math.ceil(TARGET_CONSTITUENTS * 1.5))
+    priority = ranked[:int(math.ceil(TARGET_CONSTITUENTS * 0.5))]
+    priority_ids = {x.get("isin") for x in priority}
     retained = [x for x in ranked if x.get("actual_iwmo_weight_pct") is not None
-                and x["parent_proxy_rank"] <= buffer_limit]
-    buffer_selected = retained[:TARGET_CONSTITUENTS]
+                and x["parent_proxy_rank"] > len(priority)
+                and x["parent_proxy_rank"] <= buffer_limit
+                and x.get("isin") not in priority_ids]
+    buffer_selected = list(priority)
+    for x in retained:
+        if len(buffer_selected) >= TARGET_CONSTITUENTS:
+            break
+        buffer_selected.append(x)
     buffer_ids = {x.get("isin") for x in buffer_selected}
     for x in ranked:
         if len(buffer_selected) >= TARGET_CONSTITUENTS:
