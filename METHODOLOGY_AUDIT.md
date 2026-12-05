@@ -250,7 +250,7 @@ BlackRock indica espressamente per IWMO: benchmark MSCI World Momentum Index (Ne
 3. **Rivalutazione di N:** nel testo aprile 2025, a ogni SAIR il numero precedente viene mantenuto salvo: N precedente maggiore del numero Parent pro forma; Parent pro forma con 25 titoli o meno; Parent nel review precedente con meno di 25 titoli; oppure copertura capitalizzazione pro forma con N precedente inferiore al 10%. Negli altri casi N resta invariato. Cadenza dopo l'aggiornamento trimestrale 2025 da verificare sul rulebook corrente.
 4. **Buffer selezione:** con N componenti, il corridoio è da N/2+1 a 1,5N. I nuovi titoli con rank entro N/2 hanno priorità; i componenti già presenti nel corridoio vengono mantenuti fino a N; si completa con i migliori rank rimanenti. Esempio ufficiale MSCI: N=500, nuovi entro 250, buffer incumbent 251–750.
 5. **Cap emittente:** non applicare meccanicamente il 5% al World Momentum. L'Appendice II del documento aprile 2025 menziona il 5% per broad regional/country e cita esplicitamente ACWI Momentum e USA Momentum; il factsheet ufficiale MSCI World Momentum mostra però il massimo singolo peso 5,22% al 30 aprile 2026 e 5,03% al 30 ottobre 2026. La regola precisa per World Momentum va verificata sul rulebook corrente. Il motore proxy non imporrà il cap del 5% finché non sarà risolto il punto.
-6. **Dati mancanti:** se manca il momentum a 12 mesi si può usare solo il 6 mesi; se manca il 6 mesi, il titolo non è eleggibile.
+6. **Dati mancanti:** il radar conserva separatamente i rendimenti 6m e 12m quando la serie è parziale. Per assegnare un momentum rank comparabile, il proxy richiede entrambi gli orizzonti e la volatilità settimanale minima prevista; non sostituisce un orizzonte mancante con zero. Se manca il 6 mesi, il titolo non è eleggibile per il rank.
 
 ### Audit accesso Parent MSCI
 
@@ -311,3 +311,23 @@ Nel primo snapshot ufficiale, le metriche proxy sono disponibili per 183 azioni 
 4. Per distinguere ribilanciamenti da drift di mercato occorrerà osservare più date e confrontare variazioni di peso con i rendimenti dei titoli; una variazione di peso giornaliera non equivale automaticamente a un acquisto o a una vendita.
 
 Run di verifica del monitor: 47517371344, concluso con successo il 5 dicembre 2026.
+
+
+## Audit quotazioni e copertura Yahoo — 5 dicembre 2026, ore 15:13 UTC
+
+La mappatura dei simboli è stata corretta usando l'ISIN e il listing effettivamente interrogabile su Yahoo Finance, senza assumere che il prefisso ISIN coincida sempre con la borsa di negoziazione.
+
+- STMicroelectronics (ISIN NL0000226223): Yahoo Milano `STMMI.MI` scelto come serie primaria in EUR; Parigi `STMPA.PA` è una quotazione alternativa in EUR. Il ticker statunitense `STM` è NYSE, non Nasdaq.
+- Roche Holding (CH0012032113): `RO.SW`, non `ROG.SW`.
+- Hong Kong: CK Hutchison `0001.HK`; Techtronic `0669.HK`; Swire Pacific A `0019.HK`; SITC `1308.HK`; Wharf REIC `1997.HK`; CK Infrastructure `1038.HK`.
+
+Dopo la correzione e il nuovo fetch ufficiale BlackRock:
+- 351 azioni nell'ETF;
+- 350 con rendimenti completi 6m e 12m;
+- 348 con momentum rank completo;
+- 1 titolo con storico parziale: Magnum Ice Cream (`MICC.AS`), rendimento 6m +41,90%, senza finestra 12m sufficiente;
+- 2 titoli con entrambi i rendimenti ma senza volatilità settimanale minima per il rank: Sandisk (`SNDK`) e Kioxia (`285A.T`). Non si inventa una volatilità triennale per serie più giovani.
+
+Il codice conserva le metriche parziali ma calcola il rank soltanto quando entrambi gli orizzonti 6m/12m e la volatilità sono disponibili. Questo evita di attribuire artificialmente metà punteggio a un orizzonte mancante. L'assenza di un rank per i tre casi sopra è quindi una scelta metodologica esplicita, non un errore di mapping.
+
+Run monitor #22: 47534821490, success. Run monitor #23: 47534885079, success. Pages build/deploy: 47534884900, success.
