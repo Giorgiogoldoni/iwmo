@@ -71,11 +71,11 @@ def get_csv():
    if "<html" in r.text[:500].lower() or not any(x in r.text for x in ["Weight (%)","Weight","Ticker"]): raise ValueError("not recognized holdings CSV")
    return r.text,url
   except Exception as e: errors.append(f"{url}: {e}")
-  # Never silently publish third-party monthly data as a fresh BlackRock snapshot.
-  raise RuntimeError("OFFICIAL SOURCE UNAVAILABLE: BlackRock API and iShares holdings CSV failed. "
-                     "Rebalix fallback is intentionally disabled to protect data integrity. "
-                     + "; ".join(errors))
- def parse(text):
+ # Never silently publish third-party monthly data as a fresh BlackRock snapshot.
+ raise RuntimeError("OFFICIAL SOURCE UNAVAILABLE: BlackRock API and iShares holdings CSV failed. "
+                    "Rebalix fallback is intentionally disabled to protect data integrity. "
+                    + "; ".join(errors))
+def parse(text):
  lines=text.splitlines(); hidx=next((i for i,l in enumerate(lines) if ("Issuer Ticker" in l or "Ticker" in l) and ("Weight (%)" in l or "Weight" in l)),None)
  if hidx is None: raise ValueError("CSV header missing")
  rows=[]
