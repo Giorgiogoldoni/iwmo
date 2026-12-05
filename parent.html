@@ -14,7 +14,6 @@ main{max-width:1450px;margin:auto;padding:16px}.kpis{display:grid;grid-template-
 <main>
 <h2>Dal Parent MSCI World al portafoglio Momentum</h2>
 <p>Confronto indipendente costruito sull'universo azionario di SWDA, usato come proxy investibile del MSCI World. Il modello applica momentum 6/12 mesi corretto per volatilità e confronta i pesi teorici proxy con quelli correnti di IWMO.</p>
-<div class="note"><b>Ricalcolo metodologico in corso:</b> le prime versioni usavano prezzi rettificati per dividendi. Sto sostituendo il calcolo con i prezzi locali Close non rettificati richiesti da MSCI; fino al completamento del nuovo workflow, ranking e pesi di questa pagina sono preliminari.</div>
 <div id="kpis" class="kpis"></div>
 <div class="note"><b>Attenzione:</b> questa non è una replica ufficiale MSCI. SWDA è un ETF fisico ottimizzato, non il file completo dei componenti e dei pesi ufficiali dell'indice. Il calcolo mostra i pesi sia senza cap sia con un cap ipotetico del 5% per emittente. La metodologia MSCI April 2025 indica il 5% per alcuni indici regionali/paese ma non elenca esplicitamente MSCI World nell'Appendice II: per IWMO il cap va quindi trattato come scenario da confermare, non come regola certa. La variante buffer usa le attuali partecipazioni IWMO come proxy dei componenti precedenti: è un test di sensibilità, non la ricostruzione esatta del buffer MSCI. Non applica ancora i tassi risk-free locali né il turnover parziale del 50%, per il quale servono i pesi ufficiali precedenti alla revisione.</div>
 <h3>Graduatoria completa del Parent proxy</h3>
