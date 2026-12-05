@@ -237,3 +237,40 @@ Il workflow ha generato i dati corretti, ma il primo tentativo di commit ha inco
 La versione più recente del rulebook MSCI World Momentum risulta indicizzata come **19 agosto 2026** dal catalogo secondario Index Methodology Hub; l'annuncio primario MSCI della stessa data conferma che l'aggiornamento riguarda il trattamento dei punteggi mancanti negli indici Momentum Tilt. La copia consultabile non segnala ulteriori cambiamenti alle regole del World Momentum standard. La usiamo come controllo secondario, mentre le regole di costruzione qui riportate restano ancorate al testo metodologico MSCI e agli annunci primari.
 
 BlackRock indica espressamente per IWMO: benchmark MSCI World Momentum Index (Net), struttura fisica e metodologia ottimizzata. Pertanto la differenza tra 347 componenti dell'indice MSCI (30/11/2026) e 351 posizioni azionarie del fondo (05/12/2026) è compatibile con il campionamento ottimizzato e con date diverse. Le metriche calcolate contro il CSV BlackRock misurano quindi **ETF holdings overlap**, non precisione/recall della selezione MSCI.
+
+
+---
+
+## 5 dicembre 2026 — audit di precisione sulle regole e disponibilità dati Parent
+
+### Correzioni sostanziali alla prima ricostruzione
+
+1. **Numero di titoli:** MSCI usa un numero fisso di componenti. Non va descritto come un numero ricalcolato liberamente a ogni review trimestrale. L'Appendice I del rulebook aprile 2025 stabilisce l'algoritmo iniziale e le condizioni per la rivalutazione del numero fisso. Il rulebook di aprile 2025 indica rivalutazione semi-annuale; l'annuncio MSCI del 25 luglio 2025 conferma che il ribilanciamento è diventato trimestrale da agosto 2025, ma non dettaglia autonomamente la cadenza aggiornata di rivalutazione di N. Da non inventare: mantenere questo punto in verifica fino all'accesso al rulebook aggiornato completo.
+2. **Algoritmo iniziale N:** target 30% della capitalizzazione flottante Parent; se Parent pro forma ha al massimo 25 titoli, selezione di tutti; se il target 30% richiede al massimo 25 titoli, selezione di 25; se tale numero è superiore a 25 ma non supera il 10% dei titoli Parent, selezione del 10% del Parent; altrimenti calcolo del numero necessario per il 30% di copertura. Se il numero supera il 40% del Parent, si riduce fino al 40%; se la copertura scende sotto il 20%, si aumenta N per raggiungere almeno il 20% anche oltre il 40% di copertura numerica. Arrotondamento per eccesso: multipli di 10 se N<100, di 25 se 100<=N<300, di 50 se N>=300.
+3. **Rivalutazione di N:** nel testo aprile 2025, a ogni SAIR il numero precedente viene mantenuto salvo: N precedente maggiore del numero Parent pro forma; Parent pro forma con 25 titoli o meno; Parent nel review precedente con meno di 25 titoli; oppure copertura capitalizzazione pro forma con N precedente inferiore al 10%. Negli altri casi N resta invariato. Cadenza dopo l'aggiornamento trimestrale 2025 da verificare sul rulebook corrente.
+4. **Buffer selezione:** con N componenti, il corridoio è da N/2+1 a 1,5N. I nuovi titoli con rank entro N/2 hanno priorità; i componenti già presenti nel corridoio vengono mantenuti fino a N; si completa con i migliori rank rimanenti. Esempio ufficiale MSCI: N=500, nuovi entro 250, buffer incumbent 251–750.
+5. **Cap emittente:** non applicare meccanicamente il 5% al World Momentum. L'Appendice II del documento aprile 2025 menziona il 5% per broad regional/country e cita esplicitamente ACWI Momentum e USA Momentum; il factsheet ufficiale MSCI World Momentum mostra però il massimo singolo peso 5,22% al 30 aprile 2026 e 5,03% al 30 ottobre 2026. La regola precisa per World Momentum va verificata sul rulebook corrente. Il motore proxy non imporrà il cap del 5% finché non sarà risolto il punto.
+6. **Dati mancanti:** se manca il momentum a 12 mesi si può usare solo il 6 mesi; se manca il 6 mesi, il titolo non è eleggibile.
+
+### Audit accesso Parent MSCI
+
+- Profilo MSCI World: 1.248 componenti al 30 ottobre 2026.
+- Profilo MSCI World Momentum: 347 componenti al 30 novembre 2026.
+- Il factsheet Momentum pubblica i primi 10 titoli, i loro pesi nell'indice e i corrispondenti pesi Parent; non l'intero universo.
+- MSCI Index Resources dichiara la ricerca per nome dei componenti equity e dei pesi di chiusura.
+- La documentazione Index API dichiara endpoint per Index Constituents e Security Master; il Security Master restituisce i dati per cui il chiamante è autorizzato/entitled. Non è stato trovato un feed bulk storico pubblico senza entitlement.
+- Snapshot BlackRock IWMO del repository: 384 righe totali, di cui 351 Equity e 33 righe di cash, money market, collateral, FX e futures. Il dato 351 è coerente con la scheda BlackRock di settembre 2026; non è il numero di componenti ufficiali dell'indice.
+
+### Conseguenza operativa
+
+Non possiamo ancora produrre una ricostruzione quantitativa ufficiale del Parent MSCI World: manca il panel storico dei componenti e dei pesi flottanti. Il passo concreto non è allargare ulteriormente AZIONARIO o i panieri Asia/Nasdaq, ma acquisire l'accesso MSCI Index Constituents/Index API oppure ottenere i file storici autorizzati. Nel frattempo i radar restano proxy candidati e le metriche restano ETF holdings overlap.
+
+### Fonti primarie
+
+- MSCI Momentum Indexes Methodology, April 2025: https://www.msci.com/indexes/documents/methodology/2_MSCI_Momentum_Indexes_Methodology_20250417.pdf
+- MSCI announcement, 25 July 2025: https://app2.msci.com/webapp/index_ann/DocGet?format=html&lang=en&pub_key=kiUSObVqj%2Fs%3D
+- MSCI World Momentum factsheet, 30 October 2026: https://www.msci.com/documents/10199/904e031c-94e4-4dbc-a314-7c373446dffa
+- MSCI World Index: https://www.msci.com/indexes/index/990100/msci-world-index
+- MSCI Index Resources: https://www.msci.com/indexes/index-resources
+- MSCI Index API: https://developer.msci.com/apis/index-api
+- BlackRock IWMO: https://www.ishares.com/uk/individual/en/products/270051/
