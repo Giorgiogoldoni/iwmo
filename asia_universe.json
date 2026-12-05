@@ -1,0 +1,369 @@
+{
+  "as_of_note": "Initial coverage basket, not the complete constituents of TOPIX/S&P Japan 500, ASX 200, Hang Seng or China A-share indices. Constituents must be expanded and refreshed against official index files before being used as a full index universe.",
+  "source_policy": "Exchange/index operator sources for membership; Yahoo Finance for daily price history and quote availability.",
+  "markets": [
+    {
+      "market": "Japan",
+      "region": "developed_asia",
+      "exchange": "Tokyo Stock Exchange",
+      "currency": "JPY",
+      "suffix": ".T",
+      "index_reference": "TOPIX 500 / S&P Japan 500",
+      "members": [
+        [
+          "8306",
+          "Mitsubishi UFJ Financial Group"
+        ],
+        [
+          "8316",
+          "Sumitomo Mitsui Financial Group"
+        ],
+        [
+          "7203",
+          "Toyota Motor"
+        ],
+        [
+          "6501",
+          "Hitachi"
+        ],
+        [
+          "6758",
+          "Sony Group"
+        ],
+        [
+          "6857",
+          "Advantest"
+        ],
+        [
+          "8035",
+          "Tokyo Electron"
+        ],
+        [
+          "8411",
+          "Mizuho Financial Group"
+        ],
+        [
+          "8058",
+          "Mitsubishi Corporation"
+        ],
+        [
+          "6098",
+          "Recruit Holdings"
+        ],
+        [
+          "9984",
+          "SoftBank Group"
+        ],
+        [
+          "6861",
+          "Keyence"
+        ],
+        [
+          "9432",
+          "NTT"
+        ],
+        [
+          "9433",
+          "KDDI"
+        ],
+        [
+          "7974",
+          "Nintendo"
+        ],
+        [
+          "7011",
+          "Mitsubishi Heavy Industries"
+        ],
+        [
+          "4063",
+          "Shin-Etsu Chemical"
+        ],
+        [
+          "8766",
+          "Tokio Marine Holdings"
+        ],
+        [
+          "8001",
+          "Itochu"
+        ],
+        [
+          "4502",
+          "Takeda Pharmaceutical"
+        ]
+      ]
+    },
+    {
+      "market": "Australia",
+      "region": "developed_asia",
+      "exchange": "Australian Securities Exchange",
+      "currency": "AUD",
+      "suffix": ".AX",
+      "index_reference": "S&P/ASX 200",
+      "members": [
+        [
+          "BHP",
+          "BHP Group"
+        ],
+        [
+          "CBA",
+          "Commonwealth Bank"
+        ],
+        [
+          "CSL",
+          "CSL"
+        ],
+        [
+          "NAB",
+          "National Australia Bank"
+        ],
+        [
+          "WBC",
+          "Westpac Banking"
+        ],
+        [
+          "ANZ",
+          "ANZ Group"
+        ],
+        [
+          "WES",
+          "Wesfarmers"
+        ],
+        [
+          "MQG",
+          "Macquarie Group"
+        ],
+        [
+          "FMG",
+          "Fortescue"
+        ],
+        [
+          "WOW",
+          "Woolworths Group"
+        ],
+        [
+          "TLS",
+          "Telstra"
+        ],
+        [
+          "RIO",
+          "Rio Tinto"
+        ],
+        [
+          "GMG",
+          "Goodman Group"
+        ],
+        [
+          "ALL",
+          "Aristocrat Leisure"
+        ],
+        [
+          "REA",
+          "REA Group"
+        ],
+        [
+          "COL",
+          "Coles Group"
+        ],
+        [
+          "TCL",
+          "Transurban"
+        ],
+        [
+          "QBE",
+          "QBE Insurance"
+        ],
+        [
+          "STO",
+          "Santos"
+        ],
+        [
+          "WDS",
+          "Woodside Energy"
+        ]
+      ]
+    },
+    {
+      "market": "Hong Kong",
+      "region": "developed_asia",
+      "exchange": "Hong Kong Stock Exchange",
+      "currency": "HKD",
+      "suffix": ".HK",
+      "index_reference": "Hang Seng Index",
+      "members": [
+        [
+          "0005",
+          "HSBC Holdings"
+        ],
+        [
+          "0388",
+          "Hong Kong Exchanges and Clearing"
+        ],
+        [
+          "0700",
+          "Tencent"
+        ],
+        [
+          "0001",
+          "CK Hutchison"
+        ],
+        [
+          "0002",
+          "CLP Holdings"
+        ],
+        [
+          "0016",
+          "Sun Hung Kai Properties"
+        ],
+        [
+          "0011",
+          "Hang Seng Bank"
+        ],
+        [
+          "0823",
+          "Link REIT"
+        ],
+        [
+          "0939",
+          "China Construction Bank"
+        ],
+        [
+          "1299",
+          "AIA Group"
+        ],
+        [
+          "1398",
+          "ICBC"
+        ],
+        [
+          "2318",
+          "Ping An Insurance"
+        ],
+        [
+          "2388",
+          "BOC Hong Kong"
+        ],
+        [
+          "2628",
+          "China Life"
+        ],
+        [
+          "3988",
+          "Bank of China"
+        ],
+        [
+          "1810",
+          "Xiaomi"
+        ],
+        [
+          "3690",
+          "Meituan"
+        ],
+        [
+          "9988",
+          "Alibaba"
+        ],
+        [
+          "9618",
+          "JD.com"
+        ],
+        [
+          "1211",
+          "BYD"
+        ]
+      ]
+    },
+    {
+      "market": "China A-shares",
+      "region": "emerging_china",
+      "exchange": "Shanghai / Shenzhen Stock Exchanges",
+      "currency": "CNY",
+      "suffix_map": {
+        "SH": " .SS",
+        "SZ": " .SZ"
+      },
+      "index_reference": "CSI 300 / mainland A-shares",
+      "members": [
+        [
+          "600519.SS",
+          "Kweichow Moutai"
+        ],
+        [
+          "601318.SS",
+          "Ping An Insurance"
+        ],
+        [
+          "600036.SS",
+          "China Merchants Bank"
+        ],
+        [
+          "600900.SS",
+          "China Yangtze Power"
+        ],
+        [
+          "601166.SS",
+          "Industrial Bank"
+        ],
+        [
+          "600030.SS",
+          "CITIC Securities"
+        ],
+        [
+          "601888.SS",
+          "China Tourism Group Duty Free"
+        ],
+        [
+          "600276.SS",
+          "Jiangsu Hengrui Pharmaceuticals"
+        ],
+        [
+          "601398.SS",
+          "ICBC"
+        ],
+        [
+          "601939.SS",
+          "China Construction Bank"
+        ],
+        [
+          "000333.SZ",
+          "Midea Group"
+        ],
+        [
+          "000858.SZ",
+          "Wuliangye Yibin"
+        ],
+        [
+          "300750.SZ",
+          "CATL"
+        ],
+        [
+          "000651.SZ",
+          "Gree Electric"
+        ],
+        [
+          "002594.SZ",
+          "BYD"
+        ],
+        [
+          "000725.SZ",
+          "BOE Technology"
+        ],
+        [
+          "002415.SZ",
+          "Hikvision"
+        ],
+        [
+          "300059.SZ",
+          "East Money Information"
+        ],
+        [
+          "002714.SZ",
+          "Muyuan Foods"
+        ],
+        [
+          "300760.SZ",
+          "Shenzhen Mindray"
+        ]
+      ]
+    }
+  ]
+}
