@@ -615,3 +615,26 @@ La pagina `reviews.html` ora abbina i dieci componenti ufficiali MSCI del 30 nov
 - non intercettati: AMD (388), ASML (641), Intel (935), Alphabet A (1.057), Alphabet C (1.061).
 
 È un risultato insufficiente per usare oggi il ranking proxy come previsione delle prossime revisioni. La mancata selezione di AMD e ASML è particolarmente rilevante perché sono rispettivamente il secondo e il sesto peso del Top 10 MSCI al 30 novembre. Le differenze possono derivare da SWDA proxy vs Parent MSCI ufficiale, assenza del risk-free locale, ricostruzione delle serie prezzo/valuta e differenze di universo o data di osservazione. Il modello va migliorato prima di essere usato per anticipare ingressi/uscite.
+
+ 
+### Ricostruzione delle holdings storiche iShares — primo test completo
+
+Il nuovo endpoint documentale BlackRock `get-fund-document` ha permesso di recuperare due snapshot storici ufficiali del fondo:
+- 31 dicembre 2025: 380 righe totali, di cui 348 azioni;
+- 30 settembre 2026: 383 righe totali, di cui 350 azioni;
+- 5 dicembre 2026: 384 righe totali, di cui 351 azioni.
+
+Le righe storiche includono anche liquidità, FX, futures e collateral. Il CSV espone i pesi percentuali arrotondati a valori interi (somma 69% nel 2025 e 74% nel settembre 2026), perciò il motore conserva il peso riportato ma usa il Market Value per ricostruire una distribuzione normalizzata al 100% delle posizioni pubblicate. I pesi storici usati nei confronti sono quindi proxy relativi, non pesi ufficiali NAV precisi. Il CSV storico non espone ISIN: il matching è per ticker, con nome normalizzato come fallback.
+
+Confronto delle sole azioni:
+| Intervallo | Azioni iniziali | Azioni finali | Mantenute | Uscite | Nuove | Mantenute % |
+|---|---:|---:|---:|---:|---:|---:|
+| 31/12/2025 → 30/09/2026 | 348 | 350 | 128 | 220 | 222 | 36,78% |
+| 30/09/2026 → 05/12/2026 | 350 | 351 | 239 | 111 | 112 | 68,29% |
+| 31/12/2025 → 05/12/2026 | 348 | 351 | 79 | 269 | 272 | 22,70% |
+
+Il confronto settembre–dicembre è il più utile per il prossimo audit: circa il 68% dei titoli azionari presenti a fine settembre è ancora presente il 5 dicembre; 111 titoli sono usciti e 112 sono entrati. Il peso attuale dei titoli mantenuti è circa 79,10%, mentre i nuovi titoli rappresentano circa il 20,46% del peso corrente. I numeri sono basati su holdings ETF, non sulla lista ufficiale dei componenti MSCI; possono includere effetti di ottimizzazione, campionamento e differenze di data.
+
+Un controllo indipendente di coerenza: il Top 10 del portafoglio iShares al 30 settembre 2026 condivide 9 titoli su 10 con il Top 10 dell'indice MSCI World Momentum al 30 ottobre 2026. L'unica differenza nella fascia dei primi dieci è Lam Research nel portafoglio iShares contro Cisco nel Top 10 MSCI. Questo sostiene la qualità del proxy holdings, pur non trasformandolo nella composizione ufficiale dell'indice.
+
+La dashboard `holdings.html` ora espone il turnover storico per le sole azioni; `reviews.html` confronta i Top 10 ufficiali MSCI con la fotografia iShares di settembre e con il rank Parent proxy corrente.
