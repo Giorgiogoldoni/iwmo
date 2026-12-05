@@ -190,6 +190,8 @@ def clean_json(value):
         return {str(k):clean_json(v) for k,v in value.items()}
     if isinstance(value, list):
         return [clean_json(v) for v in value]
+    if isinstance(value, (bool, np.bool_)):
+        return bool(value)
     if isinstance(value, (float, np.floating)):
         return float(value) if np.isfinite(value) else None
     if isinstance(value, (int, np.integer)):
