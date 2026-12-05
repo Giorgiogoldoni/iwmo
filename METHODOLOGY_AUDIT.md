@@ -587,3 +587,22 @@ Per confronto, nello scenario **senza cap** la correlazione dei pesi sui titoli 
 Top pesi nel modello puro con cap 5%: Apple 5,00%, Eli Lilly 4,03%, Micron 3,71%, Visa 3,34%, Johnson & Johnson 3,12%. Nel portafoglio IWMO effettivo, i pesi maggiori sono Micron 5,23%, AMD 4,11%, Exxon 3,17%, Johnson & Johnson 3,13% e Apple 2,78%. Il modello non intercetta AMD nella selezione pura; la variante buffer lo recupera al rank 387. ASML resta fuori al rank 641, pur essendo tra i primi dieci del MSCI World Momentum pubblicato da MSCI al 30 novembre 2026.
 
 Questi risultati indicano che il buffer di selezione è decisivo per spiegare la permanenza dei titoli, ma il confronto con l'indice ufficiale richiede ancora tassi risk-free, pesi float-adjusted del Parent Index e componenti ufficiali precedenti alla revisione.
+ 
+### Prima ricostruzione storica verificabile — Top 10 MSCI (aprile–novembre 2026)
+
+È stata aggiunta la pagina `reviews.html` e l'archivio `holdings/msci_top10_history.json`, basati esclusivamente su pubblicazioni MSCI:
+- 30 aprile 2026: 350 componenti; Top 10 Broadcom, Nvidia, Micron, Alphabet A/C, ASML, AMD, GE Vernova, Lam Research e Intel.
+- 30 ottobre 2026: 347 componenti; Top 10 Micron, AMD, ExxonMobil, Johnson & Johnson, ASML, Alphabet A/C, Cisco, Intel e Applied Materials.
+- 30 novembre 2026: 347 componenti; Top 10 Micron, AMD, Johnson & Johnson, Alphabet A, ExxonMobil, ASML, Alphabet C, Cisco, Intel e Royal Bank of Canada.
+
+Risultato osservabile:
+- Aprile → ottobre: 6 titoli su 10 restano nei Top 10. Micron passa dal 3,72% al 5,03%; AMD dall'1,95% al 4,17%. Entrano nei Top 10 ExxonMobil, J&J, Cisco e Applied Materials; escono Broadcom, Nvidia, GE Vernova e Lam Research.
+- Ottobre → novembre: 9 titoli su 10 restano nei Top 10; Applied Materials viene sostituita da Royal Bank of Canada.
+
+Questa è una prima validazione di rotazione e pesi della fascia più importante, **non** una ricostruzione dell'intero indice: i factsheet pubblici mostrano i Top 10, non tutti i 347/350 componenti. La pagina distingue esplicitamente le assenze dal Top 10 dalle uscite effettive dall'indice.
+
+### Disponibilità dello storico completo
+
+La documentazione MSCI descrive il servizio Constituent History come dataset storico ampio, ma è un prodotto su licenza; l'Index API permette di richiedere i componenti storici solo nei limiti dei diritti concessi al cliente. Non va quindi simulata una disponibilità pubblica di tutti i componenti storici. Per il fondo IWMO, la pagina iShares mostra invece date storiche selezionabili (tra cui 31 dicembre 2025 e 30 settembre 2026). Il vecchio endpoint AJAX provato dal workflow restituisce HTML, non i dati storici. È stato quindi aggiunto un tentativo sul nuovo endpoint documentale BlackRock (`get-fund-document`) per il workbook storico; il risultato deve essere verificato dal log e dalla presenza del file `holdings/snapshots/20251231.json`.
+
+Fonti: MSCI factsheet 30 aprile 2026 (`https://www.msci.com/documents/10199/255599/msci-world-momentum-index-usd-gross.pdf`); MSCI factsheet 30 ottobre 2026 (`https://www.msci.com/documents/10199/904e031c-94e4-4dbc-a314-7c373446dffa`); MSCI index page (`https://www.msci.com/indexes/index/703755/msci-world-momentum-index`); MSCI Constituent History (`https://www.msci.com/www/product-documentation/msci-constituent-history/0163808536`).
