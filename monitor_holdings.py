@@ -6,8 +6,8 @@ from pathlib import Path
 import requests
 
 URLS=[
- "https://www.ishares.com/uk/individual/en/products/270051/ishares-msci-world-momentum-factor-ucits-etf-iwmo/latest-holdings.csv",
- "https://www.blackrock.com/uk/individual/en/products/270051/ishares-msci-world-momentum-factor-ucits-etf-iwmo/latest-holdings.csv",
+ "https://www.ishares.com/uk/individual/en/products/270051/ishares-msci-world-momentum-factor-ucits-etf/latest-holdings.csv",
+ "https://www.blackrock.com/uk/individual/en/products/270051/ishares-msci-world-momentum-factor-ucits-etf/latest-holdings.csv",
 ]
 API_URL="https://www.ishares.com/varnish-api/blk-one01-product-data/product-data/api/v2/get-product-data"
 HEADERS={"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131 Safari/537.36","Accept":"text/csv,application/json,*/*","Referer":"https://www.ishares.com/uk/individual/en/products/270051/ishares-msci-world-momentum-factor-ucits-etf-iwmo"}
