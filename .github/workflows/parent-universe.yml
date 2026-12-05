@@ -1,0 +1,41 @@
+name: IWMO MSCI World Parent Proxy
+on:
+  schedule:
+    - cron: "35 10 * * 1-5"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "parent_universe.py"
+      - ".github/workflows/parent-universe.yml"
+permissions:
+  contents: write
+concurrency:
+  group: iwmo-parent-universe
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: pip install requests pandas yfinance
+      - name: Sync with main
+        run: git pull --rebase origin main
+      - name: Build MSCI World parent proxy and momentum model
+        run: python parent_universe.py
+      - name: Commit parent universe data
+        run: |
+          git config user.name "IWMO Parent Proxy Bot"
+          git config user.email "iwmo-parent-proxy@noreply.github.com"
+          git add holdings/parent_universe.json holdings/parent_universe.csv
+          git diff --staged --quiet || git commit -m "Update MSCI World parent proxy model"
+          for attempt in 1 2 3; do
+            if git push; then exit 0; fi
+            git pull --rebase -X ours origin main
+          done
+          echo "Unable to push parent proxy data"
+          exit 1
