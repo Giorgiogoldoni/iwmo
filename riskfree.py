@@ -69,20 +69,18 @@ def risk_free_for_location(location, rates, as_of):
     t=pd.Timestamp(as_of)
     end=t-pd.DateOffset(months=1)
     starts={6:t-pd.DateOffset(months=7),12:t-pd.DateOffset(months=13)}
-    rfs={}
+    rfs={};avgs={};statuses={}
     for horizon,start in starts.items():
         window=series[(series.index>start)&(series.index<=end)]
         min_obs=3 if horizon==6 else 6
         if len(window)<min_obs:
-            rfs[horizon]=0.0
-            status="insufficient_history"
+            rfs[horizon]=0.0;avgs[horizon]=None;statuses[horizon]="insufficient_history"
         else:
             avg=float(window.mean())/100.0
-            # Convert annualized short-term rate into a cumulative risk-free return
-            # over the same 6- or 12-month momentum horizon.
             rfs[horizon]=((1.0+avg)**(horizon/12.0))-1.0
-            status="ok"
+            avgs[horizon]=avg*100.0;statuses[horizon]="ok"
+    status="ok" if all(v=="ok" for v in statuses.values()) else ("partial" if any(v=="ok" for v in statuses.values()) else "insufficient_history")
     return {"rf_6m":rfs[6],"rf_12m":rfs[12],"country":country,
             "series_id":sid,"series_label":label,"status":status,"source_type":kind,
-            "avg_rate_6m_annual_pct":float(series[(series.index>starts[6])&(series.index<=end)].mean()),
-            "avg_rate_12m_annual_pct":float(series[(series.index>starts[12])&(series.index<=end)].mean())}
+            "avg_rate_6m_annual_pct":avgs[6],"avg_rate_12m_annual_pct":avgs[12],
+            "horizon_status":statuses}
