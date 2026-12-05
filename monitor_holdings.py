@@ -285,7 +285,7 @@ def write_workbook(snapshot,snapshots,mom):
  return out
 
 def fetch_historical_blackrock_20251231():
- """Fetch the official iShares holdings snapshot for 2025-12-31 using current and legacy endpoints."""
+ """Fetch official iShares historical holdings for 2025-12-31."""
  bases=[
   "https://www.ishares.com/uk/professionals/en/products/270051/ishares-edge-msci-world-momentum-factor-ucits-etf",
   "https://www.ishares.com/uk/professionals/en/products/270051/ishares-msci-world-momentum-factor-ucits-etf",
@@ -341,6 +341,49 @@ def fetch_historical_blackrock_20251231():
      attempts.append(("error",str(e),url,""))
  print("Historical endpoint diagnostics:",attempts[-12:])
  raise RuntimeError("No verifiable official iShares holdings response for 2025-12-31")
+
+ # New BlackRock document endpoint: historical holdings workbook (AJAX endpoints now return HTML).
+ try:
+  import pandas as pd
+  doc_url="https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document"
+  params={"appType":"PRODUCT_PAGE","appSubType":"ISHARES","targetSite":"uk-ishares",
+          "locale":"en_GB","portfolioId":"270051","userType":"individual",
+          "asOfDate":"20251231","component":"holdings"}
+  rr=requests.get(doc_url,params=params,headers=HEADERS,timeout=60)
+  print("Historical workbook endpoint:",rr.status_code,rr.headers.get("content-type"),len(rr.content),rr.url)
+  if rr.status_code==200 and rr.content.startswith(b"PK"):
+   book=pd.ExcelFile(io.BytesIO(rr.content))
+   print("Historical workbook sheets:",book.sheet_names)
+   for sheet in book.sheet_names:
+    raw_df=pd.read_excel(io.BytesIO(rr.content),sheet_name=sheet,header=None)
+    for header_row in range(min(20,len(raw_df))):
+     vals=[str(v).strip().lower() for v in raw_df.iloc[header_row].tolist()]
+     if any("issuer ticker" in v or v=="ticker" for v in vals) and any("weight" in v for v in vals):
+      df=pd.read_excel(io.BytesIO(rr.content),sheet_name=sheet,header=header_row).dropna(how="all")
+      cols={str(c).strip().lower():c for c in df.columns}
+      def col(*needles):
+       return next((v for k,v in cols.items() if any(n in k for n in needles)),None)
+      tc=col("issuer ticker","ticker"); nc=col("name","security name"); sc=col("sector")
+      ac=col("asset class"); wc=col("weight"); ic=col("isin")
+      if tc is None or wc is None: continue
+      rows=[]
+      for _,v in df.iterrows():
+       ticker=str(v.get(tc) or "").strip()
+       if not ticker or ticker.lower() in ("nan","total"): continue
+       try: weight=float(str(v.get(wc)).replace(",","").replace("%","").strip())
+       except Exception: weight=None
+       row={"ticker":ticker,"name":str(v.get(nc) or "").strip() if nc else "",
+            "sector":str(v.get(sc) or "").strip() if sc else "",
+            "asset_class":str(v.get(ac) or "").strip() if ac else "",
+            "isin":str(v.get(ic) or "").strip() if ic else "",
+            "weight_pct":weight,"Issuer Ticker":ticker,"Name":str(v.get(nc) or "").strip() if nc else "",
+            "Weight (%)":weight,"ISIN":str(v.get(ic) or "").strip() if ic else ""}
+       rows.append(row)
+      if len(rows)>=100:
+       print("Historical workbook holdings parsed:",sheet,len(rows))
+       return rows,rr.url,{"source":"BlackRock historical holdings workbook","sheet":sheet,"as_of_date":"2025-12-31"}
+ except Exception as e:
+  print("Historical workbook endpoint failed:",repr(e))
 
 def main():
  raw,url=get_csv()
