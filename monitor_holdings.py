@@ -417,23 +417,41 @@ def main():
   (SNAP/"20251231.json").write_text(json.dumps(baseline,ensure_ascii=False,indent=2))
   buf=io.StringIO();writer=csv.DictWriter(buf,fieldnames=list(old_holdings[0].keys()));writer.writeheader();writer.writerows(old_holdings)
   (RAW/"20251231.csv").write_text(buf.getvalue(),encoding="utf-8")
-  oldmap={key(x):x for x in old_holdings};newmap={key(x):x for x in holdings}
-  common=oldmap.keys() & newmap.keys()
-  old_only=oldmap.keys()-newmap.keys();new_only=newmap.keys()-oldmap.keys()
-  retained_weight=sum(pct(newmap[k]) for k in common)
-  entrant_weight=sum(pct(newmap[k]) for k in new_only)
-  old_weight=sum(pct(oldmap[k]) for k in old_only)
+  def norm_ticker(r):
+   return "".join(ch for ch in str(r.get("ticker") or "").upper() if ch.isalnum())
+  def norm_name(r):
+   return "".join(ch for ch in str(r.get("name") or "").upper() if ch.isalnum())
+  new_isin={str(x.get("isin") or "").upper():x for x in holdings if x.get("isin")}
+  new_ticker={norm_ticker(x):x for x in holdings if norm_ticker(x)}
+  new_name={norm_name(x):x for x in holdings if norm_name(x)}
+  used_new=set();used_old=set();pairs=[];match_methods={"isin":0,"ticker":0,"name":0}
+  for old_row in old_holdings:
+   isin=str(old_row.get("isin") or "").upper()
+   match=new_isin.get(isin) if isin else None
+   method="isin" if match else None
+   if match is None:
+    match=new_ticker.get(norm_ticker(old_row));method="ticker" if match else None
+   if match is None:
+    match=new_name.get(norm_name(old_row));method="name" if match else None
+   if match is not None and id(match) not in used_new:
+    pairs.append((old_row,match));used_old.add(id(old_row));used_new.add(id(match));match_methods[method]+=1
+  old_only=[x for x in old_holdings if id(x) not in used_old]
+  new_only=[x for x in holdings if id(x) not in used_new]
+  retained_weight=sum(pct(new_row) for _,new_row in pairs)
+  entrant_weight=sum(pct(x) for x in new_only)
+  old_weight=sum(pct(x) for x in old_only)
   baseline_comparison={
    "baseline_date":"2025-12-31","current_date":now.date().isoformat(),
-   "baseline_source":"official_iShares_BlackRock","matching_key":"ISIN (ticker/name fallback only if ISIN missing)",
+   "baseline_source":"official_iShares_BlackRock","matching_key":"ISIN when available; ticker fallback because historical CSV omits ISIN; normalized name as last fallback",
+   "match_methods":match_methods,
    "baseline_holdings":len(old_holdings),"current_holdings":len(holdings),
-   "retained_count":len(common),"exited_count":len(old_only),"new_entry_count":len(new_only),
+   "retained_count":len(pairs),"exited_count":len(old_only),"new_entry_count":len(new_only),
    "current_weight_in_retained_pct":round(retained_weight,4),
    "current_weight_in_new_entries_pct":round(entrant_weight,4),
    "baseline_weight_in_exited_holdings_pct":round(old_weight,4),
-   "retained":[{"ticker":newmap[k].get("ticker"),"name":newmap[k].get("name"),"isin":newmap[k].get("isin"),"old_weight_pct":pct(oldmap[k]),"current_weight_pct":pct(newmap[k]),"delta_pp":round(pct(newmap[k])-pct(oldmap[k]),4)} for k in common],
-   "exited":[{"ticker":oldmap[k].get("ticker"),"name":oldmap[k].get("name"),"isin":oldmap[k].get("isin"),"old_weight_pct":pct(oldmap[k])} for k in old_only],
-   "new_entries":[{"ticker":newmap[k].get("ticker"),"name":newmap[k].get("name"),"isin":newmap[k].get("isin"),"current_weight_pct":pct(newmap[k])} for k in new_only]
+   "retained":[{"ticker":new_row.get("ticker"),"name":new_row.get("name"),"isin":new_row.get("isin"),"old_weight_pct":pct(old_row),"current_weight_pct":pct(new_row),"delta_pp":round(pct(new_row)-pct(old_row),4),"match_method":("isin" if old_row.get("isin") and old_row.get("isin")==new_row.get("isin") else "ticker/name fallback")} for old_row,new_row in pairs],
+   "exited":[{"ticker":x.get("ticker"),"name":x.get("name"),"isin":x.get("isin"),"old_weight_pct":pct(x)} for x in old_only],
+   "new_entries":[{"ticker":x.get("ticker"),"name":x.get("name"),"isin":x.get("isin"),"current_weight_pct":pct(x)} for x in new_only]
   }
   baseline_comparison["retained"].sort(key=lambda x:x["current_weight_pct"],reverse=True)
   baseline_comparison["exited"].sort(key=lambda x:x["old_weight_pct"],reverse=True)
