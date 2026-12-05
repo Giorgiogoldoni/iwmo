@@ -126,7 +126,7 @@ Il confronto è stato ricalcolato sul JSON pubblicato in `holdings/asia_quotes.j
 - **Conteggio Giappone:** 501 titoli nel paniere acquisito, 494 con storico almeno triennale e 65 match IWMO con score disponibile. Il precedente conteggio di 66 match era superato: per questo snapshot il valore corretto è 65.
 - **Cina A-shares:** resta fuori dal confronto di ammissibilità perché mercato emergente; il numero zero non è un risultato del ranking ma un'esclusione di perimetro deliberata.
 
-La pagina `asia.html` ora mostra l'audit per mercato e la colonna Rank proxy nella tabella titoli. La tabella usa gli stessi dati del JSON e calcola recall, precision e Spearman lato browser. L'aggiornamento HTML è stato committato; il deploy Pages non è stato ancora confermato da un run associato al commit.
+La pagina `asia.html` ora mostra l'audit per mercato e la colonna Rank proxy nella tabella titoli. La tabella usa gli stessi dati del JSON e calcola recall, precision e Spearman lato browser. L'aggiornamento HTML è stato committato e il deploy Pages è stato successivamente verificato con esito positivo; i run sono consultabili nella cronologia GitHub Actions.
 
 
 ## Estensione quantitativa AZIONARIO — Europa, USA e Italia
