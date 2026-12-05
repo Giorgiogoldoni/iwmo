@@ -2,7 +2,7 @@
 **Data:** 5 dicembre 2026  
 **Data indice di riferimento:** 30 novembre 2026 (benchmark ufficiale consultato)  
 **Fonte holdings IWMO:** snapshot BlackRock del 5 dicembre 2026  
-**Data prezzi del modello Parent:** fino al 5 novembre 2026 (quindi proxy aggiornato al 5 dicembre, non una ricostruzione perfettamente point-in-time al 30 novembre)  
+**Data prezzi del modello Parent:** prezzi locali fino al 30 ottobre 2026 circa, coerenti con il mese di esclusione previsto dal calcolo al review del 30 novembre; snapshot holdings Parent SWDA al 30 novembre 2026  
 **Fonte proxy Parent:** SWDA, snapshot corrente  
 **Stato:** modello indipendente; non replica ufficiale MSCI.
 
@@ -10,7 +10,7 @@
 
 La nota preliminare `MOMENTUM_WEIGHT_AUDIT_20261205.md` misurava la correlazione tra il momentum calcolato sui soli titoli IWMO correnti e i pesi del fondo. Il risultato (+0,133) non era una verifica adeguata della metodologia MSCI: il paniere era già selezionato e mancava il Parent Index. Non va interpretato come prova che il momentum abbia poca influenza sui pesi dell'indice.
 
-La metodologia MSCI è cambiata nel luglio/agosto 2025: la revisione è trimestrale e introduce l'implementazione parziale del turnover. Il peso pro-forma deriva dal peso di capitalizzazione nel Parent Index moltiplicato per il Momentum Score; la documentazione di prodotto/filing consultata descrive un limite del 5% per emittente e un buffer del 50% sulla variazione di peso. Le regole di mantenimento riducono il turnover: non basta ordinare i titoli correnti e prendere meccanicamente i primi N.
+La metodologia MSCI è cambiata nel luglio/agosto 2025: la revisione è trimestrale e introduce l'implementazione parziale del turnover. Il peso pro-forma deriva dal peso di capitalizzazione nel Parent Index moltiplicato per il Momentum Score; la documentazione di prodotto/filing consultata descrive un limite del 5% per emittente e un buffer del 50% sulla variazione di peso. Nel modello il cap è applicato come assunzione operativa; l'identificazione dell'emittente è inferita dai nomi normalizzati e non da un anagrafico ufficiale MSCI. Le regole di mantenimento riducono il turnover: non basta ordinare i titoli correnti e prendere meccanicamente i primi N.
 
 ## 2. Formula MSCI da ricostruire
 
@@ -32,8 +32,8 @@ Il workflow GitHub Actions `IWMO November 2026 Review Reconstruction` è termina
 | Metrica | Risultato |
 |---|---:|
 | Azioni Parent proxy | 1.211 |
-| Prezzi/momentum validi | 1.129 |
-| Copertura tassi risk-free | 96,10% del peso Parent (0,75% senza mapping) |
+| Prezzi/momentum validi | 1.128 |
+| Copertura tassi risk-free | 95,73% del peso Parent coperto; 0,75% senza mapping |
 | Componenti IWMO effettivi | 351 |
 | Componenti precedenti IWMO | 349 |
 | Componenti precedenti mantenuti nel buffer | 253 |
@@ -46,11 +46,11 @@ Il workflow GitHub Actions `IWMO November 2026 Review Reconstruction` è termina
 
 | Variante | Correlazione pesi vs IWMO | MAE (punti %) | RMSE (punti %) | Top-10 in comune |
 |---|---:|---:|---:|---:|
-| Selezione pura per ranking | 0,679 | 0,133 | 0,704 | 7/10 |
-| Ranking + buffer | 0,681 | 0,127 | 0,703 | 7/10 |
+| Selezione pura per ranking | 0,904 | 0,105 | 0,267 | 7/10 |
+| Ranking + buffer | 0,905 | 0,100 | 0,262 | 7/10 |
 | Ranking + buffer + turnover parziale 50% | **0,977** | **0,038** | **0,124** | **9/10** |
 
-La variante con turnover parziale migliora nettamente la corrispondenza dei pesi: correlazione +0,296 rispetto al solo buffer e MAE ridotto da 0,127 a 0,038 punti percentuali. È una prova empirica forte che il mantenimento dei pesi precedenti è essenziale per spiegare l'ETF, anche se il precedente portafoglio dell'ETF è solo un proxy dei pesi ufficiali dell'indice. I risultati qui riportati sono quelli del run completato con successo il 5 dicembre alle 20:00 UTC.
+La variante con turnover parziale migliora nettamente la corrispondenza dei pesi: correlazione +0,071 rispetto al solo buffer e MAE ridotto da 0,100 a 0,038 punti percentuali. È una prova empirica forte che il mantenimento dei pesi precedenti è essenziale per spiegare l'ETF, anche se il precedente portafoglio dell'ETF è solo un proxy dei pesi ufficiali dell'indice. I risultati qui riportati sono quelli del run completato con successo il 5 dicembre alle 20:00 UTC.
 
 ### Verifica separata contro la composizione ufficiale MSCI
 
@@ -75,7 +75,7 @@ Fonte: [MSCI World Momentum Index — composizione al 30 novembre 2026](https://
 
 Top-10 overlap: **9 su 10** rispetto ai primi dieci pesi IWMO. Le stime principali si avvicinano sensibilmente ai pesi effettivi: AAPL 2,87% contro 2,78%; MU 5,00% contro 5,23%; AMD 4,37% contro 4,11%. Resta comunque una ricostruzione dell'ETF, non una replica ufficiale dei pesi MSCI.
 
-## 4. Test indipendente già disponibile nel repository
+## 6. Test indipendente già disponibile nel repository
 
 Il file `holdings/parent_universe.json` contiene una ricostruzione SWDA-come-proxy, basata su 1.214 azioni del Parent investibile; prezzi/momentum disponibili per 1.130. Non è il file ufficiale MSCI e non va presentato come tale. Inoltre, il modello corrente usa prezzi con data momentum massima 5 novembre: il confronto con la fotografia MSCI al 30 novembre è indicativo e non perfettamente sincronizzato.
 
@@ -95,39 +95,35 @@ Questa è una verifica molto più informativa del semplice confronto momentum/pe
 
 **Ma attenzione:** il confronto è con i pesi dell'ETF IWMO, non con i pesi ufficiali completi dell'indice MSCI. Il fondo può usare replica ottimizzata, avere liquidità/derivati e presentare differenze di data e tracking. I 316 abbinamenti non certificano la correttezza dei 347 componenti ufficiali.
 
-## 4. Controllo dei primi dieci
+## 4. Controllo dei primi dieci — modello storico aggiornato
 
-Top 10 del modello esplorativo con buffer: AAPL, LLY, MU, V, BRK B, JNJ, MA, XOM, ABBV, AMD.
+Il modello storico con turnover parziale condivide **7/10** titoli con i primi dieci ufficiali MSCI al 30 novembre (MU, AMD, JNJ, XOM, ASML, INTC, CSCO) e **9/10** con i primi dieci pesi del fondo IWMO osservati il 5 dicembre. Il confronto con il fondo è più alto perché la ricostruzione usa gli holdings IWMO precedenti come proxy del buffer: non è una validazione indipendente del benchmark.
 
-Top 10 ufficiale MSCI World Momentum al 30 novembre 2026: MU, AMD, JNJ, GOOGL, XOM, ASML, GOOG, CSCO, INTC, RY.
+La lista ufficiale MSCI resta il controllo esterno più importante; per validare i pesi completi occorrono le constituent weights ufficiali e non soltanto i primi dieci.
 
-Sovrapposizione: **4 su 10**. È il punto debole del modello: la distribuzione complessiva dei pesi sulle posizioni abbinate è ragionevole, ma il ranking dei maggiori pesi non replica perfettamente la fotografia ufficiale dell'indice. I titoli in comune sono MU, AMD, JNJ e XOM.
-
-Per confronto, i primi dieci pesi del fondo IWMO al 5 dicembre sono MU, AMD, XOM, JNJ, AAPL, LLY, ASML, CSCO, PANW e MRK. Il modello ha 6 titoli in comune con questa lista. Non confondere questa sovrapposizione con la validazione del benchmark MSCI.
-
-## 5. Cosa spiega i pesi
+## 7. Cosa spiega i pesi
 
 Il risultato storico di novembre sostiene una struttura a più stadi, non una semplice ponderazione per momentum:
 
 1. Il Momentum Score influenza la selezione e il tilt.
 2. La capitalizzazione flottante del Parent determina la base dimensionale.
-3. I limiti per emittente vanno applicati soltanto quando previsti per la specifica famiglia d'indici; non assumere automaticamente il cap 5% per MSCI World Momentum.
+3. Il modello applica il cap del 5% per emittente descritto nel filing del prodotto; la ricostruzione del raggruppamento emittente resta approssimata perché usa nomi normalizzati.
 4. I buffer di ranking e il turnover parziale mantengono parte delle posizioni e dei pesi precedenti.
-5. La replica effettiva del fondo può differire dall'indice.
+5. La replica effettiva del fondo può differire dall'indice e può mostrare pesi ETF superiori al cap teorico dell'indice per effetto di campionamento e differenze di data/composizione.
 
 Esempi del modello storico con turnover parziale rispetto al fondo: AAPL 2,87% stimato contro 2,78% IWMO; MU 5,00% contro 5,23%; AMD 4,37% contro 4,11%; JNJ 3,03% contro 3,13%. Le differenze maggiori sono un invito a migliorare il Parent proxy e la ricostruzione del buffer, non a intervenire sui pesi reali.
 
-## 6. Limiti e prossime verifiche
+## 8. Limiti e prossime verifiche
 
 - SWDA è un proxy investibile, non il file completo dei componenti e dei pesi float-adjusted MSCI World.
-- Il modello Parent corrente arriva al 5 novembre nei dati prezzo; non è sincronizzato esattamente con il benchmark MSCI al 30 novembre.
+- Il calcolo momentum usa prezzi fino al mese precedente al review; il Parent è uno snapshot SWDA proxy e non i dati ufficiali float-adjusted MSCI.
 - Il modello `parent_universe.py` non sottrae i tassi risk-free locali e non implementa il 50% di turnover parziale.
 - Il buffer usa i componenti IWMO correnti come proxy dei precedenti componenti dell'indice; non è il vero elenco ufficiale MSCI al review precedente.
-- La copertura prezzi e il mapping Yahoo vanno verificati, soprattutto per share class e listing multipli.
+- La copertura prezzi è di 1.128 su 1.211 titoli; il mapping Yahoo va ancora verificato, soprattutto per share class e listing multipli. I tassi risk-free coprono il 95,73% del peso Parent; per Giappone, Svizzera e Australia sono usate serie proxy.
 - Il confronto pesi fondo/modello è cross-sectional e non è un backtest storico né una prova di causalità.
-- La ricostruzione `review_nov2026.py` è stata eseguita con successo; il matching ticker/nome è stato corretto. Restano da verificare il mapping delle share class, il peso AAPL anomalo, i pesi flottanti Parent e il confronto con le constituent weights ufficiali MSCI.
+- La ricostruzione `review_nov2026.py` è stata eseguita con successo; il matching ISIN/ticker/nome è stato corretto. Restano da verificare il mapping delle share class, il raggruppamento degli emittenti per il cap, i pesi flottanti Parent e il confronto con le constituent weights ufficiali MSCI.
 
-## 7. Decisione operativa
+## 9. Decisione operativa
 
 Nessuna modifica ai pesi IWMO o ai portafogli dell'utente. Il lavoro prosegue sulla ricostruzione storica review-by-review, usando le formule MSCI correnti e tenendo distinti:
 - selezione dell'indice;
