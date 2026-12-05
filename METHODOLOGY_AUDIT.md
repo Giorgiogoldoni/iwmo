@@ -96,3 +96,34 @@ La pagina pubblica è `candidates.html`; il file dati completo è `holdings/azio
 ### Limiti che restano
 
 Questo radar è intenzionalmente chiamato **Momentum proxy AZIONARIO** e non è una replica MSCI. Gli storici AZIONARIO disponibili sono circa 1,5 anni, non i 3 anni settimanali richiesti dalla metodologia MSCI; non sono applicati tassi risk-free locali, pesi del Parent Index, regole MSCI di eleggibilità, buffer, limiti per emittente o appartenenza storica. L'universo EU/IT/US non copre il mondo: mancano in particolare mercati come Canada e Giappone. La watchlist italiana include società di dimensione inferiore all'universo tipico MSCI World ed è quindi separata dal ranking Europa+USA. La presenza in cima al radar segnala forza relativa nel campione AZIONARIO, non una probabile inclusione certa in IWMO. I titoli non presenti nell'ETF non vanno interpretati come esclusioni MSCI.
+
+
+## Audit quantitativo Asia / Nasdaq — snapshot 5 dicembre 2026
+
+Il confronto è stato ricalcolato sul JSON pubblicato in `holdings/asia_quotes.json`, con snapshot IWMO BlackRock del 5 dicembre 2026. Si considerano solo titoli con score proxy disponibile; le corrispondenze sono match con le partecipazioni IWMO correnti, non membership storica MSCI.
+
+| Mercato | Universo con score | Match IWMO | Rank mediano dei match | Top 10% recall / precision | Top 20% recall / precision | Top 30% recall / precision | Spearman score/peso |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Australia | 188 | 6 | 15,5 | 50,0% / 15,8% | 83,3% / 13,2% | 100,0% / 10,5% | -0,200 |
+| Hong Kong | 86 | 3 | 8 | 100,0% / 33,3% | 100,0% / 16,7% | 100,0% / 11,5% | +0,500 |
+| Giappone | 494 | 65 | 104 | 26,2% / 34,0% | 47,7% / 31,3% | 76,9% / 33,6% | +0,102 |
+| Nasdaq 100 | 96 | 33 | 19 | 30,3% / 100,0% | 54,5% / 90,0% | 69,7% / 79,3% | -0,055 |
+| Cina A-shares | 297 | 0 | n.a. | n.a. / 0,0% | n.a. / 0,0% | n.a. / 0,0% | n.a. |
+
+**Definizioni:** recall = quota di tutti i match IWMO intercettata nel gruppo top; precision = quota di titoli IWMO presenti nel gruppo top. Il rank 1 è il migliore. Spearman misura la correlazione tra score proxy e peso IWMO soltanto per i match del mercato. Per Hong Kong e Australia il campione di match è troppo piccolo per trarre conclusioni robuste; i pesi IWMO dipendono inoltre dai pesi del Parent Index e dai vincoli di replica, non dal solo momentum.
+
+### Interpretazione
+
+- **Nasdaq 100:** sovrapposizione elevata nei primi ranghi: i primi 10 titoli del campione sono tutti presenti in IWMO e 18 dei primi 20 sono presenti. È un segnale descrittivo interessante, ma il Nasdaq 100 non è l'universo Parent MSCI World e non consente di inferire la regola di selezione globale.
+- **Giappone:** il proxy arricchisce il gruppo IWMO rispetto alla frequenza di base, ma il rank mediano dei match è 104 su 494. Il momentum proxy da solo non ricostruisce le partecipazioni.
+- **Australia e Hong Kong:** risultati promettenti ma campioni troppo piccoli e matching/coverage non sufficienti per validare una regola.
+- **Correlazioni score/peso prossime a zero:** il punteggio proxy non spiega il peso finale IWMO. Questo è coerente con il fatto che il peso combina momentum, peso del Parent Index e regole di costruzione/ottimizzazione.
+
+### Controlli di qualità e anomalie
+
+- **MRNA:** il rendimento a 12 mesi del dataset (+937,25%) è estremo, ma non è stato classificato come errore automatico. Le serie storiche pubbliche riportano un prezzo di chiusura di circa 30 USD a fine 2025 e 253,34 USD il 4 dicembre 2026; il movimento è quindi un outlier di mercato effettivo, non una semplice anomalia di parsing. Va mantenuto con un flag di outlier e monitorato, non corretto manualmente. Fonti: [Yahoo Finance – storico MRNA](https://finance.yahoo.com/quote/MRNA/history/) e [Macrotrends – storico Moderna](https://www.macrotrends.net/stocks/charts/MRNA/moderna/stock-price-history).
+- **Giappone / TOPIX 500:** il CSV terzo usato dal radar produce 501 righe/titoli, mentre la scheda ufficiale JPX del 30 settembre 2026 riporta 493 componenti. Le date e la costruzione delle liste non sono identiche; il divario di 8 titoli resta da riconciliare prima di considerare il paniere un universo completo. Fonti: [scheda ufficiale JPX TOPIX 500, 30 settembre 2026](https://www.jpx.co.jp/english/markets/indices/factsheets/files/e_002_1_05_fac2_size_TOPIX500.pdf) e [revisione JPX del 7 ottobre 2026](https://www.jpx.co.jp/english/news/6030/20261007-01.html).
+- **Conteggio Giappone:** 501 titoli nel paniere acquisito, 494 con storico almeno triennale e 65 match IWMO con score disponibile. Il precedente conteggio di 66 match era superato: per questo snapshot il valore corretto è 65.
+- **Cina A-shares:** resta fuori dal confronto di ammissibilità perché mercato emergente; il numero zero non è un risultato del ranking ma un'esclusione di perimetro deliberata.
+
+La pagina `asia.html` ora mostra l'audit per mercato e la colonna Rank proxy nella tabella titoli. La tabella usa gli stessi dati del JSON e calcola recall, precision e Spearman lato browser. L'aggiornamento HTML è stato committato; il deploy Pages non è stato ancora confermato da un run associato al commit.
