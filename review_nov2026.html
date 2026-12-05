@@ -29,7 +29,7 @@ table{width:100%;border-collapse:collapse;font-size:12px}th,td{padding:7px 6px;b
 </div></main>
 <script>
 (async()=>{
- const data=await fetch('holdings/review_nov2026.json').then(r=>{if(!r.ok)throw new Error('Dati storici non ancora pubblicati');return r.json()});
+ const data=await fetch('holdings/review_nov2026.json').then(r=>{if(!r.ok)throw new Error('Dati storici non ancora pubblicati');return r.json()});if(data.price_basis!=='unadjusted_local_close_auto_adjust_false')throw new Error('I risultati precedenti sono in revisione: attendere il ricalcolo con prezzi di chiusura non rettificati secondo la metodologia MSCI.');
  const m=data.metrics, p=m.pure_selection, b=m.rank_buffer_selection, t=m.rank_buffer_plus_partial_turnover_50;
  const fmt=(v,d=2)=>v==null||!Number.isFinite(Number(v))?'—':Number(v).toFixed(d);
  document.getElementById('status').style.display='none';document.getElementById('content').style.display='block';
