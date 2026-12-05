@@ -29,6 +29,10 @@ def norm_name(value):
     return s
 
 
+def ticker_full(value):
+    return re.sub(r"[^A-Z0-9]", "", (value or "").upper())
+
+
 def ticker_key(value):
     return re.sub(r"[^A-Z0-9]", "", (value or "").upper().split(".")[0])
 
@@ -76,9 +80,6 @@ def metrics(pairs):
     p6, p12 = closes[-148], closes[-274]
     r6, r12 = end / p6 - 1, end / p12 - 1
     # Weekly Friday closes; available history is about 1.5 years, not MSCI's 3 years.
-    weekly = {}
-    for d, c in pairs:
-        weekly[d[:10]] = c
     # Use every fifth trading close as a transparent weekly approximation.
     wk = [closes[i] for i in range(max(0, len(closes) - 262), len(closes), 5)]
     rets = [wk[i] / wk[i - 1] - 1 for i in range(1, len(wk)) if wk[i - 1] > 0]
@@ -124,12 +125,16 @@ def main():
     held_names = [(norm_name(h.get("name") or h.get("Name")), ticker_key(h.get("ticker") or h.get("Issuer Ticker"))) for h in holdings]
 
     def match(row):
-        nm, tk = norm_name(row.get("nome")), ticker_key(row.get("ticker"))
-        for hn, ht in held_names:
+        nm = norm_name(row.get("nome"))
+        tf = ticker_full(row.get("ticker"))
+        tk = ticker_key(row.get("ticker"))
+        for holding in holdings:
+            hn = norm_name(holding.get("name") or holding.get("Name"))
+            htf = ticker_full(holding.get("ticker") or holding.get("Issuer Ticker"))
+            if tf and htf and tf == htf:
+                return "ticker_exact"
             if nm and hn and nm == hn:
                 return "name_exact"
-            if tk and ht and tk == ht:
-                return "ticker_exact"
         # Ticker-base matches are accepted only with a strong name similarity.
         best = 0.0
         for hn, ht in held_names:
