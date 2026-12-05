@@ -301,6 +301,8 @@ def main():
         if item.get("isin"):
             isin_by_tn[normalized_name(item.get("ticker"))+"|"+normalized_name(item.get("name"))]=str(item.get("isin")).strip().upper()
     for item in previous_eq:
+        if not item.get("isin"):
+            item["isin"]=isin_by_tn.get(normalized_name(item.get("ticker"))+"|"+normalized_name(item.get("name")),"")
         if item.get("isin"):
             isin_by_tn[normalized_name(item.get("ticker"))+"|"+normalized_name(item.get("name"))]=str(item.get("isin")).strip().upper()
     for item in actual_eq:
