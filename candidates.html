@@ -34,7 +34,7 @@ a{color:var(--blue)}
  <div class="label">Cerca e filtra i candidati</div>
  <div class="controls">
   <input id="q" placeholder="Ticker o società">
-  <select id="region"><option value="">Tutte le aree</option><option value="US">USA</option><option value="EU">Europa</option><option value="IT">Italia</option></select>
+  <select id="region"><option value="CORE">Europa + USA · universo principale</option><option value="IT">Italia · universo esteso</option></select>
   <select id="sector"><option value="">Tutti i settori</option></select>
   <select id="sort"><option value="rank">Momentum proxy ↓</option><option value="r6">Rendimento 6m ↓</option><option value="r12">Rendimento 12m ↓</option><option value="azscore">Score AZIONARIO ↓</option></select>
  </div>
@@ -43,7 +43,7 @@ a{color:var(--blue)}
 <p class="small" id="method"></p>
 </main>
 <script>
-let data,rows=[];
+let data,rows=[],coreRows=[],italyRows=[];
 const fmt=(v,d=2)=>v==null?"—":Number(v).toLocaleString("it-IT",{minimumFractionDigits:d,maximumFractionDigits:d});
 function render(){
  const q=document.getElementById("q").value.toLowerCase(),reg=document.getElementById("region").value,sec=document.getElementById("sector").value,sort=document.getElementById("sort").value;
@@ -56,7 +56,7 @@ fetch("./holdings/azionario_candidates.json").then(r=>{if(!r.ok)throw Error("HTT
  document.getElementById("kpis").innerHTML=k.map(x=>"<div class='card'><div class='label'>"+x[0]+"</div><div class='value'>"+x[1]+"</div></div>").join("");
  const sectors=[...new Set(rows.map(x=>x.sector).filter(Boolean))].sort();document.getElementById("sector").innerHTML='<option value="">Tutti i settori</option>'+sectors.map(x=>'<option>'+x+'</option>').join("");
  document.getElementById("method").textContent="AZIONARIO aggiornato: "+(d.azionario_generated_at||"—")+" · Snapshot IWMO: "+(d.iwmo_snapshot_at||"—")+" · Prezzi al: "+(rows[0]?.momentum?.price_asof||"—")+". "+d.method.description+" "+d.method.risk_adjustment+" "+d.method.limitations.join(" ");
- ["q","region","sector","sort"].forEach(id=>document.getElementById(id).addEventListener(id==="q"?"input":"change",render));render();
+ document.getElementById("q").addEventListener("input",render);document.getElementById("sector").addEventListener("change",render);document.getElementById("sort").addEventListener("change",render);document.getElementById("region").addEventListener("change",e=>{rows=e.target.value==="IT"?italyRows:coreRows;render()});render();
 }).catch(e=>{document.getElementById("rows").innerHTML="<tr><td colspan='11'>Dati candidati non ancora pubblicati. Avviare il workflow AZIONARIO candidate radar su GitHub Actions. "+e+"</td></tr>"});
 </script>
 </body></html>
