@@ -1373,7 +1373,7 @@
     "isin": "US00846U1016",
     "yahoo_symbol": "A",
     "weight_pct": 0.10392,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "SN",
@@ -2325,7 +2325,7 @@
     "isin": "NL0015002MS2",
     "yahoo_symbol": "MICC.AS",
     "weight_pct": 0.03445,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "partial_history"
   },
   {
     "ticker": "DAL",
