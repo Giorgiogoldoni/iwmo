@@ -80,7 +80,7 @@ def parse(text):
  if hidx is None: raise ValueError("CSV header missing")
  rows=[]
  for raw in csv.DictReader(io.StringIO("\n".join(lines[hidx:]))):
-  if not raw or not raw.get("Issuer Ticker"): continue
+  if not raw or not (raw.get("Issuer Ticker") or raw.get("Ticker") or raw.get("Symbol")): continue
   row={k:(v or "").strip().strip('"') for k,v in raw.items() if k}
   ticker=row.get("Issuer Ticker") or row.get("Ticker") or row.get("Symbol") or ""
   if ticker.lower().startswith(("total","fund")): continue
