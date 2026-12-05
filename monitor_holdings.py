@@ -284,6 +284,37 @@ def write_workbook(snapshot,snapshots,mom):
     ws.column_dimensions[letter].width=min(max(maxlen+2,12),38)
  return out
 
+def fetch_historical_blackrock_20251231():
+ """Fetch the official iShares holdings snapshot for 2025-12-31."""
+ url=("https://www.ishares.com/uk/individual/en/products/270051/"
+      "ishares-msci-world-momentum-factor-ucits-etf/1467271812596.ajax")
+ params={"fileType":"json","tab":"all","asOfDate":"20251231"}
+ r=requests.get(url,params=params,headers=HEADERS,timeout=60)
+ r.raise_for_status()
+ payload=r.json()
+ items=payload.get("aaData",[])
+ if len(items)<100:
+  raise RuntimeError(f"Historical iShares response has too few rows: {len(items)}")
+ fields=["Issuer Ticker","Name","Sector","Asset Class","Market Value","Weight (%)",
+         "Notional Value","Nominal","CUSIP","ISIN","SEDOL","Price","Location",
+         "Exchange","Market Currency","FX Rate","Maturity"]
+ rows=[]
+ for item in items:
+  if len(item)<17: continue
+  row={}
+  for i,name in enumerate(fields):
+   value=item[i]
+   if isinstance(value,dict): value=value.get("raw",value.get("formatted",""))
+   row[name]=value
+  row["ticker"]=str(row.get("Issuer Ticker") or "").strip()
+  row["name"]=str(row.get("Name") or "").strip()
+  row["isin"]=str(row.get("ISIN") or "").strip()
+  try: row["weight_pct"]=float(str(row.get("Weight (%)") or "").replace(",",""))
+  except Exception: row["weight_pct"]=None
+  rows.append(row)
+ if len(rows)<100: raise RuntimeError("Historical response could not be normalized")
+ return rows,url,payload
+
 def main():
  raw,url=get_csv()
  if not any(host in url.lower() for host in ("ishares.com","blackrock.com")):
@@ -292,6 +323,41 @@ def main():
  SNAP.mkdir(parents=True,exist_ok=True);RAW.mkdir(parents=True,exist_ok=True)
  (RAW/f"{stamp}.csv").write_text(raw,encoding="utf-8")
  snapshot={"downloaded_at":now.isoformat(),"source_url":url,"source_status":"official_blackrock","ticker":"IWMO","isin":"IE00BP3QZ825","count":len(holdings),"holdings":holdings}
+ # Independently retrieve the exact official year-end baseline requested for the audit.
+ baseline=None
+ try:
+  old_holdings,old_url,old_payload=fetch_historical_blackrock_20251231()
+  baseline={"as_of_date":"2025-12-31","downloaded_at":now.isoformat(),"source_url":old_url,
+            "source_status":"official_blackrock_historical","ticker":"IWMO","isin":"IE00BP3QZ825",
+            "count":len(old_holdings),"holdings":old_holdings}
+  (SNAP/"20251231.json").write_text(json.dumps(baseline,ensure_ascii=False,indent=2))
+  buf=io.StringIO();writer=csv.DictWriter(buf,fieldnames=list(old_holdings[0].keys()));writer.writeheader();writer.writerows(old_holdings)
+  (RAW/"20251231.csv").write_text(buf.getvalue(),encoding="utf-8")
+  oldmap={key(x):x for x in old_holdings};newmap={key(x):x for x in holdings}
+  common=oldmap.keys() & newmap.keys()
+  old_only=oldmap.keys()-newmap.keys();new_only=newmap.keys()-oldmap.keys()
+  retained_weight=sum(pct(newmap[k]) for k in common)
+  entrant_weight=sum(pct(newmap[k]) for k in new_only)
+  old_weight=sum(pct(oldmap[k]) for k in old_only)
+  baseline_comparison={
+   "baseline_date":"2025-12-31","current_date":now.date().isoformat(),
+   "baseline_source":"official_iShares_BlackRock","matching_key":"ISIN (ticker/name fallback only if ISIN missing)",
+   "baseline_holdings":len(old_holdings),"current_holdings":len(holdings),
+   "retained_count":len(common),"exited_count":len(old_only),"new_entry_count":len(new_only),
+   "current_weight_in_retained_pct":round(retained_weight,4),
+   "current_weight_in_new_entries_pct":round(entrant_weight,4),
+   "baseline_weight_in_exited_holdings_pct":round(old_weight,4),
+   "retained":[{"ticker":newmap[k].get("ticker"),"name":newmap[k].get("name"),"isin":newmap[k].get("isin"),"old_weight_pct":pct(oldmap[k]),"current_weight_pct":pct(newmap[k]),"delta_pp":round(pct(newmap[k])-pct(oldmap[k]),4)} for k in common],
+   "exited":[{"ticker":oldmap[k].get("ticker"),"name":oldmap[k].get("name"),"isin":oldmap[k].get("isin"),"old_weight_pct":pct(oldmap[k])} for k in old_only],
+   "new_entries":[{"ticker":newmap[k].get("ticker"),"name":newmap[k].get("name"),"isin":newmap[k].get("isin"),"current_weight_pct":pct(newmap[k])} for k in new_only]
+  }
+  baseline_comparison["retained"].sort(key=lambda x:x["current_weight_pct"],reverse=True)
+  baseline_comparison["exited"].sort(key=lambda x:x["old_weight_pct"],reverse=True)
+  baseline_comparison["new_entries"].sort(key=lambda x:x["current_weight_pct"],reverse=True)
+  snapshot["comparison_to_2025_12_31"]=baseline_comparison
+  print("Historical BlackRock baseline acquired: 2025-12-31",len(old_holdings),"holdings")
+ except Exception as e:
+  print("Historical BlackRock baseline acquisition failed:",repr(e))
  path=SNAP/f"{stamp}.json"
  # Compare only with the most recent prior snapshot explicitly verified as BlackRock/iShares.
  # Legacy snapshots without source_status (including Rebalix archives) are retained but never used as a baseline.
