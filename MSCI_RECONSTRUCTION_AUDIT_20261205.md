@@ -48,26 +48,26 @@ Il workflow GitHub Actions `IWMO November 2026 Review Reconstruction` è termina
 |---|---:|---:|---:|---:|
 | Selezione pura per ranking | 0,679 | 0,133 | 0,704 | 7/10 |
 | Ranking + buffer | 0,681 | 0,127 | 0,703 | 7/10 |
-| Ranking + buffer + turnover parziale 50% | **0,877** | **0,064** | **0,354** | **8/10** |
+| Ranking + buffer + turnover parziale 50% | **0,977** | **0,038** | **0,124** | **9/10** |
 
-La variante con turnover parziale migliora nettamente la corrispondenza dei pesi: correlazione +0,196 rispetto al solo buffer e MAE dimezzato circa. È una prova empirica forte che il mantenimento dei pesi precedenti è essenziale per spiegare l'ETF, anche se il precedente portafoglio dell'ETF è solo un proxy dei pesi ufficiali dell'indice.
+La variante con turnover parziale migliora nettamente la corrispondenza dei pesi: correlazione +0,296 rispetto al solo buffer e MAE ridotto da 0,127 a 0,038 punti percentuali. È una prova empirica forte che il mantenimento dei pesi precedenti è essenziale per spiegare l'ETF, anche se il precedente portafoglio dell'ETF è solo un proxy dei pesi ufficiali dell'indice. I risultati qui riportati sono quelli del run completato con successo il 5 dicembre alle 20:00 UTC.
 
 ### Principali titoli nel modello con turnover parziale
 
 | Titolo | Peso modello | Peso IWMO 5/12 |
 |---|---:|---:|
-| AAPL | 8,72% | 2,78% |
-| MU | 6,03% | 5,23% |
-| AMD | 4,27% | 4,11% |
-| JNJ | 2,91% | 3,13% |
-| XOM | 2,75% | 3,17% |
-| LLY | 2,49% | 2,77% |
-| ASML | 2,25% | 2,22% |
+| MU | 5,00% | 5,23% |
+| AMD | 4,37% | 4,11% |
+| JNJ | 3,03% | 3,13% |
+| AAPL | 2,87% | 2,78% |
+| XOM | 2,87% | 3,17% |
+| LLY | 2,73% | 2,77% |
+| ASML | 2,29% | 2,22% |
 | INTC | 2,17% | non presente |
-| CSCO | 1,74% | 1,96% |
-| AMAT | 1,54% | 1,25% |
+| CSCO | 1,79% | 1,96% |
+| PANW | 1,60% | 1,85% |
 
-Top-10 overlap: **8 su 10** rispetto ai primi dieci pesi IWMO. L'errore residuo più evidente è AAPL, sovrastimato di circa 5,94 punti percentuali: indica che la stima del peso Parent/float o l'applicazione del turnover/cap necessita ulteriore audit. Non usare il singolo peso AAPL come stima affidabile.
+Top-10 overlap: **9 su 10** rispetto ai primi dieci pesi IWMO. Le stime principali si avvicinano sensibilmente ai pesi effettivi: AAPL 2,87% contro 2,78%; MU 5,00% contro 5,23%; AMD 4,37% contro 4,11%. Resta comunque una ricostruzione dell'ETF, non una replica ufficiale dei pesi MSCI.
 
 ## 4. Test indipendente già disponibile nel repository
 
@@ -109,7 +109,7 @@ Il risultato storico di novembre sostiene una struttura a più stadi, non una se
 4. I buffer di ranking e il turnover parziale mantengono parte delle posizioni e dei pesi precedenti.
 5. La replica effettiva del fondo può differire dall'indice.
 
-Esempi del modello storico con turnover parziale rispetto al fondo: AAPL 8,72% stimato contro 2,78% IWMO; MU 6,03% contro 5,23%; AMD 4,27% contro 4,11%; JNJ 2,91% contro 3,13%. AAPL è un outlier da correggere, non una stima da accettare. Le differenze maggiori sono un invito a migliorare il Parent proxy e la ricostruzione del buffer, non a intervenire sui pesi reali.
+Esempi del modello storico con turnover parziale rispetto al fondo: AAPL 2,87% stimato contro 2,78% IWMO; MU 5,00% contro 5,23%; AMD 4,37% contro 4,11%; JNJ 3,03% contro 3,13%. Le differenze maggiori sono un invito a migliorare il Parent proxy e la ricostruzione del buffer, non a intervenire sui pesi reali.
 
 ## 6. Limiti e prossime verifiche
 
