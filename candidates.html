@@ -26,14 +26,14 @@ a{color:var(--blue)}
 </style>
 </head>
 <body>
-<header><h1>🔎 IWMO · Radar candidati AZIONARIO</h1><a href="./holdings/azionario_candidates.csv">⬇ CSV</a><a href="./holdings/azionario_candidates.json">JSON</a><a href="./METHODOLOGY_AUDIT.md">Metodologia</a><a href="./holdings.html">← Portafoglio IWMO</a></header>
+<header><h1>🔎 IWMO · Radar candidati AZIONARIO</h1><a href="./holdings/azionario_candidates.csv">⬇ CSV</a><a href="./holdings/azionario_candidates.json">JSON</a><a href="./methodology.html">Metodo MSCI</a><a href="./METHODOLOGY_AUDIT.md">Audit tecnico</a><a href="./holdings.html">← Portafoglio IWMO</a></header>
 <main>
-<div class="notice"><b>Radar indipendente, non selezione MSCI.</b> Confronta le azioni nelle sezioni Europa, Italia e USA di AZIONARIO con le partecipazioni IWMO e ordina i titoli non presenti secondo un proxy momentum. Un titolo assente da IWMO non è necessariamente eleggibile nell'MSCI World né un titolo rifiutato dall'indice.</div>
+<div class="notice"><b>Radar indipendente, non selezione MSCI.</b> Confronta le azioni nelle sezioni Europa, Italia e USA di AZIONARIO con il portafoglio fisico IWMO (replica ottimizzata) e ordina i titoli non presenti secondo un proxy momentum. Un titolo assente da IWMO non è necessariamente eleggibile nell'MSCI World né un titolo rifiutato dall'indice.</div>
 <div class="kpis" id="kpis"><div class="card">Caricamento…</div></div>
 <div class="card" style="margin-bottom:14px">
  <div class="label">Audit sovrapposizione con IWMO</div>
- <p class="small">Recall = quota dei match IWMO intercettati nel gruppo top. Precisione = quota del gruppo top effettivamente presente in IWMO. I ranking EU+USA e Italia sono calcolati separatamente.</p>
- <div class="scroll"><table style="min-width:760px"><thead><tr><th>Universo</th><th>Titoli con score</th><th>Match IWMO</th><th>Rank mediano match</th><th>Top 10% recall / precisione</th><th>Top 20% recall / precisione</th><th>Top 30% recall / precisione</th><th>Spearman score/peso</th></tr></thead><tbody id="overlapRows"><tr><td colspan="8">Calcolo audit…</td></tr></tbody></table></div>
+ <p class="small">Recall = quota dei match con il portafoglio ETF IWMO intercettati nel gruppo top. Precisione = quota del gruppo top effettivamente presente nel portafoglio fisico IWMO. Non misura la selezione ufficiale dell’indice MSCI. I ranking EU+USA e Italia sono calcolati separatamente.</p>
+ <div class="scroll"><table style="min-width:760px"><thead><tr><th>Universo</th><th>Titoli con score</th><th>Overlap holdings ETF</th><th>Rank mediano match</th><th>Top 10% recall / precisione</th><th>Top 20% recall / precisione</th><th>Top 30% recall / precisione</th><th>Score vs peso ETF</th></tr></thead><tbody id="overlapRows"><tr><td colspan="8">Calcolo audit…</td></tr></tbody></table></div>
 </div>
 <div class="card">
  <div class="label">Cerca e filtra i candidati</div>
