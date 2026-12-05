@@ -5,7 +5,9 @@
     "isin": "US5951121038",
     "yahoo_symbol": "MU",
     "weight_pct": 5.23493,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 56
   },
   {
     "ticker": "AMD",
@@ -13,7 +15,9 @@
     "isin": "US0079031078",
     "yahoo_symbol": "AMD",
     "weight_pct": 4.1082,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 276
   },
   {
     "ticker": "XOM",
@@ -21,7 +25,9 @@
     "isin": "US30233Q1085",
     "yahoo_symbol": "XOM",
     "weight_pct": 3.17239,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 156
   },
   {
     "ticker": "JNJ",
@@ -29,7 +35,9 @@
     "isin": "US4781601046",
     "yahoo_symbol": "JNJ",
     "weight_pct": 3.12544,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 43
   },
   {
     "ticker": "AAPL",
@@ -37,7 +45,9 @@
     "isin": "US0378331005",
     "yahoo_symbol": "AAPL",
     "weight_pct": 2.78258,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 258
   },
   {
     "ticker": "LLY",
@@ -45,7 +55,9 @@
     "isin": "US5324571083",
     "yahoo_symbol": "LLY",
     "weight_pct": 2.76712,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 133
   },
   {
     "ticker": "ASML",
@@ -53,7 +65,9 @@
     "isin": "NL0010273215",
     "yahoo_symbol": "ASML.AS",
     "weight_pct": 2.217,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 330
   },
   {
     "ticker": "CSCO",
@@ -61,7 +75,9 @@
     "isin": "US17275R1023",
     "yahoo_symbol": "CSCO",
     "weight_pct": 1.96232,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 265
   },
   {
     "ticker": "PANW",
@@ -69,7 +85,9 @@
     "isin": "US6974351057",
     "yahoo_symbol": "PANW",
     "weight_pct": 1.84949,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 82
   },
   {
     "ticker": "MRK",
@@ -77,7 +95,9 @@
     "isin": "US58933Y1055",
     "yahoo_symbol": "MRK",
     "weight_pct": 1.72132,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 34
   },
   {
     "ticker": "RY",
@@ -85,7 +105,9 @@
     "isin": "CA7800871021",
     "yahoo_symbol": "RY.TO",
     "weight_pct": 1.58437,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 40
   },
   {
     "ticker": "CVX",
@@ -93,7 +115,9 @@
     "isin": "US1667641005",
     "yahoo_symbol": "CVX",
     "weight_pct": 1.58411,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 147
   },
   {
     "ticker": "ROP",
@@ -101,7 +125,9 @@
     "isin": "CH1499059983",
     "yahoo_symbol": "ROP.SW",
     "weight_pct": 1.48028,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 94
   },
   {
     "ticker": "V",
@@ -109,7 +135,9 @@
     "isin": "US92826C8394",
     "yahoo_symbol": "V",
     "weight_pct": 1.442,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 60
   },
   {
     "ticker": "KO",
@@ -117,7 +145,9 @@
     "isin": "US1912161007",
     "yahoo_symbol": "KO",
     "weight_pct": 1.32232,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 24
   },
   {
     "ticker": "CRWD",
@@ -125,7 +155,9 @@
     "isin": "US22788C1053",
     "yahoo_symbol": "CRWD",
     "weight_pct": 1.25273,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 62
   },
   {
     "ticker": "AMAT",
@@ -133,7 +165,9 @@
     "isin": "US0382221051",
     "yahoo_symbol": "AMAT",
     "weight_pct": 1.24524,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 335
   },
   {
     "ticker": "TD",
@@ -141,7 +175,9 @@
     "isin": "CA8911605092",
     "yahoo_symbol": "TD.TO",
     "weight_pct": 1.16826,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 36
   },
   {
     "ticker": "SHEL",
@@ -149,7 +185,9 @@
     "isin": "GB00BP6MXD84",
     "yahoo_symbol": "SHEL.L",
     "weight_pct": 1.16139,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 187
   },
   {
     "ticker": "NOVN",
@@ -157,7 +195,9 @@
     "isin": "CH0012005267",
     "yahoo_symbol": "NOVN.SW",
     "weight_pct": 1.16084,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 164
   },
   {
     "ticker": "ABBV",
@@ -165,7 +205,9 @@
     "isin": "US00287Y1091",
     "yahoo_symbol": "ABBV",
     "weight_pct": 1.15062,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 66
   },
   {
     "ticker": "TXN",
@@ -173,7 +215,9 @@
     "isin": "US8825081040",
     "yahoo_symbol": "TXN",
     "weight_pct": 1.01493,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 142
   },
   {
     "ticker": "MA",
@@ -181,7 +225,9 @@
     "isin": "US57636Q1040",
     "yahoo_symbol": "MA",
     "weight_pct": 0.99618,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 84
   },
   {
     "ticker": "STX",
@@ -189,7 +235,9 @@
     "isin": "IE00BKVD2N49",
     "yahoo_symbol": "STX",
     "weight_pct": 0.91685,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 309
   },
   {
     "ticker": "8306",
@@ -197,7 +245,9 @@
     "isin": "JP3902900004",
     "yahoo_symbol": "8306.T",
     "weight_pct": 0.90295,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 231
   },
   {
     "ticker": "TTE",
@@ -205,7 +255,9 @@
     "isin": "FR0000120271",
     "yahoo_symbol": "TTE.PA",
     "weight_pct": 0.84732,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 169
   },
   {
     "ticker": "WDC",
@@ -213,7 +265,9 @@
     "isin": "US9581021055",
     "yahoo_symbol": "WDC",
     "weight_pct": 0.81434,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 322
   },
   {
     "ticker": "IBE",
@@ -221,7 +275,9 @@
     "isin": "ES0144580Y14",
     "yahoo_symbol": "IBE.MC",
     "weight_pct": 0.76757,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 68
   },
   {
     "ticker": "SNDK",
@@ -229,7 +285,9 @@
     "isin": "US80004C2008",
     "yahoo_symbol": "SNDK",
     "weight_pct": 0.74999,
-    "history_status": "partial_history"
+    "history_status": "partial_history",
+    "momentum_method_used": null,
+    "momentum_rank": null
   },
   {
     "ticker": "ADI",
@@ -237,7 +295,9 @@
     "isin": "US0326541051",
     "yahoo_symbol": "ADI",
     "weight_pct": 0.73948,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 255
   },
   {
     "ticker": "VLO",
@@ -245,7 +305,9 @@
     "isin": "US91913Y1001",
     "yahoo_symbol": "VLO",
     "weight_pct": 0.73169,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 14
   },
   {
     "ticker": "6098",
@@ -253,7 +315,9 @@
     "isin": "JP3970300004",
     "yahoo_symbol": "6098.T",
     "weight_pct": 0.728,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 1
   },
   {
     "ticker": "COP",
@@ -261,7 +325,9 @@
     "isin": "US20825C1045",
     "yahoo_symbol": "COP",
     "weight_pct": 0.69998,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 186
   },
   {
     "ticker": "WELL",
@@ -269,7 +335,9 @@
     "isin": "US95040Q1040",
     "yahoo_symbol": "WELL",
     "weight_pct": 0.67569,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 177
   },
   {
     "ticker": "PM",
@@ -277,7 +345,9 @@
     "isin": "US7181721090",
     "yahoo_symbol": "PM",
     "weight_pct": 0.65732,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 89
   },
   {
     "ticker": "BHP",
@@ -285,7 +355,9 @@
     "isin": "AU000000BHP4",
     "yahoo_symbol": "BHP.AX",
     "weight_pct": 0.65217,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 282
   },
   {
     "ticker": "AMGN",
@@ -293,7 +365,9 @@
     "isin": "US0311621009",
     "yahoo_symbol": "AMGN",
     "weight_pct": 0.63593,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 42
   },
   {
     "ticker": "DELL",
@@ -301,7 +375,9 @@
     "isin": "US24703L2025",
     "yahoo_symbol": "DELL",
     "weight_pct": 0.63243,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 126
   },
   {
     "ticker": "MPC",
@@ -309,7 +385,9 @@
     "isin": "US56585A1025",
     "yahoo_symbol": "MPC",
     "weight_pct": 0.62325,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 21
   },
   {
     "ticker": "8316",
@@ -317,7 +395,9 @@
     "isin": "JP3890350006",
     "yahoo_symbol": "8316.T",
     "weight_pct": 0.61598,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 193
   },
   {
     "ticker": "MRVL",
@@ -325,7 +405,9 @@
     "isin": "US5738741041",
     "yahoo_symbol": "MRVL",
     "weight_pct": 0.61068,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 320
   },
   {
     "ticker": "285A",
@@ -333,7 +415,9 @@
     "isin": "JP3236330001",
     "yahoo_symbol": "285A.T",
     "weight_pct": 0.60918,
-    "history_status": "partial_history"
+    "history_status": "partial_history",
+    "momentum_method_used": null,
+    "momentum_rank": null
   },
   {
     "ticker": "BNS",
@@ -341,7 +425,9 @@
     "isin": "CA0641491075",
     "yahoo_symbol": "BNS.TO",
     "weight_pct": 0.60483,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 27
   },
   {
     "ticker": "PSX",
@@ -349,7 +435,9 @@
     "isin": "US7185461040",
     "yahoo_symbol": "PSX",
     "weight_pct": 0.59358,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 29
   },
   {
     "ticker": "D05",
@@ -357,7 +445,9 @@
     "isin": "SG1L01001701",
     "yahoo_symbol": "D05.SI",
     "weight_pct": 0.56852,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 80
   },
   {
     "ticker": "6857",
@@ -365,7 +455,9 @@
     "isin": "JP3122400009",
     "yahoo_symbol": "6857.T",
     "weight_pct": 0.56683,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 286
   },
   {
     "ticker": "CM",
@@ -373,7 +465,9 @@
     "isin": "CA1360691010",
     "yahoo_symbol": "CM.TO",
     "weight_pct": 0.55974,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 160
   },
   {
     "ticker": "TMO",
@@ -381,7 +475,9 @@
     "isin": "US8835561023",
     "yahoo_symbol": "TMO",
     "weight_pct": 0.53223,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 148
   },
   {
     "ticker": "UNP",
@@ -389,7 +485,9 @@
     "isin": "US9078181081",
     "yahoo_symbol": "UNP",
     "weight_pct": 0.53134,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 131
   },
   {
     "ticker": "O39",
@@ -397,7 +495,9 @@
     "isin": "SG1S04926220",
     "yahoo_symbol": "O39.SI",
     "weight_pct": 0.52239,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 5
   },
   {
     "ticker": "ALV",
@@ -405,7 +505,9 @@
     "isin": "DE0008404005",
     "yahoo_symbol": "ALV.DE",
     "weight_pct": 0.52152,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 71
   },
   {
     "ticker": "8411",
@@ -413,7 +515,9 @@
     "isin": "JP3885780001",
     "yahoo_symbol": "8411.T",
     "weight_pct": 0.49803,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 234
   },
   {
     "ticker": "CNQ",
@@ -421,7 +525,9 @@
     "isin": "CA1363851017",
     "yahoo_symbol": "CNQ.TO",
     "weight_pct": 0.48872,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 189
   },
   {
     "ticker": "SU",
@@ -429,7 +535,9 @@
     "isin": "CA8672241079",
     "yahoo_symbol": "SU.TO",
     "weight_pct": 0.48108,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 118
   },
   {
     "ticker": "GILD",
@@ -437,7 +545,9 @@
     "isin": "US3755581036",
     "yahoo_symbol": "GILD",
     "weight_pct": 0.47997,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 99
   },
   {
     "ticker": "BBVA",
@@ -445,7 +555,9 @@
     "isin": "ES0113211835",
     "yahoo_symbol": "BBVA.MC",
     "weight_pct": 0.45969,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 251
   },
   {
     "ticker": "BNY",
@@ -453,7 +565,9 @@
     "isin": "US0640581007",
     "yahoo_symbol": "BNY",
     "weight_pct": 0.45318,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 139
   },
   {
     "ticker": "8035",
@@ -461,7 +575,9 @@
     "isin": "JP3571400005",
     "yahoo_symbol": "8035.T",
     "weight_pct": 0.44017,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 315
   },
   {
     "ticker": "BMO",
@@ -469,7 +585,9 @@
     "isin": "CA0636711016",
     "yahoo_symbol": "BMO.TO",
     "weight_pct": 0.42644,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 97
   },
   {
     "ticker": "CSX",
@@ -477,7 +595,9 @@
     "isin": "US1264081035",
     "yahoo_symbol": "CSX",
     "weight_pct": 0.41932,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 116
   },
   {
     "ticker": "FTNT",
@@ -485,7 +605,9 @@
     "isin": "US34959E1091",
     "yahoo_symbol": "FTNT",
     "weight_pct": 0.4189,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 259
   },
   {
     "ticker": "BP.",
@@ -493,7 +615,9 @@
     "isin": "GB0007980591",
     "yahoo_symbol": "BP.L",
     "weight_pct": 0.4026,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 321
   },
   {
     "ticker": "BMY",
@@ -501,7 +625,9 @@
     "isin": "US1101221083",
     "yahoo_symbol": "BMY",
     "weight_pct": 0.39796,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 228
   },
   {
     "ticker": "LITE",
@@ -509,7 +635,9 @@
     "isin": "US55024U1097",
     "yahoo_symbol": "LITE",
     "weight_pct": 0.38733,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 213
   },
   {
     "ticker": "4502",
@@ -517,7 +645,9 @@
     "isin": "JP3463000004",
     "yahoo_symbol": "4502.T",
     "weight_pct": 0.38332,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 16
   },
   {
     "ticker": "HPE",
@@ -525,7 +655,9 @@
     "isin": "US42824C1099",
     "yahoo_symbol": "HPE",
     "weight_pct": 0.36457,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 65
   },
   {
     "ticker": "MAR",
@@ -533,7 +665,9 @@
     "isin": "US5719032022",
     "yahoo_symbol": "MAR",
     "weight_pct": 0.35899,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 93
   },
   {
     "ticker": "6981",
@@ -541,7 +675,9 @@
     "isin": "JP3914400001",
     "yahoo_symbol": "6981.T",
     "weight_pct": 0.35067,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 196
   },
   {
     "ticker": "TRV",
@@ -549,7 +685,9 @@
     "isin": "US89417E1091",
     "yahoo_symbol": "TRV",
     "weight_pct": 0.33965,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 20
   },
   {
     "ticker": "TRGP",
@@ -557,7 +695,9 @@
     "isin": "US87612G1013",
     "yahoo_symbol": "TRGP",
     "weight_pct": 0.33865,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 123
   },
   {
     "ticker": "TGT",
@@ -565,7 +705,9 @@
     "isin": "US87612E1064",
     "yahoo_symbol": "TGT",
     "weight_pct": 0.33474,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 47
   },
   {
     "ticker": "MRNA",
@@ -573,7 +715,9 @@
     "isin": "US60770K1079",
     "yahoo_symbol": "MRNA",
     "weight_pct": 0.32145,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 2
   },
   {
     "ticker": "EOG",
@@ -581,7 +725,9 @@
     "isin": "US26875P1012",
     "yahoo_symbol": "EOG",
     "weight_pct": 0.32137,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 269
   },
   {
     "ticker": "9983",
@@ -589,7 +735,9 @@
     "isin": "JP3802300008",
     "yahoo_symbol": "9983.T",
     "weight_pct": 0.31921,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 274
   },
   {
     "ticker": "8766",
@@ -597,7 +745,9 @@
     "isin": "JP3910660004",
     "yahoo_symbol": "8766.T",
     "weight_pct": 0.31001,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 240
   },
   {
     "ticker": "6752",
@@ -605,7 +755,9 @@
     "isin": "JP3866800000",
     "yahoo_symbol": "6752.T",
     "weight_pct": 0.30982,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 175
   },
   {
     "ticker": "INVE B",
@@ -613,7 +765,9 @@
     "isin": "SE0015811963",
     "yahoo_symbol": "INVE-B.ST",
     "weight_pct": 0.30934,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 87
   },
   {
     "ticker": "JCI",
@@ -621,7 +775,9 @@
     "isin": "IE00BY7QL619",
     "yahoo_symbol": "JCI",
     "weight_pct": 0.30468,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 336
   },
   {
     "ticker": "ROST",
@@ -629,7 +785,9 @@
     "isin": "US7782961038",
     "yahoo_symbol": "ROST",
     "weight_pct": 0.29375,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 200
   },
   {
     "ticker": "NA",
@@ -637,7 +795,9 @@
     "isin": "CA6330671034",
     "yahoo_symbol": "NA.TO",
     "weight_pct": 0.29146,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 194
   },
   {
     "ticker": "ENI",
@@ -645,7 +805,9 @@
     "isin": "IT0003132476",
     "yahoo_symbol": "ENI.MI",
     "weight_pct": 0.28804,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 103
   },
   {
     "ticker": "DE",
@@ -653,7 +815,9 @@
     "isin": "US2441991054",
     "yahoo_symbol": "DE",
     "weight_pct": 0.28192,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 221
   },
   {
     "ticker": "FDX",
@@ -661,7 +825,9 @@
     "isin": "US31428X1063",
     "yahoo_symbol": "FDX",
     "weight_pct": 0.26558,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 208
   },
   {
     "ticker": "NUE",
@@ -669,7 +835,9 @@
     "isin": "US6703461052",
     "yahoo_symbol": "NUE",
     "weight_pct": 0.2614,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 137
   },
   {
     "ticker": "NET",
@@ -677,7 +845,9 @@
     "isin": "US18915M1071",
     "yahoo_symbol": "NET",
     "weight_pct": 0.26032,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 344
   },
   {
     "ticker": "ADP",
@@ -685,7 +855,9 @@
     "isin": "US0530151036",
     "yahoo_symbol": "ADP",
     "weight_pct": 0.25318,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 70
   },
   {
     "ticker": "BAYN",
@@ -693,7 +865,9 @@
     "isin": "DE000BAY0017",
     "yahoo_symbol": "BAYN.DE",
     "weight_pct": 0.24914,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 35
   },
   {
     "ticker": "6861",
@@ -701,7 +875,9 @@
     "isin": "JP3236200006",
     "yahoo_symbol": "6861.T",
     "weight_pct": 0.24479,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 331
   },
   {
     "ticker": "VRTX",
@@ -709,7 +885,9 @@
     "isin": "US92532F1003",
     "yahoo_symbol": "VRTX",
     "weight_pct": 0.24202,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 262
   },
   {
     "ticker": "INGA",
@@ -717,7 +895,9 @@
     "isin": "NL0011821202",
     "yahoo_symbol": "INGA.AS",
     "weight_pct": 0.23993,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 245
   },
   {
     "ticker": "REP",
@@ -725,7 +905,9 @@
     "isin": "ES0173516115",
     "yahoo_symbol": "REP.MC",
     "weight_pct": 0.23557,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 17
   },
   {
     "ticker": "CNR",
@@ -733,7 +915,9 @@
     "isin": "CA1363751027",
     "yahoo_symbol": "CNR.TO",
     "weight_pct": 0.23299,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 111
   },
   {
     "ticker": "2914",
@@ -741,7 +925,9 @@
     "isin": "JP3726800000",
     "yahoo_symbol": "2914.T",
     "weight_pct": 0.22885,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 49
   },
   {
     "ticker": "SNOW",
@@ -749,7 +935,9 @@
     "isin": "US8334451098",
     "yahoo_symbol": "SNOW",
     "weight_pct": 0.22832,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 218
   },
   {
     "ticker": "CB",
@@ -757,7 +945,9 @@
     "isin": "CH0044328745",
     "yahoo_symbol": "CB",
     "weight_pct": 0.22802,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 119
   },
   {
     "ticker": "DDOG",
@@ -765,7 +955,9 @@
     "isin": "US23804L1035",
     "yahoo_symbol": "DDOG",
     "weight_pct": 0.22547,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 328
   },
   {
     "ticker": "DB1",
@@ -773,7 +965,9 @@
     "isin": "DE0005810055",
     "yahoo_symbol": "DB1.DE",
     "weight_pct": 0.22327,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 6
   },
   {
     "ticker": "MFC",
@@ -781,7 +975,9 @@
     "isin": "CA56501R1064",
     "yahoo_symbol": "MFC.TO",
     "weight_pct": 0.22296,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 174
   },
   {
     "ticker": "LMT",
@@ -789,7 +985,9 @@
     "isin": "US5398301094",
     "yahoo_symbol": "LMT",
     "weight_pct": 0.2191,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 296
   },
   {
     "ticker": "POW",
@@ -797,7 +995,9 @@
     "isin": "CA7392391016",
     "yahoo_symbol": "POW.TO",
     "weight_pct": 0.21872,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 76
   },
   {
     "ticker": "KEYS",
@@ -805,7 +1005,9 @@
     "isin": "US49338L1035",
     "yahoo_symbol": "KEYS",
     "weight_pct": 0.21645,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 340
   },
   {
     "ticker": "GM",
@@ -813,7 +1015,9 @@
     "isin": "US37045V1008",
     "yahoo_symbol": "GM",
     "weight_pct": 0.21415,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 278
   },
   {
     "ticker": "TEVA",
@@ -821,7 +1025,9 @@
     "isin": "IL0006290147",
     "yahoo_symbol": "TEVA",
     "weight_pct": 0.2141,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 143
   },
   {
     "ticker": "CP",
@@ -829,7 +1035,9 @@
     "isin": "CA13646K1084",
     "yahoo_symbol": "CP.TO",
     "weight_pct": 0.21379,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 201
   },
   {
     "ticker": "RVMD",
@@ -837,7 +1045,9 @@
     "isin": "US76155X1000",
     "yahoo_symbol": "RVMD",
     "weight_pct": 0.21308,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 22
   },
   {
     "ticker": "HUM",
@@ -845,7 +1055,9 @@
     "isin": "US4448591028",
     "yahoo_symbol": "HUM",
     "weight_pct": 0.21178,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 124
   },
   {
     "ticker": "TRP",
@@ -853,7 +1065,9 @@
     "isin": "CA87807B1076",
     "yahoo_symbol": "TRP.TO",
     "weight_pct": 0.21008,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 303
   },
   {
     "ticker": "ALL",
@@ -861,7 +1075,9 @@
     "isin": "US0200021014",
     "yahoo_symbol": "ALL",
     "weight_pct": 0.20858,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 108
   },
   {
     "ticker": "RPRX",
@@ -869,7 +1085,9 @@
     "isin": "GB00BMVP7Y09",
     "yahoo_symbol": "RPRX",
     "weight_pct": 0.20845,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 4
   },
   {
     "ticker": "CVE",
@@ -877,7 +1095,9 @@
     "isin": "CA15135U1093",
     "yahoo_symbol": "CVE.TO",
     "weight_pct": 0.20739,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 271
   },
   {
     "ticker": "8591",
@@ -885,7 +1105,9 @@
     "isin": "JP3200450009",
     "yahoo_symbol": "8591.T",
     "weight_pct": 0.20729,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 106
   },
   {
     "ticker": "MNST",
@@ -893,7 +1115,9 @@
     "isin": "US61174X1090",
     "yahoo_symbol": "MNST",
     "weight_pct": 0.20449,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 102
   },
   {
     "ticker": "SDZ",
@@ -901,7 +1125,9 @@
     "isin": "CH1243598427",
     "yahoo_symbol": "SDZ.SW",
     "weight_pct": 0.20378,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 113
   },
   {
     "ticker": "ABI",
@@ -909,7 +1135,9 @@
     "isin": "BE0974293251",
     "yahoo_symbol": "ABI.BR",
     "weight_pct": 0.19848,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 254
   },
   {
     "ticker": "GWW",
@@ -917,7 +1145,9 @@
     "isin": "US3848021040",
     "yahoo_symbol": "GWW",
     "weight_pct": 0.19693,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 64
   },
   {
     "ticker": "REGN",
@@ -925,7 +1155,9 @@
     "isin": "US75886F1075",
     "yahoo_symbol": "REGN",
     "weight_pct": 0.19242,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 215
   },
   {
     "ticker": "OKTA",
@@ -933,7 +1165,9 @@
     "isin": "US6792951054",
     "yahoo_symbol": "OKTA",
     "weight_pct": 0.19035,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 11
   },
   {
     "ticker": "STT",
@@ -941,7 +1175,9 @@
     "isin": "US8574771031",
     "yahoo_symbol": "STT",
     "weight_pct": 0.19028,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 138
   },
   {
     "ticker": "BIIB",
@@ -949,7 +1185,9 @@
     "isin": "US09062X1037",
     "yahoo_symbol": "BIIB",
     "weight_pct": 0.18717,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 81
   },
   {
     "ticker": "OR",
@@ -957,7 +1195,9 @@
     "isin": "FR0000120321",
     "yahoo_symbol": "OR.PA",
     "weight_pct": 0.18713,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 153
   },
   {
     "ticker": "DHL",
@@ -965,7 +1205,9 @@
     "isin": "DE0005552004",
     "yahoo_symbol": "DHL.DE",
     "weight_pct": 0.18559,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 121
   },
   {
     "ticker": "ZURN",
@@ -973,7 +1215,9 @@
     "isin": "CH0011075394",
     "yahoo_symbol": "ZURN.SW",
     "weight_pct": 0.18368,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 185
   },
   {
     "ticker": "8053",
@@ -981,7 +1225,9 @@
     "isin": "JP3404600003",
     "yahoo_symbol": "8053.T",
     "weight_pct": 0.18349,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 219
   },
   {
     "ticker": "8630",
@@ -989,7 +1235,9 @@
     "isin": "JP3165000005",
     "yahoo_symbol": "8630.T",
     "weight_pct": 0.1803,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 100
   },
   {
     "ticker": "7182",
@@ -997,7 +1245,9 @@
     "isin": "JP3946750001",
     "yahoo_symbol": "7182.T",
     "weight_pct": 0.17814,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 75
   },
   {
     "ticker": "WAB",
@@ -1005,7 +1255,9 @@
     "isin": "US9297401088",
     "yahoo_symbol": "WAB",
     "weight_pct": 0.17322,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 253
   },
   {
     "ticker": "GALD",
@@ -1013,7 +1265,9 @@
     "isin": "CH1335392721",
     "yahoo_symbol": "GALD.SW",
     "weight_pct": 0.16657,
-    "history_status": "partial_history"
+    "history_status": "partial_history",
+    "momentum_method_used": null,
+    "momentum_rank": null
   },
   {
     "ticker": "SPG",
@@ -1021,7 +1275,9 @@
     "isin": "US8288061091",
     "yahoo_symbol": "SPG",
     "weight_pct": 0.16318,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 210
   },
   {
     "ticker": "NTAP",
@@ -1029,7 +1285,9 @@
     "isin": "US64110D1046",
     "yahoo_symbol": "NTAP",
     "weight_pct": 0.16243,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 77
   },
   {
     "ticker": "DVN",
@@ -1037,7 +1295,9 @@
     "isin": "US25179M1036",
     "yahoo_symbol": "DVN",
     "weight_pct": 0.16103,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 329
   },
   {
     "ticker": "8750",
@@ -1045,7 +1305,9 @@
     "isin": "JP3476480003",
     "yahoo_symbol": "8750.T",
     "weight_pct": 0.15299,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 90
   },
   {
     "ticker": "OXY",
@@ -1053,7 +1315,9 @@
     "isin": "US6745991058",
     "yahoo_symbol": "OXY",
     "weight_pct": 0.14921,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 302
   },
   {
     "ticker": "SLF",
@@ -1061,7 +1325,9 @@
     "isin": "CA8667961053",
     "yahoo_symbol": "SLF.TO",
     "weight_pct": 0.14685,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 295
   },
   {
     "ticker": "NTRA",
@@ -1069,7 +1335,9 @@
     "isin": "US6323071042",
     "yahoo_symbol": "NTRA",
     "weight_pct": 0.14677,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 45
   },
   {
     "ticker": "CABK",
@@ -1077,7 +1345,9 @@
     "isin": "ES0140609019",
     "yahoo_symbol": "CABK.MC",
     "weight_pct": 0.14473,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 272
   },
   {
     "ticker": "WOW",
@@ -1085,7 +1355,9 @@
     "isin": "AU000000WOW2",
     "yahoo_symbol": "WOW.AX",
     "weight_pct": 0.14452,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 51
   },
   {
     "ticker": "8001",
@@ -1093,7 +1365,9 @@
     "isin": "JP3143600009",
     "yahoo_symbol": "8001.T",
     "weight_pct": 0.14285,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 235
   },
   {
     "ticker": "HLT",
@@ -1101,7 +1375,9 @@
     "isin": "US43300A2033",
     "yahoo_symbol": "HLT",
     "weight_pct": 0.14051,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 117
   },
   {
     "ticker": "4503",
@@ -1109,7 +1385,9 @@
     "isin": "JP3942400007",
     "yahoo_symbol": "4503.T",
     "weight_pct": 0.13919,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 205
   },
   {
     "ticker": "EQNR",
@@ -1117,7 +1395,9 @@
     "isin": "NO0010096985",
     "yahoo_symbol": "EQNR.OL",
     "weight_pct": 0.13713,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 135
   },
   {
     "ticker": "8309",
@@ -1125,7 +1405,9 @@
     "isin": "JP3892100003",
     "yahoo_symbol": "8309.T",
     "weight_pct": 0.1362,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 67
   },
   {
     "ticker": "WDS",
@@ -1133,7 +1415,9 @@
     "isin": "AU0000224040",
     "yahoo_symbol": "WDS.AX",
     "weight_pct": 0.13463,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 327
   },
   {
     "ticker": "6971",
@@ -1141,7 +1425,9 @@
     "isin": "JP3249600002",
     "yahoo_symbol": "6971.T",
     "weight_pct": 0.13397,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 238
   },
   {
     "ticker": "GMAB",
@@ -1149,7 +1435,9 @@
     "isin": "DK0010272202",
     "yahoo_symbol": "GMAB.CO",
     "weight_pct": 0.13341,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 8
   },
   {
     "ticker": "BDX",
@@ -1157,7 +1445,9 @@
     "isin": "US0758871091",
     "yahoo_symbol": "BDX",
     "weight_pct": 0.13206,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 30
   },
   {
     "ticker": "8725",
@@ -1165,7 +1455,9 @@
     "isin": "JP3890310000",
     "yahoo_symbol": "8725.T",
     "weight_pct": 0.1319,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 136
   },
   {
     "ticker": "ILMN",
@@ -1173,7 +1465,9 @@
     "isin": "US4523271090",
     "yahoo_symbol": "ILMN",
     "weight_pct": 0.13076,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 83
   },
   {
     "ticker": "LNG",
@@ -1181,7 +1475,9 @@
     "isin": "US16411R2085",
     "yahoo_symbol": "LNG",
     "weight_pct": 0.12794,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 281
   },
   {
     "ticker": "4578",
@@ -1189,7 +1485,9 @@
     "isin": "JP3188220002",
     "yahoo_symbol": "4578.T",
     "weight_pct": 0.12769,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 263
   },
   {
     "ticker": "STMPA",
@@ -1197,7 +1495,9 @@
     "isin": "NL0000226223",
     "yahoo_symbol": "STMMI.MI",
     "weight_pct": 0.12737,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 324
   },
   {
     "ticker": "SWED A",
@@ -1205,7 +1505,9 @@
     "isin": "SE0000242455",
     "yahoo_symbol": "SWED-A.ST",
     "weight_pct": 0.12708,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 37
   },
   {
     "ticker": "STLD",
@@ -1213,7 +1515,9 @@
     "isin": "US8581191009",
     "yahoo_symbol": "STLD",
     "weight_pct": 0.12704,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 298
   },
   {
     "ticker": "CSL",
@@ -1221,7 +1525,9 @@
     "isin": "AU000000CSL8",
     "yahoo_symbol": "CSL.AX",
     "weight_pct": 0.12475,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 33
   },
   {
     "ticker": "CTAS",
@@ -1229,7 +1535,9 @@
     "isin": "US1729081059",
     "yahoo_symbol": "CTAS",
     "weight_pct": 0.1239,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 134
   },
   {
     "ticker": "EXPD",
@@ -1237,7 +1545,9 @@
     "isin": "US3021301094",
     "yahoo_symbol": "EXPD",
     "weight_pct": 0.12369,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 46
   },
   {
     "ticker": "CAH",
@@ -1245,7 +1555,9 @@
     "isin": "US14149Y1082",
     "yahoo_symbol": "CAH",
     "weight_pct": 0.12355,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 95
   },
   {
     "ticker": "6178",
@@ -1253,7 +1565,9 @@
     "isin": "JP3752900005",
     "yahoo_symbol": "6178.T",
     "weight_pct": 0.1221,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 28
   },
   {
     "ticker": "DGX",
@@ -1261,7 +1575,9 @@
     "isin": "US74834L1008",
     "yahoo_symbol": "DGX",
     "weight_pct": 0.1217,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 25
   },
   {
     "ticker": "GIVN",
@@ -1269,7 +1585,9 @@
     "isin": "CH0010645932",
     "yahoo_symbol": "GIVN.SW",
     "weight_pct": 0.11977,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 57
   },
   {
     "ticker": "AJG",
@@ -1277,7 +1595,9 @@
     "isin": "US3635761097",
     "yahoo_symbol": "AJG",
     "weight_pct": 0.11888,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 144
   },
   {
     "ticker": "8015",
@@ -1285,7 +1605,9 @@
     "isin": "JP3635000007",
     "yahoo_symbol": "8015.T",
     "weight_pct": 0.11832,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 297
   },
   {
     "ticker": "MT",
@@ -1293,7 +1615,9 @@
     "isin": "LU1598757687",
     "yahoo_symbol": "MT",
     "weight_pct": 0.11832,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 287
   },
   {
     "ticker": "FANG",
@@ -1301,7 +1625,9 @@
     "isin": "US25278X1090",
     "yahoo_symbol": "FANG",
     "weight_pct": 0.11446,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 338
   },
   {
     "ticker": "4062",
@@ -1309,7 +1635,9 @@
     "isin": "JP3148800000",
     "yahoo_symbol": "4062.T",
     "weight_pct": 0.1128,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 92
   },
   {
     "ticker": "GWO",
@@ -1317,7 +1645,9 @@
     "isin": "CA39138C1068",
     "yahoo_symbol": "GWO.TO",
     "weight_pct": 0.1125,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 10
   },
   {
     "ticker": "DANSKE",
@@ -1325,7 +1655,9 @@
     "isin": "DK0010274414",
     "yahoo_symbol": "DANSKE.CO",
     "weight_pct": 0.11247,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 241
   },
   {
     "ticker": "LONN",
@@ -1333,7 +1665,9 @@
     "isin": "CH0013841017",
     "yahoo_symbol": "LONN.SW",
     "weight_pct": 0.11233,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 179
   },
   {
     "ticker": "G",
@@ -1341,7 +1675,9 @@
     "isin": "IT0000062072",
     "yahoo_symbol": "G.MI",
     "weight_pct": 0.10731,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 109
   },
   {
     "ticker": "CNC",
@@ -1349,7 +1685,9 @@
     "isin": "US15135B1017",
     "yahoo_symbol": "CNC",
     "weight_pct": 0.1061,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 73
   },
   {
     "ticker": "ROIV",
@@ -1357,7 +1695,9 @@
     "isin": "BMG762791017",
     "yahoo_symbol": "ROIV",
     "weight_pct": 0.10603,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 58
   },
   {
     "ticker": "GRMN",
@@ -1365,7 +1705,9 @@
     "isin": "CH0114405324",
     "yahoo_symbol": "GRMN",
     "weight_pct": 0.10564,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 277
   },
   {
     "ticker": "A",
@@ -1373,7 +1715,9 @@
     "isin": "US00846U1016",
     "yahoo_symbol": "A",
     "weight_pct": 0.10392,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 171
   },
   {
     "ticker": "SN",
@@ -1381,7 +1725,9 @@
     "isin": "KYG8068L1086",
     "yahoo_symbol": "SN",
     "weight_pct": 0.10363,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 3
   },
   {
     "ticker": "MET",
@@ -1389,7 +1735,9 @@
     "isin": "US59156R1086",
     "yahoo_symbol": "MET",
     "weight_pct": 0.10337,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 129
   },
   {
     "ticker": "ALAB",
@@ -1397,7 +1745,9 @@
     "isin": "US04626A1034",
     "yahoo_symbol": "ALAB",
     "weight_pct": 0.10324,
-    "history_status": "partial_history"
+    "history_status": "partial_history",
+    "momentum_method_used": null,
+    "momentum_rank": null
   },
   {
     "ticker": "ABN",
@@ -1405,7 +1755,9 @@
     "isin": "NL0011540547",
     "yahoo_symbol": "ABN.AS",
     "weight_pct": 0.10094,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 61
   },
   {
     "ticker": "VEEV",
@@ -1413,7 +1765,9 @@
     "isin": "US9224751084",
     "yahoo_symbol": "VEEV",
     "weight_pct": 0.09788,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 170
   },
   {
     "ticker": "TSEM",
@@ -1421,7 +1775,9 @@
     "isin": "IL0010823792",
     "yahoo_symbol": "TSEM",
     "weight_pct": 0.0977,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 339
   },
   {
     "ticker": "WAT",
@@ -1429,7 +1785,9 @@
     "isin": "US9418481035",
     "yahoo_symbol": "WAT",
     "weight_pct": 0.09682,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 247
   },
   {
     "ticker": "8308",
@@ -1437,7 +1795,9 @@
     "isin": "JP3500610005",
     "yahoo_symbol": "8308.T",
     "weight_pct": 0.09634,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 260
   },
   {
     "ticker": "IQV",
@@ -1445,7 +1805,9 @@
     "isin": "US46266C1053",
     "yahoo_symbol": "IQV",
     "weight_pct": 0.09475,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 244
   },
   {
     "ticker": "8604",
@@ -1453,7 +1815,9 @@
     "isin": "JP3762600009",
     "yahoo_symbol": "8604.T",
     "weight_pct": 0.09336,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 230
   },
   {
     "ticker": "AER",
@@ -1461,7 +1825,9 @@
     "isin": "NL0000687663",
     "yahoo_symbol": "AER",
     "weight_pct": 0.09335,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 283
   },
   {
     "ticker": "4004",
@@ -1469,7 +1835,9 @@
     "isin": "JP3368000000",
     "yahoo_symbol": "4004.T",
     "weight_pct": 0.0904,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 252
   },
   {
     "ticker": "2388",
@@ -1477,7 +1845,9 @@
     "isin": "HK2388011192",
     "yahoo_symbol": "2388.HK",
     "weight_pct": 0.09029,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 204
   },
   {
     "ticker": "NN",
@@ -1485,7 +1855,9 @@
     "isin": "NL0010773842",
     "yahoo_symbol": "NN.AS",
     "weight_pct": 0.09024,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 101
   },
   {
     "ticker": "PPL",
@@ -1493,7 +1865,9 @@
     "isin": "CA7063271034",
     "yahoo_symbol": "PPL.TO",
     "weight_pct": 0.08985,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 224
   },
   {
     "ticker": "DSFIR",
@@ -1501,7 +1875,9 @@
     "isin": "CH1216478797",
     "yahoo_symbol": "DSFIR.AS",
     "weight_pct": 0.08834,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 7
   },
   {
     "ticker": "NTRS",
@@ -1509,7 +1885,9 @@
     "isin": "US6658591044",
     "yahoo_symbol": "NTRS",
     "weight_pct": 0.08801,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 217
   },
   {
     "ticker": "BBD.B",
@@ -1517,7 +1895,9 @@
     "isin": "CA0977518616",
     "yahoo_symbol": "BBD-B.TO",
     "weight_pct": 0.08788,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 304
   },
   {
     "ticker": "A5G",
@@ -1525,7 +1905,9 @@
     "isin": "IE00BF0L3536",
     "yahoo_symbol": "A5G.IR",
     "weight_pct": 0.08728,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 158
   },
   {
     "ticker": "5020",
@@ -1533,7 +1915,9 @@
     "isin": "JP3386450005",
     "yahoo_symbol": "5020.T",
     "weight_pct": 0.08727,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 275
   },
   {
     "ticker": "KDP",
@@ -1541,7 +1925,9 @@
     "isin": "US49271V1008",
     "yahoo_symbol": "KDP",
     "weight_pct": 0.08453,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 98
   },
   {
     "ticker": "LH",
@@ -1549,7 +1935,9 @@
     "isin": "US5049221055",
     "yahoo_symbol": "LH",
     "weight_pct": 0.08385,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 39
   },
   {
     "ticker": "FTI",
@@ -1557,7 +1945,9 @@
     "isin": "GB00BDSFG982",
     "yahoo_symbol": "FTI",
     "weight_pct": 0.08383,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 323
   },
   {
     "ticker": "ESLT",
@@ -1565,7 +1955,9 @@
     "isin": "IL0010811243",
     "yahoo_symbol": "ESLT",
     "weight_pct": 0.08308,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 337
   },
   {
     "ticker": "TECK.B",
@@ -1573,7 +1965,9 @@
     "isin": "CA8787422044",
     "yahoo_symbol": "TECK-B.TO",
     "weight_pct": 0.08165,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 319
   },
   {
     "ticker": "ATI",
@@ -1581,7 +1975,9 @@
     "isin": "US01741R1023",
     "yahoo_symbol": "ATI",
     "weight_pct": 0.08151,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 261
   },
   {
     "ticker": "IMO",
@@ -1589,7 +1985,9 @@
     "isin": "CA4530384086",
     "yahoo_symbol": "IMO.TO",
     "weight_pct": 0.08114,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 299
   },
   {
     "ticker": "L",
@@ -1597,7 +1995,9 @@
     "isin": "CA5394811015",
     "yahoo_symbol": "L.TO",
     "weight_pct": 0.07887,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 249
   },
   {
     "ticker": "WST",
@@ -1605,7 +2005,9 @@
     "isin": "US9553061055",
     "yahoo_symbol": "WST",
     "weight_pct": 0.07793,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 248
   },
   {
     "ticker": "ELE",
@@ -1613,7 +2015,9 @@
     "isin": "ES0130670112",
     "yahoo_symbol": "ELE.MC",
     "weight_pct": 0.07658,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 48
   },
   {
     "ticker": "VOD",
@@ -1621,7 +2025,9 @@
     "isin": "GB00BH4HKS39",
     "yahoo_symbol": "VOD.L",
     "weight_pct": 0.07621,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 305
   },
   {
     "ticker": "WCP",
@@ -1629,7 +2035,9 @@
     "isin": "CA96467A2002",
     "yahoo_symbol": "WCP.TO",
     "weight_pct": 0.0759,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 176
   },
   {
     "ticker": "RSG",
@@ -1637,7 +2045,9 @@
     "isin": "US7607591002",
     "yahoo_symbol": "RSG",
     "weight_pct": 0.07575,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 141
   },
   {
     "ticker": "TWLO",
@@ -1645,7 +2055,9 @@
     "isin": "US90138F1021",
     "yahoo_symbol": "TWLO",
     "weight_pct": 0.07565,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 312
   },
   {
     "ticker": "2503",
@@ -1653,7 +2065,9 @@
     "isin": "JP3258000003",
     "yahoo_symbol": "2503.T",
     "weight_pct": 0.07542,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 79
   },
   {
     "ticker": "1605",
@@ -1661,7 +2075,9 @@
     "isin": "JP3294460005",
     "yahoo_symbol": "1605.T",
     "weight_pct": 0.07512,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 300
   },
   {
     "ticker": "7267",
@@ -1669,7 +2085,9 @@
     "isin": "JP3854600008",
     "yahoo_symbol": "7267.T",
     "weight_pct": 0.07477,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 226
   },
   {
     "ticker": "EBAY",
@@ -1677,7 +2095,9 @@
     "isin": "US2786421030",
     "yahoo_symbol": "EBAY",
     "weight_pct": 0.07245,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 199
   },
   {
     "ticker": "UTHR",
@@ -1685,7 +2105,9 @@
     "isin": "US91307C1027",
     "yahoo_symbol": "UTHR",
     "weight_pct": 0.0698,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 316
   },
   {
     "ticker": "1",
@@ -1693,7 +2115,9 @@
     "isin": "KYG217651051",
     "yahoo_symbol": "0001.HK",
     "weight_pct": 0.06808,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 289
   },
   {
     "ticker": "RS",
@@ -1701,7 +2125,9 @@
     "isin": "US7595091023",
     "yahoo_symbol": "RS",
     "weight_pct": 0.06799,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 112
   },
   {
     "ticker": "DD",
@@ -1709,7 +2135,9 @@
     "isin": "US26614N2018",
     "yahoo_symbol": "DD",
     "weight_pct": 0.06615,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 294
   },
   {
     "ticker": "HPQ",
@@ -1717,7 +2145,9 @@
     "isin": "US40434L1052",
     "yahoo_symbol": "HPQ",
     "weight_pct": 0.06613,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 280
   },
   {
     "ticker": "P",
@@ -1725,7 +2155,9 @@
     "isin": "US74624M1027",
     "yahoo_symbol": "P",
     "weight_pct": 0.06547,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 317
   },
   {
     "ticker": "VACN",
@@ -1733,7 +2165,9 @@
     "isin": "CH0311864901",
     "yahoo_symbol": "VACN.SW",
     "weight_pct": 0.0652,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 325
   },
   {
     "ticker": "9104",
@@ -1741,7 +2175,9 @@
     "isin": "JP3362700001",
     "yahoo_symbol": "9104.T",
     "weight_pct": 0.06445,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 52
   },
   {
     "ticker": "TEAM",
@@ -1749,7 +2185,9 @@
     "isin": "US0494681010",
     "yahoo_symbol": "TEAM",
     "weight_pct": 0.06364,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 237
   },
   {
     "ticker": "7832",
@@ -1757,7 +2195,9 @@
     "isin": "JP3778630008",
     "yahoo_symbol": "7832.T",
     "weight_pct": 0.06279,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 63
   },
   {
     "ticker": "FFIV",
@@ -1765,7 +2205,9 @@
     "isin": "US3156161024",
     "yahoo_symbol": "FFIV",
     "weight_pct": 0.06255,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 332
   },
   {
     "ticker": "9735",
@@ -1773,7 +2215,9 @@
     "isin": "JP3421800008",
     "yahoo_symbol": "9735.T",
     "weight_pct": 0.06247,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 132
   },
   {
     "ticker": "CF",
@@ -1781,7 +2225,9 @@
     "isin": "US1252691001",
     "yahoo_symbol": "CF",
     "weight_pct": 0.06134,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 334
   },
   {
     "ticker": "CPAY",
@@ -1789,7 +2235,9 @@
     "isin": "US2199481068",
     "yahoo_symbol": "CPAY",
     "weight_pct": 0.0605,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 107
   },
   {
     "ticker": "4661",
@@ -1797,7 +2245,9 @@
     "isin": "JP3198900007",
     "yahoo_symbol": "4661.T",
     "weight_pct": 0.06012,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 264
   },
   {
     "ticker": "PST",
@@ -1805,7 +2255,9 @@
     "isin": "IT0003796171",
     "yahoo_symbol": "PST.MI",
     "weight_pct": 0.05958,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 292
   },
   {
     "ticker": "PFG",
@@ -1813,7 +2265,9 @@
     "isin": "US74251V1026",
     "yahoo_symbol": "PFG",
     "weight_pct": 0.05922,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 155
   },
   {
     "ticker": "HBAN",
@@ -1821,7 +2275,9 @@
     "isin": "CH0466642201",
     "yahoo_symbol": "HBAN.SW",
     "weight_pct": 0.05902,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 293
   },
   {
     "ticker": "BIRG",
@@ -1829,7 +2285,9 @@
     "isin": "IE00BD1RP616",
     "yahoo_symbol": "BIRG.IR",
     "weight_pct": 0.05799,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 267
   },
   {
     "ticker": "8601",
@@ -1837,7 +2295,9 @@
     "isin": "JP3502200003",
     "yahoo_symbol": "8601.T",
     "weight_pct": 0.05796,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 223
   },
   {
     "ticker": "U11",
@@ -1845,7 +2305,9 @@
     "isin": "SG1M31001969",
     "yahoo_symbol": "U11.SI",
     "weight_pct": 0.05687,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 273
   },
   {
     "ticker": "ENX",
@@ -1853,7 +2315,9 @@
     "isin": "NL0006294274",
     "yahoo_symbol": "ENX.PA",
     "weight_pct": 0.05605,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 54
   },
   {
     "ticker": "OMV",
@@ -1861,7 +2325,9 @@
     "isin": "AT0000743059",
     "yahoo_symbol": "OMV.VI",
     "weight_pct": 0.05506,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 23
   },
   {
     "ticker": "KNIN",
@@ -1869,7 +2335,9 @@
     "isin": "CH0025238863",
     "yahoo_symbol": "KNIN.SW",
     "weight_pct": 0.05426,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 31
   },
   {
     "ticker": "SOON",
@@ -1877,7 +2345,9 @@
     "isin": "CH0012549785",
     "yahoo_symbol": "SOON.SW",
     "weight_pct": 0.05407,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 18
   },
   {
     "ticker": "3407",
@@ -1885,7 +2355,9 @@
     "isin": "JP3111200006",
     "yahoo_symbol": "3407.T",
     "weight_pct": 0.05236,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 301
   },
   {
     "ticker": "BG",
@@ -1893,7 +2365,9 @@
     "isin": "AT0000BAWAG2",
     "yahoo_symbol": "BG.VI",
     "weight_pct": 0.05105,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 195
   },
   {
     "ticker": "5108",
@@ -1901,7 +2375,9 @@
     "isin": "JP3830800003",
     "yahoo_symbol": "5108.T",
     "weight_pct": 0.05026,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 206
   },
   {
     "ticker": "ENLT",
@@ -1909,7 +2385,9 @@
     "isin": "IL0007200111",
     "yahoo_symbol": "ENLT",
     "weight_pct": 0.04971,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 310
   },
   {
     "ticker": "QBE",
@@ -1917,7 +2395,9 @@
     "isin": "AU000000QBE9",
     "yahoo_symbol": "QBE.AX",
     "weight_pct": 0.04873,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 162
   },
   {
     "ticker": "DLTR",
@@ -1925,7 +2405,9 @@
     "isin": "US2567461080",
     "yahoo_symbol": "DLTR",
     "weight_pct": 0.04788,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 154
   },
   {
     "ticker": "MRK",
@@ -1933,7 +2415,9 @@
     "isin": "DE0006599905",
     "yahoo_symbol": "MRK.DE",
     "weight_pct": 0.04785,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 191
   },
   {
     "ticker": "VLTO",
@@ -1941,7 +2425,9 @@
     "isin": "US92338C1036",
     "yahoo_symbol": "VLTO",
     "weight_pct": 0.04751,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 150
   },
   {
     "ticker": "MG",
@@ -1949,7 +2435,9 @@
     "isin": "CA5592224011",
     "yahoo_symbol": "MG.TO",
     "weight_pct": 0.04655,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 313
   },
   {
     "ticker": "6326",
@@ -1957,7 +2445,9 @@
     "isin": "JP3266400005",
     "yahoo_symbol": "6326.T",
     "weight_pct": 0.04643,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 311
   },
   {
     "ticker": "NESTE",
@@ -1965,7 +2455,9 @@
     "isin": "FI0009013296",
     "yahoo_symbol": "NESTE.HE",
     "weight_pct": 0.04638,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 318
   },
   {
     "ticker": "CCEP",
@@ -1973,7 +2465,9 @@
     "isin": "GB00BDCPN049",
     "yahoo_symbol": "CCEP.L",
     "weight_pct": 0.04608,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 152
   },
   {
     "ticker": "4452",
@@ -1981,7 +2475,9 @@
     "isin": "JP3205800000",
     "yahoo_symbol": "4452.T",
     "weight_pct": 0.04607,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 207
   },
   {
     "ticker": "TELIA",
@@ -1989,7 +2485,9 @@
     "isin": "SE0000667925",
     "yahoo_symbol": "TELIA.ST",
     "weight_pct": 0.0456,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 212
   },
   {
     "ticker": "SGRO",
@@ -1997,7 +2495,9 @@
     "isin": "GB00B5ZN1N88",
     "yahoo_symbol": "SGRO.L",
     "weight_pct": 0.04533,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 211
   },
   {
     "ticker": "UNI",
@@ -2005,7 +2505,9 @@
     "isin": "IT0004810054",
     "yahoo_symbol": "UNI.MI",
     "weight_pct": 0.04514,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 229
   },
   {
     "ticker": "DNB",
@@ -2013,7 +2515,9 @@
     "isin": "NO0010161896",
     "yahoo_symbol": "DNB.OL",
     "weight_pct": 0.04463,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 96
   },
   {
     "ticker": "IFF",
@@ -2021,7 +2525,9 @@
     "isin": "US4595061015",
     "yahoo_symbol": "IFF",
     "weight_pct": 0.04451,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 288
   },
   {
     "ticker": "IHG",
@@ -2029,7 +2535,9 @@
     "isin": "GB00BHJYC057",
     "yahoo_symbol": "IHG.L",
     "weight_pct": 0.0445,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 168
   },
   {
     "ticker": "7186",
@@ -2037,7 +2545,9 @@
     "isin": "JP3305990008",
     "yahoo_symbol": "7186.T",
     "weight_pct": 0.04417,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 246
   },
   {
     "ticker": "RBI",
@@ -2045,7 +2555,9 @@
     "isin": "AT0000606306",
     "yahoo_symbol": "RBI.VI",
     "weight_pct": 0.04397,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 78
   },
   {
     "ticker": "SHB A",
@@ -2053,7 +2565,9 @@
     "isin": "SE0007100599",
     "yahoo_symbol": "SHB-A.ST",
     "weight_pct": 0.04372,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 50
   },
   {
     "ticker": "5801",
@@ -2061,7 +2575,9 @@
     "isin": "JP3827200001",
     "yahoo_symbol": "5801.T",
     "weight_pct": 0.04366,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 284
   },
   {
     "ticker": "8795",
@@ -2069,7 +2585,9 @@
     "isin": "JP3539220008",
     "yahoo_symbol": "8795.T",
     "weight_pct": 0.04351,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 161
   },
   {
     "ticker": "DXCM",
@@ -2077,7 +2595,9 @@
     "isin": "US2521311074",
     "yahoo_symbol": "DXCM",
     "weight_pct": 0.04349,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 239
   },
   {
     "ticker": "LYB",
@@ -2085,7 +2605,9 @@
     "isin": "NL0009434992",
     "yahoo_symbol": "LYB",
     "weight_pct": 0.04311,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 333
   },
   {
     "ticker": "ALA",
@@ -2093,7 +2615,9 @@
     "isin": "CA0213611001",
     "yahoo_symbol": "ALA.TO",
     "weight_pct": 0.04302,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 184
   },
   {
     "ticker": "669",
@@ -2101,7 +2625,9 @@
     "isin": "HK0669013440",
     "yahoo_symbol": "0669.HK",
     "weight_pct": 0.04296,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 232
   },
   {
     "ticker": "HEXA B",
@@ -2109,7 +2635,9 @@
     "isin": "SE0015961909",
     "yahoo_symbol": "HEXA-B.ST",
     "weight_pct": 0.04254,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 343
   },
   {
     "ticker": "PUB",
@@ -2117,7 +2645,9 @@
     "isin": "FR0000130577",
     "yahoo_symbol": "PUB.PA",
     "weight_pct": 0.04226,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 85
   },
   {
     "ticker": "KRZ",
@@ -2125,7 +2655,9 @@
     "isin": "IE0004906560",
     "yahoo_symbol": "KRZ.IR",
     "weight_pct": 0.04218,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 69
   },
   {
     "ticker": "IAG",
@@ -2133,7 +2665,9 @@
     "isin": "CA45075E1043",
     "yahoo_symbol": "IAG.TO",
     "weight_pct": 0.04155,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 114
   },
   {
     "ticker": "8331",
@@ -2141,7 +2675,9 @@
     "isin": "JP3511800009",
     "yahoo_symbol": "8331.T",
     "weight_pct": 0.04068,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 149
   },
   {
     "ticker": "TEN",
@@ -2149,7 +2685,9 @@
     "isin": "LU2598331598",
     "yahoo_symbol": "TEN",
     "weight_pct": 0.04002,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 166
   },
   {
     "ticker": "AKRBP",
@@ -2157,7 +2695,9 @@
     "isin": "NO0010345853",
     "yahoo_symbol": "AKRBP.OL",
     "weight_pct": 0.03974,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 326
   },
   {
     "ticker": "CCH",
@@ -2165,7 +2705,9 @@
     "isin": "CH0198251305",
     "yahoo_symbol": "CCH.L",
     "weight_pct": 0.03907,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 342
   },
   {
     "ticker": "BBY",
@@ -2173,7 +2715,9 @@
     "isin": "US0865161014",
     "yahoo_symbol": "BBY",
     "weight_pct": 0.03872,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 110
   },
   {
     "ticker": "SOBI",
@@ -2181,7 +2725,9 @@
     "isin": "SE0000872095",
     "yahoo_symbol": "SOBI.ST",
     "weight_pct": 0.03796,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 256
   },
   {
     "ticker": "PKG",
@@ -2189,7 +2735,9 @@
     "isin": "US6951561090",
     "yahoo_symbol": "PKG",
     "weight_pct": 0.03686,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 227
   },
   {
     "ticker": "5713",
@@ -2197,7 +2745,9 @@
     "isin": "JP3402600005",
     "yahoo_symbol": "5713.T",
     "weight_pct": 0.03667,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 341
   },
   {
     "ticker": "8697",
@@ -2205,7 +2755,9 @@
     "isin": "JP3183200009",
     "yahoo_symbol": "8697.T",
     "weight_pct": 0.03659,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 306
   },
   {
     "ticker": "AGS",
@@ -2213,7 +2765,9 @@
     "isin": "BE0974264930",
     "yahoo_symbol": "AGS.BR",
     "weight_pct": 0.0364,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 44
   },
   {
     "ticker": "ORNBV",
@@ -2221,7 +2775,9 @@
     "isin": "FI0009014377",
     "yahoo_symbol": "ORNBV.HE",
     "weight_pct": 0.0361,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 19
   },
   {
     "ticker": "STO",
@@ -2229,7 +2785,9 @@
     "isin": "AU000000STO6",
     "yahoo_symbol": "STO.AX",
     "weight_pct": 0.03582,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 250
   },
   {
     "ticker": "SGSN",
@@ -2237,7 +2795,9 @@
     "isin": "CH1256740924",
     "yahoo_symbol": "SGSN.SW",
     "weight_pct": 0.03575,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 257
   },
   {
     "ticker": "WSM",
@@ -2245,7 +2805,9 @@
     "isin": "US9699041011",
     "yahoo_symbol": "WSM",
     "weight_pct": 0.0356,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 233
   },
   {
     "ticker": "9101",
@@ -2253,7 +2815,9 @@
     "isin": "JP3753000003",
     "yahoo_symbol": "9101.T",
     "weight_pct": 0.03536,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 104
   },
   {
     "ticker": "4684",
@@ -2261,7 +2825,9 @@
     "isin": "JP3173400007",
     "yahoo_symbol": "4684.T",
     "weight_pct": 0.03534,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 74
   },
   {
     "ticker": "LGEN",
@@ -2269,7 +2835,9 @@
     "isin": "GB0005603997",
     "yahoo_symbol": "LGEN.L",
     "weight_pct": 0.03524,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 178
   },
   {
     "ticker": "RO",
@@ -2277,7 +2845,9 @@
     "isin": "CH0012032113",
     "yahoo_symbol": "RO.SW",
     "weight_pct": 0.03521,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 115
   },
   {
     "ticker": "CPU",
@@ -2285,7 +2855,9 @@
     "isin": "AU000000CPU5",
     "yahoo_symbol": "CPU.AX",
     "weight_pct": 0.03513,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 125
   },
   {
     "ticker": "ADM",
@@ -2293,7 +2865,9 @@
     "isin": "GB00B02J6398",
     "yahoo_symbol": "ADM.L",
     "weight_pct": 0.0351,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 209
   },
   {
     "ticker": "KEY",
@@ -2301,7 +2875,9 @@
     "isin": "CA4932711001",
     "yahoo_symbol": "KEY.TO",
     "weight_pct": 0.03483,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 285
   },
   {
     "ticker": "BCP",
@@ -2309,7 +2885,9 @@
     "isin": "PTBCP0AM0015",
     "yahoo_symbol": "BCP.LS",
     "weight_pct": 0.03469,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 214
   },
   {
     "ticker": "BNZL",
@@ -2317,7 +2895,9 @@
     "isin": "GB00B0744B38",
     "yahoo_symbol": "BNZL.L",
     "weight_pct": 0.0346,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 202
   },
   {
     "ticker": "MICC",
@@ -2325,7 +2905,9 @@
     "isin": "NL0015002MS2",
     "yahoo_symbol": "MICC.AS",
     "weight_pct": 0.03445,
-    "history_status": "partial_history"
+    "history_status": "partial_history",
+    "momentum_method_used": null,
+    "momentum_rank": null
   },
   {
     "ticker": "DAL",
@@ -2333,7 +2915,9 @@
     "isin": "US2473617023",
     "yahoo_symbol": "DAL",
     "weight_pct": 0.03393,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 243
   },
   {
     "ticker": "FPH",
@@ -2341,7 +2925,9 @@
     "isin": "NZFAPE0001S2",
     "yahoo_symbol": "FPH",
     "weight_pct": 0.03322,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 346
   },
   {
     "ticker": "SCMN",
@@ -2349,7 +2935,9 @@
     "isin": "CH0008742519",
     "yahoo_symbol": "SCMN.SW",
     "weight_pct": 0.03226,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 146
   },
   {
     "ticker": "IGM",
@@ -2357,7 +2945,9 @@
     "isin": "CA4495861060",
     "yahoo_symbol": "IGM.TO",
     "weight_pct": 0.03145,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 151
   },
   {
     "ticker": "EMSN",
@@ -2365,7 +2955,9 @@
     "isin": "CH0016440353",
     "yahoo_symbol": "EMSN.SW",
     "weight_pct": 0.03136,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 9
   },
   {
     "ticker": "INDU C",
@@ -2373,7 +2965,9 @@
     "isin": "SE0000107203",
     "yahoo_symbol": "INDU-C.ST",
     "weight_pct": 0.03069,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 220
   },
   {
     "ticker": "7453",
@@ -2381,7 +2975,9 @@
     "isin": "JP3976300008",
     "yahoo_symbol": "7453.T",
     "weight_pct": 0.02996,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 167
   },
   {
     "ticker": "PNDORA",
@@ -2389,7 +2985,9 @@
     "isin": "DK0060252690",
     "yahoo_symbol": "PNDORA.CO",
     "weight_pct": 0.02977,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 222
   },
   {
     "ticker": "7735",
@@ -2397,7 +2995,9 @@
     "isin": "JP3494600004",
     "yahoo_symbol": "7735.T",
     "weight_pct": 0.02945,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 345
   },
   {
     "ticker": "DPLM",
@@ -2405,7 +3005,9 @@
     "isin": "GB0001826634",
     "yahoo_symbol": "DPLM.L",
     "weight_pct": 0.02914,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 314
   },
   {
     "ticker": "MNG",
@@ -2413,7 +3015,9 @@
     "isin": "GB00BKFB1C65",
     "yahoo_symbol": "MNG.L",
     "weight_pct": 0.02905,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 308
   },
   {
     "ticker": "NDSN",
@@ -2421,7 +3025,9 @@
     "isin": "US6556631025",
     "yahoo_symbol": "NDSN",
     "weight_pct": 0.02837,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 190
   },
   {
     "ticker": "4307",
@@ -2429,7 +3035,9 @@
     "isin": "JP3762800005",
     "yahoo_symbol": "4307.T",
     "weight_pct": 0.02833,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 291
   },
   {
     "ticker": "KRX",
@@ -2437,7 +3045,9 @@
     "isin": "IE0004927939",
     "yahoo_symbol": "KRX.IR",
     "weight_pct": 0.02811,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 183
   },
   {
     "ticker": "19",
@@ -2445,7 +3055,9 @@
     "isin": "HK0019000162",
     "yahoo_symbol": "0019.HK",
     "weight_pct": 0.02762,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 13
   },
   {
     "ticker": "HEN3",
@@ -2453,7 +3065,9 @@
     "isin": "DE0006048432",
     "yahoo_symbol": "HEN3.DE",
     "weight_pct": 0.02757,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 157
   },
   {
     "ticker": "ASRNL",
@@ -2461,7 +3075,9 @@
     "isin": "NL0011872643",
     "yahoo_symbol": "ASRNL.AS",
     "weight_pct": 0.02647,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 38
   },
   {
     "ticker": "7272",
@@ -2469,7 +3085,9 @@
     "isin": "JP3942800008",
     "yahoo_symbol": "7272.T",
     "weight_pct": 0.0262,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 59
   },
   {
     "ticker": "SDLF",
@@ -2477,7 +3095,9 @@
     "isin": "GB00BGXQNP29",
     "yahoo_symbol": "SDLF.L",
     "weight_pct": 0.02617,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 140
   },
   {
     "ticker": "EG",
@@ -2485,7 +3105,9 @@
     "isin": "BMG3223R1088",
     "yahoo_symbol": "EG",
     "weight_pct": 0.02592,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 159
   },
   {
     "ticker": "1308",
@@ -2493,7 +3115,9 @@
     "isin": "KYG8187G1055",
     "yahoo_symbol": "1308.HK",
     "weight_pct": 0.02544,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 91
   },
   {
     "ticker": "ERF",
@@ -2501,7 +3125,9 @@
     "isin": "FR0014000MR3",
     "yahoo_symbol": "ERF.PA",
     "weight_pct": 0.0254,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 53
   },
   {
     "ticker": "SY1",
@@ -2509,7 +3135,9 @@
     "isin": "DE000SYM9999",
     "yahoo_symbol": "SY1.DE",
     "weight_pct": 0.02537,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 105
   },
   {
     "ticker": "BS6",
@@ -2517,7 +3145,9 @@
     "isin": "SG1U76934819",
     "yahoo_symbol": "BS6.SI",
     "weight_pct": 0.02522,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 307
   },
   {
     "ticker": "MAERSK B",
@@ -2525,7 +3155,9 @@
     "isin": "DK0010244508",
     "yahoo_symbol": "MAERSK-B.CO",
     "weight_pct": 0.0251,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 145
   },
   {
     "ticker": "7181",
@@ -2533,7 +3165,9 @@
     "isin": "JP3233250004",
     "yahoo_symbol": "7181.T",
     "weight_pct": 0.02475,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 268
   },
   {
     "ticker": "QIA",
@@ -2541,7 +3175,9 @@
     "isin": "NL0015002SN0",
     "yahoo_symbol": "QIA.DE",
     "weight_pct": 0.02394,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 55
   },
   {
     "ticker": "INDU A",
@@ -2549,7 +3185,9 @@
     "isin": "SE0000190126",
     "yahoo_symbol": "INDU-A.ST",
     "weight_pct": 0.0238,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 225
   },
   {
     "ticker": "PSON",
@@ -2557,7 +3195,9 @@
     "isin": "GB0006776081",
     "yahoo_symbol": "PSON.L",
     "weight_pct": 0.02265,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 197
   },
   {
     "ticker": "CU",
@@ -2565,7 +3205,9 @@
     "isin": "CA1367178326",
     "yahoo_symbol": "CU.TO",
     "weight_pct": 0.02262,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 72
   },
   {
     "ticker": "HARL",
@@ -2573,7 +3215,9 @@
     "isin": "IL0005850180",
     "yahoo_symbol": "HARL",
     "weight_pct": 0.02196,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 15
   },
   {
     "ticker": "HEIO",
@@ -2581,7 +3225,9 @@
     "isin": "NL0000008977",
     "yahoo_symbol": "HEIO.AS",
     "weight_pct": 0.02132,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 88
   },
   {
     "ticker": "AMUN",
@@ -2589,7 +3235,9 @@
     "isin": "FR0004125920",
     "yahoo_symbol": "AMUN.PA",
     "weight_pct": 0.02108,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 165
   },
   {
     "ticker": "BCVN",
@@ -2597,7 +3245,9 @@
     "isin": "CH0531751755",
     "yahoo_symbol": "BCVN.SW",
     "weight_pct": 0.02105,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 26
   },
   {
     "ticker": "9843",
@@ -2605,7 +3255,9 @@
     "isin": "JP3756100008",
     "yahoo_symbol": "9843.T",
     "weight_pct": 0.0207,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 122
   },
   {
     "ticker": "WN",
@@ -2613,7 +3265,9 @@
     "isin": "CA9611485090",
     "yahoo_symbol": "WN.TO",
     "weight_pct": 0.01978,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 173
   },
   {
     "ticker": "4188",
@@ -2621,7 +3275,9 @@
     "isin": "JP3897700005",
     "yahoo_symbol": "4188.T",
     "weight_pct": 0.01918,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 182
   },
   {
     "ticker": "KESKOB",
@@ -2629,7 +3285,9 @@
     "isin": "FI0009000202",
     "yahoo_symbol": "KESKOB.HE",
     "weight_pct": 0.01909,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 41
   },
   {
     "ticker": "LOTB",
@@ -2637,7 +3295,9 @@
     "isin": "BE0003604155",
     "yahoo_symbol": "LOTB.BR",
     "weight_pct": 0.01907,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 12
   },
   {
     "ticker": "4768",
@@ -2645,7 +3305,9 @@
     "isin": "JP3188200004",
     "yahoo_symbol": "4768.T",
     "weight_pct": 0.01834,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 181
   },
   {
     "ticker": "MAERSK A",
@@ -2653,7 +3315,9 @@
     "isin": "DK0010244425",
     "yahoo_symbol": "MAERSK-A.CO",
     "weight_pct": 0.0178,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 130
   },
   {
     "ticker": "SW",
@@ -2661,7 +3325,9 @@
     "isin": "FR0000121220",
     "yahoo_symbol": "SW.PA",
     "weight_pct": 0.01753,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 127
   },
   {
     "ticker": "GET",
@@ -2669,7 +3335,9 @@
     "isin": "FR0010533075",
     "yahoo_symbol": "GET.PA",
     "weight_pct": 0.01712,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 128
   },
   {
     "ticker": "EVK",
@@ -2677,7 +3345,9 @@
     "isin": "DE000EVNK013",
     "yahoo_symbol": "EVK.DE",
     "weight_pct": 0.01666,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 86
   },
   {
     "ticker": "BMED",
@@ -2685,7 +3355,9 @@
     "isin": "IT0004776628",
     "yahoo_symbol": "BMED.MI",
     "weight_pct": 0.01635,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 163
   },
   {
     "ticker": "2801",
@@ -2693,7 +3365,9 @@
     "isin": "JP3240400006",
     "yahoo_symbol": "2801.T",
     "weight_pct": 0.01623,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 198
   },
   {
     "ticker": "DEMANT",
@@ -2701,7 +3375,9 @@
     "isin": "DK0060738599",
     "yahoo_symbol": "DEMANT.CO",
     "weight_pct": 0.01553,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 32
   },
   {
     "ticker": "VAR",
@@ -2709,7 +3385,9 @@
     "isin": "NO0011202772",
     "yahoo_symbol": "VAR.OL",
     "weight_pct": 0.01548,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 180
   },
   {
     "ticker": "7309",
@@ -2717,7 +3395,9 @@
     "isin": "JP3358000002",
     "yahoo_symbol": "7309.T",
     "weight_pct": 0.01537,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 270
   },
   {
     "ticker": "4612",
@@ -2725,7 +3405,9 @@
     "isin": "JP3749400002",
     "yahoo_symbol": "4612.T",
     "weight_pct": 0.01494,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 236
   },
   {
     "ticker": "7550",
@@ -2733,7 +3415,9 @@
     "isin": "JP3429300001",
     "yahoo_symbol": "7550.T",
     "weight_pct": 0.01392,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 216
   },
   {
     "ticker": "9107",
@@ -2741,7 +3425,9 @@
     "isin": "JP3223800008",
     "yahoo_symbol": "9107.T",
     "weight_pct": 0.01349,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 120
   },
   {
     "ticker": "HEN",
@@ -2749,7 +3435,9 @@
     "isin": "DE0006048408",
     "yahoo_symbol": "HEN.DE",
     "weight_pct": 0.01348,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 203
   },
   {
     "ticker": "EVO",
@@ -2757,7 +3445,9 @@
     "isin": "SE0012673267",
     "yahoo_symbol": "EVO.ST",
     "weight_pct": 0.01344,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 172
   },
   {
     "ticker": "DHER",
@@ -2765,7 +3455,9 @@
     "isin": "DE000A2E4K43",
     "yahoo_symbol": "DHER.DE",
     "weight_pct": 0.01129,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 266
   },
   {
     "ticker": "1997",
@@ -2773,7 +3465,9 @@
     "isin": "KYG9593A1040",
     "yahoo_symbol": "1997.HK",
     "weight_pct": 0.0107,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 188
   },
   {
     "ticker": "1038",
@@ -2781,7 +3475,9 @@
     "isin": "BMG2178K1009",
     "yahoo_symbol": "1038.HK",
     "weight_pct": 0.00908,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 192
   },
   {
     "ticker": "5019",
@@ -2789,7 +3485,9 @@
     "isin": "JP3142500002",
     "yahoo_symbol": "5019.T",
     "weight_pct": 0.00878,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 279
   },
   {
     "ticker": "SOF",
@@ -2797,7 +3495,9 @@
     "isin": "BE0003717312",
     "yahoo_symbol": "SOF.BR",
     "weight_pct": 0.00773,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 242
   },
   {
     "ticker": "2299955D",
@@ -2805,6 +3505,8 @@
     "isin": "CA21037X1345",
     "yahoo_symbol": "CSU.TO",
     "weight_pct": 0.0,
-    "history_status": "available"
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 290
   }
 ]
