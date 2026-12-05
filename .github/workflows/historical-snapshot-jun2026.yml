@@ -1,0 +1,29 @@
+name: Retrieve IWMO and SWDA Historical June 2026 Snapshots
+on:
+  push:
+    paths:
+      - "probe_blackrock_historical_20260630.py"
+      - ".github/workflows/historical-snapshot-jun2026.yml"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  retrieve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install requests pandas
+      - run: python probe_blackrock_historical_20260630.py
+      - name: Save verified snapshots
+        run: |
+          git config user.name "IWMO Monitor Bot"
+          git config user.email "iwmo-monitor@noreply.github.com"
+          git add holdings/snapshots/20260630.json holdings/parent_snapshots/20260630.json holdings/raw_csv/20260630.csv holdings/historical_snapshot_probe_20260630.json
+          git diff --staged --quiet || git commit -m "Archive official IWMO and SWDA snapshots 2026-06-30"
+          git fetch origin main
+          git rebase origin/main
+          git push
