@@ -140,7 +140,18 @@ Al momento della prima stesura non risultava nel repository lo snapshot IWMO del
 
 La metodologia MSCI Momentum di aprile 2025 rimanda all'Appendice II per i limiti per emittente; gli esempi espliciti del 5% citati in quella sezione non autorizzano da soli a concludere che il medesimo cap si applichi all'MSCI World Momentum. Il filing SEC precedentemente utilizzato riguarda un indice il cui Parent esclude gli Stati Uniti: non è una fonte diretta per il benchmark World. Anche il factsheet MSCI al 30 ottobre 2026 mostra un peso massimo del 5,03%, ma questo dato descrittivo non basta a identificare la regola di cap.
 
-La prossima verifica deve quindi confrontare almeno tre scenari — nessun cap, cap per emittente al 5%, e cap secondo la regola specifica MSCI applicabile — prima di attribuire al cap il miglioramento della corrispondenza dei pesi. Fino ad allora i risultati con cap 5% vanno letti come scenario modellistico.
+È stato eseguito un test di sensibilità ripetibile: stessa selezione, stesso buffer e stesso turnover parziale del 50%, cambiando soltanto il cap emittente.
+
+| Review | Scenario | Correlazione pesi | MAE | RMSE | Top-10 |
+|---|---|---:|---:|---:|---:|
+| 30/09/2026 | Nessun cap | 0,9811 | 0,0505 p.p. | 0,1538 p.p. | 9/10 |
+| 30/09/2026 | Cap 5% | **0,9907** | **0,0375 p.p.** | **0,0855 p.p.** | 9/10 |
+| 30/11/2026 | Nessun cap | 0,8882 | 0,0636 p.p. | 0,3344 p.p. | 8/10 |
+| 30/11/2026 | Cap 5% | **0,9858** | **0,0326 p.p.** | **0,0950 p.p.** | **9/10** |
+
+Il cap al 5% migliora la corrispondenza dei pesi in entrambe le revisioni; l'effetto è particolarmente marcato a novembre. Poiché selezione, buffer e turnover restano invariati, il miglioramento è attribuibile alla redistribuzione dei pesi dopo il cap nel modello. Questo **rafforza l'ipotesi empirica** che un limite per emittente sia presente nella costruzione del portafoglio, ma non dimostra che MSCI applichi esattamente il 5% all'MSCI World Momentum: la replica ottimizzata dell'ETF e il raggruppamento degli emittenti per nome possono produrre un effetto simile.
+
+L'audit ripetibile è salvato in `holdings/issuer_cap_scenario_audit.json`; il codice è `audit_issuer_cap_scenarios.py`. I risultati con cap 5% restano uno scenario modellistico finché non viene reperita una regola MSCI esplicita per questo indice.
 
 ## 7.3 Verifica archivio holdings IWMO (file Excel)
 
