@@ -83,7 +83,7 @@
     "ticker": "RY",
     "name": "ROYAL BANK OF CANADA",
     "isin": "CA7800871021",
-    "yahoo_symbol": "RY",
+    "yahoo_symbol": "RY.TO",
     "weight_pct": 1.58437,
     "history_status": "available"
   },
@@ -139,7 +139,7 @@
     "ticker": "TD",
     "name": "TORONTO DOMINION",
     "isin": "CA8911605092",
-    "yahoo_symbol": "TD",
+    "yahoo_symbol": "TD.TO",
     "weight_pct": 1.16826,
     "history_status": "available"
   },
@@ -187,17 +187,17 @@
     "ticker": "STX",
     "name": "SEAGATE TECHNOLOGY HOLDINGS PLC",
     "isin": "IE00BKVD2N49",
-    "yahoo_symbol": "STX.IR",
+    "yahoo_symbol": "STX",
     "weight_pct": 0.91685,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "8306",
     "name": "MITSUBISHI UFJ FINANCIAL GROUP",
     "isin": "JP3902900004",
-    "yahoo_symbol": "8306",
+    "yahoo_symbol": "8306.T",
     "weight_pct": 0.90295,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "TTE",
@@ -251,9 +251,9 @@
     "ticker": "6098",
     "name": "RECRUIT HOLDINGS",
     "isin": "JP3970300004",
-    "yahoo_symbol": "6098",
+    "yahoo_symbol": "6098.T",
     "weight_pct": 0.728,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "COP",
@@ -283,7 +283,7 @@
     "ticker": "BHP",
     "name": "BHP GROUP LTD",
     "isin": "AU000000BHP4",
-    "yahoo_symbol": "BHP",
+    "yahoo_symbol": "BHP.AX",
     "weight_pct": 0.65217,
     "history_status": "available"
   },
@@ -315,9 +315,9 @@
     "ticker": "8316",
     "name": "SUMITOMO MITSUI FINANCIAL GROUP",
     "isin": "JP3890350006",
-    "yahoo_symbol": "8316",
+    "yahoo_symbol": "8316.T",
     "weight_pct": 0.61598,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "MRVL",
@@ -331,15 +331,15 @@
     "ticker": "285A",
     "name": "KIOXIA HOLDINGS",
     "isin": "JP3236330001",
-    "yahoo_symbol": "285A",
+    "yahoo_symbol": "285A.T",
     "weight_pct": 0.60918,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "BNS",
     "name": "BANK OF NOVA SCOTIA",
     "isin": "CA0641491075",
-    "yahoo_symbol": "BNS",
+    "yahoo_symbol": "BNS.TO",
     "weight_pct": 0.60483,
     "history_status": "available"
   },
@@ -355,23 +355,23 @@
     "ticker": "D05",
     "name": "DBS GROUP HOLDINGS LTD",
     "isin": "SG1L01001701",
-    "yahoo_symbol": "D05",
+    "yahoo_symbol": "D05.SI",
     "weight_pct": 0.56852,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "6857",
     "name": "ADVANTEST",
     "isin": "JP3122400009",
-    "yahoo_symbol": "6857",
+    "yahoo_symbol": "6857.T",
     "weight_pct": 0.56683,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "CM",
     "name": "CANADIAN IMPERIAL BANK OF COMMERCE",
     "isin": "CA1360691010",
-    "yahoo_symbol": "CM",
+    "yahoo_symbol": "CM.TO",
     "weight_pct": 0.55974,
     "history_status": "available"
   },
@@ -395,9 +395,9 @@
     "ticker": "O39",
     "name": "OVERSEA-CHINESE BANKING",
     "isin": "SG1S04926220",
-    "yahoo_symbol": "O39",
+    "yahoo_symbol": "O39.SI",
     "weight_pct": 0.52239,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "ALV",
@@ -411,15 +411,15 @@
     "ticker": "8411",
     "name": "MIZUHO FINANCIAL GROUP",
     "isin": "JP3885780001",
-    "yahoo_symbol": "8411",
+    "yahoo_symbol": "8411.T",
     "weight_pct": 0.49803,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "CNQ",
     "name": "CANADIAN NATURAL RESOURCES LTD",
     "isin": "CA1363851017",
-    "yahoo_symbol": "CNQ",
+    "yahoo_symbol": "CNQ.TO",
     "weight_pct": 0.48872,
     "history_status": "available"
   },
@@ -427,7 +427,7 @@
     "ticker": "SU",
     "name": "SUNCOR ENERGY",
     "isin": "CA8672241079",
-    "yahoo_symbol": "SU",
+    "yahoo_symbol": "SU.TO",
     "weight_pct": 0.48108,
     "history_status": "available"
   },
@@ -459,15 +459,15 @@
     "ticker": "8035",
     "name": "TOKYO ELECTRON",
     "isin": "JP3571400005",
-    "yahoo_symbol": "8035",
+    "yahoo_symbol": "8035.T",
     "weight_pct": 0.44017,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "BMO",
     "name": "BANK OF MONTREAL",
     "isin": "CA0636711016",
-    "yahoo_symbol": "BMO",
+    "yahoo_symbol": "BMO.TO",
     "weight_pct": 0.42644,
     "history_status": "available"
   },
@@ -515,9 +515,9 @@
     "ticker": "4502",
     "name": "TAKEDA PHARMACEUTICAL",
     "isin": "JP3463000004",
-    "yahoo_symbol": "4502",
+    "yahoo_symbol": "4502.T",
     "weight_pct": 0.38332,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "HPE",
@@ -539,9 +539,9 @@
     "ticker": "6981",
     "name": "MURATA MANUFACTURING",
     "isin": "JP3914400001",
-    "yahoo_symbol": "6981",
+    "yahoo_symbol": "6981.T",
     "weight_pct": 0.35067,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "TRV",
@@ -587,25 +587,25 @@
     "ticker": "9983",
     "name": "FAST RETAILING",
     "isin": "JP3802300008",
-    "yahoo_symbol": "9983",
+    "yahoo_symbol": "9983.T",
     "weight_pct": 0.31921,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "8766",
     "name": "TOKIO MARINE HOLDINGS",
     "isin": "JP3910660004",
-    "yahoo_symbol": "8766",
+    "yahoo_symbol": "8766.T",
     "weight_pct": 0.31001,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "6752",
     "name": "PANASONIC HOLDINGS",
     "isin": "JP3866800000",
-    "yahoo_symbol": "6752",
+    "yahoo_symbol": "6752.T",
     "weight_pct": 0.30982,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "INVE B",
@@ -619,9 +619,9 @@
     "ticker": "JCI",
     "name": "JOHNSON CONTROLS INTERNATIONAL PLC",
     "isin": "IE00BY7QL619",
-    "yahoo_symbol": "JCI.IR",
+    "yahoo_symbol": "JCI",
     "weight_pct": 0.30468,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "ROST",
@@ -635,7 +635,7 @@
     "ticker": "NA",
     "name": "NATIONAL BANK OF CANADA",
     "isin": "CA6330671034",
-    "yahoo_symbol": "NA",
+    "yahoo_symbol": "NA.TO",
     "weight_pct": 0.29146,
     "history_status": "available"
   },
@@ -699,9 +699,9 @@
     "ticker": "6861",
     "name": "KEYENCE",
     "isin": "JP3236200006",
-    "yahoo_symbol": "6861",
+    "yahoo_symbol": "6861.T",
     "weight_pct": 0.24479,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "VRTX",
@@ -731,7 +731,7 @@
     "ticker": "CNR",
     "name": "CANADIAN NATIONAL RAILWAY",
     "isin": "CA1363751027",
-    "yahoo_symbol": "CNR",
+    "yahoo_symbol": "CNR.TO",
     "weight_pct": 0.23299,
     "history_status": "available"
   },
@@ -739,9 +739,9 @@
     "ticker": "2914",
     "name": "JAPAN TOBACCO",
     "isin": "JP3726800000",
-    "yahoo_symbol": "2914",
+    "yahoo_symbol": "2914.T",
     "weight_pct": 0.22885,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "SNOW",
@@ -755,9 +755,9 @@
     "ticker": "CB",
     "name": "CHUBB",
     "isin": "CH0044328745",
-    "yahoo_symbol": "CB.SW",
+    "yahoo_symbol": "CB",
     "weight_pct": 0.22802,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "DDOG",
@@ -779,7 +779,7 @@
     "ticker": "MFC",
     "name": "MANULIFE FINANCIAL",
     "isin": "CA56501R1064",
-    "yahoo_symbol": "MFC",
+    "yahoo_symbol": "MFC.TO",
     "weight_pct": 0.22296,
     "history_status": "available"
   },
@@ -795,9 +795,9 @@
     "ticker": "POW",
     "name": "POWER CORPORATION OF CANADA",
     "isin": "CA7392391016",
-    "yahoo_symbol": "POW",
+    "yahoo_symbol": "POW.TO",
     "weight_pct": 0.21872,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "KEYS",
@@ -827,7 +827,7 @@
     "ticker": "CP",
     "name": "CANADIAN PACIFIC KANSAS CITY",
     "isin": "CA13646K1084",
-    "yahoo_symbol": "CP",
+    "yahoo_symbol": "CP.TO",
     "weight_pct": 0.21379,
     "history_status": "available"
   },
@@ -851,7 +851,7 @@
     "ticker": "TRP",
     "name": "TC ENERGY",
     "isin": "CA87807B1076",
-    "yahoo_symbol": "TRP",
+    "yahoo_symbol": "TRP.TO",
     "weight_pct": 0.21008,
     "history_status": "available"
   },
@@ -867,15 +867,15 @@
     "ticker": "RPRX",
     "name": "ROYALTY PHARMA PLC CLASS A",
     "isin": "GB00BMVP7Y09",
-    "yahoo_symbol": "RPRX.L",
+    "yahoo_symbol": "RPRX",
     "weight_pct": 0.20845,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "CVE",
     "name": "CENOVUS ENERGY",
     "isin": "CA15135U1093",
-    "yahoo_symbol": "CVE",
+    "yahoo_symbol": "CVE.TO",
     "weight_pct": 0.20739,
     "history_status": "available"
   },
@@ -883,9 +883,9 @@
     "ticker": "8591",
     "name": "ORIX",
     "isin": "JP3200450009",
-    "yahoo_symbol": "8591",
+    "yahoo_symbol": "8591.T",
     "weight_pct": 0.20729,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "MNST",
@@ -979,25 +979,25 @@
     "ticker": "8053",
     "name": "SUMITOMO",
     "isin": "JP3404600003",
-    "yahoo_symbol": "8053",
+    "yahoo_symbol": "8053.T",
     "weight_pct": 0.18349,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "8630",
     "name": "SOMPO HOLDINGS",
     "isin": "JP3165000005",
-    "yahoo_symbol": "8630",
+    "yahoo_symbol": "8630.T",
     "weight_pct": 0.1803,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "7182",
     "name": "JAPAN POST BANK LTD",
     "isin": "JP3946750001",
-    "yahoo_symbol": "7182",
+    "yahoo_symbol": "7182.T",
     "weight_pct": 0.17814,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "WAB",
@@ -1043,9 +1043,9 @@
     "ticker": "8750",
     "name": "DAIICHI LIFE GROUP",
     "isin": "JP3476480003",
-    "yahoo_symbol": "8750",
+    "yahoo_symbol": "8750.T",
     "weight_pct": 0.15299,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "OXY",
@@ -1059,7 +1059,7 @@
     "ticker": "SLF",
     "name": "SUN LIFE FINANCIAL INC",
     "isin": "CA8667961053",
-    "yahoo_symbol": "SLF",
+    "yahoo_symbol": "SLF.TO",
     "weight_pct": 0.14685,
     "history_status": "available"
   },
@@ -1083,17 +1083,17 @@
     "ticker": "WOW",
     "name": "WOOLWORTHS GROUP",
     "isin": "AU000000WOW2",
-    "yahoo_symbol": "WOW",
+    "yahoo_symbol": "WOW.AX",
     "weight_pct": 0.14452,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "8001",
     "name": "ITOCHU",
     "isin": "JP3143600009",
-    "yahoo_symbol": "8001",
+    "yahoo_symbol": "8001.T",
     "weight_pct": 0.14285,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "HLT",
@@ -1107,9 +1107,9 @@
     "ticker": "4503",
     "name": "ASTELLAS PHARMA",
     "isin": "JP3942400007",
-    "yahoo_symbol": "4503",
+    "yahoo_symbol": "4503.T",
     "weight_pct": 0.13919,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "EQNR",
@@ -1123,15 +1123,15 @@
     "ticker": "8309",
     "name": "SUMITOMO MITSUI TRUST GROUP",
     "isin": "JP3892100003",
-    "yahoo_symbol": "8309",
+    "yahoo_symbol": "8309.T",
     "weight_pct": 0.1362,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "WDS",
     "name": "WOODSIDE ENERGY GROUP LTD",
     "isin": "AU0000224040",
-    "yahoo_symbol": "WDS",
+    "yahoo_symbol": "WDS.AX",
     "weight_pct": 0.13463,
     "history_status": "available"
   },
@@ -1139,9 +1139,9 @@
     "ticker": "6971",
     "name": "KYOCERA",
     "isin": "JP3249600002",
-    "yahoo_symbol": "6971",
+    "yahoo_symbol": "6971.T",
     "weight_pct": 0.13397,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "GMAB",
@@ -1163,9 +1163,9 @@
     "ticker": "8725",
     "name": "MS&AD INSURANCE GROUP HOLDINGS",
     "isin": "JP3890310000",
-    "yahoo_symbol": "8725",
+    "yahoo_symbol": "8725.T",
     "weight_pct": 0.1319,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "ILMN",
@@ -1187,9 +1187,9 @@
     "ticker": "4578",
     "name": "OTSUKA HOLDINGS",
     "isin": "JP3188220002",
-    "yahoo_symbol": "4578",
+    "yahoo_symbol": "4578.T",
     "weight_pct": 0.12769,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "STMPA",
@@ -1219,7 +1219,7 @@
     "ticker": "CSL",
     "name": "CSL",
     "isin": "AU000000CSL8",
-    "yahoo_symbol": "CSL",
+    "yahoo_symbol": "CSL.AX",
     "weight_pct": 0.12475,
     "history_status": "available"
   },
@@ -1251,9 +1251,9 @@
     "ticker": "6178",
     "name": "JAPAN POST HOLDINGS LTD",
     "isin": "JP3752900005",
-    "yahoo_symbol": "6178",
+    "yahoo_symbol": "6178.T",
     "weight_pct": 0.1221,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "DGX",
@@ -1283,9 +1283,9 @@
     "ticker": "8015",
     "name": "TOYOTA TSUSHO",
     "isin": "JP3635000007",
-    "yahoo_symbol": "8015",
+    "yahoo_symbol": "8015.T",
     "weight_pct": 0.11832,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "MT",
@@ -1307,17 +1307,17 @@
     "ticker": "4062",
     "name": "IBIDEN LTD",
     "isin": "JP3148800000",
-    "yahoo_symbol": "4062",
+    "yahoo_symbol": "4062.T",
     "weight_pct": 0.1128,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "GWO",
     "name": "GREAT WEST LIFECO INC",
     "isin": "CA39138C1068",
-    "yahoo_symbol": "GWO",
+    "yahoo_symbol": "GWO.TO",
     "weight_pct": 0.1125,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "DANSKE",
@@ -1363,9 +1363,9 @@
     "ticker": "GRMN",
     "name": "GARMIN",
     "isin": "CH0114405324",
-    "yahoo_symbol": "GRMN.SW",
+    "yahoo_symbol": "GRMN",
     "weight_pct": 0.10564,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "A",
@@ -1435,9 +1435,9 @@
     "ticker": "8308",
     "name": "RESONA HOLDINGS",
     "isin": "JP3500610005",
-    "yahoo_symbol": "8308",
+    "yahoo_symbol": "8308.T",
     "weight_pct": 0.09634,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "IQV",
@@ -1451,33 +1451,33 @@
     "ticker": "8604",
     "name": "NOMURA HOLDINGS",
     "isin": "JP3762600009",
-    "yahoo_symbol": "8604",
+    "yahoo_symbol": "8604.T",
     "weight_pct": 0.09336,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "AER",
     "name": "AERCAP HOLDINGS",
     "isin": "NL0000687663",
-    "yahoo_symbol": "AER.AS",
+    "yahoo_symbol": "AER",
     "weight_pct": 0.09335,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "4004",
     "name": "RESONAC HOLDINGS",
     "isin": "JP3368000000",
-    "yahoo_symbol": "4004",
+    "yahoo_symbol": "4004.T",
     "weight_pct": 0.0904,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "2388",
     "name": "BOC HONG KONG HOLDINGS LTD",
     "isin": "HK2388011192",
-    "yahoo_symbol": "2388",
+    "yahoo_symbol": "2388.HK",
     "weight_pct": 0.09029,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "NN",
@@ -1491,7 +1491,7 @@
     "ticker": "PPL",
     "name": "PEMBINA PIPELINE",
     "isin": "CA7063271034",
-    "yahoo_symbol": "PPL",
+    "yahoo_symbol": "PPL.TO",
     "weight_pct": 0.08985,
     "history_status": "available"
   },
@@ -1515,9 +1515,9 @@
     "ticker": "BBD.B",
     "name": "BOMBARDIER CLASS B",
     "isin": "CA0977518616",
-    "yahoo_symbol": "BBD.B",
+    "yahoo_symbol": "BBD-B.TO",
     "weight_pct": 0.08788,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "A5G",
@@ -1531,9 +1531,9 @@
     "ticker": "5020",
     "name": "ENEOS HOLDINGS",
     "isin": "JP3386450005",
-    "yahoo_symbol": "5020",
+    "yahoo_symbol": "5020.T",
     "weight_pct": 0.08727,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "KDP",
@@ -1555,9 +1555,9 @@
     "ticker": "FTI",
     "name": "TECHNIPFMC PLC",
     "isin": "GB00BDSFG982",
-    "yahoo_symbol": "FTI.L",
+    "yahoo_symbol": "FTI",
     "weight_pct": 0.08383,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "ESLT",
@@ -1571,9 +1571,9 @@
     "ticker": "TECK.B",
     "name": "TECK RESOURCES SUBORDINATE VOTING",
     "isin": "CA8787422044",
-    "yahoo_symbol": "TECK.B",
+    "yahoo_symbol": "TECK-B.TO",
     "weight_pct": 0.08165,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "ATI",
@@ -1587,7 +1587,7 @@
     "ticker": "IMO",
     "name": "IMPERIAL OIL LTD",
     "isin": "CA4530384086",
-    "yahoo_symbol": "IMO",
+    "yahoo_symbol": "IMO.TO",
     "weight_pct": 0.08114,
     "history_status": "available"
   },
@@ -1595,7 +1595,7 @@
     "ticker": "L",
     "name": "LOBLAW COMPANIES LTD",
     "isin": "CA5394811015",
-    "yahoo_symbol": "L",
+    "yahoo_symbol": "L.TO",
     "weight_pct": 0.07887,
     "history_status": "available"
   },
@@ -1627,9 +1627,9 @@
     "ticker": "WCP",
     "name": "WHITECAP RESOURCES INC",
     "isin": "CA96467A2002",
-    "yahoo_symbol": "WCP",
+    "yahoo_symbol": "WCP.TO",
     "weight_pct": 0.0759,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "RSG",
@@ -1651,25 +1651,25 @@
     "ticker": "2503",
     "name": "KIRIN HOLDINGS",
     "isin": "JP3258000003",
-    "yahoo_symbol": "2503",
+    "yahoo_symbol": "2503.T",
     "weight_pct": 0.07542,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "1605",
     "name": "INPEX",
     "isin": "JP3294460005",
-    "yahoo_symbol": "1605",
+    "yahoo_symbol": "1605.T",
     "weight_pct": 0.07512,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "7267",
     "name": "HONDA MOTOR",
     "isin": "JP3854600008",
-    "yahoo_symbol": "7267",
+    "yahoo_symbol": "7267.T",
     "weight_pct": 0.07477,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "EBAY",
@@ -1739,9 +1739,9 @@
     "ticker": "9104",
     "name": "MITSUI OSK LINES LTD",
     "isin": "JP3362700001",
-    "yahoo_symbol": "9104",
+    "yahoo_symbol": "9104.T",
     "weight_pct": 0.06445,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "TEAM",
@@ -1755,9 +1755,9 @@
     "ticker": "7832",
     "name": "BANDAI NAMCO HOLDINGS INC",
     "isin": "JP3778630008",
-    "yahoo_symbol": "7832",
+    "yahoo_symbol": "7832.T",
     "weight_pct": 0.06279,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "FFIV",
@@ -1771,9 +1771,9 @@
     "ticker": "9735",
     "name": "SECOM",
     "isin": "JP3421800008",
-    "yahoo_symbol": "9735",
+    "yahoo_symbol": "9735.T",
     "weight_pct": 0.06247,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "CF",
@@ -1795,9 +1795,9 @@
     "ticker": "4661",
     "name": "ORIENTAL LAND",
     "isin": "JP3198900007",
-    "yahoo_symbol": "4661",
+    "yahoo_symbol": "4661.T",
     "weight_pct": 0.06012,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "PST",
@@ -1835,25 +1835,25 @@
     "ticker": "8601",
     "name": "DAIWA SECURITIES GROUP",
     "isin": "JP3502200003",
-    "yahoo_symbol": "8601",
+    "yahoo_symbol": "8601.T",
     "weight_pct": 0.05796,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "U11",
     "name": "UNITED OVERSEAS BANK",
     "isin": "SG1M31001969",
-    "yahoo_symbol": "U11",
+    "yahoo_symbol": "U11.SI",
     "weight_pct": 0.05687,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "ENX",
     "name": "EURONEXT NV",
     "isin": "NL0006294274",
-    "yahoo_symbol": "ENX.AS",
+    "yahoo_symbol": "ENX.PA",
     "weight_pct": 0.05605,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "OMV",
@@ -1883,9 +1883,9 @@
     "ticker": "3407",
     "name": "ASAHI KASEI",
     "isin": "JP3111200006",
-    "yahoo_symbol": "3407",
+    "yahoo_symbol": "3407.T",
     "weight_pct": 0.05236,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "BG",
@@ -1899,9 +1899,9 @@
     "ticker": "5108",
     "name": "BRIDGESTONE",
     "isin": "JP3830800003",
-    "yahoo_symbol": "5108",
+    "yahoo_symbol": "5108.T",
     "weight_pct": 0.05026,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "ENLT",
@@ -1915,9 +1915,9 @@
     "ticker": "QBE",
     "name": "QBE INSURANCE GROUP",
     "isin": "AU000000QBE9",
-    "yahoo_symbol": "QBE",
+    "yahoo_symbol": "QBE.AX",
     "weight_pct": 0.04873,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "DLTR",
@@ -1947,7 +1947,7 @@
     "ticker": "MG",
     "name": "MAGNA INTERNATIONAL",
     "isin": "CA5592224011",
-    "yahoo_symbol": "MG",
+    "yahoo_symbol": "MG.TO",
     "weight_pct": 0.04655,
     "history_status": "available"
   },
@@ -1955,9 +1955,9 @@
     "ticker": "6326",
     "name": "KUBOTA",
     "isin": "JP3266400005",
-    "yahoo_symbol": "6326",
+    "yahoo_symbol": "6326.T",
     "weight_pct": 0.04643,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "NESTE",
@@ -1979,9 +1979,9 @@
     "ticker": "4452",
     "name": "KAO",
     "isin": "JP3205800000",
-    "yahoo_symbol": "4452",
+    "yahoo_symbol": "4452.T",
     "weight_pct": 0.04607,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "TELIA",
@@ -2035,9 +2035,9 @@
     "ticker": "7186",
     "name": "YOKOHAMA FINANCIAL GROUP",
     "isin": "JP3305990008",
-    "yahoo_symbol": "7186",
+    "yahoo_symbol": "7186.T",
     "weight_pct": 0.04417,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "RBI",
@@ -2059,17 +2059,17 @@
     "ticker": "5801",
     "name": "FURUKAWA ELECTRIC LTD",
     "isin": "JP3827200001",
-    "yahoo_symbol": "5801",
+    "yahoo_symbol": "5801.T",
     "weight_pct": 0.04366,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "8795",
     "name": "T&D HOLDINGS",
     "isin": "JP3539220008",
-    "yahoo_symbol": "8795",
+    "yahoo_symbol": "8795.T",
     "weight_pct": 0.04351,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "DXCM",
@@ -2083,23 +2083,23 @@
     "ticker": "LYB",
     "name": "LYONDELLBASELL INDUSTRIES CLASS A",
     "isin": "NL0009434992",
-    "yahoo_symbol": "LYB.AS",
+    "yahoo_symbol": "LYB",
     "weight_pct": 0.04311,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "ALA",
     "name": "ALTAGAS",
     "isin": "CA0213611001",
-    "yahoo_symbol": "ALA",
+    "yahoo_symbol": "ALA.TO",
     "weight_pct": 0.04302,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "669",
     "name": "TECHTRONIC INDUSTRIES",
     "isin": "HK0669013440",
-    "yahoo_symbol": "669",
+    "yahoo_symbol": "669.HK",
     "weight_pct": 0.04296,
     "history_status": "not_returned_by_yahoo"
   },
@@ -2131,7 +2131,7 @@
     "ticker": "IAG",
     "name": "IA FINANCIAL INC",
     "isin": "CA45075E1043",
-    "yahoo_symbol": "IAG",
+    "yahoo_symbol": "IAG.TO",
     "weight_pct": 0.04155,
     "history_status": "available"
   },
@@ -2139,9 +2139,9 @@
     "ticker": "8331",
     "name": "CHIBA BANK",
     "isin": "JP3511800009",
-    "yahoo_symbol": "8331",
+    "yahoo_symbol": "8331.T",
     "weight_pct": 0.04068,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "TEN",
@@ -2195,17 +2195,17 @@
     "ticker": "5713",
     "name": "SUMITOMO METAL MINING",
     "isin": "JP3402600005",
-    "yahoo_symbol": "5713",
+    "yahoo_symbol": "5713.T",
     "weight_pct": 0.03667,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "8697",
     "name": "JAPAN EXCHANGE GROUP",
     "isin": "JP3183200009",
-    "yahoo_symbol": "8697",
+    "yahoo_symbol": "8697.T",
     "weight_pct": 0.03659,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "AGS",
@@ -2227,9 +2227,9 @@
     "ticker": "STO",
     "name": "SANTOS",
     "isin": "AU000000STO6",
-    "yahoo_symbol": "STO",
+    "yahoo_symbol": "STO.AX",
     "weight_pct": 0.03582,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "SGSN",
@@ -2251,17 +2251,17 @@
     "ticker": "9101",
     "name": "NIPPON YUSEN",
     "isin": "JP3753000003",
-    "yahoo_symbol": "9101",
+    "yahoo_symbol": "9101.T",
     "weight_pct": 0.03536,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "4684",
     "name": "OBIC LTD",
     "isin": "JP3173400007",
-    "yahoo_symbol": "4684",
+    "yahoo_symbol": "4684.T",
     "weight_pct": 0.03534,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "LGEN",
@@ -2283,9 +2283,9 @@
     "ticker": "CPU",
     "name": "COMPUTERSHARE LTD",
     "isin": "AU000000CPU5",
-    "yahoo_symbol": "CPU",
+    "yahoo_symbol": "CPU.AX",
     "weight_pct": 0.03513,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "ADM",
@@ -2299,7 +2299,7 @@
     "ticker": "KEY",
     "name": "KEYERA",
     "isin": "CA4932711001",
-    "yahoo_symbol": "KEY",
+    "yahoo_symbol": "KEY.TO",
     "weight_pct": 0.03483,
     "history_status": "available"
   },
@@ -2355,7 +2355,7 @@
     "ticker": "IGM",
     "name": "IGM FINANCIAL INC",
     "isin": "CA4495861060",
-    "yahoo_symbol": "IGM",
+    "yahoo_symbol": "IGM.TO",
     "weight_pct": 0.03145,
     "history_status": "available"
   },
@@ -2379,9 +2379,9 @@
     "ticker": "7453",
     "name": "RYOHIN KEIKAKU",
     "isin": "JP3976300008",
-    "yahoo_symbol": "7453",
+    "yahoo_symbol": "7453.T",
     "weight_pct": 0.02996,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "PNDORA",
@@ -2395,9 +2395,9 @@
     "ticker": "7735",
     "name": "SCREEN HOLDINGS LTD",
     "isin": "JP3494600004",
-    "yahoo_symbol": "7735",
+    "yahoo_symbol": "7735.T",
     "weight_pct": 0.02945,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "DPLM",
@@ -2427,9 +2427,9 @@
     "ticker": "4307",
     "name": "NOMURA RESEARCH INSTITUTE",
     "isin": "JP3762800005",
-    "yahoo_symbol": "4307",
+    "yahoo_symbol": "4307.T",
     "weight_pct": 0.02833,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "KRX",
@@ -2443,7 +2443,7 @@
     "ticker": "19",
     "name": "SWIRE PACIFIC LTD A",
     "isin": "HK0019000162",
-    "yahoo_symbol": "19",
+    "yahoo_symbol": "19.HK",
     "weight_pct": 0.02762,
     "history_status": "not_returned_by_yahoo"
   },
@@ -2467,9 +2467,9 @@
     "ticker": "7272",
     "name": "YAMAHA MOTOR",
     "isin": "JP3942800008",
-    "yahoo_symbol": "7272",
+    "yahoo_symbol": "7272.T",
     "weight_pct": 0.0262,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "SDLF",
@@ -2515,9 +2515,9 @@
     "ticker": "BS6",
     "name": "YANGZIJIANG SHIPBUILDING (HOLDINGS",
     "isin": "SG1U76934819",
-    "yahoo_symbol": "BS6",
+    "yahoo_symbol": "BS6.SI",
     "weight_pct": 0.02522,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "MAERSK B",
@@ -2531,17 +2531,17 @@
     "ticker": "7181",
     "name": "JAPAN POST INSURANCE LTD",
     "isin": "JP3233250004",
-    "yahoo_symbol": "7181",
+    "yahoo_symbol": "7181.T",
     "weight_pct": 0.02475,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "QIA",
     "name": "QIAGEN",
     "isin": "NL0015002SN0",
-    "yahoo_symbol": "QIA.AS",
+    "yahoo_symbol": "QIA.DE",
     "weight_pct": 0.02394,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "INDU A",
@@ -2563,9 +2563,9 @@
     "ticker": "CU",
     "name": "CANADIAN UTILITIES LTD CLASS A",
     "isin": "CA1367178326",
-    "yahoo_symbol": "CU",
+    "yahoo_symbol": "CU.TO",
     "weight_pct": 0.02262,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "HARL",
@@ -2603,25 +2603,25 @@
     "ticker": "9843",
     "name": "NITORI HOLDINGS",
     "isin": "JP3756100008",
-    "yahoo_symbol": "9843",
+    "yahoo_symbol": "9843.T",
     "weight_pct": 0.0207,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "WN",
     "name": "GEORGE WESTON",
     "isin": "CA9611485090",
-    "yahoo_symbol": "WN",
+    "yahoo_symbol": "WN.TO",
     "weight_pct": 0.01978,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "4188",
     "name": "MITSUBISHI CHEMICAL GROUP",
     "isin": "JP3897700005",
-    "yahoo_symbol": "4188",
+    "yahoo_symbol": "4188.T",
     "weight_pct": 0.01918,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "KESKOB",
@@ -2643,9 +2643,9 @@
     "ticker": "4768",
     "name": "OTSUKA CORP",
     "isin": "JP3188200004",
-    "yahoo_symbol": "4768",
+    "yahoo_symbol": "4768.T",
     "weight_pct": 0.01834,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "MAERSK A",
@@ -2691,9 +2691,9 @@
     "ticker": "2801",
     "name": "KIKKOMAN CORP",
     "isin": "JP3240400006",
-    "yahoo_symbol": "2801",
+    "yahoo_symbol": "2801.T",
     "weight_pct": 0.01623,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "DEMANT",
@@ -2715,33 +2715,33 @@
     "ticker": "7309",
     "name": "SHIMANO INC",
     "isin": "JP3358000002",
-    "yahoo_symbol": "7309",
+    "yahoo_symbol": "7309.T",
     "weight_pct": 0.01537,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "4612",
     "name": "NIPPON PAINT HOLDINGS",
     "isin": "JP3749400002",
-    "yahoo_symbol": "4612",
+    "yahoo_symbol": "4612.T",
     "weight_pct": 0.01494,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "7550",
     "name": "ZENSHO HOLDINGS",
     "isin": "JP3429300001",
-    "yahoo_symbol": "7550",
+    "yahoo_symbol": "7550.T",
     "weight_pct": 0.01392,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "9107",
     "name": "KAWASAKI KISEN LTD",
     "isin": "JP3223800008",
-    "yahoo_symbol": "9107",
+    "yahoo_symbol": "9107.T",
     "weight_pct": 0.01349,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "HEN",
@@ -2787,9 +2787,9 @@
     "ticker": "5019",
     "name": "IDEMITSU KOSAN LTD",
     "isin": "JP3142500002",
-    "yahoo_symbol": "5019",
+    "yahoo_symbol": "5019.T",
     "weight_pct": 0.00878,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "SOF",
@@ -2803,8 +2803,8 @@
     "ticker": "2299955D",
     "name": "CONSTELLATION SOFTWARE INC",
     "isin": "CA21037X1345",
-    "yahoo_symbol": "2299955D",
+    "yahoo_symbol": "CSU.TO",
     "weight_pct": 0.0,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   }
 ]
