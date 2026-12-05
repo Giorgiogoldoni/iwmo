@@ -26,11 +26,18 @@ jobs:
         run: pip install requests
       - name: Build separate AZIONARIO candidate radar
         run: python build_azionario_candidates.py
-      - name: Commit candidate audit
+      - name: Commit candidate audit with retry
         run: |
           git config user.name "IWMO Candidate Bot"
           git config user.email "iwmo-candidate@noreply.github.com"
           git add holdings/azionario_candidates.json holdings/azionario_candidates.csv
           git diff --staged --quiet || git commit -m "IWMO AZIONARIO candidate radar $(date -u +'%Y-%m-%d')"
-          git pull --rebase origin main
-          git push
+          for attempt in 1 2 3 4 5; do
+            git pull --rebase origin main
+            if git push; then
+              exit 0
+            fi
+            echo "Push race detected; retry $attempt/5"
+            sleep 5
+          done
+          exit 1
