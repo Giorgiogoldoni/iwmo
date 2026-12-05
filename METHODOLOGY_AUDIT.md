@@ -732,3 +732,8 @@ L'Appendice III MSCI prevede un controllo mensile: confronto della volatilità a
 - verifica aprile 2026: **+39,12%**, sopra soglia, coerente con l'annuncio ufficiale MSCI del ribilanciamento condizionale di aprile.
 
 Il test sostiene l'uso della combinazione ordinaria 6m/12m nella ricostruzione di novembre. URTH resta un proxy con storico più breve dell'indice MSCI World; la verifica definitiva richiederebbe la serie ufficiale dell'indice.
+
+ 
+### Allineamento della finestra di volatilità
+
+È stata inoltre allineata la finestra della volatilità: i rendimenti settimanali dei tre anni terminano alla stessa data T-1 mese usata per i prezzi del momentum, invece di includere l'ultimo mese successivo. Questo evita di usare informazioni più recenti per la volatilità rispetto a quelle usate per i rendimenti 6m/12m. I workflow stanno ricalcolando le serie con questa correzione e con i tassi risk-free locali.
