@@ -133,23 +133,27 @@ def main():
             hn = norm_name(holding.get("name") or holding.get("Name"))
             htf = ticker_full(holding.get("ticker") or holding.get("Issuer Ticker"))
             if tf and htf and tf == htf:
-                return "ticker_exact"
+                return "ticker_exact", holding
             if nm and hn and nm == hn:
-                return "name_exact"
+                return "name_exact", holding
         # Ticker-base matches are accepted only with a strong name similarity.
-        best = 0.0
-        for hn, ht in held_names:
+        best = (0.0, None)
+        for holding in holdings:
+            hn = norm_name(holding.get("name") or holding.get("Name"))
+            ht = ticker_key(holding.get("ticker") or holding.get("Issuer Ticker"))
             if tk and ht and tk == ht:
-                best = max(best, SequenceMatcher(None, nm, hn).ratio())
-        if best >= 0.82:
-            return "ticker_base_and_name"
-        return None
+                score = SequenceMatcher(None, nm, hn).ratio()
+                if score > best[0]:
+                    best = (score, holding)
+        if best[0] >= 0.82:
+            return "ticker_base_and_name", best[1]
+        return None, None
 
     matched = {}
     for row in stocks:
-        method = match(row)
+        method, holding = match(row)
         if method:
-            matched[row["ticker"]] = method
+            matched[row["ticker"]] = {"method": method, "holding": holding}
 
     print(f"AZIONARIO equities: {len(stocks)}; IWMO equity holdings: {len(holdings)} of {len(all_holdings)} line items; matched: {len(matched)}")
     results = {}
@@ -192,6 +196,15 @@ def main():
             "match_method": matched.get(t), "momentum": m,
             "data_error": errors.get(t),
         })
+    # Assign a complete within-universe rank to every scored security, including current IWMO holdings.
+    for group_regions, group_name in (({"EU", "US"}, "core_eu_us"), ({"IT"}, "italy_extended")):
+        members = [x for x in output if x["region"] in group_regions and x["momentum"]]
+        members.sort(key=lambda x: x["momentum"]["momentum_score_proxy"], reverse=True)
+        for rank, item in enumerate(members, 1):
+            item["momentum_rank_in_universe"] = rank
+            item["momentum_universe_size"] = len(members)
+            item["momentum_ranking_universe"] = group_name
+
     core_eligible = [x for x in output if x["region"] in {"EU", "US"} and x["momentum"] and not x["iwmo_match"]]
     italy_eligible = [x for x in output if x["region"] == "IT" and x["momentum"] and not x["iwmo_match"]]
     core_eligible.sort(key=lambda x: x["momentum"]["momentum_score_proxy"], reverse=True)
