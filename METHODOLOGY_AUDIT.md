@@ -362,3 +362,20 @@ Snapshot ufficiale aggiornato alle 15:19:13 UTC:
 Il confronto ufficiale più recente è tra 15:18:06 e 15:19:13 UTC. Risultato: nessun ingresso, nessuna uscita, nessuna variazione di peso sopra 0,01 punti, nessuna variazione di quantità e nessun residuo drift-adjusted sopra 0,01 punti. È un confronto intraday di circa un minuto, non un test di ribilanciamento giornaliero.
 
 Run monitor #25: 47535367095, success. Run monitor #26: 47535475595, success.
+
+
+## Verifica copertura holdings ufficiali — 5 dicembre 2026, 15:21 UTC
+
+Snapshot BlackRock/iShares ufficiale del 5 dicembre 2026 alle 15:21:17 UTC:
+- 384 righe complessive: 351 equities e 33 righe non azionarie.
+- Prezzi/rendimenti a 6 mesi disponibili per 351/351 equities; rendimenti a 12 mesi per 350/351.
+- Volatilità settimanale triennale (156 osservazioni richieste) disponibile per 346/351.
+- Ranking proxy valido per 346/351 equities (98,6%).
+- Cinque titoli senza volatilità sufficiente e quindi senza rank: SNDK (Sandisk), 285A.T (Kioxia), GALD.SW (Galderma), ALAB (Astera Labs), MICC.AS (Magnum Ice Cream).
+- Tutti i 346 titoli classificabili usano 6m+12m. La regola 6m-only è implementata, ma in questo snapshot non c'è un titolo con 12m mancante e volatilità triennale valida: MICC.AS non ha entrambe le condizioni complete.
+
+### Limite del confronto turnover attuale
+
+Gli ultimi due snapshot ufficiali disponibili sono del 5 dicembre alle 15:19:13 e 15:21:17 UTC, distanti circa 2,1 minuti. Il confronto non rileva ingressi, uscite, variazioni di quantità o residui oltre il drift; questo risultato descrive soltanto quell'intervallo intraday e **non** dimostra assenza di turnover tra sedute. Per la prima analisi effettiva servono snapshot ufficiali su giornate diverse, preferibilmente consecutivi e con orari comparabili.
+
+Il radar candidati AZIONARIO e quello Asia/Nasdaq restano separati dal ranking delle holdings: i loro score non sono comparabili direttamente e non sono segnali di inclusione MSCI.
