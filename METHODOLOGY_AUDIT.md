@@ -225,7 +225,7 @@ Il workflow ha generato i dati corretti, ma il primo tentativo di commit ha inco
 
 ### Fonti primarie e documentazione
 
-- MSCI, [Momentum Indexes Methodology — July 2025](https://www.msci.com/indexes/documents/methodology/2_MSCI_Momentum_Indexes_Methodology_20250417.pdf) (versione precedente; utile per le regole di punteggio; annuncio ufficiale MSCI del 25 luglio 2025).
+- MSCI, [Momentum Indexes Methodology — aprile 2025](https://www.msci.com/indexes/documents/methodology/2_MSCI_Momentum_Indexes_Methodology_20250417.pdf) (fonte primaria per le formule di punteggio; le modifiche operative successive sono documentate dagli annunci MSCI).
 - MSCI, [annuncio ufficiale sulle modifiche da agosto 2025](https://app2.msci.com/webapp/index_ann/DocGet?format=html&lang=en&pub_key=kiUSObVqj%2Fs%3D).
 - MSCI, [chiarimento del 19 agosto 2026 sui Momentum Tilt](https://app2.msci.com/webapp/index_ann/DocGet?format=html&lang=en&pub_key=FWS5q6euxPk%3D).
 - MSCI, [MSCI World Momentum Index — composizione e caratteristiche](https://www.msci.com/indexes/index/703755/msci-world-momentum-index).
