@@ -304,7 +304,7 @@ def fetch_historical_blackrock_20251231():
    for _,v in hist_df.iterrows():
     ticker=str(v.get("Ticker") or "").strip()
     if not ticker or ticker.lower()=="nan": continue
-    try: weight=float(v.get("Weight (%)"))
+    try: weight=float(str(v.get("Weight (%)")).replace(",","").replace("%","").strip())
     except Exception: weight=None
     historical_rows.append({"ticker":ticker,"name":str(v.get("Name") or "").strip(),
       "Sector":str(v.get("Sector") or "").strip(),"Asset Class":str(v.get("Asset Class") or "").strip(),
@@ -314,7 +314,7 @@ def fetch_historical_blackrock_20251231():
       "Market Currency":v.get("Market Currency"),"isin":""})
    weight_sum=sum(pct(x) for x in historical_rows)
    print("Historical CSV parsed diagnostics:",len(historical_rows),"rows; weight sum",round(weight_sum,4),
-         "first tickers",[x["ticker"] for x in historical_rows[:5]])
+         "first tickers",[x["ticker"] for x in historical_rows[:5]],"weight samples",[x.get("Weight (%)") for x in historical_rows[:12]])
    if len(historical_rows)>=100 and 95<=weight_sum<=105:
     print("Historical BlackRock CSV parsed:",len(historical_rows),"rows; weight sum",round(weight_sum,4))
     return historical_rows,rr.url,{"source":"BlackRock product-document historical CSV","as_of_date":"2025-12-31","preview":preview[:1200],"weight_sum_pct":round(weight_sum,4)}
