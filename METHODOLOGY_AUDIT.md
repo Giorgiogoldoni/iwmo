@@ -495,3 +495,22 @@ Per ogni review trimestrale, quando saranno disponibili dati autorizzati e sincr
 - MSCI, profilo MSCI World Momentum Index: https://www.msci.com/indexes/index/703755/msci-world-momentum-index
 - BlackRock, scheda ufficiale IWMO: https://www.blackrock.com/it/consulenti/products/270051/ishares-msci-world-momentum-factor-ucits-etf
 
+
+
+## Radar Momentum — matrice completa IWMO, snapshot 5 dicembre 2026
+
+È stata aggiunta la pagina pubblica `momentum.html`, che legge direttamente `holdings/latest.json` e mostra la matrice di tutti i componenti azionari: peso IWMO, momentum 6/12 mesi, volatilità settimanale triennale, Z-score e Momentum Score proxy, rank e copertura dei dati. La tabella è filtrabile per ticker/nome/settore e ordinabile; il grafico mette in relazione Z-score e peso.
+
+### Copertura e lettura dei dati
+
+- Snapshot holdings ufficiale: 5 dicembre 2026; ultima seduta disponibile dei prezzi: 4 dicembre 2026.
+- 351 titoli azionari; 346 con momentum proxy calcolabile (98,6% per numero di titoli); 5 con storico insufficiente: SNDK, 285A/Kioxia, GALD, ALAB e MICC.
+- Le date dei rendimenti riportate intorno al 3–5 novembre sono intenzionali: la metodologia MSCI esclude l'ultimo mese rispetto alla data di revisione. La volatilità usa fino a 156 rendimenti settimanali.
+- Il rank è calcolato soltanto sul sottoinsieme dei titoli già presenti in IWMO con dati disponibili; non rappresenta il rank sull'universo Parent MSCI World.
+- Correlazione descrittiva tra rank proxy e peso IWMO nello snapshot: circa -0,10. Non è una misura causale e non prova che il peso sia indipendente dal momentum.
+
+### Limiti e prossimi controlli
+
+Il proxy non sottrae i tassi risk-free locali, usa la sola coorte IWMO per la standardizzazione e non dispone dei pesi storici del Parent Index. Per ricostruire la selezione occorre ampliare il campione a tutti i componenti MSCI World, inclusi i non detenuti, e associare i pesi Parent alla data di revisione. Per spiegare i pesi dell'ETF occorre inoltre separare il peso teorico dell'indice dallo scostamento dovuto alla replica fisica ottimizzata. I cinque titoli senza storico non ricevono score o rank fittizi.
+
+Fonte metodologica: [MSCI Momentum Indexes Methodology, aprile 2025](https://www.msci.com/indexes/documents/methodology/2_MSCI_Momentum_Indexes_Methodology_20250417.pdf); aggiornamento a ribilanciamento trimestrale e turnover parziale dal review di agosto 2025: [annuncio MSCI del 25 luglio 2025](https://app2.msci.com/webapp/index_ann/DocGet?format=html&lang=en&pub_key=kiUSObVqj%2Fs%3D).
