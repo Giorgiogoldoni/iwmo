@@ -284,20 +284,22 @@ def write_workbook(snapshot,snapshots,mom):
     ws.column_dimensions[letter].width=min(max(maxlen+2,12),38)
  return out
 
-def fetch_historical_blackrock_20251231():
- """Fetch official iShares historical holdings for 2025-12-31."""
+def fetch_historical_blackrock(as_of_date):
+ """Fetch official iShares historical holdings for a requested date."""
  import pandas as pd
- # Preferred route: BlackRock's product-document API, which can return a historical workbook.
+ date_compact=as_of_date.replace("-","")
  doc_url="https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document"
  params={"appType":"PRODUCT_PAGE","appSubType":"ISHARES","targetSite":"uk-ishares",
          "locale":"en_GB","portfolioId":"270051","userType":"individual",
-         "asOfDate":"20251231","component":"holdings"}
+         "asOfDate":date_compact,"component":"holdings"}
  try:
   rr=requests.get(doc_url,params=params,headers=HEADERS,timeout=60)
-  print("Historical workbook endpoint:",rr.status_code,rr.headers.get("content-type"),len(rr.content),rr.url)
+  print("Historical workbook endpoint:",as_of_date,rr.status_code,rr.headers.get("content-type"),len(rr.content),rr.url)
   if rr.status_code==200 and "text/csv" in rr.headers.get("content-type","").lower():
    historical_text=rr.content.decode("utf-8-sig",errors="replace")
-   preview="\\n".join(historical_text.splitlines()[:8])
+   preview="\n".join(historical_text.splitlines()[:8])
+   if as_of_date not in preview:
+    raise ValueError(f"CSV does not confirm requested as-of date {as_of_date}: {preview[:300]}")
    print("Historical CSV preview:",preview[:1200])
    hist_df=pd.read_csv(io.StringIO(historical_text),skiprows=2).dropna(how="all")
    historical_rows=[]
@@ -312,11 +314,11 @@ def fetch_historical_blackrock_20251231():
       "Notional Value":v.get("Notional Value"),"Nominal":v.get("Shares"),
       "Price":v.get("Price"),"Location":v.get("Location"),"Exchange":v.get("Exchange"),
       "Market Currency":v.get("Market Currency"),"isin":""})
-   weight_sum=sum(pct(x) for x in historical_rows)
+   reported_weight_sum=sum(pct(x) for x in historical_rows)
    market_value_sum=sum(float(str(x.get("Market Value") or 0).replace(",","")) for x in historical_rows
                         if str(x.get("Market Value") or "").replace(",","").replace(".","",1).isdigit())
    weight_basis="reported_weight"
-   if not (95<=weight_sum<=105) and market_value_sum>0:
+   if not (95<=reported_weight_sum<=105) and market_value_sum>0:
     for x in historical_rows:
      try:
       mv=float(str(x.get("Market Value") or 0).replace(",",""))
@@ -326,95 +328,15 @@ def fetch_historical_blackrock_20251231():
      except Exception:
       x["weight_pct"]=0.0
     weight_basis="market_value_normalized_to_listed_holdings"
-   print("Historical CSV parsed diagnostics:",len(historical_rows),"reported weight sum",round(weight_sum,4),
-         "market value sum",round(market_value_sum,2),"weight basis",weight_basis,
-         "first tickers",[x["ticker"] for x in historical_rows[:5]],
-         "reported samples",[x.get("weight_pct_reported",x.get("weight_pct")) for x in historical_rows[:12]])
-   if len(historical_rows)>=100 and (95<=weight_sum<=105 or market_value_sum>0):
-    print("Historical BlackRock CSV parsed:",len(historical_rows),"rows; weight basis",weight_basis)
-    return historical_rows,rr.url,{"source":"BlackRock product-document historical CSV","as_of_date":"2025-12-31",
-       "preview":preview[:1200],"reported_weight_sum_pct":round(weight_sum,4),
+   print("Historical CSV parsed diagnostics:",as_of_date,len(historical_rows),"reported weight sum",
+         round(reported_weight_sum,4),"market value sum",round(market_value_sum,2),"weight basis",weight_basis)
+   if len(historical_rows)>=100 and (95<=reported_weight_sum<=105 or market_value_sum>0):
+    return historical_rows,rr.url,{"source":"BlackRock product-document historical CSV","as_of_date":as_of_date,
+       "preview":preview[:1200],"reported_weight_sum_pct":round(reported_weight_sum,4),
        "market_value_sum":round(market_value_sum,2),"weight_basis":weight_basis}
-  if rr.status_code==200 and rr.content.startswith(b"PK"):
-   book=pd.ExcelFile(io.BytesIO(rr.content))
-   print("Historical workbook sheets:",book.sheet_names)
-   for sheet in book.sheet_names:
-    raw_df=pd.read_excel(io.BytesIO(rr.content),sheet_name=sheet,header=None)
-    for header_row in range(min(25,len(raw_df))):
-     vals=[str(v).strip().lower() for v in raw_df.iloc[header_row].tolist()]
-     if any("issuer ticker" in v or v=="ticker" for v in vals) and any("weight" in v for v in vals):
-      df=pd.read_excel(io.BytesIO(rr.content),sheet_name=sheet,header=header_row).dropna(how="all")
-      cols={str(c).strip().lower():c for c in df.columns}
-      def col(*needles):
-       return next((v for k,v in cols.items() if any(n in k for n in needles)),None)
-      tc=col("issuer ticker","ticker"); nc=col("name","security name"); sc=col("sector")
-      ac=col("asset class"); wc=col("weight"); ic=col("isin")
-      if tc is None or wc is None: continue
-      rows=[]
-      for _,v in df.iterrows():
-       ticker=str(v.get(tc) or "").strip()
-       if not ticker or ticker.lower() in ("nan","total"): continue
-       try: weight=float(str(v.get(wc)).replace(",","").replace("%","").strip())
-       except Exception: weight=None
-       name=str(v.get(nc) or "").strip() if nc else ""
-       isin=str(v.get(ic) or "").strip() if ic else ""
-       rows.append({"ticker":ticker,"name":name,"sector":str(v.get(sc) or "").strip() if sc else "",
-                    "asset_class":str(v.get(ac) or "").strip() if ac else "",
-                    "isin":isin,"weight_pct":weight,"Issuer Ticker":ticker,
-                    "Name":name,"Weight (%)":weight,"ISIN":isin})
-      if len(rows)>=100:
-       print("Historical workbook holdings parsed:",sheet,len(rows))
-       return rows,rr.url,{"source":"BlackRock historical holdings workbook","sheet":sheet,"as_of_date":"2025-12-31"}
  except Exception as e:
-  print("Historical workbook endpoint failed:",repr(e))
- # Legacy AJAX endpoints are tried only as a fallback; current iShares pages may return HTML here.
- bases=[
-  "https://www.ishares.com/uk/professionals/en/products/270051/ishares-edge-msci-world-momentum-factor-ucits-etf",
-  "https://www.ishares.com/uk/professionals/en/products/270051/ishares-msci-world-momentum-factor-ucits-etf",
-  "https://www.ishares.com/uk/individual/en/products/270051/ishares-edge-msci-world-momentum-factor-ucits-etf",
-  "https://www.ishares.com/uk/individual/en/products/270051/ishares-msci-world-momentum-factor-ucits-etf",
- ]
- attempts=[]
- for base in bases:
-  for endpoint in ("1467271812596.ajax","1506575576011.ajax"):
-   url=base+"/"+endpoint
-   for q in ({"fileType":"json","tab":"all","asOfDate":"20251231"},
-             {"fileType":"csv","fileName":"IWMO_holdings","dataType":"fund","asOfDate":"20251231"}):
-    try:
-     r=requests.get(url,params=q,headers=HEADERS,timeout=45)
-     attempts.append((r.status_code,r.headers.get("content-type",""),r.url,r.text[:80].replace("\n"," ")))
-     if r.status_code!=200 or len(r.content)<1000: continue
-     if q["fileType"]=="json":
-      try: payload=r.json()
-      except Exception: continue
-      items=payload.get("aaData",[])
-      if len(items)<100: continue
-      fields=["Issuer Ticker","Name","Sector","Asset Class","Market Value","Weight (%)",
-              "Notional Value","Nominal","CUSIP","ISIN","SEDOL","Price","Location",
-              "Exchange","Market Currency","FX Rate","Maturity"]
-      rows=[]
-      for item in items:
-       if len(item)<17: continue
-       row={}
-       for i,name in enumerate(fields):
-        value=item[i]
-        if isinstance(value,dict): value=value.get("raw",value.get("formatted",""))
-        row[name]=value
-       row.update(ticker=str(row.get("Issuer Ticker") or "").strip(),
-                  name=str(row.get("Name") or "").strip(),isin=str(row.get("ISIN") or "").strip())
-       try: row["weight_pct"]=float(str(row.get("Weight (%)") or "").replace(",",""))
-       except Exception: row["weight_pct"]=None
-       rows.append(row)
-      if len(rows)>=100: return rows,r.url,payload
-     else:
-      try: rows=parse(r.text)
-      except Exception: continue
-      head=" ".join(r.text.splitlines()[:8]).lower()
-      if "2025" in head or "31 dec" in head or "31/dec" in head:
-       return rows,r.url,{"source":"historical_csv","header":head[:500]}
-    except Exception as e: attempts.append(("error",str(e),url,""))
- print("Historical endpoint diagnostics:",attempts[-12:])
- raise RuntimeError("No verifiable official iShares holdings response for 2025-12-31")
+  print("Historical workbook endpoint failed for",as_of_date,repr(e))
+ raise RuntimeError(f"No verifiable official iShares holdings response for {as_of_date}")
 
 def main():
  raw,url=get_csv()
@@ -426,25 +348,17 @@ def main():
  snapshot={"downloaded_at":now.isoformat(),"source_url":url,"source_status":"official_blackrock","ticker":"IWMO","isin":"IE00BP3QZ825","count":len(holdings),"holdings":holdings}
  # Independently retrieve the exact official year-end baseline requested for the audit.
  baseline=None
- try:
-  old_holdings,old_url,old_payload=fetch_historical_blackrock_20251231()
-  baseline={"as_of_date":"2025-12-31","downloaded_at":now.isoformat(),"source_url":old_url,
-            "source_status":"official_blackrock_historical","ticker":"IWMO","isin":"IE00BP3QZ825",
-            "count":len(old_holdings),"weight_basis":old_payload.get("weight_basis","reported_weight"),
-            "reported_weight_sum_pct":old_payload.get("reported_weight_sum_pct"),
-            "holdings":old_holdings}
-  (SNAP/"20251231.json").write_text(json.dumps(baseline,ensure_ascii=False,indent=2))
-  buf=io.StringIO();writer=csv.DictWriter(buf,fieldnames=list(old_holdings[0].keys()));writer.writeheader();writer.writerows(old_holdings)
-  (RAW/"20251231.csv").write_text(buf.getvalue(),encoding="utf-8")
-  def norm_ticker(r):
-   return "".join(ch for ch in str(r.get("ticker") or "").upper() if ch.isalnum())
-  def norm_name(r):
-   return "".join(ch for ch in str(r.get("name") or "").upper() if ch.isalnum())
-  new_isin={str(x.get("isin") or "").upper():x for x in holdings if x.get("isin")}
-  new_ticker={norm_ticker(x):x for x in holdings if norm_ticker(x)}
-  new_name={norm_name(x):x for x in holdings if norm_name(x)}
-  used_new=set();used_old=set();pairs=[];match_methods={"isin":0,"ticker":0,"name":0}
-  for old_row in old_holdings:
+ historical={}
+ def compare_equity(old_rows,new_rows,old_date,new_date,weight_basis,reported_sum):
+  old_eq=[x for x in old_rows if str(x.get("Asset Class") or x.get("asset_class") or "").lower()=="equity"]
+  new_eq=[x for x in new_rows if str(x.get("Asset Class") or x.get("asset_class") or "").lower()=="equity"]
+  def norm_ticker(r): return "".join(ch for ch in str(r.get("ticker") or "").upper() if ch.isalnum())
+  def norm_name(r): return "".join(ch for ch in str(r.get("name") or "").upper() if ch.isalnum())
+  new_isin={str(x.get("isin") or "").upper():x for x in new_eq if x.get("isin")}
+  new_ticker={norm_ticker(x):x for x in new_eq if norm_ticker(x)}
+  new_name={norm_name(x):x for x in new_eq if norm_name(x)}
+  used_new=set();used_old=set();pairs=[];methods={"isin":0,"ticker":0,"name":0}
+  for old_row in old_eq:
    isin=str(old_row.get("isin") or "").upper()
    match=new_isin.get(isin) if isin else None
    method="isin" if match else None
@@ -453,32 +367,58 @@ def main():
    if match is None:
     match=new_name.get(norm_name(old_row));method="name" if match else None
    if match is not None and id(match) not in used_new:
-    pairs.append((old_row,match));used_old.add(id(old_row));used_new.add(id(match));match_methods[method]+=1
-  old_only=[x for x in old_holdings if id(x) not in used_old]
-  new_only=[x for x in holdings if id(x) not in used_new]
-  retained_weight=sum(pct(new_row) for _,new_row in pairs)
-  entrant_weight=sum(pct(x) for x in new_only)
-  old_weight=sum(pct(x) for x in old_only)
-  baseline_comparison={
-   "baseline_date":"2025-12-31","current_date":now.date().isoformat(),
-   "baseline_source":"official_iShares_BlackRock","matching_key":"ISIN when available; ticker fallback because historical CSV omits ISIN; normalized name as last fallback",
-   "match_methods":match_methods,
-   "baseline_holdings":len(old_holdings),"current_holdings":len(holdings),
+    pairs.append((old_row,match));used_old.add(id(old_row));used_new.add(id(match));methods[method]+=1
+  old_only=[x for x in old_eq if id(x) not in used_old]
+  new_only=[x for x in new_eq if id(x) not in used_new]
+  retained_weight=sum(pct(n) for _,n in pairs)
+  new_weight=sum(pct(x) for x in new_only)
+  exited_weight=sum(pct(x) for x in old_only)
+  result={"baseline_date":old_date,"current_date":new_date,
+   "baseline_source":"official_iShares_BlackRock","asset_class":"Equity",
+   "baseline_weight_basis":weight_basis,"reported_weight_sum_pct":reported_sum,
+   "matching_key":"ISIN when available; ticker fallback because historical CSV omits ISIN; normalized name as last fallback",
+   "match_methods":methods,"baseline_equity_count":len(old_eq),"current_equity_count":len(new_eq),
    "retained_count":len(pairs),"exited_count":len(old_only),"new_entry_count":len(new_only),
+   "retained_pct_of_baseline":round(len(pairs)/len(old_eq)*100,2) if old_eq else None,
    "current_weight_in_retained_pct":round(retained_weight,4),
-   "current_weight_in_new_entries_pct":round(entrant_weight,4),
-   "baseline_weight_in_exited_holdings_pct":round(old_weight,4),
-   "retained":[{"ticker":new_row.get("ticker"),"name":new_row.get("name"),"isin":new_row.get("isin"),"old_weight_pct":pct(old_row),"current_weight_pct":pct(new_row),"delta_pp":round(pct(new_row)-pct(old_row),4),"match_method":("isin" if old_row.get("isin") and old_row.get("isin")==new_row.get("isin") else "ticker/name fallback")} for old_row,new_row in pairs],
-   "exited":[{"ticker":x.get("ticker"),"name":x.get("name"),"isin":x.get("isin"),"old_weight_pct":pct(x)} for x in old_only],
-   "new_entries":[{"ticker":x.get("ticker"),"name":x.get("name"),"isin":x.get("isin"),"current_weight_pct":pct(x)} for x in new_only]
-  }
-  baseline_comparison["retained"].sort(key=lambda x:x["current_weight_pct"],reverse=True)
-  baseline_comparison["exited"].sort(key=lambda x:x["old_weight_pct"],reverse=True)
-  baseline_comparison["new_entries"].sort(key=lambda x:x["current_weight_pct"],reverse=True)
-  snapshot["comparison_to_2025_12_31"]=baseline_comparison
-  print("Historical BlackRock baseline acquired: 2025-12-31",len(old_holdings),"holdings")
- except Exception as e:
-  print("Historical BlackRock baseline acquisition failed:",repr(e))
+   "current_weight_in_new_entries_pct":round(new_weight,4),
+   "baseline_weight_in_exited_holdings_pct":round(exited_weight,4),
+   "retained":[{"ticker":n.get("ticker"),"name":n.get("name"),"isin":n.get("isin"),
+    "old_weight_pct":pct(o),"current_weight_pct":pct(n),"delta_pp":round(pct(n)-pct(o),4),
+    "match_method":"isin" if o.get("isin") and o.get("isin")==n.get("isin") else "ticker/name fallback"} for o,n in pairs],
+   "exited":[{"ticker":x.get("ticker"),"name":x.get("name"),"old_weight_pct":pct(x)} for x in old_only],
+   "new_entries":[{"ticker":x.get("ticker"),"name":x.get("name"),"isin":x.get("isin"),
+    "current_weight_pct":pct(x)} for x in new_only]}
+  result["retained"].sort(key=lambda x:x["current_weight_pct"],reverse=True)
+  result["exited"].sort(key=lambda x:x["old_weight_pct"],reverse=True)
+  result["new_entries"].sort(key=lambda x:x["current_weight_pct"],reverse=True)
+  return result
+ for hist_date in ("2025-12-31","2026-09-30"):
+  try:
+   old_holdings,old_url,old_payload=fetch_historical_blackrock(hist_date)
+   date_key=hist_date.replace("-","")
+   baseline={"as_of_date":hist_date,"downloaded_at":now.isoformat(),"source_url":old_url,
+    "source_status":"official_blackrock_historical","ticker":"IWMO","isin":"IE00BP3QZ825",
+    "count":len(old_holdings),"weight_basis":old_payload.get("weight_basis","reported_weight"),
+    "reported_weight_sum_pct":old_payload.get("reported_weight_sum_pct"),
+    "market_value_sum":old_payload.get("market_value_sum"),"holdings":old_holdings}
+   (SNAP/f"{date_key}.json").write_text(json.dumps(baseline,ensure_ascii=False,indent=2))
+   buf=io.StringIO();writer=csv.DictWriter(buf,fieldnames=list(old_holdings[0].keys()));writer.writeheader();writer.writerows(old_holdings)
+   (RAW/f"{date_key}.csv").write_text(buf.getvalue(),encoding="utf-8")
+   historical[hist_date]=baseline
+   snapshot[f"comparison_to_{date_key}"]=compare_equity(old_holdings,holdings,hist_date,now.date().isoformat(),
+    baseline["weight_basis"],baseline["reported_weight_sum_pct"])
+   print("Historical BlackRock baseline acquired:",hist_date,len(old_holdings),"holdings",
+    "equity",snapshot[f"comparison_to_{date_key}"]["baseline_equity_count"],
+    "retained equity",snapshot[f"comparison_to_{date_key}"]["retained_count"])
+  except Exception as e:
+   print("Historical BlackRock baseline acquisition failed for",hist_date,repr(e))
+ if "2025-12-31" in historical and "2026-09-30" in historical:
+  h25=historical["2025-12-31"];h26=historical["2026-09-30"]
+  snapshot["historical_review_comparison_2025_12_31_to_2026_09_30"]=compare_equity(
+   h25["holdings"],h26["holdings"],"2025-12-31","2026-09-30",
+   h25["weight_basis"],h25["reported_weight_sum_pct"])
+
  path=SNAP/f"{stamp}.json"
  # Compare only with the most recent prior snapshot explicitly verified as BlackRock/iShares.
  # Legacy snapshots without source_status (including Rebalix archives) are retained but never used as a baseline.
