@@ -1,6 +1,6 @@
 {
   "as_of_date": "2025-12-31",
-  "downloaded_at": "2026-12-05T18:45:09.920881+00:00",
+  "downloaded_at": "2026-12-05T18:58:24.497536+00:00",
   "source_url": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=uk-ishares&locale=en_GB&portfolioId=270051&userType=individual&asOfDate=20251231&component=holdings",
   "source_status": "official_blackrock_historical",
   "ticker": "IWMO",
