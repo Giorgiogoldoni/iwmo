@@ -1,0 +1,34 @@
+name: IWMO Conditional Rebalance Trigger Check
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "conditional_trigger.py"
+      - ".github/workflows/conditional-trigger.yml"
+permissions:
+  contents: write
+concurrency:
+  group: iwmo-conditional-trigger
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: pip install pandas numpy yfinance
+      - name: Calculate conditional rebalance trigger proxy
+        run: python conditional_trigger.py
+      - name: Commit trigger diagnostics
+        run: |
+          git config user.name "IWMO Monitor Bot"
+          git config user.email "iwmo-monitor@noreply.github.com"
+          git add holdings/conditional_rebalance_2026.json
+          git diff --staged --quiet || git commit -m "Add 2026 conditional rebalance trigger diagnostic"
+          git fetch origin main
+          git rebase -X theirs origin/main
+          git push
