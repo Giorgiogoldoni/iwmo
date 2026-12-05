@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T11:23:37.067279+00:00",
+  "generated_at": "2026-12-05T11:26:46.560054+00:00",
   "azionario_generated_at": "2026-12-05T02:50:11.233738",
   "iwmo_snapshot_at": "2026-12-05T09:11:43.189626+00:00",
   "iwmo_source": "https://www.ishares.com/varnish-api/blk-one01-product-data/product-data/api/v2/get-product-data?appSubType=ISHARES&appType=PRODUCT_PAGE&component=holdings.all&locale=en_GB&portfolioId=270051&targetSite=uk-ishares&userType=individual&excludeContent=true",
@@ -18,7 +18,7 @@
     "core_eu_us": {
       "scored_universe": 925,
       "iwmo_matches_with_score": 168,
-      "median_match_rank": 135,
+      "median_match_rank": 134.5,
       "top_buckets": {
         "10": {
           "top_n": 93,
@@ -45,7 +45,7 @@
     "italy_extended": {
       "scored_universe": 265,
       "iwmo_matches_with_score": 5,
-      "median_match_rank": 74,
+      "median_match_rank": 74.0,
       "top_buckets": {
         "10": {
           "top_n": 27,
@@ -65018,8 +65018,8 @@
   ],
   "chart_errors_sample": {
     "AMBU-B.CO": "GET failed: https://raw.githubusercontent.com/Giorgiogoldoni/azionario/main/data/charts/AMBU-B_CO.json: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/Giorg",
-    "ASSA-B.ST": "GET failed: https://raw.githubusercontent.com/Giorgiogoldoni/azionario/main/data/charts/ASSA-B_ST.json: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/Giorg",
     "ATCO-A.ST": "GET failed: https://raw.githubusercontent.com/Giorgiogoldoni/azionario/main/data/charts/ATCO-A_ST.json: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/Giorg",
+    "ASSA-B.ST": "GET failed: https://raw.githubusercontent.com/Giorgiogoldoni/azionario/main/data/charts/ASSA-B_ST.json: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/Giorg",
     "BT-A.L": "GET failed: https://raw.githubusercontent.com/Giorgiogoldoni/azionario/main/data/charts/BT-A_L.json: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/Giorgiog",
     "CARL-B.CO": "GET failed: https://raw.githubusercontent.com/Giorgiogoldoni/azionario/main/data/charts/CARL-B_CO.json: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/Giorg",
     "COLO-B.CO": "GET failed: https://raw.githubusercontent.com/Giorgiogoldoni/azionario/main/data/charts/COLO-B_CO.json: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/Giorg",
@@ -65029,8 +65029,8 @@
     "HM-B.ST": "GET failed: https://raw.githubusercontent.com/Giorgiogoldoni/azionario/main/data/charts/HM-B_ST.json: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/Giorgio",
     "HEXA-B.ST": "GET failed: https://raw.githubusercontent.com/Giorgiogoldoni/azionario/main/data/charts/HEXA-B_ST.json: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/Giorg",
     "HOLM-B.ST": "GET failed: https://raw.githubusercontent.com/Giorgiogoldoni/azionario/main/data/charts/HOLM-B_ST.json: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/Giorg",
-    "REC.MI": "history_under_275_sessions",
     "HUSQ-B.ST": "GET failed: https://raw.githubusercontent.com/Giorgiogoldoni/azionario/main/data/charts/HUSQ-B_ST.json: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/Giorg",
+    "REC.MI": "history_under_275_sessions",
     "INDU-A.ST": "GET failed: https://raw.githubusercontent.com/Giorgiogoldoni/azionario/main/data/charts/INDU-A_ST.json: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/Giorg",
     "INVE-B.ST": "GET failed: https://raw.githubusercontent.com/Giorgiogoldoni/azionario/main/data/charts/INVE-B_ST.json: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/Giorg",
     "KINV-B.ST": "GET failed: https://raw.githubusercontent.com/Giorgiogoldoni/azionario/main/data/charts/KINV-B_ST.json: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/Giorg",
@@ -65043,20 +65043,20 @@
     "SAAB-B.ST": "GET failed: https://raw.githubusercontent.com/Giorgiogoldoni/azionario/main/data/charts/SAAB-B_ST.json: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/Giorg",
     "SAGA-B.ST": "GET failed: https://raw.githubusercontent.com/Giorgiogoldoni/azionario/main/data/charts/SAGA-B_ST.json: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/Giorg",
     "SECU-B.ST": "GET failed: https://raw.githubusercontent.com/Giorgiogoldoni/azionario/main/data/charts/SECU-B_ST.json: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/Giorg",
-    "SKF-B.ST": "GET failed: https://raw.githubusercontent.com/Giorgiogoldoni/azionario/main/data/charts/SKF-B_ST.json: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/Giorgi",
     "SKA-B.ST": "GET failed: https://raw.githubusercontent.com/Giorgiogoldoni/azionario/main/data/charts/SKA-B_ST.json: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/Giorgi",
+    "SKF-B.ST": "GET failed: https://raw.githubusercontent.com/Giorgiogoldoni/azionario/main/data/charts/SKF-B_ST.json: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/Giorgi",
     "SHB-A.ST": "GET failed: https://raw.githubusercontent.com/Giorgiogoldoni/azionario/main/data/charts/SHB-A_ST.json: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/Giorgi",
-    "SCA-B.ST": "GET failed: https://raw.githubusercontent.com/Giorgiogoldoni/azionario/main/data/charts/SCA-B_ST.json: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/Giorgi",
     "SWED-A.ST": "GET failed: https://raw.githubusercontent.com/Giorgiogoldoni/azionario/main/data/charts/SWED-A_ST.json: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/Giorg",
+    "SCA-B.ST": "GET failed: https://raw.githubusercontent.com/Giorgiogoldoni/azionario/main/data/charts/SCA-B_ST.json: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/Giorgi",
     "TEL2-B.ST": "GET failed: https://raw.githubusercontent.com/Giorgiogoldoni/azionario/main/data/charts/TEL2-B_ST.json: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/Giorg",
     "TREL-B.ST": "GET failed: https://raw.githubusercontent.com/Giorgiogoldoni/azionario/main/data/charts/TREL-B_ST.json: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/Giorg",
+    "VOLV-B.ST": "GET failed: https://raw.githubusercontent.com/Giorgiogoldoni/azionario/main/data/charts/VOLV-B_ST.json: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/Giorg",
+    "VPLAY-B.ST": "GET failed: https://raw.githubusercontent.com/Giorgiogoldoni/azionario/main/data/charts/VPLAY-B_ST.json: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/Gior",
     "FDXF": "history_under_275_sessions",
     "HONA": "history_under_275_sessions",
-    "VPLAY-B.ST": "GET failed: https://raw.githubusercontent.com/Giorgiogoldoni/azionario/main/data/charts/VPLAY-B_ST.json: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/Gior",
-    "VOLV-B.ST": "GET failed: https://raw.githubusercontent.com/Giorgiogoldoni/azionario/main/data/charts/VOLV-B_ST.json: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/Giorg",
-    "ALMS.MI": "history_under_275_sessions",
     "BRK-B": "GET failed: https://raw.githubusercontent.com/Giorgiogoldoni/azionario/main/data/charts/BRK-B.json: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/Giorgiogo",
     "BF-B": "GET failed: https://raw.githubusercontent.com/Giorgiogoldoni/azionario/main/data/charts/BF-B.json: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/Giorgiogol",
+    "ALMS.MI": "history_under_275_sessions",
     "FPT.MI": "history_under_275_sessions",
     "OROX.MI": "history_under_275_sessions",
     "GDT.MI": "history_under_275_sessions",
