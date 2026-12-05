@@ -1,0 +1,41 @@
+name: IWMO Asia quote coverage
+on:
+  schedule:
+    - cron: "35 10 * * 1-5"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "asia_universe.json"
+      - "build_asia_quotes.py"
+      - ".github/workflows/asia-quotes.yml"
+permissions:
+  contents: write
+concurrency:
+  group: iwmo-asia-quotes
+  cancel-in-progress: false
+jobs:
+  quotes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: pip install yfinance pandas numpy
+      - name: Probe Asian shares and download daily prices
+        run: python build_asia_quotes.py
+      - name: Commit quote coverage
+        run: |
+          git config user.name "IWMO Asia Data Bot"
+          git config user.email "iwmo-asia@noreply.github.com"
+          git add holdings/asia_quotes.json holdings/asia_quotes.csv
+          git diff --staged --quiet || git commit -m "Update IWMO Asia quote coverage $(date -u +'%Y-%m-%d')"
+          for attempt in 1 2 3 4 5; do
+            git pull --rebase origin main
+            if git push; then exit 0; fi
+            sleep 5
+          done
+          exit 1
