@@ -347,3 +347,18 @@ I report e il workbook espongono separatamente delta peso, delta quantità e res
 ## Regola del segnale a 6 mesi quando manca il 12 mesi
 
 La metodologia MSCI Momentum Indexes di aprile 2025, sezione 2.2, specifica che quando il rendimento a 12 mesi manca viene usato il solo rendimento a 6 mesi; se manca il 6 mesi, il Momentum Value non viene calcolato e il titolo non è eleggibile. Il proxy IWMO segue questa distinzione, ma resta limitato dalle quotazioni Yahoo, dal risk-free locale non integrato e dall'assenza del Parent storico. Fonte: https://www.msci.com/indexes/documents/methodology/2_MSCI_Momentum_Indexes_Methodology_20250417.pdf.
+
+
+## Verifica implementazione segnale 6m-only e attribuzione peso — 5 dicembre 2026
+
+Il run monitor #25 (47535367095) ha completato con successo il calcolo e l'archivio. Il successivo run #26 (47535475595) ha completato con successo anche l'esposizione del metodo momentum nel mapping e la correzione del collegamento univoco per ISIN nel calcolo drift-only.
+
+Snapshot ufficiale aggiornato alle 15:19:13 UTC:
+- 351 azioni;
+- 346 con ranking proxy completo;
+- 5 senza volatilità settimanale minima di 156 osservazioni: Sandisk, Kioxia, Galderma, Astera Labs e Magnum Ice Cream;
+- nessun titolo classificato 6m-only in questo snapshot: Magnum ha un rendimento 6m, ma non ha ancora volatilità sufficiente. La regola 6m-only è implementata per i casi in cui il 6m e la volatilità siano disponibili e il 12m manchi.
+
+Il confronto ufficiale più recente è tra 15:18:06 e 15:19:13 UTC. Risultato: nessun ingresso, nessuna uscita, nessuna variazione di peso sopra 0,01 punti, nessuna variazione di quantità e nessun residuo drift-adjusted sopra 0,01 punti. È un confronto intraday di circa un minuto, non un test di ribilanciamento giornaliero.
+
+Run monitor #25: 47535367095, success. Run monitor #26: 47535475595, success.
