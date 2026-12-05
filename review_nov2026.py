@@ -72,7 +72,38 @@ def security_key(row):
     isin=str(row.get("isin") or row.get("ISIN") or "").strip().upper()
     if isin:
         return "ISIN:"+isin
-    return "FALLBACK:"+str(row.get("ticker") or "").upper()+"|"+normalized_name(row.get("name"))
+    ticker=normalized_name(row.get("ticker"))
+    if ticker:
+        return "TICKER:"+ticker
+    return "NAME:"+normalized_name(row.get("name"))
+
+def alias_keys(row):
+    isin=str(row.get("isin") or row.get("ISIN") or "").strip().upper()
+    ticker=normalized_name(row.get("ticker") or row.get("Issuer Ticker"))
+    name=normalized_name(row.get("name") or row.get("Name"))
+    keys=[]
+    if isin: keys.append("ISIN:"+isin)
+    if ticker: keys.append("TICKER:"+ticker)
+    if name: keys.append("NAME:"+name)
+    return keys
+
+def build_alias_index(items):
+    aliases={}
+    for item in items:
+        canonical=security_key(item)
+        for alias in alias_keys(item):
+            if alias not in aliases:
+                aliases[alias]=canonical
+            elif aliases[alias]!=canonical:
+                aliases[alias]=None
+    return aliases
+
+def resolve_key(row, alias_index):
+    for alias in alias_keys(row):
+        canonical=alias_index.get(alias)
+        if canonical:
+            return canonical
+    return None
 
 def holdings_by_security(items):
     result={}
@@ -193,20 +224,21 @@ def prices_asof(rows, as_of, rate_data, use_6m_only=False):
     return raw, {"symbols":len(syms),"valid":len(valid_rows),"unmapped":unmapped[:100],
                  "valid_parent_rows":len(valid_rows)}
 
-def scenario_metrics(selected, actual_by_id, field):
-    matched=[x for x in selected if security_key(x) in actual_by_id]
-    actual_top=sorted(actual_by_id.values(),key=lambda x:float(x.get("weight_pct") or 0),reverse=True)[:10]
+def scenario_metrics(selected, actual_by_id, actual_alias_index, field):
+    matched=[(x,resolve_key(x,actual_alias_index)) for x in selected]
+    matched=[(x,k) for x,k in matched if k in actual_by_id]
+    actual_top=sorted(actual_by_id.items(),key=lambda kv:float(kv[1].get("weight_pct") or 0),reverse=True)[:10]
     model_top=sorted(selected,key=lambda x:float(x.get(field) or 0),reverse=True)[:10]
-    actual_top_ids={security_key(x) for x in actual_top}
-    model_top_ids={security_key(x) for x in model_top}
-    pairs=[(float(x.get(field) or 0),float(actual_by_id[security_key(x)].get("weight_pct") or 0))
-           for x in matched]
+    actual_top_ids={k for k,_ in actual_top}
+    model_top_ids={resolve_key(x,actual_alias_index) for x in model_top}
+    pairs=[(float(x.get(field) or 0),float(actual_by_id[k].get("weight_pct") or 0))
+           for x,k in matched]
     if len(pairs)>=2:
         corr=float(np.corrcoef([x[0] for x in pairs],[x[1] for x in pairs])[0,1])
         mae=float(np.mean([abs(x[0]-x[1]) for x in pairs]))
         rmse=float(np.sqrt(np.mean([(x[0]-x[1])**2 for x in pairs])))
     else: corr=mae=rmse=None
-    captured=sum(float(actual_by_id[security_key(x)].get("weight_pct") or 0) for x in matched)
+    captured=sum(float(actual_by_id[k].get("weight_pct") or 0) for _,k in matched)
     return {"selected_count":len(selected),"matched_count":len(matched),
       "precision_pct":len(matched)/len(selected)*100 if selected else None,
       "recall_pct":len(matched)/len(actual_by_id)*100 if actual_by_id else None,
@@ -237,6 +269,8 @@ def main():
     previous_eq=[x for x in previous_doc.get("holdings",[]) if str(x.get("Asset Class") or "").lower()=="equity"]
     actual_by_id=holdings_by_security(actual_eq)
     previous_by_id=holdings_by_security(previous_eq)
+    actual_alias_index=build_alias_index(actual_eq)
+    previous_alias_index=build_alias_index(previous_eq)
     rows,source_url,source_meta=get_historical_swda(AS_OF)
     rates,rate_series_meta=load_local_rate_series("2025-10-01","2026-10-31")
     trigger_path=Path("holdings/conditional_rebalance_2026.json")
@@ -252,7 +286,7 @@ def main():
     buffer_upper=int(math.ceil(target*1.5))
     priority=ranked[:priority_count]
     priority_ids={security_key(x) for x in priority}
-    retained=[x for x in ranked if security_key(x) in previous_by_id
+    retained=[x for x in ranked if resolve_key(x,previous_alias_index) is not None
               and priority_count < x["proxy_rank"] <= buffer_upper
               and security_key(x) not in priority_ids]
     buffered=list(priority)
@@ -285,7 +319,7 @@ def main():
     pure_ids={security_key(x) for x in pure}
     for x in rows:
         key=security_key(x)
-        a=actual_by_id.get(key);p=previous_by_id.get(key)
+        a=actual_by_id.get(resolve_key(x,actual_alias_index));p=previous_by_id.get(resolve_key(x,previous_alias_index))
         x["security_id"]=key
         x["actual_iwmo_weight_pct"]=float(a.get("weight_pct")) if a else None
         x["previous_iwmo_weight_pct"]=float(p.get("weight_pct")) if p else None
@@ -298,12 +332,12 @@ def main():
         x["buffer_partial50_weight_pct"]=next((v["buffer_partial50_weight_pct"] for v in buffered if security_key(v)==key),None)
     for sel in (pure,buffered):
         for x in sel:
-            a=actual_by_id.get(security_key(x))
+            a=actual_by_id.get(resolve_key(x,actual_alias_index))
             x["actual_iwmo_weight_pct"]=float(a.get("weight_pct")) if a else None
-    pure_metrics=scenario_metrics(pure,actual_by_id,"pure_proforma_weight_pct")
-    buffer_metrics=scenario_metrics(buffered,actual_by_id,"buffer_proforma_weight_pct")
-    partial_metrics=scenario_metrics(buffered,actual_by_id,"buffer_partial50_weight_pct")
-    prev_in_buffer=sum(1 for x in buffered if security_key(x) in previous_by_id)
+    pure_metrics=scenario_metrics(pure,actual_by_id,actual_alias_index,"pure_proforma_weight_pct")
+    buffer_metrics=scenario_metrics(buffered,actual_by_id,actual_alias_index,"buffer_proforma_weight_pct")
+    partial_metrics=scenario_metrics(buffered,actual_by_id,actual_alias_index,"buffer_partial50_weight_pct")
+    prev_in_buffer=sum(1 for x in buffered if resolve_key(x,previous_alias_index) is not None)
     prev_selected_pure=sum(1 for x in pure if security_key(x) in previous_by_id)
     previous_deletions=len(previous_by_id)-prev_in_buffer
     valid_rate_rows=[x for x in rows if x.get("risk_free_status") is not None]
