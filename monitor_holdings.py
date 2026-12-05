@@ -125,7 +125,7 @@ def compare(old,new):
    if old_unit_value>0:
     price_ratio=new_unit_value/old_unit_value
     drift_base[k]=max(0,pct(before))*price_ratio
-    drift_rows.append({"ticker":after.get("ticker"),"name":after.get("name"),"old_weight":pct(before),"actual_weight":pct(after),"price_value_change_pct":round((price_ratio-1)*100,4),"expected_drift_weight_raw":drift_base[k]})
+    drift_rows.append({"holding_key":k,"ticker":after.get("ticker"),"name":after.get("name"),"old_weight":pct(before),"actual_weight":pct(after),"price_value_change_pct":round((price_ratio-1)*100,4),"expected_drift_weight_raw":drift_base[k]})
  changes.sort(key=lambda x:abs(x["delta_pp"]),reverse=True)
  quantity_changes.sort(key=lambda x:abs(x["estimated_flow_value"] or 0),reverse=True)
  base_total=sum(drift_base.values())
@@ -133,7 +133,7 @@ def compare(old,new):
  adjusted=[]
  if base_total>0 and actual_total>0:
   for row in drift_rows:
-   k=next((x for x in drift_base if b[x].get("ticker")==row["ticker"] and b[x].get("name")==row["name"]),None)
+   k=row.get("holding_key")
    if k is None:continue
    expected=drift_base[k]/base_total*100
    actual=max(0,pct(b[k]))/actual_total*100
@@ -258,7 +258,7 @@ def write_workbook(snapshot,snapshots,mom):
  import pandas as pd
  current=pd.DataFrame(snapshot["holdings"])
  current["yahoo_symbol"]=[yahoo_ticker(r.get("ticker"),r.get("isin")) for r in snapshot["holdings"]]
- for field in ["momentum_6m_pct","momentum_12m_pct","volatility_3y_weekly_pct","momentum_z","momentum_proxy","momentum_data_date"]:
+ for field in ["momentum_6m_pct","momentum_12m_pct","volatility_3y_weekly_pct","momentum_z","momentum_proxy","momentum_method_used","momentum_data_date"]:
   current[field]=current["yahoo_symbol"].map(lambda s:mom.get(s,{}).get(field))
  current["momentum_rank"]=current["momentum_proxy"].rank(ascending=False,method="min")
  ch=snapshot.get("changes",{})
@@ -326,7 +326,7 @@ def main():
  snapshot["momentum_note"]="Yahoo-derived approximate proxy; not MSCI's official methodology."
  snapshot["momentum_coverage"]=len(mom);snapshot["momentum"]=mom
  snapshot["yahoo_symbol_mapping"]={"method":"ISIN country suffix with explicit primary-listing overrides","source_reference":"Yahoo Finance exchange suffix table","mapped_equities":len(equity_holdings),"history_available":sum(1 for r in equity_holdings if r.get("yahoo_history_status")=="available"),"six_month_only":sum(1 for r in equity_holdings if r.get("yahoo_history_status")=="six_month_only"),"partial_history":sum(1 for r in equity_holdings if r.get("yahoo_history_status")=="partial_history"),"no_history_returned":sum(1 for r in equity_holdings if r.get("yahoo_history_status")=="not_returned_by_yahoo")}
- (ROOT/"yahoo_symbol_map.json").write_text(json.dumps([{"ticker":r.get("ticker"),"name":r.get("name"),"isin":r.get("isin"),"yahoo_symbol":r.get("yahoo_symbol"),"weight_pct":r.get("weight_pct"),"history_status":r.get("yahoo_history_status")} for r in equity_holdings],ensure_ascii=False,indent=2))
+ (ROOT/"yahoo_symbol_map.json").write_text(json.dumps([{"ticker":r.get("ticker"),"name":r.get("name"),"isin":r.get("isin"),"yahoo_symbol":r.get("yahoo_symbol"),"weight_pct":r.get("weight_pct"),"history_status":r.get("yahoo_history_status"),"momentum_method_used":r.get("momentum_method_used"),"momentum_rank":r.get("momentum_rank")} for r in equity_holdings],ensure_ascii=False,indent=2))
  path.write_text(json.dumps(snapshot,ensure_ascii=False,indent=2));(ROOT/"latest.json").write_text(json.dumps(snapshot,ensure_ascii=False,indent=2))
  all_snaps=[json.loads(p.read_text()) for p in sorted(SNAP.glob("*.json"))]
  write_workbook(snapshot,all_snaps,mom)
