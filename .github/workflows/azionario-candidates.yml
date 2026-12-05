@@ -1,0 +1,36 @@
+name: IWMO AZIONARIO candidate radar
+on:
+  schedule:
+    - cron: "20 10 * * 1-5"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "build_azionario_candidates.py"
+      - ".github/workflows/azionario-candidates.yml"
+permissions:
+  contents: write
+concurrency:
+  group: iwmo-azionario-candidates
+  cancel-in-progress: false
+jobs:
+  candidates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: pip install requests
+      - name: Build separate AZIONARIO candidate radar
+        run: python build_azionario_candidates.py
+      - name: Commit candidate audit
+        run: |
+          git config user.name "IWMO Candidate Bot"
+          git config user.email "iwmo-candidate@noreply.github.com"
+          git add holdings/azionario_candidates.json holdings/azionario_candidates.csv
+          git diff --staged --quiet || git commit -m "IWMO AZIONARIO candidate radar $(date -u +'%Y-%m-%d')"
+          git pull --rebase origin main
+          git push
