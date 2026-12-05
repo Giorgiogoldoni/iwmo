@@ -1,9 +1,9 @@
 # IWMO — ricostruzione empirica MSCI World Momentum
 **Data:** 5 dicembre 2026  
 **Data indice di riferimento:** 30 novembre 2026 (benchmark ufficiale consultato)  
-**Fonte holdings IWMO:** snapshot BlackRock del 5 dicembre 2026  
+**Fonte holdings IWMO:** snapshot storico BlackRock del 30 novembre 2026; precedente snapshot 30 settembre 2026  
 **Data prezzi del modello Parent:** prezzi locali fino al 30 ottobre 2026 circa, coerenti con il mese di esclusione previsto dal calcolo al review del 30 novembre; snapshot holdings Parent SWDA al 30 novembre 2026  
-**Fonte proxy Parent:** SWDA, snapshot corrente  
+**Fonte proxy Parent:** SWDA, snapshot storico BlackRock al 30 novembre 2026  
 **Stato:** modello indipendente; non replica ufficiale MSCI.
 
 ## 1. Correzione metodologica importante
@@ -25,55 +25,46 @@ La metodologia MSCI è cambiata nel luglio/agosto 2025: la revisione è trimestr
 
 Fonti metodologiche: [annuncio MSCI del 25 luglio 2025](https://app2.msci.com/webapp/index_ann/DocGet?format=html&lang=en&pub_key=kiUSObVqj%2Fs%3D), [metodologia MSCI Momentum Indexes](https://www.msci.com/indexes/documents/methodology/2_MSCI_Momentum_Indexes_Methodology_20250417.pdf), [filing SEC sul metodo di selezione e ponderazione](https://www.sec.gov/Archives/edgar/data/1100663/000119312526481977/d81844d497k.htm).
 
-## 3. Ricostruzione storica della revisione di novembre: esecuzione completata
+## 3. Ricostruzione storica della revisione di novembre: snapshot BlackRock puntuale
 
-Il workflow GitHub Actions `IWMO November 2026 Review Reconstruction` è terminato con esito **success** il 5 dicembre 2026. La ricostruzione usa lo snapshot storico SWDA **al 30 novembre 2026** come proxy del Parent (come confermato dal CSV BlackRock salvato nel JSON), prezzi locali fino al 30 ottobre, tassi risk-free locali (con copertura parziale/proxy in alcuni mercati) e gli holdings IWMO del 30 settembre come proxy dei componenti/pesi precedenti. Il benchmark MSCI World Momentum pubblicato al 30 novembre 2026 ha 347 componenti.
+Il workflow `IWMO November 2026 Review Reconstruction` è terminato con esito **success** il 5 dicembre 2026. Questa volta il portafoglio IWMO da spiegare è lo snapshot storico ufficiale BlackRock **al 30/11/2026**, non la fotografia corrente del 5 dicembre né il precedente file Rebalix. Il precedente portafoglio è lo snapshot IWMO BlackRock al 30/09/2026; il Parent è SWDA storico BlackRock al 30/11/2026.
 
-| Metrica | Risultato |
-|---|---:|
-| Azioni Parent proxy | 1.211 |
-| Prezzi/momentum validi | 1.128 |
-| Copertura tassi risk-free | 95,73% del peso Parent coperto; 0,75% senza mapping |
-| Componenti IWMO effettivi | 351 |
-| Componenti precedenti IWMO | 349 |
-| Componenti precedenti mantenuti nel buffer | 253 |
-| Precedenti componenti fuori dal buffer | 96 |
-| Componenti selezionati dal modello con buffer | 347 |
-| Match con IWMO attuale | 327 (94,24% dei selezionati) |
-| Peso IWMO attuale coperto dai match | 98,37% |
+- Snapshot IWMO 30/11: 398 righe complessive, 352 azioni, 352 ISIN mappati; peso azionario 97,87% del valore del portafoglio.
+- Parent SWDA storico: 1.211 azioni; prezzi/momentum validi per 1.126 titoli.
+- Numero target: 347, corrispondente al factsheet ufficiale MSCI World Momentum al 30/11/2026.
+- Tassi risk-free: copertura del 95,99% del peso Parent; 0,75% senza mapping.
+- Portafoglio IWMO precedente 30/09: 350 posizioni azionarie uniche; 342 trovano corrispondenza nel Parent storico, 8 restano fuori dal Parent proxy.
 
 ### Confronto delle tre varianti
 
-| Variante | Correlazione pesi vs IWMO | MAE (punti %) | RMSE (punti %) | Top-10 in comune |
-|---|---:|---:|---:|---:|
-| Selezione pura per ranking | 0,904 | 0,105 | 0,267 | 7/10 |
-| Ranking + buffer | 0,905 | 0,100 | 0,262 | 7/10 |
-| Ranking + buffer + turnover parziale 50% | **0,977** | **0,038** | **0,124** | **9/10** |
+| Variante | Match IWMO | Precisione | Recall | Peso IWMO catturato | Corr. pesi | MAE | RMSE | Top-10 IWMO |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Selezione pura per ranking | 297 | 85,59% | 84,38% | 90,98% | 0,936 | 0,088 p.p. | 0,220 p.p. | 7/10 |
+| Ranking + buffer | 324 | 93,37% | 92,05% | 96,31% | 0,929 | 0,088 p.p. | 0,228 p.p. | 7/10 |
+| Ranking + buffer + turnover parziale 50% | 324 | **93,37%** | **92,05%** | **96,31%** | **0,986** | **0,033 p.p.** | **0,095 p.p.** | **9/10** |
 
-La variante con turnover parziale migliora nettamente la corrispondenza dei pesi in questa singola ricostruzione: correlazione +0,071 rispetto al solo buffer e MAE ridotto da 0,100 a 0,038 punti percentuali. È un indizio quantitativo a favore del ruolo dei pesi precedenti, non una prova causale o una validazione out-of-sample: il portafoglio IWMO del trimestre precedente è soltanto un proxy dei componenti e dei pesi ufficiali MSCI. I risultati qui riportati sono quelli del run completato il 5 dicembre 2026.
+La variante con turnover parziale 50% migliora nettamente la ricostruzione dei pesi: correlazione 0,9858 e MAE 0,0326 punti percentuali, contro 0,9293 e 0,0882 p.p. del solo buffer. Il buffer cattura il 96,31% del peso effettivo del fondo e abbina 324 delle 352 azioni IWMO.
 
-### Verifica separata contro la composizione ufficiale MSCI
+Il buffer mantiene 243 posizioni del portafoglio IWMO precedente (30/09/2026); 200 sarebbero rientrate anche nella selezione pura. 99 posizioni precedenti rappresentate nel Parent non vengono mantenute. I conteggi sono per chiave titolo, con ISIN e ticker+exchange, non per righe grezze.
 
-La pagina ufficiale MSCI riporta al 30 novembre 2026 347 componenti e i seguenti primi dieci pesi: MU 4,29%; AMD 3,86%; JNJ 2,94%; Alphabet A 2,76%; XOM 2,69%; ASML 2,36%; Alphabet C 2,19%; CSCO 2,00%; INTC 1,82%; Royal Bank of Canada 1,56%. Il modello con turnover parziale condivide **7 titoli su 10** con questa lista (MU, AMD, JNJ, XOM, ASML, INTC, CSCO). È un controllo indipendente più pertinente del solo confronto con IWMO, ma non equivale a una verifica completa dei 347 pesi ufficiali.
+### Principali pesi del modello con turnover parziale
 
-Fonte: [MSCI World Momentum Index — composizione al 30 novembre 2026](https://www.msci.com/indexes/index/703755/msci-world-momentum-index).
-
-### Principali titoli nel modello con turnover parziale
-
-| Titolo | Peso modello | Peso IWMO 5/12 |
+| Titolo | Peso modello | Peso IWMO 30/11 |
 |---|---:|---:|
-| MU | 5,00% | 5,23% |
-| AMD | 4,37% | 4,11% |
-| JNJ | 3,03% | 3,13% |
-| AAPL | 2,87% | 2,78% |
-| XOM | 2,87% | 3,17% |
-| LLY | 2,73% | 2,77% |
-| ASML | 2,29% | 2,22% |
-| INTC | 2,17% | non presente |
-| CSCO | 1,79% | 1,96% |
-| PANW | 1,60% | 1,85% |
+| MU | 5,00% | 4,80% |
+| AMD | 4,39% | 3,62% |
+| JNJ | 3,04% | 3,24% |
+| XOM | 2,88% | 3,21% |
+| AAPL | 2,88% | 2,87% |
+| LLY | 2,75% | 2,81% |
+| ASML | 2,30% | 2,18% |
+| INTC | 2,18% | non presente |
+| CSCO | 1,80% | 1,79% |
+| PANW | 1,61% | 1,64% |
 
-Top-10 overlap: **9 su 10** rispetto ai primi dieci pesi IWMO. Le stime principali si avvicinano sensibilmente ai pesi effettivi: AAPL 2,87% contro 2,78%; MU 5,00% contro 5,23%; AMD 4,37% contro 4,11%. Resta comunque una ricostruzione dell'ETF, non una replica ufficiale dei pesi MSCI.
+I primi dieci del modello condividono 9 titoli con i primi dieci pesi dell'ETF IWMO; rispetto ai primi dieci ufficiali MSCI la sovrapposizione è 7/10. Il modello non coincide con il benchmark: il fondo ha replica ottimizzata e il Parent SWDA resta una proxy dei pesi flottanti MSCI.
+
+Il vecchio file `holdings/snapshots/20261130.json` proveniva da Rebalix e non era uno snapshot BlackRock verificato; è stato conservato, senza perdita di dati, in `holdings/legacy/rebalix_20261130.json`. La ricostruzione usa ora `holdings/snapshots/20261130.json` con provenienza `official_blackrock_historical`.
 
 ## 5. Test indipendente già disponibile nel repository
 
@@ -97,7 +88,7 @@ Questa è una verifica molto più informativa del semplice confronto momentum/pe
 
 ## 4. Controllo dei primi dieci — modello storico aggiornato
 
-Il modello storico con turnover parziale condivide **7/10** titoli con i primi dieci ufficiali MSCI al 30 novembre (MU, AMD, JNJ, XOM, ASML, INTC, CSCO) e **9/10** con i primi dieci pesi del fondo IWMO osservati il 5 dicembre. Il confronto con il fondo è più alto perché la ricostruzione usa gli holdings IWMO precedenti come proxy del buffer: non è una validazione indipendente del benchmark.
+Il modello storico con turnover parziale condivide **7/10** titoli con i primi dieci ufficiali MSCI al 30 novembre (MU, AMD, JNJ, XOM, ASML, INTC, CSCO) e **9/10** con i primi dieci pesi del fondo IWMO osservati al 30 novembre. Il confronto con il fondo è più alto perché la ricostruzione usa gli holdings IWMO precedenti come proxy del buffer: non è una validazione indipendente del benchmark.
 
 La lista ufficiale MSCI resta il controllo esterno più importante; per validare i pesi completi occorrono le constituent weights ufficiali e non soltanto i primi dieci.
 
