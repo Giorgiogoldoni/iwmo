@@ -151,6 +151,22 @@ La metodologia MSCI Momentum di aprile 2025 rimanda all'Appendice II per i limit
 
 La prossima verifica deve quindi confrontare almeno tre scenari — nessun cap, cap per emittente al 5%, e cap secondo la regola specifica MSCI applicabile — prima di attribuire al cap il miglioramento della corrispondenza dei pesi. Fino ad allora i risultati con cap 5% vanno letti come scenario modellistico.
 
+## 7.3 Verifica archivio holdings IWMO (file Excel)
+
+È stato ispezionato il workbook `holdings/IWMO_holdings_history.xlsx` con un audit automatico. Il foglio `Daily raw history` contiene 11.501 righe, ma la provenienza distingue chiaramente:
+
+| Provenienza | Righe | Date / interpretazione |
+|---|---:|---|
+| BlackRock storico ufficiale | 763 | 31/12/2025: 380 righe; 30/09/2026: 383 righe |
+| BlackRock corrente ufficiale | 8.832 | acquisizioni del 05/12/2026, ripetute durante la giornata; non sono snapshot trimestrali storici distinti |
+| Legacy non verificato | 1.905 | cinque fotografie 27/11, 30/11, 02/12, 03/12 e 04/12/2026; fonte terza parte, non utilizzabile come storico ufficiale |
+
+Le due fotografie storiche ufficiali coprono rispettivamente il 99,96% e il 99,99% del peso, con 367 e 369 ticker unici. Il foglio `Weight history` contiene una sola colonna data (05/12/2026): non è un archivio di pesi trimestrali. L'Excel quindi **non contiene lo snapshot ufficiale IWMO del 30/06/2026** che servirebbe per ricostruire il buffer e il turnover della revisione di settembre 2026.
+
+L'audit del workbook è salvato in `holdings/iwmo_history_workbook_audit.json`; lo script ripetibile è `inspect_iwmo_history_workbook.py`. Il controllo della query `asOfDate` nelle URL BlackRock ha confermato che le uniche date storiche ufficiali archiviate sono `20251231` e `20260930`.
+
+**Conseguenza metodologica:** non sostituire le date mancanti con le cinque fotografie legacy. Non usare il 31/12/2025 come se fosse il precedente portafoglio trimestrale del 30/06/2026. Per una validazione corretta al 30/09/2026 manca ancora il precedente snapshot IWMO (30/06/2026) e il relativo Parent MSCI point-in-time.
+
 ## 8. Decisione operativa
 
 Nessuna modifica ai pesi IWMO o ai portafogli dell'utente. Il lavoro prosegue sulla ricostruzione storica review-by-review, usando le formule MSCI correnti e tenendo distinti:
