@@ -72,7 +72,7 @@ def risk_free_for_location(location, rates, as_of):
     rfs={};avgs={};statuses={}
     for horizon,start in starts.items():
         window=series[(series.index>start)&(series.index<=end)]
-        min_obs=3 if horizon==6 else 6
+        min_obs=5 if horizon==6 else 10
         if len(window)<min_obs:
             rfs[horizon]=0.0;avgs[horizon]=None;statuses[horizon]="insufficient_history"
         else:
