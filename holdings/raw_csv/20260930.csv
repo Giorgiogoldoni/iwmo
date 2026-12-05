@@ -1,0 +1,384 @@
+ticker,name,Sector,Asset Class,Market Value,Weight (%),weight_pct,Notional Value,Nominal,Price,Location,Exchange,Market Currency,isin,weight_pct_reported,weight_basis
+MU,MICRON TECHNOLOGY,Information Technology,Equity,353387521,6.0,5.5408233403645335,353387521,331785,1065,United States,NASDAQ,USD,,6.0,market_value_normalized_to_listed_holdings
+AMD,ADVANCED MICRO DEVICES,Information Technology,Equity,294518393,5.0,4.61780422093924,294518393,481428,612,United States,NASDAQ,USD,,5.0,market_value_normalized_to_listed_holdings
+INTC,INTEL CORPORATION,Information Technology,Equity,197206416,3.0,3.092033101651141,197206416,1640243,120,United States,NASDAQ,USD,,3.0,market_value_normalized_to_listed_holdings
+ASML,ASML HOLDING,Information Technology,Equity,172068117,3.0,2.6978854151620575,172068117,94870,1814,Netherlands,Euronext Amsterdam,EUR,,3.0,market_value_normalized_to_listed_holdings
+GOOGL,ALPHABET CLASS A,Communication,Equity,171917852,3.0,2.6955293845447796,171917852,499645,344,United States,NASDAQ,USD,,3.0,market_value_normalized_to_listed_holdings
+JNJ,JOHNSON & JOHNSON,Health Care,Equity,153692424,2.0,2.4097697839658636,153692424,580541,265,United States,New York Stock Exchange Inc.,USD,,2.0,market_value_normalized_to_listed_holdings
+XOM,EXXONMOBIL HOLDINGS CORP,Energy,Equity,145037429,2.0,2.274066638107642,145037429,891167,163,United States,New York Stock Exchange Inc.,USD,,2.0,market_value_normalized_to_listed_holdings
+GOOG,ALPHABET CLASS C,Communication,Equity,136322578,2.0,2.137424999795238,136322578,400078,341,United States,NASDAQ,USD,,2.0,market_value_normalized_to_listed_holdings
+LRCX,LAM RESEARCH,Information Technology,Equity,128397148,2.0,2.0131608282643327,128397148,390847,329,United States,NASDAQ,USD,,2.0,market_value_normalized_to_listed_holdings
+AMAT,APPLIED MATERIAL INC,Information Technology,Equity,127450726,2.0,1.9983217159702842,127450726,249229,511,United States,NASDAQ,USD,,2.0,market_value_normalized_to_listed_holdings
+CSCO,CISCO SYSTEMS INC,Information Technology,Equity,117171184,2.0,1.8371470200424744,117171184,1088648,108,United States,NASDAQ,USD,,2.0,market_value_normalized_to_listed_holdings
+CAT,CATERPILLAR INC,Industrials,Equity,113879509,2.0,1.7855362851266412,113879509,140455,811,United States,New York Stock Exchange Inc.,USD,,2.0,market_value_normalized_to_listed_holdings
+STX,SEAGATE TECHNOLOGY HOLDINGS PLC,Information Technology,Equity,100088647,2.0,1.56930700278776,100088647,108516,922,United States,NASDAQ,USD,,2.0,market_value_normalized_to_listed_holdings
+GEV,GE VERNOVA,Industrials,Equity,88070502,1.0,1.3808724532726817,88070502,92658,950,United States,New York Stock Exchange Inc.,USD,,1.0,market_value_normalized_to_listed_holdings
+RY,ROYAL BANK OF CANADA,Financials,Equity,87142921,1.0,1.3663287522378094,87142921,441956,197,Canada,Toronto Stock Exchange,CAD,,1.0,market_value_normalized_to_listed_holdings
+HSBA,HSBC HOLDINGS PLC,Financials,Equity,81937826,1.0,1.2847171781131679,81937826,4118541,20,United Kingdom,London Stock Exchange,GBP,,1.0,market_value_normalized_to_listed_holdings
+WDC,WESTERN DIGITAL CORP,Information Technology,Equity,80856614,1.0,1.267764670371724,80856614,177918,454,United States,NASDAQ,USD,,1.0,market_value_normalized_to_listed_holdings
+MRK,MERCK & CO INC,Health Care,Equity,70449630,1.0,1.1045917895443893,70449630,484823,145,United States,New York Stock Exchange Inc.,USD,,1.0,market_value_normalized_to_listed_holdings
+TD,TORONTO DOMINION,Financials,Equity,64328146,1.0,1.0086119956657364,64328146,545807,118,Canada,Toronto Stock Exchange,CAD,,1.0,market_value_normalized_to_listed_holdings
+CVX,CHEVRON,Energy,Equity,64141544,1.0,1.0056862310149846,64141544,314096,204,United States,New York Stock Exchange Inc.,USD,,1.0,market_value_normalized_to_listed_holdings
+SNDK,SANDISK,Information Technology,Equity,61428556,1.0,0.9631488284774203,61428556,35306,1740,United States,NASDAQ,USD,,1.0,market_value_normalized_to_listed_holdings
+KLAC,KLA,Information Technology,Equity,60421283,1.0,0.9473556229541302,60421283,309964,195,United States,NASDAQ,USD,,1.0,market_value_normalized_to_listed_holdings
+MRVL,MARVELL TECHNOLOGY,Information Technology,Equity,57136734,1.0,0.8958566178102249,57136734,216255,264,United States,NASDAQ,USD,,1.0,market_value_normalized_to_listed_holdings
+285A,KIOXIA HOLDINGS,Information Technology,Equity,55263248,1.0,0.8664819106126659,55263248,479900,115,Japan,Tokyo Stock Exchange,JPY,,1.0,market_value_normalized_to_listed_holdings
+PANW,PALO ALTO NETWORKS,Information Technology,Equity,54510137,1.0,0.8546737545270262,54510137,137198,397,United States,NASDAQ,USD,,1.0,market_value_normalized_to_listed_holdings
+NOVN,NOVARTIS AG,Health Care,Equity,52239028,1.0,0.8190646483534328,52239028,363596,144,Switzerland,SIX Swiss Exchange,CHF,,1.0,market_value_normalized_to_listed_holdings
+SHEL,SHELL,Energy,Equity,51227624,1.0,0.8032066721751002,51227624,1080318,47,United Kingdom,London Stock Exchange,GBP,,1.0,market_value_normalized_to_listed_holdings
+8306,MITSUBISHI UFJ FINANCIAL GROUP,Financials,Equity,51030261,1.0,0.8001121839661508,51030261,2167200,24,Japan,Tokyo Stock Exchange,JPY,,1.0,market_value_normalized_to_listed_holdings
+ROP,ROCHE PS PAR AG,Health Care,Equity,48544948,1.0,0.7611445366662581,48544948,116106,418,Switzerland,SIX Swiss Exchange,CHF,,1.0,market_value_normalized_to_listed_holdings
+TTE,TOTALENERGIES,Energy,Equity,45942888,1.0,0.7203463931997577,45942888,534320,86,France,Nyse Euronext - Euronext Paris,EUR,,1.0,market_value_normalized_to_listed_holdings
+SAN,BANCO SANTANDER,Financials,Equity,45164288,1.0,0.7081385907267105,45164288,3225385,14,Spain,Bolsa De Madrid,EUR,,1.0,market_value_normalized_to_listed_holdings
+TXN,TEXAS INSTRUMENT INC,Information Technology,Equity,44976292,1.0,0.7051909693117053,44976292,160578,280,United States,NASDAQ,USD,,1.0,market_value_normalized_to_listed_holdings
+ADI,ANALOG DEVICES,Information Technology,Equity,43949121,1.0,0.6890857796455836,43949121,110784,397,United States,NASDAQ,USD,,1.0,market_value_normalized_to_listed_holdings
+6857,ADVANTEST,Information Technology,Equity,43235167,1.0,0.6778915728553936,43235167,198300,218,Japan,Tokyo Stock Exchange,JPY,,1.0,market_value_normalized_to_listed_holdings
+GLW,CORNING,Information Technology,Equity,43046803,1.0,0.6749381815054925,43046803,279961,154,United States,New York Stock Exchange Inc.,USD,,1.0,market_value_normalized_to_listed_holdings
+BHP,BHP GROUP LTD,Materials,Equity,42593683,1.0,0.667833635581286,42593683,1006646,42,Australia,Asx - All Markets,AUD,,1.0,market_value_normalized_to_listed_holdings
+C,CITIGROUP,Financials,Equity,40384553,1.0,0.6331963087417242,40384553,311898,129,United States,New York Stock Exchange Inc.,USD,,1.0,market_value_normalized_to_listed_holdings
+DELL,DELL TECHNOLOGIES INC CLASS C,Information Technology,Equity,38323558,1.0,0.6008816158853949,38323558,71240,538,United States,New York Stock Exchange Inc.,USD,,1.0,market_value_normalized_to_listed_holdings
+UNH,UNITEDHEALTH GROUP,Health Care,Equity,37226684,1.0,0.5836835409691077,37226684,101413,367,United States,New York Stock Exchange Inc.,USD,,1.0,market_value_normalized_to_listed_holdings
+8035,TOKYO ELECTRON,Information Technology,Equity,37151440,1.0,0.582503777432912,37151440,494100,75,Japan,Tokyo Stock Exchange,JPY,,1.0,market_value_normalized_to_listed_holdings
+IBE,IBERDROLA,Utilities,Equity,37126881,1.0,0.5821187126744538,37126881,1585950,23,Spain,Bolsa De Madrid,EUR,,1.0,market_value_normalized_to_listed_holdings
+WELL,WELLTOWER,Real Estate,Equity,36767486,1.0,0.5764836970440906,36767486,159692,230,United States,New York Stock Exchange Inc.,USD,,1.0,market_value_normalized_to_listed_holdings
+KO,COCA-COLA,Consumer Staples,Equity,35544154,1.0,0.5573028655324571,35544154,412920,86,United States,New York Stock Exchange Inc.,USD,,1.0,market_value_normalized_to_listed_holdings
+8316,SUMITOMO MITSUI FINANCIAL GROUP,Financials,Equity,35515154,1.0,0.5568481695759733,35515154,1607800,22,Japan,Tokyo Stock Exchange,JPY,,1.0,market_value_normalized_to_listed_holdings
+VLO,VALERO ENERGY CORP,Energy,Equity,35506626,1.0,0.5567144576064251,35506626,91604,388,United States,New York Stock Exchange Inc.,USD,,1.0,market_value_normalized_to_listed_holdings
+CM,CANADIAN IMPERIAL BANK OF COMMERCE,Financials,Equity,34792570,1.0,0.545518651540802,34792570,315171,110,Canada,Toronto Stock Exchange,CAD,,1.0,market_value_normalized_to_listed_holdings
+CRWD,CROWDSTRIKE HOLDINGS CLASS A,Information Technology,Equity,34254679,1.0,0.5370849666191094,34254679,129385,265,United States,NASDAQ,USD,,1.0,market_value_normalized_to_listed_holdings
+ABBN,ABB LTD,Industrials,Equity,34193356,1.0,0.5361234728211969,34193356,359478,95,Switzerland,SIX Swiss Exchange,CHF,,1.0,market_value_normalized_to_listed_holdings
+LITE,LUMENTUM HOLDINGS,Information Technology,Equity,33862980,1.0,0.5309434510515649,33862980,34865,971,United States,NASDAQ,USD,,1.0,market_value_normalized_to_listed_holdings
+BBVA,BANCO BILBAO VIZCAYA ARGENTARIA SA,Financials,Equity,33452660,1.0,0.5245099736424451,33452660,1187088,28,Spain,Bolsa De Madrid,EUR,,1.0,market_value_normalized_to_listed_holdings
+D05,DBS GROUP HOLDINGS LTD,Financials,Equity,33026620,1.0,0.517830019666569,33026620,544300,61,Singapore,Singapore Exchange,SGD,,1.0,market_value_normalized_to_listed_holdings
+8411,MIZUHO FINANCIAL GROUP,Financials,Equity,30644662,0.0,0.4804828930764142,30644662,543800,56,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+6981,MURATA MANUFACTURING,Information Technology,Equity,30402733,0.0,0.4766896469365454,30402733,608500,50,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+O39,OVERSEA-CHINESE BANKING,Financials,Equity,29604369,0.0,0.46417196132956895,29604369,1182000,25,Singapore,Singapore Exchange,SGD,,0.0,market_value_normalized_to_listed_holdings
+BNS,BANK OF NOVA SCOTIA,Financials,Equity,29398197,0.0,0.4609393553040448,29398197,322526,91,Canada,Toronto Stock Exchange,CAD,,0.0,market_value_normalized_to_listed_holdings
+PWR,QUANTA SERVICES INC,Industrials,Equity,27296395,0.0,0.42798484252025903,27296395,42484,643,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+COP,CONOCOPHILLIPS,Energy,Equity,27181078,0.0,0.42617676756805717,27181078,217188,125,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+6752,PANASONIC HOLDINGS,Consumer Discretionary,Equity,26608254,0.0,0.41719536216885245,26608254,931200,29,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+BE,BLOOM ENERGY CLASS A,Industrials,Equity,26495630,0.0,0.4154295112239199,26495630,95659,277,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+BNY,BANK OF NEW YORK MELLON CORP,Financials,Equity,26486526,0.0,0.41528676805192577,26486526,183133,145,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+SU,SUNCOR ENERGY INC,Energy,Equity,24253361,0.0,0.38027259233946437,24253361,356826,68,Canada,Toronto Stock Exchange,CAD,,0.0,market_value_normalized_to_listed_holdings
+PSX,PHILLIPS 66,Energy,Equity,23569453,0.0,0.3695494819185335,23569453,92317,255,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+CNQ,CANADIAN NATURAL RESOURCES LTD,Energy,Equity,23424345,0.0,0.3672743087856553,23424345,496888,47,Canada,Toronto Stock Exchange,CAD,,0.0,market_value_normalized_to_listed_holdings
+TER,TERADYNE,Information Technology,Equity,23231933,0.0,0.3642574481518973,23231933,57948,401,United States,NASDAQ,USD,,0.0,market_value_normalized_to_listed_holdings
+8058,MITSUBISHI,Industrials,Equity,23181100,0.0,0.3634604288568647,23181100,763800,30,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+BMY,BRISTOL MYERS SQUIBB,Health Care,Equity,22921517,0.0,0.3593903826336936,22921517,367332,62,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+RIO,RIO TINTO,Materials,Equity,22388591,0.0,0.35103454479558527,22388591,237402,94,United Kingdom,London Stock Exchange,GBP,,0.0,market_value_normalized_to_listed_holdings
+BP.,BP PLC,Energy,Equity,22162587,0.0,0.3474909894525098,22162587,3036593,7,United Kingdom,London Stock Exchange,GBP,,0.0,market_value_normalized_to_listed_holdings
+MPC,MARATHON PETROLEUM,Energy,Equity,21988515,0.0,0.3447616848133006,21988515,55608,395,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+ROST,ROSS STORES INC,Consumer Discretionary,Equity,21972276,0.0,0.3445070707568405,21972276,94140,233,United States,NASDAQ,USD,,0.0,market_value_normalized_to_listed_holdings
+CIEN,CIENA,Information Technology,Equity,21920497,0.0,0.343695218966124,21920497,62306,352,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+HWM,HOWMET AEROSPACE,Industrials,Equity,21639772,0.0,0.3392936837115052,21639772,95675,226,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+JCI,JOHNSON CONTROLS INTERNATIONAL PLC,Industrials,Equity,19944519,0.0,0.3127135221833255,19944519,134171,149,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+FIX,COMFORT SYSTEMS USA,Industrials,Equity,19658860,0.0,0.3082346258994208,19658860,11885,1654,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+FTNT,FORTINET,Information Technology,Equity,19422632,0.0,0.3045307667129284,19422632,108652,179,United States,NASDAQ,USD,,0.0,market_value_normalized_to_listed_holdings
+VRT,VERTIV HOLDINGS CLASS A,Industrials,Equity,19288874,0.0,0.30243355216991546,19288874,79934,241,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+BMO,BANK OF MONTREAL,Financials,Equity,19287345,0.0,0.3024095787175891,19287345,115070,168,Canada,Toronto Stock Exchange,CAD,,0.0,market_value_normalized_to_listed_holdings
+HPE,HEWLETT PACKARD ENTERPRISE,Information Technology,Equity,18609240,0.0,0.29177745452546777,18609240,291270,64,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+CMI,CUMMINS INC,Industrials,Equity,18484941,0.0,0.2898285492601232,18484941,35784,517,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+EQIX,EQUINIX REIT,Real Estate,Equity,18358154,0.0,0.28784063421754646,18358154,18148,1012,United States,NASDAQ,USD,,0.0,market_value_normalized_to_listed_holdings
+9983,FAST RETAILING,Consumer Discretionary,Equity,18308563,0.0,0.28706308845278805,18308563,40600,451,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+CSX,CSX,Industrials,Equity,18007277,0.0,0.2823391737650222,18007277,387170,47,United States,NASDAQ,USD,,0.0,market_value_normalized_to_listed_holdings
+UNP,UNION PACIFIC,Industrials,Equity,17690083,0.0,0.2773658348263685,17690083,65006,272,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+NOKIA,NOKIA,Information Technology,Equity,17395578,0.0,0.27274824059656533,17395578,1697897,10,Finland,Nasdaq Omx Helsinki Ltd.,EUR,,0.0,market_value_normalized_to_listed_holdings
+6098,RECRUIT HOLDINGS LTD,Industrials,Equity,17314984,0.0,0.2714845934959838,17314984,162000,107,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+GLEN,GLENCORE PLC,Materials,Equity,17153165,0.0,0.26894740573797454,17153165,2325678,7,United Kingdom,London Stock Exchange,GBP,,0.0,market_value_normalized_to_listed_holdings
+KEYS,KEYSIGHT TECHNOLOGIES,Information Technology,Equity,17023967,0.0,0.266921688214326,17023967,46764,364,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+IFX,INFINEON TECHNOLOGIES AG,Information Technology,Equity,16835012,0.0,0.2639590304744151,16835012,249101,68,Germany,Xetra,EUR,,0.0,market_value_normalized_to_listed_holdings
+ALV,ALLIANZ,Financials,Equity,16760323,0.0,0.26278796887807626,16760323,35445,473,Germany,Xetra,EUR,,0.0,market_value_normalized_to_listed_holdings
+ENI,ENI,Energy,Equity,16519354,0.0,0.25900977474228415,16519354,605479,27,Italy,Borsa Italiana,EUR,,0.0,market_value_normalized_to_listed_holdings
+5803,FUJIKURA,Industrials,Equity,16130619,0.0,0.2529147322373265,16130619,485200,33,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+5802,SUMITOMO ELECTRIC INDUSTRIES,Consumer Discretionary,Equity,16083720,0.0,0.2521793948006666,16083720,1090300,15,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+6503,MITSUBISHI ELECTRIC,Industrials,Equity,15585022,0.0,0.24436022362457654,15585022,470500,33,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+INVE B,INVESTOR CLASS B,Financials,Equity,15290274,0.0,0.23973881935624142,15290274,375987,41,Sweden,Nasdaq Omx Nordic,SEK,,0.0,market_value_normalized_to_listed_holdings
+FDX,FEDEX CORP,Industrials,Equity,14896808,0.0,0.23356959869369326,14896808,52253,285,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+MAR,MARRIOTT INTERNATIONAL CLASS A,Consumer Discretionary,Equity,14882655,0.0,0.2333476913877582,14882655,41844,356,United States,NASDAQ,USD,,0.0,market_value_normalized_to_listed_holdings
+LLOY,LLOYDS BANKING GROUP PLC,Financials,Equity,14682506,0.0,0.2302095210086445,14682506,10338970,1,United Kingdom,London Stock Exchange,GBP,,0.0,market_value_normalized_to_listed_holdings
+TGT,TARGET CORP,Consumer Staples,Equity,14378188,0.0,0.2254380670746697,14378188,91762,157,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+2914,JAPAN TOBACCO,Consumer Staples,Equity,14204518,0.0,0.22271506546216763,14204518,319500,44,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+EOG,EOG RESOURCES,Energy,Equity,14180463,0.0,0.22233790300584969,14180463,102936,138,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+COHR,COHERENT,Information Technology,Equity,13795021,0.0,0.21629449201070935,13795021,47931,288,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+REP,REPSOL,Energy,Equity,13656189,0.0,0.21411772135448268,13656189,401700,34,Spain,Bolsa De Madrid,EUR,,0.0,market_value_normalized_to_listed_holdings
+TRGP,TARGA RESOURCES,Energy,Equity,13649844,0.0,0.21401823701503817,13649844,50497,270,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+DDOG,DATADOG INC CLASS A,Information Technology,Equity,13539692,0.0,0.21229114498060317,13539692,49442,274,United States,NASDAQ,USD,,0.0,market_value_normalized_to_listed_holdings
+USD,USD CASH,Cash and/or Derivatives,Cash,13529952,0.0,0.21213842985590822,13529952,13529952,100,United States,-,USD,,0.0,market_value_normalized_to_listed_holdings
+4062,IBIDEN LTD,Information Technology,Equity,13056162,0.0,0.20470979546892512,13056162,186000,70,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+CVS,CVS HEALTH,Health Care,Equity,12984349,0.0,0.20358382716813275,12984349,151527,86,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+8591,ORIX,Financials,Equity,12790522,0.0,0.20054478050753255,12790522,336600,38,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+MPWR,MONOLITHIC POWER SYSTEMS INC,Information Technology,Equity,12599201,0.0,0.1975450258492409,12599201,9352,1347,United States,NASDAQ,USD,,0.0,market_value_normalized_to_listed_holdings
+CVE,CENOVUS ENERGY,Energy,Equity,12586190,0.0,0.19734102415648877,12586190,403916,31,Canada,Toronto Stock Exchange,CAD,,0.0,market_value_normalized_to_listed_holdings
+RVMD,REVOLUTION MEDICINES,Health Care,Equity,12485966,0.0,0.1957695949308804,12485966,60830,205,United States,NASDAQ,USD,,0.0,market_value_normalized_to_listed_holdings
+6861,KEYENCE,Information Technology,Equity,12240888,0.0,0.1919269750818058,12240888,23900,512,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+GM,GENERAL MOTORS,Consumer Discretionary,Equity,12159301,0.0,0.19064775856450747,12159301,157913,77,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+ENEL,ENEL,Utilities,Equity,12155964,0.0,0.19059543717116997,12155964,1223515,10,Italy,Borsa Italiana,EUR,,0.0,market_value_normalized_to_listed_holdings
+ENGI,ENGIE SA,Utilities,Equity,11966236,0.0,0.18762065943214312,11966236,461861,26,France,Nyse Euronext - Euronext Paris,EUR,,0.0,market_value_normalized_to_listed_holdings
+TSEM,TOWER SEMICONDUCTOR,Information Technology,Equity,11576909,0.0,0.18151633485800486,11576909,49565,234,Israel,Tel Aviv Stock Exchange,ILS,,0.0,market_value_normalized_to_listed_holdings
+4502,TAKEDA PHARMACEUTICAL,Health Care,Equity,11502250,0.0,0.18034574363679343,11502250,312700,37,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+NBIS,NEBIUS NV CLASS A,Information Technology,Equity,11461409,0.0,0.17970539061752586,11461409,48590,236,Netherlands,NASDAQ,USD,,0.0,market_value_normalized_to_listed_holdings
+4063,SHIN ETSU CHEMICAL,Materials,Equity,11444697,0.0,0.17944336031322383,11444697,302500,38,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+CABK,CAIXABANK SA,Financials,Equity,11413624,0.0,0.17895616143543677,11413624,796870,14,Spain,Bolsa De Madrid,EUR,,0.0,market_value_normalized_to_listed_holdings
+CFR,COMPAGNIE FINANCIERE RICHEMONT SA,Consumer Discretionary,Equity,11351544,0.0,0.17798279850514295,11351544,52920,215,Switzerland,SIX Swiss Exchange,CHF,,0.0,market_value_normalized_to_listed_holdings
+INGA,ING GROEP,Financials,Equity,11178381,0.0,0.1752677462322939,11178381,312575,36,Netherlands,Euronext Amsterdam,EUR,,0.0,market_value_normalized_to_listed_holdings
+FLEX,FLEX LTD,Information Technology,Equity,11158595,0.0,0.17495751815660457,11158595,101451,110,United States,NASDAQ,USD,,0.0,market_value_normalized_to_listed_holdings
+NDA FI,NORDEA BANK,Financials,Equity,11084345,0.0,0.17379333971629662,11084345,558434,20,Finland,Nasdaq Omx Helsinki Ltd.,EUR,,0.0,market_value_normalized_to_listed_holdings
+8002,MARUBENI,Industrials,Equity,10993569,0.0,0.17237004729747654,10993569,358100,31,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+RWE,RWE AG,Utilities,Equity,10973691,0.0,0.17205837673806318,10973691,162921,67,Germany,Xetra,EUR,,0.0,market_value_normalized_to_listed_holdings
+8053,SUMITOMO,Industrials,Equity,10885722,0.0,0.17067909575199652,10885722,966400,11,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+STT,STATE STREET,Financials,Equity,10729254,0.0,0.168225807237544,10729254,61454,175,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+POW,POWER CORPORATION OF CANADA,Financials,Equity,10718754,0.0,0.168061175942955,10718754,169032,63,Canada,Toronto Stock Exchange,CAD,,0.0,market_value_normalized_to_listed_holdings
+NUE,NUCOR,Materials,Equity,10687985,0.0,0.16757874353312557,10687985,45724,234,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+NET,CLOUDFLARE CLASS A,Information Technology,Equity,10681291,0.0,0.16747378716303235,10681291,30757,347,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+7182,JAPAN POST BANK LTD,Financials,Equity,10673038,0.0,0.1673443869654854,10673038,478900,22,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+8766,TOKIO MARINE HOLDINGS,Financials,Equity,10580337,0.0,0.1658909121426573,10580337,3093100,3,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+BAYN,BAYER AG,Health Care,Equity,10494016,0.0,0.16453747043025568,10494016,192678,54,Germany,Xetra,EUR,,0.0,market_value_normalized_to_listed_holdings
+GLE,SOCIETE GENERALE SA,Financials,Equity,10472028,0.0,0.16419271682021538,10472028,132541,79,France,Nyse Euronext - Euronext Paris,EUR,,0.0,market_value_normalized_to_listed_holdings
+TRP,TC ENERGY,Energy,Equity,10315826,0.0,0.16174359896522578,10315826,177763,58,Canada,Toronto Stock Exchange,CAD,,0.0,market_value_normalized_to_listed_holdings
+TEVA,TEVA PHARMACEUTICAL INDUSTRIES,Health Care,Equity,10244441,0.0,0.16062434134958425,10244441,258698,40,Israel,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+WAB,WESTINGHOUSE AIR BRAKE TECHNOLOGIE,Industrials,Equity,10023444,0.0,0.15715929161527137,10023444,34903,287,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+TRV,TRAVELERS COMPANIES,Financials,Equity,9987984,0.0,0.15660330821468796,9987984,28016,357,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+CNR,CANADIAN NATIONAL RAILWAY,Industrials,Equity,9930139,0.0,0.15569634657321169,9930139,83225,119,Canada,Toronto Stock Exchange,CAD,,0.0,market_value_normalized_to_listed_holdings
+CLS,CELESTICA,Information Technology,Equity,9567787,0.0,0.150014967634458,9567787,26379,363,Canada,Toronto Stock Exchange,CAD,,0.0,market_value_normalized_to_listed_holdings
+DVN,DEVON ENERGY,Energy,Equity,9445152,0.0,0.14809215250951308,9445152,205151,46,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+PRY,PRYSMIAN,Industrials,Equity,9396501,0.0,0.14732934516541313,9396501,66715,141,Italy,Borsa Italiana,EUR,,0.0,market_value_normalized_to_listed_holdings
+ALAB,ASTERA LABS,Information Technology,Equity,9342789,0.0,0.14648718553732126,9342789,26246,356,United States,NASDAQ,USD,,0.0,market_value_normalized_to_listed_holdings
+6971,KYOCERA,Information Technology,Equity,9188379,0.0,0.14406616475660816,9188379,396000,23,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+8630,SOMPO HOLDINGS,Financials,Equity,9046325,0.0,0.14183887581169904,9046325,212100,43,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+STMPA,STMICROELECTRONICS,Information Technology,Equity,9039384,0.0,0.14173004668639025,9039384,169758,53,France,Nyse Euronext - Euronext Paris,EUR,,0.0,market_value_normalized_to_listed_holdings
+AAL,ANGLO AMERICAN PLC,Materials,Equity,8911853,0.0,0.13973046634065409,8911853,165233,54,United Kingdom,London Stock Exchange,GBP,,0.0,market_value_normalized_to_listed_holdings
+ASM,ASM INTERNATIONAL NV,Information Technology,Equity,8635931,0.0,0.13540423814393157,8635931,8562,1009,Netherlands,Euronext Amsterdam,EUR,,0.0,market_value_normalized_to_listed_holdings
+RIO,RIO TINTO,Materials,Equity,8496653,0.0,0.1332204745774776,8496653,73163,116,Australia,Asx - All Markets,AUD,,0.0,market_value_normalized_to_listed_holdings
+WDS,WOODSIDE ENERGY GROUP LTD,Energy,Equity,8469707,0.0,0.13279798363804948,8469707,381881,22,Australia,Asx - All Markets,AUD,,0.0,market_value_normalized_to_listed_holdings
+CP,CANADIAN PACIFIC KANSAS CITY,Industrials,Equity,8120379,0.0,0.12732081022126984,8120379,95123,85,Canada,Toronto Stock Exchange,CAD,,0.0,market_value_normalized_to_listed_holdings
+MT,ARCELORMITTAL SA,Materials,Equity,7957050,0.0,0.12475994691518157,7957050,118015,67,France,Euronext Amsterdam,EUR,,0.0,market_value_normalized_to_listed_holdings
+8015,TOYOTA TSUSHO,Industrials,Equity,7918778,0.0,0.1241598736859901,7918778,172200,46,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+OXY,OCCIDENTAL PETROLEUM CORP,Energy,Equity,7871704,0.0,0.12342179239442033,7871704,142294,55,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+MFC,MANULIFE FINANCIAL,Financials,Equity,7856313,0.0,0.12318047427489469,7856313,183938,43,Canada,Toronto Stock Exchange,CAD,,0.0,market_value_normalized_to_listed_holdings
+GALD,GALDERMA GROUP N AG,Health Care,Equity,7652996,0.0,0.11999263228232784,7652996,38528,199,Switzerland,SIX Swiss Exchange,CHF,,0.0,market_value_normalized_to_listed_holdings
+RPRX,ROYALTY PHARMA PLC CLASS A,Health Care,Equity,7542855,0.0,0.11826571271877288,7542855,129247,58,United States,NASDAQ,USD,,0.0,market_value_normalized_to_listed_holdings
+STLD,STEEL DYNAMICS INC,Materials,Equity,7495958,0.0,0.11753040664045476,7495958,33825,222,United States,NASDAQ,USD,,0.0,market_value_normalized_to_listed_holdings
+EQNR,EQUINOR,Energy,Equity,7442171,0.0,0.11668707107454442,7442171,178600,42,Norway,Oslo Bors Asa,NOK,,0.0,market_value_normalized_to_listed_holdings
+ABI,ANHEUSER-BUSCH INBEV SA,Consumer Staples,Equity,7428350,0.0,0.11647036925335255,7428350,100121,74,Belgium,Nyse Euronext - Euronext Brussels,EUR,,0.0,market_value_normalized_to_listed_holdings
+SDZ,SANDOZ GROUP AG,Health Care,Equity,7294095,0.0,0.11436536216239576,7294095,85947,85,Switzerland,SIX Swiss Exchange,CHF,,0.0,market_value_normalized_to_listed_holdings
+NTAP,NETAPP INC,Information Technology,Equity,7243138,0.0,0.11356639865016989,7243138,34478,210,United States,NASDAQ,USD,,0.0,market_value_normalized_to_listed_holdings
+ETR,ENTERGY CORP,Utilities,Equity,7193471,0.0,0.11278766126842209,7193471,72471,99,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+ACS,ACS ACTIVIDADES DE CONSTRUCCION Y,Industrials,Equity,7108722,0.0,0.11145886721269607,7108722,68737,103,Spain,Bolsa De Madrid,EUR,,0.0,market_value_normalized_to_listed_holdings
+ALL,ALLSTATE CORP,Financials,Equity,6982378,0.0,0.10947789804283391,6982378,31472,222,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+SLF,SUN LIFE FINANCIAL INC,Financials,Equity,6977003,0.0,0.10939362249917525,6977003,89304,78,Canada,Toronto Stock Exchange,CAD,,0.0,market_value_normalized_to_listed_holdings
+DANSKE,DANSKE BANK,Financials,Equity,6938557,0.0,0.1087908210942449,6938557,122199,57,Denmark,Omx Nordic Exchange Copenhagen A/S,DKK,,0.0,market_value_normalized_to_listed_holdings
+HUM,HUMANA,Health Care,Equity,6854905,0.0,0.10747922708901071,6854905,17965,382,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+WOW,WOOLWORTHS GROUP LTD,Consumer Staples,Equity,6826614,0.0,0.10703564766470429,6826614,250321,27,Australia,Asx - All Markets,AUD,,0.0,market_value_normalized_to_listed_holdings
+8309,SUMITOMO MITSUI TRUST GROUP,Financials,Equity,6772240,0.0,0.10618310842546788,6772240,596500,11,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+6954,FANUC CORP,Industrials,Equity,6675403,0.0,0.10466478455174263,6675403,176500,38,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+JBL,JABIL,Information Technology,Equity,6612697,0.0,0.10368160646045713,6612697,23052,287,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+ORA,ORANGE SA,Communication,Equity,6530034,0.0,0.10238551915525612,6530034,419484,16,France,Nyse Euronext - Euronext Paris,EUR,,0.0,market_value_normalized_to_listed_holdings
+FANG,DIAMONDBACK ENERGY,Energy,Equity,6411660,0.0,0.10052951297757247,6411660,34882,184,United States,NASDAQ,USD,,0.0,market_value_normalized_to_listed_holdings
+MNST,MONSTER BEVERAGE,Consumer Staples,Equity,6375019,0.0,0.09995501247614051,6375019,153172,42,United States,NASDAQ,USD,,0.0,market_value_normalized_to_listed_holdings
+4578,OTSUKA HOLDINGS,Health Care,Equity,6369962,0.0,0.09987572290883226,6369962,86400,74,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+SPG,SIMON PROPERTY GROUP REIT INC,Real Estate,Equity,6347228,0.0,0.09951927263729071,6347228,31616,201,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+6723,RENESAS ELECTRONICS CORP,Information Technology,Equity,6275350,0.0,0.09839228519038898,6275350,283600,22,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+2388,BOC HONG KONG HOLDINGS LTD,Financials,Equity,6249291,0.0,0.0979837016755609,6249291,938500,7,Hong Kong,Hong Kong Exchanges And Clearing Ltd,HKD,,0.0,market_value_normalized_to_listed_holdings
+5016,JX ADVANCED METALS CORP,Materials,Equity,6145082,0.0,0.09634979095386327,6145082,270100,23,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+DHL,DHL AG,Industrials,Equity,6120457,0.0,0.09596369137012478,6120457,94534,65,Germany,Xetra,EUR,,0.0,market_value_normalized_to_listed_holdings
+GWW,WW GRAINGER INC,Industrials,Equity,6073080,0.0,0.0952208592897683,6073080,4875,1246,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+CASY,CASEYS GENERAL STORES INC,Consumer Staples,Equity,5993331,0.0,0.09397046108860847,5993331,9850,608,United States,NASDAQ,USD,,0.0,market_value_normalized_to_listed_holdings
+8308,RESONA HOLDINGS,Financials,Equity,5937150,0.0,0.09308958958753183,5937150,366000,16,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+SWED A,SWEDBANK,Financials,Equity,5902596,0.0,0.0925478115157958,5902596,144539,41,Sweden,Nasdaq Omx Nordic,SEK,,0.0,market_value_normalized_to_listed_holdings
+DB1,DEUTSCHE BOERSE AG,Financials,Equity,5840626,0.0,0.09157617329430244,5840626,17973,325,Germany,Xetra,EUR,,0.0,market_value_normalized_to_listed_holdings
+ODFL,OLD DOMINION FREIGHT LINE,Industrials,Equity,5836678,0.0,0.09151427192753697,5836678,33575,174,United States,NASDAQ,USD,,0.0,market_value_normalized_to_listed_holdings
+6178,JAPAN POST HOLDINGS LTD,Financials,Equity,5831236,0.0,0.09142894587942713,5831236,361100,16,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+VOD,VODAFONE GROUP PLC,Communication,Equity,5772922,0.0,0.09051463070679257,5772922,3541652,2,United Kingdom,London Stock Exchange,GBP,,0.0,market_value_normalized_to_listed_holdings
+FTI,TECHNIPFMC PLC,Energy,Equity,5724705,0.0,0.08975862812286896,5724705,84286,68,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+A5G,AIB GROUP PLC,Financials,Equity,5706944,0.0,0.08948015036827893,5706944,435766,13,Ireland,Irish Stock Exchange - All Market,EUR,,0.0,market_value_normalized_to_listed_holdings
+GWO,GREAT WEST LIFECO INC,Financials,Equity,5617674,0.0,0.08808047078085417,5617674,88747,63,Canada,Toronto Stock Exchange,CAD,,0.0,market_value_normalized_to_listed_holdings
+VACN,VAT GROUP AG,Industrials,Equity,5564956,0.0,0.08725389624865008,5564956,6825,815,Switzerland,SIX Swiss Exchange,CHF,,0.0,market_value_normalized_to_listed_holdings
+NN,NN GROUP,Financials,Equity,5560577,0.0,0.08718523715922101,5560577,62747,89,Netherlands,Euronext Amsterdam,EUR,,0.0,market_value_normalized_to_listed_holdings
+4004,RESONAC HOLDINGS,Materials,Equity,5559713,0.0,0.08717169035555197,5559713,58300,95,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+4503,ASTELLAS PHARMA,Health Care,Equity,5471380,0.0,0.0857867021512729,5471380,370500,15,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+8750,DAIICHI LIFE GROUP,Financials,Equity,5461059,0.0,0.08562487742827737,5461059,457300,12,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+1605,INPEX,Energy,Equity,5444434,0.0,0.08536421121184479,5444434,233300,23,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+5020,ENEOS HOLDINGS,Energy,Equity,5397926,0.0,0.08463500433101191,5397926,612200,9,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+GRMN,GARMIN,Consumer Discretionary,Equity,5340100,0.0,0.08372834059378301,5340100,18617,287,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+BIIB,BIOGEN,Health Care,Equity,5267973,0.0,0.08259744903332387,5267973,23322,226,United States,NASDAQ,USD,,0.0,market_value_normalized_to_listed_holdings
+5801,FURUKAWA ELECTRIC LTD,Industrials,Equity,5231802,0.0,0.08203031774222114,5231802,213200,25,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+TECK.B,TECK RESOURCES SUBORDINATE VOTING,Materials,Equity,5200342,0.0,0.08153705102529067,5200342,78796,66,Canada,Toronto Stock Exchange,CAD,,0.0,market_value_normalized_to_listed_holdings
+8604,NOMURA HOLDINGS,Financials,Equity,5115877,0.0,0.080212709854104,5115877,518300,10,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+BBD.B,BOMBARDIER CLASS B,Industrials,Equity,5113815,0.0,0.0801803794036809,5113815,23067,222,Canada,Toronto Stock Exchange,CAD,,0.0,market_value_normalized_to_listed_holdings
+ESLT,ELBIT SYSTEMS,Industrials,Equity,5001244,0.0,0.07841535945480678,5001244,7475,669,Israel,Tel Aviv Stock Exchange,ILS,,0.0,market_value_normalized_to_listed_holdings
+BPE,BPER BANCA,Financials,Equity,4985256,0.0,0.07816468087024593,4985256,310265,16,Italy,Borsa Italiana,EUR,,0.0,market_value_normalized_to_listed_holdings
+ELE,ENDESA SA,Utilities,Equity,4891766,0.0,0.0766988351815673,4891766,103851,47,Spain,Bolsa De Madrid,EUR,,0.0,market_value_normalized_to_listed_holdings
+ON,ON SEMICONDUCTOR CORP,Information Technology,Equity,4884089,0.0,0.07657846618646637,4884089,63537,77,United States,NASDAQ,USD,,0.0,market_value_normalized_to_listed_holdings
+TPR,TAPESTRY,Consumer Discretionary,Equity,4877811,0.0,0.07648003235147306,4877811,42401,115,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+NTRS,NORTHERN TRUST,Financials,Equity,4838954,0.0,0.07587078680729736,4838954,28572,169,United States,NASDAQ,USD,,0.0,market_value_normalized_to_listed_holdings
+NESTE,NESTE,Energy,Equity,4782974,0.0,0.0749930668195743,4782974,128617,37,Finland,Nasdaq Omx Helsinki Ltd.,EUR,,0.0,market_value_normalized_to_listed_holdings
+TWLO,TWILIO CLASS A,Information Technology,Equity,4781721,0.0,0.07497342081842,4781721,16350,292,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+ILMN,ILLUMINA INC,Health Care,Equity,4511888,0.0,0.07074266309338821,4511888,16486,274,United States,NASDAQ,USD,,0.0,market_value_normalized_to_listed_holdings
+6762,TDK,Information Technology,Equity,4479041,0.0,0.07022764936640108,4479041,236100,19,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+1,CK HUTCHISON HOLDINGS,Industrials,Equity,4475034,0.0,0.07016482292855174,4475034,511500,9,Hong Kong,Hong Kong Exchanges And Clearing Ltd,HKD,,0.0,market_value_normalized_to_listed_holdings
+IMO,IMPERIAL OIL LTD,Energy,Equity,4453795,0.0,0.06983181301752547,4453795,36133,123,Canada,Toronto Stock Exchange,CAD,,0.0,market_value_normalized_to_listed_holdings
+6920,LASERTEC,Information Technology,Equity,4449741,0.0,0.0697682496586432,4449741,17000,262,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+G,ASSICURAZIONI GENERALI,Financials,Equity,4444816,0.0,0.0696910297418955,4444816,91537,49,Italy,Borsa Italiana,EUR,,0.0,market_value_normalized_to_listed_holdings
+6273,SMC (JAPAN) CORP,Industrials,Equity,4406097,0.0,0.06908394792330584,4406097,9600,459,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+UTHR,UNITED THERAPEUTICS,Health Care,Equity,4313444,0.0,0.06763122570068159,4313444,7960,542,United States,NASDAQ,USD,,0.0,market_value_normalized_to_listed_holdings
+VTR,VENTAS REIT,Real Estate,Equity,4198288,0.0,0.06582567509499673,4198288,49380,85,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+JBHT,JB HUNT TRANSPORT SERVICES,Industrials,Equity,4182117,0.0,0.06557212722215876,4182117,18666,224,United States,NASDAQ,USD,,0.0,market_value_normalized_to_listed_holdings
+AER,AERCAP HOLDINGS,Industrials,Equity,4177293,0.0,0.0654964909016733,4177293,29106,144,Netherlands,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+LUN,LUNDIN MINING,Materials,Equity,4174531,0.0,0.06545318503161093,4174531,174677,24,Canada,Toronto Stock Exchange,CAD,,0.0,market_value_normalized_to_listed_holdings
+PST,POSTE ITALIANE,Financials,Equity,4141966,0.0,0.06494259283082134,4141966,143906,29,Italy,Borsa Italiana,EUR,,0.0,market_value_normalized_to_listed_holdings
+ATD,ALIMENTATION COUCHE TARD INC,Consumer Staples,Equity,4083350,0.0,0.06402354254857097,4083350,74814,55,Canada,Toronto Stock Exchange,CAD,,0.0,market_value_normalized_to_listed_holdings
+CW,CURTISS WRIGHT,Industrials,Equity,4034601,0.0,0.06325919864572152,4034601,7419,544,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+5713,SUMITOMO METAL MINING,Materials,Equity,3960994,0.0,0.0621051019123108,3960994,62800,63,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+EXPD,EXPEDITORS INTERNATIONAL OF WASHIN,Industrials,Equity,3952404,0.0,0.06197041783416608,3952404,21406,185,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+OKTA,OKTA CLASS A,Information Technology,Equity,3890701,0.0,0.061002965951306554,3890701,18606,209,United States,NASDAQ,USD,,0.0,market_value_normalized_to_listed_holdings
+CNC,CENTENE CORP,Health Care,Equity,3862559,0.0,0.0605617227234662,3862559,62179,62,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+WCP,WHITECAP RESOURCES INC,Energy,Equity,3832185,0.0,0.06008548358614751,3832185,309309,12,Canada,Toronto Stock Exchange,CAD,,0.0,market_value_normalized_to_listed_holdings
+ATI,ATI,Industrials,Equity,3793114,0.0,0.059472882699396386,3793114,20027,189,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+TIH,TOROMONT INDUSTRIES LTD,Industrials,Equity,3724566,0.0,0.058398106891635736,3724566,23297,160,Canada,Toronto Stock Exchange,CAD,,0.0,market_value_normalized_to_listed_holdings
+ICSUAGD,BLK ICS USD LIQ AGENCY DIS,Cash and/or Derivatives,Money Market,3702231,0.0,0.05804791260928856,3702231,3702231,1,Ireland,-,USD,,0.0,market_value_normalized_to_listed_holdings
+8725,MS&AD INSURANCE GROUP HOLDINGS,Financials,Equity,3668662,0.0,0.05752157852090207,3668662,117600,31,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+CF,CF INDUSTRIES HOLDINGS INC,Materials,Equity,3649075,0.0,0.05721447060022447,3649075,31676,115,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+HBAN,HELVETIA BALOISE HOLDING N AG,Financials,Equity,3609844,0.0,0.05659936104612723,3609844,14674,246,Switzerland,SIX Swiss Exchange,CHF,,0.0,market_value_normalized_to_listed_holdings
+S68,SINGAPORE EXCHANGE,Financials,Equity,3600606,0.0,0.05645451686523074,3600606,203400,18,Singapore,Singapore Exchange,SGD,,0.0,market_value_normalized_to_listed_holdings
+BIRG,BANK OF IRELAND GROUP PLC,Financials,Equity,3591396,0.0,0.05631011170111981,3591396,159408,23,Ireland,Irish Stock Exchange - All Market,EUR,,0.0,market_value_normalized_to_listed_holdings
+ROIV,ROIVANT SCIENCES LTD,Health Care,Equity,3581776,0.0,0.05615927807693446,3581776,97943,37,United States,NASDAQ,USD,,0.0,market_value_normalized_to_listed_holdings
+6326,KUBOTA,Industrials,Equity,3540221,0.0,0.05550773012963485,3540221,201300,18,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+EIX,EDISON INTERNATIONAL,Utilities,Equity,3524419,0.0,0.05525996787086386,3524419,65595,54,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+ANTO,ANTOFAGASTA PLC,Materials,Equity,3521771,0.0,0.05521844942628561,3521771,70394,50,United Kingdom,London Stock Exchange,GBP,,0.0,market_value_normalized_to_listed_holdings
+PHOE,PHOENIX FINANCIAL LTD,Financials,Equity,3426212,0.0,0.05372016353298748,3426212,57719,59,Israel,Tel Aviv Stock Exchange,ILS,,0.0,market_value_normalized_to_listed_holdings
+2503,KIRIN HOLDINGS,Consumer Staples,Equity,3412776,0.0,0.05350949819259721,3412776,187900,18,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+FFIV,F5,Information Technology,Equity,3362445,0.0,0.05272034984136303,3362445,7553,445,United States,NASDAQ,USD,,0.0,market_value_normalized_to_listed_holdings
+ABN,ABN AMRO BANK NV,Financials,Equity,3352864,0.0,0.05257012770484329,3352864,68425,49,Netherlands,Euronext Amsterdam,EUR,,0.0,market_value_normalized_to_listed_holdings
+DD,DUPONT DE NEMOURS,Industrials,Equity,3307779,0.0,0.05186323228421995,3307779,25466,130,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+BESI,BE SEMICONDUCTOR INDUSTRIES NV,Information Technology,Equity,3285051,0.0,0.05150687608770387,3285051,15079,218,Netherlands,Euronext Amsterdam,EUR,,0.0,market_value_normalized_to_listed_holdings
+L,LOBLAW COMPANIES LTD,Consumer Staples,Equity,3283818,0.0,0.05148754366996785,3283818,74955,44,Canada,Toronto Stock Exchange,CAD,,0.0,market_value_normalized_to_listed_holdings
+2802,AJINOMOTO,Consumer Staples,Equity,3236354,0.0,0.05074334750174191,3236354,99500,33,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+IRM,IRON MOUNTAIN INC,Real Estate,Equity,3230753,0.0,0.050655528465456866,3230753,29119,111,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+NVT,NVENT ELECTRIC PLC,Industrials,Equity,3167628,0.0,0.04966578080155871,3167628,19752,160,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+LYB,LYONDELLBASELL INDUSTRIES CLASS A,Materials,Equity,3126943,0.0,0.049027873732953614,3126943,54410,57,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+DGX,QUEST DIAGNOSTICS INC,Health Care,Equity,3121973,0.0,0.04894994825351482,3121973,13395,233,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+6361,EBARA,Industrials,Equity,3065317,0.0,0.0480616291462544,3065317,102200,30,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+ENLT,ENLIGHT RENEWABLE ENERGY,Utilities,Equity,3045549,0.0,0.04775168329564151,3045549,44063,69,Israel,Tel Aviv Stock Exchange,ILS,,0.0,market_value_normalized_to_listed_holdings
+Q,QNITY ELECTRONICS,Information Technology,Equity,2996510,0.0,0.04698279243322723,2996510,23831,126,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+7735,SCREEN HOLDINGS LTD,Information Technology,Equity,2942514,0.0,0.046136179920596015,2942514,31800,93,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+8601,DAIWA SECURITIES GROUP INC,Financials,Equity,2916089,0.0,0.0457218578292137,2916089,253300,12,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+WST,WEST PHARMACEUTICAL SERVICES,Health Care,Equity,2909724,0.0,0.04562205990635094,2909724,7848,371,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+7186,YOKOHAMA FINANCIAL GROUP,Financials,Equity,2885219,0.0,0.04523784182312204,2885219,235700,12,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+PPL,PEMBINA PIPELINE,Energy,Equity,2857340,0.0,0.04480072221723187,2857340,63855,45,Canada,Toronto Stock Exchange,CAD,,0.0,market_value_normalized_to_listed_holdings
+3407,ASAHI KASEI,Materials,Equity,2853303,0.0,0.044737425404255134,2853303,270500,11,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+JPY,JPY CASH,Cash and/or Derivatives,Cash,2851487,0.0,0.04470895202987669,2851487,448068359,1,Japan,-,JPY,,0.0,market_value_normalized_to_listed_holdings
+BG,BAWAG GROUP AG,Financials,Equity,2817417,0.0,0.04417476267686267,2817417,13865,203,Austria,Wiener Boerse Ag,EUR,,0.0,market_value_normalized_to_listed_holdings
+OMV,OMV,Energy,Equity,2810510,0.0,0.04406646664336493,2810510,34655,81,Austria,Wiener Boerse Ag,EUR,,0.0,market_value_normalized_to_listed_holdings
+BN4,KEPPEL,Industrials,Equity,2806642,0.0,0.04400581961027253,2806642,317800,9,Singapore,Singapore Exchange,SGD,,0.0,market_value_normalized_to_listed_holdings
+UNI,UNIPOL ASSICURAZIONI SPA,Financials,Equity,2803878,0.0,0.04396248238186833,2803878,91972,30,Italy,Borsa Italiana,EUR,,0.0,market_value_normalized_to_listed_holdings
+TIT,TELECOM ITALIA,Communication,Equity,2777020,0.0,0.04354137120948059,2777020,366110,8,Italy,Borsa Italiana,EUR,,0.0,market_value_normalized_to_listed_holdings
+HPQ,HP INC,Information Technology,Equity,2760960,0.0,0.04328956372461398,2760960,88266,31,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+RBI,RAIFFEISEN BANK INTERNATIONAL AG,Financials,Equity,2647086,0.0,0.0415041138160399,2647086,37528,71,Austria,Wiener Boerse Ag,EUR,,0.0,market_value_normalized_to_listed_holdings
+9104,MITSUI OSK LINES LTD,Industrials,Equity,2635034,0.0,0.041315148448193555,2635034,58400,45,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+EMA,EMERA INC,Utilities,Equity,2633412,0.0,0.041289716832972286,2633412,54966,48,Canada,Toronto Stock Exchange,CAD,,0.0,market_value_normalized_to_listed_holdings
+CRS,CARPENTER TECHNOLOGY,Industrials,Equity,2601983,0.0,0.04079693617034012,2601983,6692,389,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+TEN,TENARIS SA,Energy,Equity,2531394,0.0,0.039690159174745554,2531394,91525,28,Italy,Borsa Italiana,EUR,,0.0,market_value_normalized_to_listed_holdings
+5706,MITSUI KINZOKU LIMITED LTD,Materials,Equity,2514110,0.0,0.03941916038468114,2514110,172400,15,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+PFG,PRINCIPAL FINANCIAL GROUP INC,Financials,Equity,2451140,0.0,0.03843184299227454,2451140,21893,112,United States,NASDAQ,USD,,0.0,market_value_normalized_to_listed_holdings
+TIGO,MILLICOM INTERNATIONAL CELLULAR,Communication,Equity,2427198,0.0,0.038056452282269795,2427198,27854,87,Sweden,NASDAQ,USD,,0.0,market_value_normalized_to_listed_holdings
+AKRBP,AKER BP,Energy,Equity,2389644,0.0,0.03746763669779405,2389644,67324,35,Norway,Oslo Bors Asa,NOK,,0.0,market_value_normalized_to_listed_holdings
+EN,BOUYGUES SA,Industrials,Equity,2369426,0.0,0.0371506352202702,2369426,50109,47,France,Nyse Euronext - Euronext Paris,EUR,,0.0,market_value_normalized_to_listed_holdings
+HOT,HOCHTIEF AG,Industrials,Equity,2350191,0.0,0.03684904636775406,2350191,5341,440,Germany,Xetra,EUR,,0.0,market_value_normalized_to_listed_holdings
+9502,CHUBU ELECTRIC POWER INC,Utilities,Equity,2319202,0.0,0.03636316454032373,2319202,134500,17,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+6383,DAIFUKU,Industrials,Equity,2278693,0.0,0.03572801700579936,2278693,62500,36,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+BCP,BANCO COMERCIAL PORTUGUES SA,Financials,Equity,2250059,0.0,0.0352790596258697,2250059,1630409,1,Portugal,Nyse Euronext - Euronext Lisbon,EUR,,0.0,market_value_normalized_to_listed_holdings
+CCH,COCA COLA HBC AG,Consumer Staples,Equity,2182099,0.0,0.034213503170606036,2182099,37726,58,United Kingdom,London Stock Exchange,GBP,,0.0,market_value_normalized_to_listed_holdings
+8331,CHIBA BANK,Financials,Equity,2132943,0.0,0.0334427778451949,2132943,117600,18,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+MG,MAGNA INTERNATIONAL,Consumer Discretionary,Equity,2117603,0.0,0.033202259363385826,2117603,33162,64,Canada,Toronto Stock Exchange,CAD,,0.0,market_value_normalized_to_listed_holdings
+DSFIR,DSM FIRMENICH AG,Materials,Equity,2048365,0.0,0.03211666492769505,2048365,18481,111,Netherlands,Euronext Amsterdam,EUR,,0.0,market_value_normalized_to_listed_holdings
+RS,RELIANCE STEEL & ALUMINUM,Materials,Equity,1964149,0.0,0.030796227870065782,1964149,5105,385,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+CA,CARREFOUR SA,Consumer Staples,Equity,1944299,0.0,0.030484996327438008,1944299,107590,18,France,Nyse Euronext - Euronext Paris,EUR,,0.0,market_value_normalized_to_listed_holdings
+TELIA,TELIA COMPANY,Communication,Equity,1892611,0.0,0.029674571341274554,1892611,430098,4,Sweden,Nasdaq Omx Nordic,SEK,,0.0,market_value_normalized_to_listed_holdings
+ENX,EURONEXT NV,Financials,Equity,1836992,0.0,0.02880251153425116,1836992,10178,180,France,Nyse Euronext - Euronext Paris,EUR,,0.0,market_value_normalized_to_listed_holdings
+ALA,ALTAGAS,Utilities,Equity,1810944,0.0,0.028394100490303133,1810944,49198,37,Canada,Toronto Stock Exchange,CAD,,0.0,market_value_normalized_to_listed_holdings
+SOBI,SWEDISH ORPHAN BIOVITRUM,Health Care,Equity,1795610,0.0,0.02815367608351954,1795610,40685,44,Sweden,Nasdaq Omx Nordic,SEK,,0.0,market_value_normalized_to_listed_holdings
+9735,SECOM,Industrials,Equity,1785651,0.0,0.027997527220394603,1785651,45300,39,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+DPLM,DIPLOMA PLC,Industrials,Equity,1753823,0.0,0.027498490568568058,1753823,17090,103,United Kingdom,London Stock Exchange,GBP,,0.0,market_value_normalized_to_listed_holdings
+INDU C,INDUSTRIVARDEN SERIES,Financials,Equity,1748994,0.0,0.02742277585222803,1748994,33004,53,Sweden,Nasdaq Omx Nordic,SEK,,0.0,market_value_normalized_to_listed_holdings
+KNIN,KUEHNE UND NAGEL INTERNATIONAL AG,Industrials,Equity,1719498,0.0,0.02696030302697116,1719498,6517,264,Switzerland,SIX Swiss Exchange,CHF,,0.0,market_value_normalized_to_listed_holdings
+BS6,YANGZIJIANG SHIPBUILDING (HOLDINGS,Industrials,Equity,1706586,0.0,0.026757853572139428,1706586,424900,4,Singapore,Singapore Exchange,SGD,,0.0,market_value_normalized_to_listed_holdings
+IGM,IGM FINANCIAL INC,Financials,Equity,1667340,0.0,0.026142508830478483,1667340,28452,59,Canada,Toronto Stock Exchange,CAD,,0.0,market_value_normalized_to_listed_holdings
+8697,JAPAN EXCHANGE GROUP,Financials,Equity,1649270,0.0,0.02585918621207627,1649270,112800,15,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+TFII,TFI INTERNATIONAL,Industrials,Equity,1636942,0.0,0.02566589339305787,1636942,13618,120,Canada,Toronto Stock Exchange,CAD,,0.0,market_value_normalized_to_listed_holdings
+SGRO,SEGRO REIT PLC,Real Estate,Equity,1613023,0.0,0.025290863303984126,1613023,130645,12,United Kingdom,London Stock Exchange,GBP,,0.0,market_value_normalized_to_listed_holdings
+MNG,M&G PLC,Financials,Equity,1607453,0.0,0.025203530321997392,1607453,377424,4,United Kingdom,London Stock Exchange,GBP,,0.0,market_value_normalized_to_listed_holdings
+SN,SHARKNINJA,Consumer Discretionary,Equity,1586497,0.0,0.024874957616339573,1586497,8808,180,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+ANA,ACCIONA,Utilities,Equity,1579326,0.0,0.024762522281720743,1579326,6534,242,Spain,Bolsa De Madrid,EUR,,0.0,market_value_normalized_to_listed_holdings
+H,HYDRO ONE,Utilities,Equity,1559214,0.0,0.024447182796313697,1559214,43654,36,Canada,Toronto Stock Exchange,CAD,,0.0,market_value_normalized_to_listed_holdings
+SDR,SCHRODERS PLC,Financials,Equity,1556777,0.0,0.024408972656798134,1556777,198960,8,United Kingdom,London Stock Exchange,GBP,,0.0,market_value_normalized_to_listed_holdings
+IAG,IA FINANCIAL INC,Financials,Equity,1500887,0.0,0.023532663794457256,1500887,10498,143,Canada,Toronto Stock Exchange,CAD,,0.0,market_value_normalized_to_listed_holdings
+8795,T&D HOLDINGS,Financials,Equity,1468050,0.0,0.023017806859179254,1468050,47300,31,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+8593,MITSUBISHI HC CAPITAL INC,Financials,Equity,1431162,0.0,0.022439433602531728,1431162,167700,9,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+ADM,ADMIRAL GROUP PLC,Financials,Equity,1415787,0.0,0.02219836634974069,1415787,29473,48,United Kingdom,London Stock Exchange,GBP,,0.0,market_value_normalized_to_listed_holdings
+DAL,DELTA AIR LINES,Industrials,Equity,1407887,0.0,0.022074500899526107,1407887,16869,83,United States,New York Stock Exchange Inc.,USD,,0.0,market_value_normalized_to_listed_holdings
+GALP,GALP ENERGIA SGPS SA CLASS B,Energy,Equity,1406086,0.0,0.022046262712711366,1406086,55141,26,Portugal,Nyse Euronext - Euronext Lisbon,EUR,,0.0,market_value_normalized_to_listed_holdings
+KEY,KEYERA,Energy,Equity,1380943,0.0,0.02165204131843982,1380943,38181,36,Canada,Toronto Stock Exchange,CAD,,0.0,market_value_normalized_to_listed_holdings
+INDU A,INDUSTRIVARDEN A,Financials,Equity,1366747,0.0,0.021429459808155492,1366747,25492,54,Sweden,Nasdaq Omx Nordic,SEK,,0.0,market_value_normalized_to_listed_holdings
+BNZL,BUNZL,Industrials,Equity,1355070,0.0,0.02124637412940161,1355070,39052,35,United Kingdom,London Stock Exchange,GBP,,0.0,market_value_normalized_to_listed_holdings
+5201,AGC,Industrials,Equity,1327623,0.0,0.02081602792534596,1327623,36300,37,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+HARL,HAREL INSURANCE INVESTMENTS & FINA,Financials,Equity,1320238,0.0,0.020700237248151697,1320238,20114,66,Israel,Tel Aviv Stock Exchange,ILS,,0.0,market_value_normalized_to_listed_holdings
+PLS,PLS GROUP LTD,Materials,Equity,1315799,0.0,0.020630637408467833,1315799,489982,3,Australia,Asx - All Markets,AUD,,0.0,market_value_normalized_to_listed_holdings
+AGS,AGEAS,Financials,Equity,1275241,0.0,0.01999472159456872,1275241,15213,84,Belgium,Nyse Euronext - Euronext Brussels,EUR,,0.0,market_value_normalized_to_listed_holdings
+6504,FUJI ELECTRIC,Industrials,Equity,1261539,0.0,0.019779885594715534,1261539,14200,89,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+6525,KOKUSAI ELECTRIC,Information Technology,Equity,1249556,0.0,0.0195920020896622,1249556,20500,61,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+BZFUT,CASH COLLATERAL USD BZFUT,Cash and/or Derivatives,Cash Collateral and Margins,1234000,0.0,0.01934809690693587,1234000,1234000,100,United States,-,USD,,0.0,market_value_normalized_to_listed_holdings
+6841,YOKOGAWA ELECTRIC,Information Technology,Equity,1230219,0.0,0.019288813961712913,1230219,41200,30,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+OPCE,OPC ENERGY LTD,Utilities,Equity,1221321,0.0,0.01914930069892692,1221321,43329,28,Israel,Tel Aviv Stock Exchange,ILS,,0.0,market_value_normalized_to_listed_holdings
+CU,CANADIAN UTILITIES LTD CLASS A,Utilities,Equity,1170082,0.0,0.01834591566050351,1170082,32837,36,Canada,Toronto Stock Exchange,CAD,,0.0,market_value_normalized_to_listed_holdings
+IPN,IPSEN SA,Health Care,Equity,1160497,0.0,0.018195630807300123,1160497,7190,161,France,Nyse Euronext - Euronext Paris,EUR,,0.0,market_value_normalized_to_listed_holdings
+BCVN,BC VAUD N,Financials,Equity,1154459,0.0,0.018100959973325993,1154459,7638,151,Switzerland,SIX Swiss Exchange,CHF,,0.0,market_value_normalized_to_listed_holdings
+AGN,AEGON,Financials,Equity,1145637,0.0,0.017962638327529406,1145637,130616,9,Netherlands,Euronext Amsterdam,EUR,,0.0,market_value_normalized_to_listed_holdings
+F34,WILMAR INTERNATIONAL,Consumer Staples,Equity,1110204,0.0,0.017407078264560637,1110204,392800,3,Singapore,Singapore Exchange,SGD,,0.0,market_value_normalized_to_listed_holdings
+EMSN,EMS-CHEMIE HOLDING AG,Materials,Equity,1032534,0.0,0.01618927705972943,1032534,1052,982,Switzerland,SIX Swiss Exchange,CHF,,0.0,market_value_normalized_to_listed_holdings
+PNDORA,PANDORA,Consumer Discretionary,Equity,1026032,0.0,0.016087331090451556,1026032,8130,126,Denmark,Omx Nordic Exchange Copenhagen A/S,DKK,,0.0,market_value_normalized_to_listed_holdings
+19,SWIRE PACIFIC LTD A,Industrials,Equity,969471,0.0,0.015200501504427895,969471,74000,13,Hong Kong,Hong Kong Exchanges And Clearing Ltd,HKD,,0.0,market_value_normalized_to_listed_holdings
+LI,KLEPIERRE REIT SA,Real Estate,Equity,919403,0.0,0.014415476775143888,919403,22814,40,France,Nyse Euronext - Euronext Paris,EUR,,0.0,market_value_normalized_to_listed_holdings
+7181,JAPAN POST INSURANCE LTD,Financials,Equity,891251,0.0,0.013974076755594407,891251,78700,11,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+SDLF,STANDARD LIFE PLC,Financials,Equity,882953,0.0,0.013843970995356357,882953,75144,12,United Kingdom,London Stock Exchange,GBP,,0.0,market_value_normalized_to_listed_holdings
+GET,GETLINK,Industrials,Equity,877254,0.0,0.013754615400321813,877254,41929,21,France,Nyse Euronext - Euronext Paris,EUR,,0.0,market_value_normalized_to_listed_holdings
+IFT,INFRATIL LTD,Financials,Equity,859946,0.0,0.013483240310155487,859946,107564,8,New Zealand,New Zealand Exchange Ltd,NZD,,0.0,market_value_normalized_to_listed_holdings
+PSON,PEARSON PLC,Consumer Discretionary,Equity,848955,0.0,0.013310910542648087,848955,52554,16,United Kingdom,London Stock Exchange,GBP,,0.0,market_value_normalized_to_listed_holdings
+1308,SITC INTERNATIONAL HOLDINGS LTD,Industrials,Equity,802019,0.0,0.012574992976664342,802019,131000,6,Hong Kong,Hong Kong Exchanges And Clearing Ltd,HKD,,0.0,market_value_normalized_to_listed_holdings
+C6L,SINGAPORE AIRLINES LTD,Industrials,Equity,789434,0.0,0.01237767061072124,789434,149600,5,Singapore,Singapore Exchange,SGD,,0.0,market_value_normalized_to_listed_holdings
+AMUN,AMUNDI SA,Financials,Equity,696021,0.0,0.010913032218202926,696021,6708,104,France,Nyse Euronext - Euronext Paris,EUR,,0.0,market_value_normalized_to_listed_holdings
+EVK,EVONIK INDUSTRIES AG,Materials,Equity,573947,0.0,0.008999013108140292,573947,24794,23,Germany,Xetra,EUR,,0.0,market_value_normalized_to_listed_holdings
+BMED,BANCA MEDIOLANUM,Financials,Equity,560127,0.0,0.00878232696611934,560127,20573,27,Italy,Borsa Italiana,EUR,,0.0,market_value_normalized_to_listed_holdings
+AAF,AIRTEL AFRICA PLC,Communication,Equity,550132,0.0,0.008625613652841526,550132,137763,4,United Kingdom,London Stock Exchange,GBP,,0.0,market_value_normalized_to_listed_holdings
+VAR,VAR ENERGI,Energy,Equity,505674,0.0,0.007928549072380784,505674,95397,5,Norway,Oslo Bors Asa,NOK,,0.0,market_value_normalized_to_listed_holdings
+SW,SODEXO SA,Consumer Discretionary,Equity,499811,0.0,0.007836622093316469,499811,7950,63,France,Nyse Euronext - Euronext Paris,EUR,,0.0,market_value_normalized_to_listed_holdings
+DKK,DKK CASH,Cash and/or Derivatives,Cash,391235,0.0,0.006134240432240724,391235,2574892,15,Denmark,-,DKK,,0.0,market_value_normalized_to_listed_holdings
+HKD,HKD CASH,Cash and/or Derivatives,Cash,323058,0.0,0.005065281596888888,323058,2534957,13,Hong Kong,-,HKD,,0.0,market_value_normalized_to_listed_holdings
+NZD,NZD CASH,Cash and/or Derivatives,Cash,194028,0.0,0.00304219817395377,194028,343656,56,New Zealand,-,NZD,,0.0,market_value_normalized_to_listed_holdings
+NOK,NOK CASH,Cash and/or Derivatives,Cash,134750,0.0,0.0021127682805588397,134750,1291900,10,Norway,-,NOK,,0.0,market_value_normalized_to_listed_holdings
+ILS,ILS CASH,Cash and/or Derivatives,Cash,101514,0.0,0.0015916553560864567,101514,312100,33,Israel,-,ILS,,0.0,market_value_normalized_to_listed_holdings
+CAD,CAD CASH,Cash and/or Derivatives,Cash,98379,0.0,0.0015425011552734553,98379,139673,70,Canada,-,CAD,,0.0,market_value_normalized_to_listed_holdings
+646A,CRASUS CHEMICAL,Materials,Equity,97207,0.0,0.00152412516696314,97207,58300,2,Japan,Tokyo Stock Exchange,JPY,,0.0,market_value_normalized_to_listed_holdings
+SEK,SEK CASH,Cash and/or Derivatives,Cash,91247,0.0,0.0014306773083202409,91247,910519,10,Sweden,-,SEK,,0.0,market_value_normalized_to_listed_holdings
+SGD,SGD CASH,Cash and/or Derivatives,Cash,36404,0.0,0.0005707845379255214,36404,46496,78,Singapore,-,SGD,,0.0,market_value_normalized_to_listed_holdings
+AUD,AUD CASH,Cash and/or Derivatives,Cash,31406,0.0,0.0004924200417011571,31406,45143,70,Australia,-,AUD,,0.0,market_value_normalized_to_listed_holdings
+ETD_EUR,ETD EUR BALANCE WITH 06738C,Cash and/or Derivatives,Cash,-3,0.0,-4.7037512739714426e-08,-3,-3,114,European Union,-,EUR,,0.0,market_value_normalized_to_listed_holdings
+ETD_HKD,ETD HKD BALANCE WITH 06738C,Cash and/or Derivatives,Cash,0,0.0,0.0,0,0,13,Hong Kong,-,HKD,,0.0,market_value_normalized_to_listed_holdings
+JPY,JPY/USD,Cash and/or Derivatives,FX,-17,0.0,-2.6654590552504844e-07,-17,255372920,1,United States,-,USD,,0.0,market_value_normalized_to_listed_holdings
+EUR,EUR/USD,Cash and/or Derivatives,FX,-15,0.0,-2.3518756369857214e-07,-15,1329457,1,United States,-,USD,,0.0,market_value_normalized_to_listed_holdings
+CHF,CHF/USD,Cash and/or Derivatives,FX,-4,0.0,-6.271668365295257e-08,-4,342287,1,United States,-,USD,,0.0,market_value_normalized_to_listed_holdings
+GBP,GBP/USD,Cash and/or Derivatives,FX,-3,0.0,-4.7037512739714426e-08,-3,412469,1,United States,-,USD,,0.0,market_value_normalized_to_listed_holdings
+AUD,AUD/USD,Cash and/or Derivatives,FX,-1,0.0,-1.5679170913238143e-08,-1,227407,1,United States,-,USD,,0.0,market_value_normalized_to_listed_holdings
+SGD,SGD/USD,Cash and/or Derivatives,FX,-1,0.0,-1.5679170913238143e-08,-1,207996,1,United States,-,USD,,0.0,market_value_normalized_to_listed_holdings
+SEK,SEK/USD,Cash and/or Derivatives,FX,-1,0.0,-1.5679170913238143e-08,-1,682034,1,United States,-,USD,,0.0,market_value_normalized_to_listed_holdings
+ILS,ILS/USD,Cash and/or Derivatives,FX,-1,0.0,-1.5679170913238143e-08,-1,191936,1,United States,-,USD,,0.0,market_value_normalized_to_listed_holdings
+NOK,NOK/USD,Cash and/or Derivatives,FX,0,0.0,0.0,0,234829,1,United States,-,USD,,0.0,market_value_normalized_to_listed_holdings
+HKD,HKD/USD,Cash and/or Derivatives,FX,0,0.0,0.0,0,172250,1,United States,-,USD,,0.0,market_value_normalized_to_listed_holdings
+DKK,DKK/USD,Cash and/or Derivatives,FX,0,0.0,0.0,0,123754,1,United States,-,USD,,0.0,market_value_normalized_to_listed_holdings
+NZD,NZD/USD,Cash and/or Derivatives,FX,0,0.0,0.0,0,3556,1,United States,-,USD,,0.0,market_value_normalized_to_listed_holdings
+CAD,CAD/USD,Cash and/or Derivatives,FX,40,0.0,6.271668365295257e-07,40,1476387,1,United States,-,USD,,0.0,market_value_normalized_to_listed_holdings
+2299955D,CONSTELLATION SOFTWARE INC,Information Technology,Equity,0,0.0,0.0,0,2885,0,Canada,Toronto Stock Exchange,CAD,,0.0,market_value_normalized_to_listed_holdings
+MFSZ6,MSCI EAFE INDEX DEC 26,Cash and/or Derivatives,Futures,0,0.0,0.0,8939310,57,3137,-,Ice Futures U.S.,USD,,0.0,market_value_normalized_to_listed_holdings
+NQZ6,NASDAQ 100 E-MINI DEC 26,Cash and/or Derivatives,Futures,0,0.0,0.0,16577325,27,30699,-,Index And Options Market,USD,,0.0,market_value_normalized_to_listed_holdings
+CHF,CHF CASH,Cash and/or Derivatives,Cash,-53491,0.0,-0.0008386945313200215,-53491,-44663,120,Switzerland,-,CHF,,0.0,market_value_normalized_to_listed_holdings
+GBP,GBP CASH,Cash and/or Derivatives,Cash,-222027,0.0,-0.003481199280353525,-222027,-167132,133,United Kingdom,-,GBP,,0.0,market_value_normalized_to_listed_holdings
+EUR,EUR CASH,Cash and/or Derivatives,Cash,-527686,0.0,-0.008273678982522983,-527686,-464574,114,European Union,-,EUR,,0.0,market_value_normalized_to_listed_holdings

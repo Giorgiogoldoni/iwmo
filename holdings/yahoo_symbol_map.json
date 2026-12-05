@@ -17,7 +17,7 @@
     "weight_pct": 4.1082,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 275
+    "momentum_rank": 276
   },
   {
     "ticker": "XOM",
@@ -47,7 +47,7 @@
     "weight_pct": 2.78258,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 257
+    "momentum_rank": 258
   },
   {
     "ticker": "LLY",
@@ -67,7 +67,7 @@
     "weight_pct": 2.217,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 329
+    "momentum_rank": 330
   },
   {
     "ticker": "CSCO",
@@ -77,7 +77,7 @@
     "weight_pct": 1.96232,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 264
+    "momentum_rank": 265
   },
   {
     "ticker": "PANW",
@@ -167,7 +167,7 @@
     "weight_pct": 1.24524,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 334
+    "momentum_rank": 335
   },
   {
     "ticker": "TD",
@@ -237,7 +237,7 @@
     "weight_pct": 0.91685,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 308
+    "momentum_rank": 309
   },
   {
     "ticker": "8306",
@@ -247,7 +247,7 @@
     "weight_pct": 0.90295,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 230
+    "momentum_rank": 231
   },
   {
     "ticker": "TTE",
@@ -267,7 +267,7 @@
     "weight_pct": 0.81434,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 321
+    "momentum_rank": 322
   },
   {
     "ticker": "IBE",
@@ -357,7 +357,7 @@
     "weight_pct": 0.65217,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 281
+    "momentum_rank": 282
   },
   {
     "ticker": "AMGN",
@@ -407,7 +407,7 @@
     "weight_pct": 0.61068,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 319
+    "momentum_rank": 320
   },
   {
     "ticker": "285A",
@@ -457,7 +457,7 @@
     "weight_pct": 0.56683,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 285
+    "momentum_rank": 286
   },
   {
     "ticker": "CM",
@@ -517,7 +517,7 @@
     "weight_pct": 0.49803,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 233
+    "momentum_rank": 234
   },
   {
     "ticker": "CNQ",
@@ -557,7 +557,7 @@
     "weight_pct": 0.45969,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 250
+    "momentum_rank": 251
   },
   {
     "ticker": "BNY",
@@ -577,7 +577,7 @@
     "weight_pct": 0.44017,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 314
+    "momentum_rank": 315
   },
   {
     "ticker": "BMO",
@@ -607,7 +607,7 @@
     "weight_pct": 0.4189,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 258
+    "momentum_rank": 259
   },
   {
     "ticker": "BP.",
@@ -617,7 +617,7 @@
     "weight_pct": 0.4026,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 320
+    "momentum_rank": 321
   },
   {
     "ticker": "BMY",
@@ -627,7 +627,7 @@
     "weight_pct": 0.39796,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 227
+    "momentum_rank": 228
   },
   {
     "ticker": "LITE",
@@ -637,7 +637,7 @@
     "weight_pct": 0.38733,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 212
+    "momentum_rank": 213
   },
   {
     "ticker": "4502",
@@ -727,7 +727,7 @@
     "weight_pct": 0.32137,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 268
+    "momentum_rank": 269
   },
   {
     "ticker": "9983",
@@ -737,7 +737,7 @@
     "weight_pct": 0.31921,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 273
+    "momentum_rank": 274
   },
   {
     "ticker": "8766",
@@ -747,7 +747,7 @@
     "weight_pct": 0.31001,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 239
+    "momentum_rank": 240
   },
   {
     "ticker": "6752",
@@ -777,7 +777,7 @@
     "weight_pct": 0.30468,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 335
+    "momentum_rank": 336
   },
   {
     "ticker": "ROST",
@@ -817,7 +817,7 @@
     "weight_pct": 0.28192,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 220
+    "momentum_rank": 221
   },
   {
     "ticker": "FDX",
@@ -827,7 +827,7 @@
     "weight_pct": 0.26558,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 207
+    "momentum_rank": 208
   },
   {
     "ticker": "NUE",
@@ -847,7 +847,7 @@
     "weight_pct": 0.26032,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 343
+    "momentum_rank": 344
   },
   {
     "ticker": "ADP",
@@ -877,7 +877,7 @@
     "weight_pct": 0.24479,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 330
+    "momentum_rank": 331
   },
   {
     "ticker": "VRTX",
@@ -887,7 +887,7 @@
     "weight_pct": 0.24202,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 260
+    "momentum_rank": 262
   },
   {
     "ticker": "INGA",
@@ -897,7 +897,7 @@
     "weight_pct": 0.23993,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 244
+    "momentum_rank": 245
   },
   {
     "ticker": "REP",
@@ -937,7 +937,7 @@
     "weight_pct": 0.22832,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 217
+    "momentum_rank": 218
   },
   {
     "ticker": "CB",
@@ -957,7 +957,7 @@
     "weight_pct": 0.22547,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 327
+    "momentum_rank": 328
   },
   {
     "ticker": "DB1",
@@ -987,7 +987,7 @@
     "weight_pct": 0.2191,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 295
+    "momentum_rank": 296
   },
   {
     "ticker": "POW",
@@ -1007,7 +1007,7 @@
     "weight_pct": 0.21645,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 339
+    "momentum_rank": 340
   },
   {
     "ticker": "GM",
@@ -1017,7 +1017,7 @@
     "weight_pct": 0.21415,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 277
+    "momentum_rank": 278
   },
   {
     "ticker": "TEVA",
@@ -1067,7 +1067,7 @@
     "weight_pct": 0.21008,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 302
+    "momentum_rank": 303
   },
   {
     "ticker": "ALL",
@@ -1097,7 +1097,7 @@
     "weight_pct": 0.20739,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 270
+    "momentum_rank": 271
   },
   {
     "ticker": "8591",
@@ -1137,7 +1137,7 @@
     "weight_pct": 0.19848,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 253
+    "momentum_rank": 254
   },
   {
     "ticker": "GWW",
@@ -1157,7 +1157,7 @@
     "weight_pct": 0.19242,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 214
+    "momentum_rank": 215
   },
   {
     "ticker": "OKTA",
@@ -1227,7 +1227,7 @@
     "weight_pct": 0.18349,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 218
+    "momentum_rank": 219
   },
   {
     "ticker": "8630",
@@ -1257,7 +1257,7 @@
     "weight_pct": 0.17322,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 252
+    "momentum_rank": 253
   },
   {
     "ticker": "GALD",
@@ -1277,7 +1277,7 @@
     "weight_pct": 0.16318,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 209
+    "momentum_rank": 210
   },
   {
     "ticker": "NTAP",
@@ -1297,7 +1297,7 @@
     "weight_pct": 0.16103,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 328
+    "momentum_rank": 329
   },
   {
     "ticker": "8750",
@@ -1317,7 +1317,7 @@
     "weight_pct": 0.14921,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 301
+    "momentum_rank": 302
   },
   {
     "ticker": "SLF",
@@ -1327,7 +1327,7 @@
     "weight_pct": 0.14685,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 294
+    "momentum_rank": 295
   },
   {
     "ticker": "NTRA",
@@ -1347,7 +1347,7 @@
     "weight_pct": 0.14473,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 271
+    "momentum_rank": 272
   },
   {
     "ticker": "WOW",
@@ -1367,7 +1367,7 @@
     "weight_pct": 0.14285,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 234
+    "momentum_rank": 235
   },
   {
     "ticker": "HLT",
@@ -1387,7 +1387,7 @@
     "weight_pct": 0.13919,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 204
+    "momentum_rank": 205
   },
   {
     "ticker": "EQNR",
@@ -1417,7 +1417,7 @@
     "weight_pct": 0.13463,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 326
+    "momentum_rank": 327
   },
   {
     "ticker": "6971",
@@ -1427,7 +1427,7 @@
     "weight_pct": 0.13397,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 237
+    "momentum_rank": 238
   },
   {
     "ticker": "GMAB",
@@ -1477,7 +1477,7 @@
     "weight_pct": 0.12794,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 280
+    "momentum_rank": 281
   },
   {
     "ticker": "4578",
@@ -1487,7 +1487,7 @@
     "weight_pct": 0.12769,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 262
+    "momentum_rank": 263
   },
   {
     "ticker": "STMPA",
@@ -1497,7 +1497,7 @@
     "weight_pct": 0.12737,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 323
+    "momentum_rank": 324
   },
   {
     "ticker": "SWED A",
@@ -1517,7 +1517,7 @@
     "weight_pct": 0.12704,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 297
+    "momentum_rank": 298
   },
   {
     "ticker": "CSL",
@@ -1607,7 +1607,7 @@
     "weight_pct": 0.11832,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 296
+    "momentum_rank": 297
   },
   {
     "ticker": "MT",
@@ -1617,7 +1617,7 @@
     "weight_pct": 0.11832,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 286
+    "momentum_rank": 287
   },
   {
     "ticker": "FANG",
@@ -1627,7 +1627,7 @@
     "weight_pct": 0.11446,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 337
+    "momentum_rank": 338
   },
   {
     "ticker": "4062",
@@ -1657,7 +1657,7 @@
     "weight_pct": 0.11247,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 240
+    "momentum_rank": 241
   },
   {
     "ticker": "LONN",
@@ -1707,7 +1707,7 @@
     "weight_pct": 0.10564,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 276
+    "momentum_rank": 277
   },
   {
     "ticker": "A",
@@ -1777,7 +1777,7 @@
     "weight_pct": 0.0977,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 338
+    "momentum_rank": 339
   },
   {
     "ticker": "WAT",
@@ -1787,7 +1787,7 @@
     "weight_pct": 0.09682,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 246
+    "momentum_rank": 247
   },
   {
     "ticker": "8308",
@@ -1797,7 +1797,7 @@
     "weight_pct": 0.09634,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 259
+    "momentum_rank": 260
   },
   {
     "ticker": "IQV",
@@ -1807,7 +1807,7 @@
     "weight_pct": 0.09475,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 242
+    "momentum_rank": 244
   },
   {
     "ticker": "8604",
@@ -1817,7 +1817,7 @@
     "weight_pct": 0.09336,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 229
+    "momentum_rank": 230
   },
   {
     "ticker": "AER",
@@ -1827,7 +1827,7 @@
     "weight_pct": 0.09335,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 282
+    "momentum_rank": 283
   },
   {
     "ticker": "4004",
@@ -1837,7 +1837,7 @@
     "weight_pct": 0.0904,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 251
+    "momentum_rank": 252
   },
   {
     "ticker": "2388",
@@ -1845,9 +1845,9 @@
     "isin": "HK2388011192",
     "yahoo_symbol": "2388.HK",
     "weight_pct": 0.09029,
-    "history_status": "not_returned_by_yahoo",
-    "momentum_method_used": null,
-    "momentum_rank": null
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 204
   },
   {
     "ticker": "NN",
@@ -1867,7 +1867,7 @@
     "weight_pct": 0.08985,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 223
+    "momentum_rank": 224
   },
   {
     "ticker": "DSFIR",
@@ -1887,7 +1887,7 @@
     "weight_pct": 0.08801,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 216
+    "momentum_rank": 217
   },
   {
     "ticker": "BBD.B",
@@ -1897,7 +1897,7 @@
     "weight_pct": 0.08788,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 303
+    "momentum_rank": 304
   },
   {
     "ticker": "A5G",
@@ -1917,7 +1917,7 @@
     "weight_pct": 0.08727,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 274
+    "momentum_rank": 275
   },
   {
     "ticker": "KDP",
@@ -1947,7 +1947,7 @@
     "weight_pct": 0.08383,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 322
+    "momentum_rank": 323
   },
   {
     "ticker": "ESLT",
@@ -1957,7 +1957,7 @@
     "weight_pct": 0.08308,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 336
+    "momentum_rank": 337
   },
   {
     "ticker": "TECK.B",
@@ -1967,7 +1967,7 @@
     "weight_pct": 0.08165,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 318
+    "momentum_rank": 319
   },
   {
     "ticker": "ATI",
@@ -1987,7 +1987,7 @@
     "weight_pct": 0.08114,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 298
+    "momentum_rank": 299
   },
   {
     "ticker": "L",
@@ -1997,7 +1997,7 @@
     "weight_pct": 0.07887,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 248
+    "momentum_rank": 249
   },
   {
     "ticker": "WST",
@@ -2007,7 +2007,7 @@
     "weight_pct": 0.07793,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 247
+    "momentum_rank": 248
   },
   {
     "ticker": "ELE",
@@ -2027,7 +2027,7 @@
     "weight_pct": 0.07621,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 304
+    "momentum_rank": 305
   },
   {
     "ticker": "WCP",
@@ -2057,7 +2057,7 @@
     "weight_pct": 0.07565,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 311
+    "momentum_rank": 312
   },
   {
     "ticker": "2503",
@@ -2077,7 +2077,7 @@
     "weight_pct": 0.07512,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 299
+    "momentum_rank": 300
   },
   {
     "ticker": "7267",
@@ -2087,7 +2087,7 @@
     "weight_pct": 0.07477,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 224
+    "momentum_rank": 226
   },
   {
     "ticker": "EBAY",
@@ -2107,7 +2107,7 @@
     "weight_pct": 0.0698,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 315
+    "momentum_rank": 316
   },
   {
     "ticker": "1",
@@ -2117,7 +2117,7 @@
     "weight_pct": 0.06808,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 288
+    "momentum_rank": 289
   },
   {
     "ticker": "RS",
@@ -2137,7 +2137,7 @@
     "weight_pct": 0.06615,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 293
+    "momentum_rank": 294
   },
   {
     "ticker": "HPQ",
@@ -2147,7 +2147,7 @@
     "weight_pct": 0.06613,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 279
+    "momentum_rank": 280
   },
   {
     "ticker": "P",
@@ -2157,7 +2157,7 @@
     "weight_pct": 0.06547,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 316
+    "momentum_rank": 317
   },
   {
     "ticker": "VACN",
@@ -2167,7 +2167,7 @@
     "weight_pct": 0.0652,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 324
+    "momentum_rank": 325
   },
   {
     "ticker": "9104",
@@ -2187,7 +2187,7 @@
     "weight_pct": 0.06364,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 236
+    "momentum_rank": 237
   },
   {
     "ticker": "7832",
@@ -2207,7 +2207,7 @@
     "weight_pct": 0.06255,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 331
+    "momentum_rank": 332
   },
   {
     "ticker": "9735",
@@ -2227,7 +2227,7 @@
     "weight_pct": 0.06134,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 333
+    "momentum_rank": 334
   },
   {
     "ticker": "CPAY",
@@ -2247,7 +2247,7 @@
     "weight_pct": 0.06012,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 263
+    "momentum_rank": 264
   },
   {
     "ticker": "PST",
@@ -2257,7 +2257,7 @@
     "weight_pct": 0.05958,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 291
+    "momentum_rank": 292
   },
   {
     "ticker": "PFG",
@@ -2277,7 +2277,7 @@
     "weight_pct": 0.05902,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 292
+    "momentum_rank": 293
   },
   {
     "ticker": "BIRG",
@@ -2287,7 +2287,7 @@
     "weight_pct": 0.05799,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 266
+    "momentum_rank": 267
   },
   {
     "ticker": "8601",
@@ -2297,7 +2297,7 @@
     "weight_pct": 0.05796,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 222
+    "momentum_rank": 223
   },
   {
     "ticker": "U11",
@@ -2307,7 +2307,7 @@
     "weight_pct": 0.05687,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 272
+    "momentum_rank": 273
   },
   {
     "ticker": "ENX",
@@ -2357,7 +2357,7 @@
     "weight_pct": 0.05236,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 300
+    "momentum_rank": 301
   },
   {
     "ticker": "BG",
@@ -2377,7 +2377,7 @@
     "weight_pct": 0.05026,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 205
+    "momentum_rank": 206
   },
   {
     "ticker": "ENLT",
@@ -2387,7 +2387,7 @@
     "weight_pct": 0.04971,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 309
+    "momentum_rank": 310
   },
   {
     "ticker": "QBE",
@@ -2437,7 +2437,7 @@
     "weight_pct": 0.04655,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 312
+    "momentum_rank": 313
   },
   {
     "ticker": "6326",
@@ -2447,7 +2447,7 @@
     "weight_pct": 0.04643,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 310
+    "momentum_rank": 311
   },
   {
     "ticker": "NESTE",
@@ -2457,7 +2457,7 @@
     "weight_pct": 0.04638,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 317
+    "momentum_rank": 318
   },
   {
     "ticker": "CCEP",
@@ -2477,7 +2477,7 @@
     "weight_pct": 0.04607,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 206
+    "momentum_rank": 207
   },
   {
     "ticker": "TELIA",
@@ -2487,7 +2487,7 @@
     "weight_pct": 0.0456,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 211
+    "momentum_rank": 212
   },
   {
     "ticker": "SGRO",
@@ -2497,7 +2497,7 @@
     "weight_pct": 0.04533,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 210
+    "momentum_rank": 211
   },
   {
     "ticker": "UNI",
@@ -2507,7 +2507,7 @@
     "weight_pct": 0.04514,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 228
+    "momentum_rank": 229
   },
   {
     "ticker": "DNB",
@@ -2527,7 +2527,7 @@
     "weight_pct": 0.04451,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 287
+    "momentum_rank": 288
   },
   {
     "ticker": "IHG",
@@ -2547,7 +2547,7 @@
     "weight_pct": 0.04417,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 245
+    "momentum_rank": 246
   },
   {
     "ticker": "RBI",
@@ -2577,7 +2577,7 @@
     "weight_pct": 0.04366,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 283
+    "momentum_rank": 284
   },
   {
     "ticker": "8795",
@@ -2597,7 +2597,7 @@
     "weight_pct": 0.04349,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 238
+    "momentum_rank": 239
   },
   {
     "ticker": "LYB",
@@ -2607,7 +2607,7 @@
     "weight_pct": 0.04311,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 332
+    "momentum_rank": 333
   },
   {
     "ticker": "ALA",
@@ -2627,7 +2627,7 @@
     "weight_pct": 0.04296,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 231
+    "momentum_rank": 232
   },
   {
     "ticker": "HEXA B",
@@ -2637,7 +2637,7 @@
     "weight_pct": 0.04254,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 342
+    "momentum_rank": 343
   },
   {
     "ticker": "PUB",
@@ -2697,7 +2697,7 @@
     "weight_pct": 0.03974,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 325
+    "momentum_rank": 326
   },
   {
     "ticker": "CCH",
@@ -2707,7 +2707,7 @@
     "weight_pct": 0.03907,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 341
+    "momentum_rank": 342
   },
   {
     "ticker": "BBY",
@@ -2727,7 +2727,7 @@
     "weight_pct": 0.03796,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 254
+    "momentum_rank": 256
   },
   {
     "ticker": "PKG",
@@ -2737,7 +2737,7 @@
     "weight_pct": 0.03686,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 226
+    "momentum_rank": 227
   },
   {
     "ticker": "5713",
@@ -2747,7 +2747,7 @@
     "weight_pct": 0.03667,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 340
+    "momentum_rank": 341
   },
   {
     "ticker": "8697",
@@ -2757,7 +2757,7 @@
     "weight_pct": 0.03659,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 305
+    "momentum_rank": 306
   },
   {
     "ticker": "AGS",
@@ -2787,7 +2787,7 @@
     "weight_pct": 0.03582,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 249
+    "momentum_rank": 250
   },
   {
     "ticker": "SGSN",
@@ -2797,7 +2797,7 @@
     "weight_pct": 0.03575,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 256
+    "momentum_rank": 257
   },
   {
     "ticker": "WSM",
@@ -2807,7 +2807,7 @@
     "weight_pct": 0.0356,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 232
+    "momentum_rank": 233
   },
   {
     "ticker": "9101",
@@ -2867,7 +2867,7 @@
     "weight_pct": 0.0351,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 208
+    "momentum_rank": 209
   },
   {
     "ticker": "KEY",
@@ -2877,7 +2877,7 @@
     "weight_pct": 0.03483,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 284
+    "momentum_rank": 285
   },
   {
     "ticker": "BCP",
@@ -2887,7 +2887,7 @@
     "weight_pct": 0.03469,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 213
+    "momentum_rank": 214
   },
   {
     "ticker": "BNZL",
@@ -2927,7 +2927,7 @@
     "weight_pct": 0.03322,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 345
+    "momentum_rank": 346
   },
   {
     "ticker": "SCMN",
@@ -2967,7 +2967,7 @@
     "weight_pct": 0.03069,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 219
+    "momentum_rank": 220
   },
   {
     "ticker": "7453",
@@ -2987,7 +2987,7 @@
     "weight_pct": 0.02977,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 221
+    "momentum_rank": 222
   },
   {
     "ticker": "7735",
@@ -2997,7 +2997,7 @@
     "weight_pct": 0.02945,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 344
+    "momentum_rank": 345
   },
   {
     "ticker": "DPLM",
@@ -3007,7 +3007,7 @@
     "weight_pct": 0.02914,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 313
+    "momentum_rank": 314
   },
   {
     "ticker": "MNG",
@@ -3017,7 +3017,7 @@
     "weight_pct": 0.02905,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 307
+    "momentum_rank": 308
   },
   {
     "ticker": "NDSN",
@@ -3037,7 +3037,7 @@
     "weight_pct": 0.02833,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 290
+    "momentum_rank": 291
   },
   {
     "ticker": "KRX",
@@ -3147,7 +3147,7 @@
     "weight_pct": 0.02522,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 306
+    "momentum_rank": 307
   },
   {
     "ticker": "MAERSK B",
@@ -3167,7 +3167,7 @@
     "weight_pct": 0.02475,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 267
+    "momentum_rank": 268
   },
   {
     "ticker": "QIA",
@@ -3397,7 +3397,7 @@
     "weight_pct": 0.01537,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 269
+    "momentum_rank": 270
   },
   {
     "ticker": "4612",
@@ -3407,7 +3407,7 @@
     "weight_pct": 0.01494,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 235
+    "momentum_rank": 236
   },
   {
     "ticker": "7550",
@@ -3417,7 +3417,7 @@
     "weight_pct": 0.01392,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 215
+    "momentum_rank": 216
   },
   {
     "ticker": "9107",
@@ -3457,7 +3457,7 @@
     "weight_pct": 0.01129,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 265
+    "momentum_rank": 266
   },
   {
     "ticker": "1997",
@@ -3487,7 +3487,7 @@
     "weight_pct": 0.00878,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 278
+    "momentum_rank": 279
   },
   {
     "ticker": "SOF",
@@ -3497,7 +3497,7 @@
     "weight_pct": 0.00773,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 241
+    "momentum_rank": 242
   },
   {
     "ticker": "2299955D",
@@ -3507,6 +3507,6 @@
     "weight_pct": 0.0,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 289
+    "momentum_rank": 290
   }
 ]
