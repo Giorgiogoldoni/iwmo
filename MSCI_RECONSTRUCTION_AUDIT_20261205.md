@@ -210,9 +210,11 @@ L'osservazione è interessante: il peso di MU è sceso di circa 1,81 punti, ment
 
 Il primo output della ricostruzione settembre è stato messo in quarantena prima di usarne le metriche. Il controllo ha trovato collisioni reali nei simboli globali: per esempio `MRK` identifica sia Merck & Co (NYSE) sia Merck (Xetra); `ROP` può identificare Roche (SIX) o Roper Technologies (NASDAQ); `SAN`, `SU`, `1928` e altri ticker sono anch'essi riutilizzati in mercati diversi. Il matching per solo ticker produceva associazioni errate e poteva anche assegnare prezzi Yahoo della società sbagliata.
 
-La versione aggiornata di `review_sep2026.py` usa quindi, in ordine, ISIN, ticker+exchange e alias ticker/nome solo quando non ambigui. Per i prezzi, un ticker ambiguo non riceve più automaticamente il simbolo Yahoo generico: viene usato un mapping specifico o il titolo resta non coperto. I conteggi delle posizioni precedenti sono deduplicati per chiave di titolo e limitati ai titoli effettivamente presenti nel Parent SWDA storico.
+La versione aggiornata di `review_sep2026.py` usa ISIN quando disponibili, arricchisce gli ISIN storici con corrispondenze esatte ticker+nome dal Parent universe e dal precedente snapshot IWMO, usa ticker+exchange e accetta ticker/nome solo quando non ambigui. Per i prezzi, un ticker ambiguo non riceve automaticamente un simbolo Yahoo generico. È stata inoltre corretta la normalizzazione degli spazi nella funzione che raggruppa le classi dello stesso emittente per il limite di peso.
 
-**Conseguenza:** le metriche della prima esecuzione di settembre (precisione, recall, peso catturato e turnover) non sono da utilizzare. Il workflow viene rieseguito con il matching corretto; fino alla sua conclusione non pubblichiamo nuovi valori di performance del modello. Questo controllo è necessario per non confondere società diverse che condividono lo stesso ticker.
+Per il numero target, la ricostruzione usa provvisoriamente **347 componenti**, il valore della più vicina scheda ufficiale MSCI World Momentum disponibile (30 ottobre 2026; [factsheet MSCI](https://www.msci.com/documents/10199/904e031c-94e4-4dbc-a314-7c373446dffa#page=2)). Non è una conferma del numero esatto al 30 settembre: la scheda di settembre non è stata reperita. Il dato terzo di 351 componenti al 30 settembre resta un controllo esterno, non il parametro base.
+
+**Conseguenza:** le metriche della prima esecuzione di settembre (precisione, recall, peso catturato e turnover) non sono da utilizzare. È in corso una nuova ricostruzione con matching ISIN/exchange e prezzi senza fallback ambiguo. I risultati saranno considerati validi solo dopo il completamento di questo workflow.
 
 ## 8. Decisione operativa
 
