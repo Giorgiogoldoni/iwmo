@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>IWMO — Metodo MSCI</title>
+<style>
+:root{color-scheme:light;--ink:#17212b;--muted:#607080;--line:#dce3e8;--blue:#245b85;--bg:#fff;--soft:#f4f7f9}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+header{padding:18px 16px;border-bottom:1px solid var(--line);display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.brand{font-weight:800;letter-spacing:.03em;margin-right:auto}a{color:var(--blue)}.nav{display:flex;gap:8px;flex-wrap:wrap}.nav a{padding:7px 10px;border:1px solid var(--line);border-radius:8px;text-decoration:none;font-size:13px}
+main{max-width:1000px;margin:auto;padding:20px 16px 50px}h1{font-size:26px;line-height:1.2;margin:8px 0}h2{font-size:19px;margin:26px 0 8px}p{margin:8px 0}li{margin:6px 0}.lead{font-size:17px;color:#344454}.panel{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:14px;margin:14px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}.tile{border:1px solid var(--line);border-radius:10px;padding:12px}.tile b{display:block;font-size:18px}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}th{background:var(--soft)}.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:10px}
+code{background:#eef2f5;padding:2px 4px;border-radius:4px;white-space:normal}.tag{display:inline-block;background:#e8f1f8;color:#194e73;border-radius:5px;padding:2px 7px;font-size:12px;font-weight:700}
+footer{margin-top:30px;padding-top:14px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+</style></head><body>
+<header><div class="brand">⚙️ RAPTOR IWMO</div><nav class="nav"><a href="index.html">Portafoglio</a><a href="holdings.html">Holdings BlackRock</a><a href="candidates.html">Candidati AZIONARIO</a><a href="asia.html">Asia + Nasdaq</a></nav></header>
+<main>
+<h1>Come MSCI costruisce il World Momentum Index</h1>
+<p class="lead">Ricostruzione delle regole pubbliche MSCI e verifica di ciò che possiamo effettivamente osservare nel fondo IWMO.</p>
+<div class="panel"><span class="tag">Regole da agosto 2025</span><p><b>La selezione non è un semplice Top-N per rendimento.</b> MSCI combina momentum corretto per il rischio, universo Parent, copertura della capitalizzazione flottante, buffer di selezione, pesi e turnover graduale. IWMO replica il benchmark con metodologia fisica ottimizzata: il portafoglio del fondo non coincide necessariamente titolo per titolo con l'indice.</p></div>
+<h2>1. Calcolo del Momentum Score</h2>
+<ol>
+<li>Calcola i rendimenti locali a 6 e 12 mesi, escludendo l'ultimo mese: prezzi T-1, T-7 e T-13.</li>
+<li>Sottrae il tasso a breve termine nella valuta locale indicato da MSCI per il paese.</li>
+<li>Divide ciascun rendimento in eccesso per la volatilità annualizzata dei rendimenti settimanali locali su 3 anni.</li>
+<li>Standardizza separatamente i valori a 6 e 12 mesi, li combina 50/50 e standardizza nuovamente il composito.</li>
+<li>Winsorizza lo Z finale a +/-3 e lo trasforma in Momentum Score: <code>1 + Z</code> se Z è positivo; <code>1 / (1 - Z)</code> se negativo.</li>
+</ol>
+<div class="grid">
+<div class="tile"><span class="muted">Orizzonte breve</span><b>6 mesi</b><span class="muted">Ultimo mese escluso</span></div>
+<div class="tile"><span class="muted">Orizzonte lungo</span><b>12 mesi</b><span class="muted">Ultimo mese escluso</span></div>
+<div class="tile"><span class="muted">Volatilità</span><b>3 anni</b><span class="muted">Rendimenti settimanali locali</span></div>
+<div class="tile"><span class="muted">Combinazione</span><b>50 / 50</b><span class="muted">Z-score 6m e 12m</span></div>
+</div>
+<h2>2. Universo e selezione</h2>
+<p>L'universo è costituito dai componenti del <b>MSCI World Parent Index</b>, cioè titoli large e mid cap dei mercati sviluppati. Il ranking usa lo Z-score momentum <b>non winsorizzato</b>; il numero di componenti è definito con un algoritmo che mira inizialmente a una copertura del 30% della capitalizzazione flottante del Parent, con soglie e arrotondamenti MSCI.</p>
+<p>Il buffer riduce il turnover: i titoli più alti in classifica entrano con priorità; quelli già presenti possono restare anche oltre il rank obiettivo, fino al limite del buffer. La numerosità è rivalutata a ogni review trimestrale secondo le regole dell'Appendice I.</p>
+<h2>3. Costruzione dei pesi</h2>
+<p><code>Peso teorico = Momentum Score × peso del titolo nel Parent Index</code>. I pesi vengono normalizzati, sottoposti al limite per emittente e quindi al turnover buffer.</p>
+<div class="panel"><b>Dal review di agosto 2025:</b> per i titoli che cambiano peso, MSCI applica solo metà della variazione verso il peso pro forma. Formula: <code>peso precedente + 0,5 × (peso teorico nuovo − peso precedente)</code>. Le cancellazioni non ricevono questo trattamento; dopo la transizione si rinormalizza e si riapplica il cap.</div>
+<h2>4. Ribilanciamento straordinario</h2>
+<p>MSCI monitora mensilmente la volatilità del Parent Index. Un incremento mensile oltre il 95° percentile storico può attivare un ribilanciamento ad hoc. In quel caso il punteggio usa il solo momentum a 6 mesi, invece della combinazione 6/12 mesi.</p>
+<h2>5. Cosa dicono i dati IWMO</h2>
+<div class="grid">
+<div class="tile"><span class="muted">MSCI World Momentum Index</span><b>347 componenti</b><span class="muted">Dato MSCI al 30 novembre 2026</span></div>
+<div class="tile"><span class="muted">IWMO — portafoglio BlackRock</span><b>351 azioni</b><span class="muted">Snapshot ufficiale del 5 dicembre 2026</span></div>
+<div class="tile"><span class="muted">Replica del fondo</span><b>Fisica ottimizzata</b><span class="muted">BlackRock non deve detenere ogni componente nella stessa proporzione</span></div>
+</div>
+<p class="muted">Questi conteggi non sono in contraddizione: il fondo utilizza campionamento ottimizzato e il portafoglio può differire dalla composizione dell'indice. Le 351 azioni non possono essere trattate come elenco ufficiale dei componenti MSCI.</p>
+<h2>6. Limiti della nostra ricostruzione</h2>
+<div class="scroll"><table><thead><tr><th>Dato necessario</th><th>Stato</th></tr></thead><tbody>
+<tr><td>Prezzi locali su almeno 3 anni per l'intero Parent</td><td>Parziale: AZIONARIO non copre ancora tutto il periodo; Asia/Nasdaq usa universi comparativi.</td></tr>
+<tr><td>Serie storiche dei tassi risk-free locali MSCI</td><td>Non ancora integrate.</td></tr>
+<tr><td>Membership storica e corrente del Parent MSCI World</td><td>Non disponibile nei nostri radar.</td></tr>
+<tr><td>Pesi di capitalizzazione flottante del Parent alle date di review</td><td>Non disponibili.</td></tr>
+<tr><td>Composizione ufficiale completa MSCI World Momentum</td><td>La pagina pubblica mostra numero e principali componenti, non un dataset completo scaricabile nel nostro flusso.</td></tr>
+<tr><td>Portafoglio IWMO e pesi BlackRock</td><td>Disponibili da fonte ufficiale; descrivono il fondo, non sostituiscono i dati MSCI.</td></tr>
+</tbody></table></div>
+<h2>7. Come leggere i nostri radar</h2>
+<ul>
+<li><a href="candidates.html">AZIONARIO</a>: ranking proxy di candidati Europa/USA e watchlist italiana.</li>
+<li><a href="asia.html">Asia + Nasdaq</a>: universi comparativi separati per mercato.</li>
+<li><a href="holdings.html">Holdings BlackRock</a>: posizioni e pesi effettivi del fondo IWMO.</li>
+</ul>
+<p><b>Regola di interpretazione:</b> i confronti precedenti con le holdings misurano l'overlap con il portafoglio ETF, non l'accuratezza della selezione MSCI. Non chiameremo un titolo “escluso da MSCI” soltanto perché non compare nel CSV BlackRock.</p>
+<h2>Fonti</h2>
+<ul>
+<li><a href="https://www.msci.com/indexes/documents/methodology/2_MSCI_Momentum_Indexes_Methodology_20250417.pdf">MSCI Momentum Indexes Methodology — PDF MSCI</a> (versione precedente; utile per le regole di punteggio).</li>
+<li><a href="https://app2.msci.com/webapp/index_ann/DocGet?format=html&amp;lang=en&amp;pub_key=kiUSObVqj%2Fs%3D">MSCI — annuncio del 25 luglio 2025: review trimestrali e turnover parziale</a>.</li>
+<li><a href="https://app2.msci.com/webapp/index_ann/DocGet?format=html&amp;lang=en&amp;pub_key=FWS5q6euxPk%3D">MSCI — aggiornamento del 19 agosto 2026 sui Momentum Tilt</a>.</li>
+<li><a href="https://www.msci.com/indexes/index/703755/msci-world-momentum-index">MSCI World Momentum Index — composizione pubblicata</a>.</li>
+<li><a href="https://www.ishares.com/uk/individual/en/products/270051/">BlackRock — IWMO, benchmark e replica ottimizzata</a>.</li>
+</ul>
+<footer>Pagina informativa di audit. I radar AZIONARIO e Asia/Nasdaq sono proxy indipendenti e non costituiscono una replica ufficiale MSCI.</footer>
+</main></body></html>
