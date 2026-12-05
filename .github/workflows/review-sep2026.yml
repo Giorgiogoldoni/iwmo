@@ -1,0 +1,39 @@
+name: IWMO September 2026 Review Reconstruction
+on:
+  push:
+    paths:
+      - "review_sep2026.py"
+      - "riskfree.py"
+      - "monitor_holdings.py"
+      - "holdings/snapshots/20260630.json"
+      - "holdings/snapshots/20260930.json"
+      - "holdings/parent_universe.json"
+      - ".github/workflows/review-sep2026.yml"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: iwmo-september-review-reconstruction
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: pip install requests pandas numpy yfinance
+      - name: Reconstruct September 2026 index review
+        run: python review_sep2026.py
+      - name: Commit September review reconstruction
+        run: |
+          git config user.name "IWMO Monitor Bot"
+          git config user.email "iwmo-monitor@noreply.github.com"
+          git add holdings/review_sep2026.json holdings/review_sep2026.csv holdings/parent_snapshots/20260930.json
+          git diff --staged --quiet || git commit -m "Reconstruct MSCI World Momentum September 2026 review"
+          git fetch origin main
+          git rebase -X theirs origin/main
+          git push
