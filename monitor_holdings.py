@@ -295,6 +295,15 @@ def fetch_historical_blackrock_20251231():
  try:
   rr=requests.get(doc_url,params=params,headers=HEADERS,timeout=60)
   print("Historical workbook endpoint:",rr.status_code,rr.headers.get("content-type"),len(rr.content),rr.url)
+  if rr.status_code==200 and "text/csv" in rr.headers.get("content-type","").lower():
+   historical_text=rr.content.decode("utf-8-sig",errors="replace")
+   preview="\\n".join(historical_text.splitlines()[:8])
+   print("Historical CSV preview:",preview[:1200])
+   historical_rows=parse(historical_text)
+   weight_sum=sum(pct(x) for x in historical_rows)
+   if len(historical_rows)>=100 and 95<=weight_sum<=105:
+    print("Historical BlackRock CSV parsed:",len(historical_rows),"rows; weight sum",round(weight_sum,4))
+    return historical_rows,rr.url,{"source":"BlackRock product-document historical CSV","as_of_date":"2025-12-31","preview":preview[:1200],"weight_sum_pct":round(weight_sum,4)}
   if rr.status_code==200 and rr.content.startswith(b"PK"):
    book=pd.ExcelFile(io.BytesIO(rr.content))
    print("Historical workbook sheets:",book.sheet_names)
