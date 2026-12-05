@@ -30,7 +30,7 @@ function chart(){
 }
 function render(){
  const h=data.holdings||[], c=data.changes||{};\n document.getElementById("chartMode").onchange=chart;chart();
- const official=data.source_status==='official_blackrock' && /ishares\\.com|blackrock\\.com/i.test(data.source_url||'');
+ const official=data.source_status==='official_blackrock' && /ishares\.com|blackrock\.com/i.test(data.source_url||'');
  const sourceLabel=official?'BLACKROCK / ISHARES · UFFICIALE':'NON UFFICIALE · SNAPSHOT NON VALIDATO';
  const sourceName=(data.source_url||'').includes('rebalix.com')?'Rebalix · archivio mensile':'fonte non verificata';
  document.getElementById('status').innerHTML='Snapshot: <b>'+new Date(data.downloaded_at).toLocaleString('it-IT')+'</b> · <span class="tag" style="'+(official?'background:#e5f5ec;color:#176b3a':'background:#fff0e8;color:#a33b14')+'">'+sourceLabel+'</span> · <b>'+h.length+' partecipazioni</b> · Fonte: <a href="'+(data.source_url||'#')+'">'+sourceName+'</a>';
