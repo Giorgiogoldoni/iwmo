@@ -162,9 +162,10 @@ def yahoo_symbol_for_listing(row):
     if not ticker:
         return None
     symbol=ticker.replace(" ","-")
+    if symbol.endswith("."): symbol=symbol[:-1]
     ex=normalized_name(row.get("exchange"))
     # US-listed lines must not inherit .IR merely because the issuer is Irish-domiciled.
-    if any(x in ex for x in ("NASDAQ","NEWYORKSTOCKEXCHANGE","NYSE","NYSEARCA","NYSEAMERICAN")):
+    if ex.startswith("NASDAQ") or ex in ("NYSE","NEWYORKSTOCKEXCHANGE","NEWYORKSTOCKEXCHANGEINC","NYSEARCA","NYSEAMERICAN"):
         return symbol
     suffixes=[
         (("TOKYOSTOCKEXCHANGE","TOKYO"),".T"),
