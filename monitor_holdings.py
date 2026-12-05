@@ -159,10 +159,11 @@ def write_workbook(snapshot,snapshots,mom):
   current[field]=current["yahoo_symbol"].map(lambda s:mom.get(s,{}).get(field))
  current["momentum_rank"]=current["momentum_proxy"].rank(ascending=False,method="min")
  ch=snapshot.get("changes",{})
- hist=[{"date":s.get("downloaded_at","")[:10],"ticker":r.get("ticker"),"isin":r.get("isin"),"name":r.get("name"),"weight_pct":r.get("weight_pct"),"sector":r.get("Sector")} for s in snapshots for r in s.get("holdings",[])]
+ hist=[{"date":s.get("downloaded_at","")[:10],"source_status":s.get("source_status","legacy_unverified"),"source_url":s.get("source_url",""),"ticker":r.get("ticker"),"isin":r.get("isin"),"name":r.get("name"),"weight_pct":r.get("weight_pct"),"sector":r.get("Sector")} for s in snapshots for r in s.get("holdings",[])]
  hist=pd.DataFrame(hist)
- pivot=hist.pivot_table(index=["ticker","isin","name"],columns="date",values="weight_pct",aggfunc="last").reset_index() if not hist.empty else pd.DataFrame()
- method=pd.DataFrame([["Source","BlackRock/iShares official CSV when available; Rebalix monthly archive fallback"],["6m momentum","Adjusted price return approx 126 sessions"],["12m momentum","Adjusted price return approx 252 sessions"],["Volatility","Annualized trailing daily-return standard deviation approx 252 sessions"],["Proxy score","Mean of 6m and 12m returns divided by annualized volatility; NOT official MSCI score"],["Universe","Only current holdings, not full parent index universe; cannot verify inclusion decisions"],["Limitations","Yahoo ticker matching, missing series and cross-currency effects; proxy does not replicate MSCI official calculation"],["Snapshot",snapshot.get("downloaded_at","")]],columns=["Item","Definition / limitation"])
+ official_hist=hist[hist["source_status"]=="official_blackrock"] if not hist.empty else pd.DataFrame()
+ pivot=official_hist.pivot_table(index=["ticker","isin","name"],columns="date",values="weight_pct",aggfunc="last").reset_index() if not official_hist.empty else pd.DataFrame()
+ method=pd.DataFrame([["Source","BlackRock/iShares official only for current snapshots; legacy Rebalix archives are retained but marked unverified"],["6m momentum","Adjusted price return approx 126 sessions"],["12m momentum","Adjusted price return approx 252 sessions"],["Volatility","Annualized trailing daily-return standard deviation approx 252 sessions"],["Proxy score","Mean of 6m and 12m returns divided by annualized volatility; NOT official MSCI score"],["History","Daily raw history retains legacy third-party snapshots; Weight history pivot includes only verified BlackRock snapshots"],["Limitations","Yahoo ticker matching, missing series and cross-currency effects; proxy does not replicate MSCI official calculation"],["Snapshot",snapshot.get("downloaded_at","")]],columns=["Item","Definition / limitation"])
  out=ROOT/"IWMO_holdings_history.xlsx"
  with pd.ExcelWriter(out,engine="openpyxl") as w:
   current.to_excel(w,index=False,sheet_name="Current holdings")
@@ -187,13 +188,26 @@ def main():
  SNAP.mkdir(parents=True,exist_ok=True);RAW.mkdir(parents=True,exist_ok=True)
  (RAW/f"{stamp}.csv").write_text(raw,encoding="utf-8")
  snapshot={"downloaded_at":now.isoformat(),"source_url":url,"source_status":"official_blackrock","ticker":"IWMO","isin":"IE00BP3QZ825","count":len(holdings),"holdings":holdings}
- path=SNAP/f"{stamp}.json";previous_files=sorted(p for p in SNAP.glob("*.json") if p!=path)
- previous=json.loads(previous_files[-1].read_text()) if previous_files else None
+ path=SNAP/f"{stamp}.json"
+ # Compare only with the most recent prior snapshot explicitly verified as BlackRock/iShares.
+ # Legacy snapshots without source_status (including Rebalix archives) are retained but never used as a baseline.
+ official_files=[]
+ for candidate in sorted(SNAP.glob("*.json")):
+  if candidate==path: continue
+  try:
+   prior=json.loads(candidate.read_text(encoding="utf-8"))
+   source=(prior.get("source_url") or "").lower()
+   if prior.get("source_status")=="official_blackrock" and ("ishares.com" in source or "blackrock.com" in source):
+    official_files.append((candidate,prior))
+  except Exception: continue
+ previous=official_files[-1][1] if official_files else None
  diff=compare(previous["holdings"],holdings) if previous else {"added":[],"removed":[],"weight_changes":[]}
- snapshot["comparison_date"]=previous.get("downloaded_at") if previous else None;snapshot["changes"]=diff
+ snapshot["comparison_date"]=previous.get("downloaded_at") if previous else None
+ snapshot["comparison_status"]="compared_with_previous_official" if previous else "first_official_snapshot"
+ snapshot["changes"]=diff
  path.write_text(json.dumps(snapshot,ensure_ascii=False,indent=2))
  (ROOT/"latest.json").write_text(json.dumps(snapshot,ensure_ascii=False,indent=2))
- report={"as_of":now.isoformat(),"source":url,"previous_snapshot":snapshot["comparison_date"],"holding_count":len(holdings),"composition_changed":bool(diff["added"] or diff["removed"]),"added":[{"ticker":r.get("ticker"),"name":r.get("name"),"weight":pct(r)} for r in diff["added"]],"removed":[{"ticker":r.get("ticker"),"name":r.get("name"),"weight":pct(r)} for r in diff["removed"]],"weight_changes":diff["weight_changes"]}
+ report={"as_of":now.isoformat(),"source":url,"source_status":"official_blackrock","previous_snapshot":snapshot["comparison_date"],"comparison_status":snapshot["comparison_status"],"holding_count":len(holdings),"composition_changed":bool(diff["added"] or diff["removed"]),"added":[{"ticker":r.get("ticker"),"name":r.get("name"),"weight":pct(r)} for r in diff["added"]],"removed":[{"ticker":r.get("ticker"),"name":r.get("name"),"weight":pct(r)} for r in diff["removed"]],"weight_changes":diff["weight_changes"]}
  (ROOT/"changes.json").write_text(json.dumps(report,ensure_ascii=False,indent=2))
  print("Fetching approximate momentum metrics for constituents…")
  mom=momentum_for([r.get("ticker") for r in holdings])
