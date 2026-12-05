@@ -562,7 +562,7 @@ Il workflow deve inoltre dimostrare di riuscire a:
 Se il proxy SWDA mostra scostamenti persistenti, il passaggio successivo è recuperare il file ufficiale MSCI Parent e le serie risk-free per valuta.
 ### Primo confronto quantitativo con cap e buffer (snapshot 5 dicembre 2026)
 
-Il primo output del modello con cap 5% per emittente ha prodotto i seguenti risultati. La variante buffer è stata calcolata usando le partecipazioni IWMO correnti come proxy dei componenti precedenti; i numeri vanno quindi letti come sensibilità, non come replica storica MSCI.
+Il primo output ha prodotto i seguenti risultati, con scenario senza cap e scenario con cap ipotetico del 5%. La variante buffer è stata calcolata usando le partecipazioni IWMO correnti come proxy dei componenti precedenti; i numeri vanno quindi letti come sensibilità, non come replica storica MSCI. Nota: l'Appendice II MSCI April 2025 cita esplicitamente ACWI Momentum e USA Momentum come esempi di indici con cap 5%; non elenca esplicitamente MSCI World. Per IWMO non assumiamo quindi che il 5% sia confermato.
 
 | Indicatore | Selezione pura top 347 | Buffer proxy |
 |---|---:|---:|
@@ -571,12 +571,17 @@ Il primo output del modello con cap 5% per emittente ha prodotto i seguenti risu
 | Quota dei 350 titoli IWMO riconosciuti | 76,3% | 88,0% |
 | Peso IWMO intercettato | 79,11% | 88,28% |
 | Peso modello assegnato ai titoli in comune | 85,37% | 90,61% |
-| Correlazione pesi modello/IWMO sui titoli in comune | 0,896 | 0,877 |
+| Correlazione pesi modello/IWMO sui titoli in comune (scenario cap 5%) | 0,896 | 0,877 |
 | Errore assoluto medio (punti percentuali) | 0,107 | 0,106 |
-| RMSE (punti percentuali) | 0,276 | 0,289 |
+| RMSE (punti percentuali, scenario cap 5%) | 0,276 | 0,289 |
 
 La selezione pura ha una buona coerenza dei pesi sui titoli che intercetta, ma lascia fuori circa un quinto del peso effettivo IWMO. La variante buffer migliora molto la copertura dei componenti e del peso, come ci si aspetta quando si considera la persistenza dei titoli già presenti; tuttavia usa la composizione IWMO corrente per simulare il precedente paniere e non è quindi un test predittivo indipendente.
 
 Tra le differenze più rilevanti: AMD è al rank proxy 388 e rientra nella variante buffer, mentre ASML è al rank 641 e resta fuori. Il confronto con i primi dieci del MSCI World Momentum pubblicati da MSCI al 30 novembre 2026 mostra che il modello puro non replica ancora la selezione ufficiale: intercetta alcuni nomi importanti, ma non AMD/ASML e non riproduce le stesse concentrazioni. I risultati sono coerenti con la necessità di introdurre tassi risk-free locali, pesi ufficiali del Parent Index e componenti ufficiali precedenti alla revisione.
 
 Il modello cap applica il limite del 5% raggruppando le classi tramite normalizzazione del nome dell'emittente. Questa aggregazione è una proxy tecnica e deve essere verificata su emittenti multi-classe prima di considerare definitivi i pesi.
+Per confronto, nello scenario **senza cap** la correlazione dei pesi sui titoli in comune scende a 0,714 per la selezione pura e 0,696 per la variante buffer; l'errore assoluto medio sale rispettivamente a 0,135 e 0,132 punti percentuali, mentre l'RMSE sale a 0,631 e 0,604. Il cap ipotetico migliora nettamente l'allineamento numerico, ma questo non prova che sia la regola applicata al MSCI World: può anche compensare altri errori del proxy.
+
+Top pesi nel modello puro con cap 5%: Apple 5,00%, Eli Lilly 4,03%, Micron 3,71%, Visa 3,34%, Johnson & Johnson 3,12%. Nel portafoglio IWMO effettivo, i pesi maggiori sono Micron 5,23%, AMD 4,11%, Exxon 3,17%, Johnson & Johnson 3,13% e Apple 2,78%. Il modello non intercetta AMD nella selezione pura; la variante buffer lo recupera al rank 387. ASML resta fuori al rank 641, pur essendo tra i primi dieci del MSCI World Momentum pubblicato da MSCI al 30 novembre 2026.
+
+Questi risultati indicano che il buffer di selezione è decisivo per spiegare la permanenza dei titoli, ma il confronto con l'indice ufficiale richiede ancora tassi risk-free, pesi float-adjusted del Parent Index e componenti ufficiali precedenti alla revisione.
