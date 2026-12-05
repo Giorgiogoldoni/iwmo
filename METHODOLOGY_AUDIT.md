@@ -672,15 +672,15 @@ Fonte metodologia: https://www.msci.com/indexes/documents/methodology/2_MSCI_Mom
 | Azioni Parent SWDA | 1.249 |
 | Momentum calcolabile | 1.120 (89,7%) |
 | Azioni IWMO effettive | 350 |
-| Titoli selezionati coincidenti | 242 |
-| Precisione / copertura titoli | 69,14% |
-| Peso IWMO intercettato | 84,49% |
-| Correlazione pesi sui titoli comuni | 0,941 |
-| Errore assoluto medio | 0,113 pp |
-| RMSE | 0,232 pp |
-| Sovrapposizione Top 10 | 7/10 |
+| Titoli selezionati coincidenti | 248 |
+| Precisione / copertura titoli | 70,86% |
+| Peso IWMO intercettato | 86,67% |
+| Correlazione pesi sui titoli comuni | 0,938 |
+| Errore assoluto medio | 0,117 pp |
+| RMSE | 0,235 pp |
+| Sovrapposizione Top 10 | 6/10 |
 
-La ricostruzione è promettente sui pesi e intercetta oltre l'84% del peso effettivo, ma manca ancora circa il 31% dei titoli. Non è un test predittivo: confronta modello e portafoglio alla stessa data. Il nuovo test novembre 2026, che usa il paniere precedente di settembre e applica il buffer di rank e il turnover parziale del 50%, è la prova più importante per misurare la capacità di ricostruire una revisione.
+La ricostruzione è promettente sui pesi e intercetta l'86,67% del peso effettivo, ma manca ancora circa il 29% dei titoli. Non è un test predittivo: confronta modello e portafoglio alla stessa data. Il nuovo test novembre 2026, che usa il paniere precedente di settembre e applica il buffer di rank e il turnover parziale del 50%, è la prova più importante per misurare la capacità di ricostruire una revisione.
 
  
 ### Ricostruzione della revisione di novembre 2026 con entrambe le regole MSCI
@@ -715,6 +715,6 @@ Fonte: https://app2.msci.com/webapp/index_ann/DocGet?format=html&lang=en&pub_key
  
 ### Correzione del price input (5 dicembre 2026)
 
-La verifica puntuale della metodologia MSCI luglio 2025 (sezioni 2.2.1–2.2.2) conferma che il momentum usa **local price returns**, non total returns. Le prime simulazioni Yahoo di questo audit usavano `auto_adjust=True`, che rettifica i prezzi per i dividendi. Questa impostazione non è coerente con il dato di prezzo locale descritto da MSCI.
+La verifica puntuale della metodologia MSCI luglio 2025 (sezioni 2.2.1–2.2.2) conferma che il momentum usa **local price returns**, non total returns. Le prime simulazioni Yahoo di questo audit usavano `auto_adjust=True`, che rettifica i prezzi per i dividendi. Questa impostazione non è coerente con il dato di prezzo locale descritto da MSCI. I risultati storici al 30 settembre sono stati ricalcolati su Close non rettificata e la tabella precedente riporta già i nuovi valori.
 
 Sono stati corretti `monitor_holdings.py`, `parent_universe.py`, `historical_model.py` e `review_nov2026.py` per usare `auto_adjust=False` e la colonna Close non rettificata. Di conseguenza i risultati point-in-time al 30 settembre e della revisione novembre riportati sopra sono da considerare **preliminari e superseduti** finché i nuovi workflow non avranno rigenerato i file con prezzi non rettificati. Le metriche finali andranno aggiornate con i nuovi output.
