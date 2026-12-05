@@ -4,7 +4,9 @@ import csv, json, time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 from pathlib import Path
-import yfinance as yf\nimport pandas as pd\nimport requests
+import yfinance as yf
+import pandas as pd
+import requests
 
 ROOT = Path(__file__).parent
 UNIVERSE = json.loads((ROOT / "asia_universe.json").read_text(encoding="utf-8"))
