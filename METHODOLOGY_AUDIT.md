@@ -514,3 +514,45 @@ Per ogni review trimestrale, quando saranno disponibili dati autorizzati e sincr
 Il proxy non sottrae i tassi risk-free locali, usa la sola coorte IWMO per la standardizzazione e non dispone dei pesi storici del Parent Index. Per ricostruire la selezione occorre ampliare il campione a tutti i componenti MSCI World, inclusi i non detenuti, e associare i pesi Parent alla data di revisione. Per spiegare i pesi dell'ETF occorre inoltre separare il peso teorico dell'indice dallo scostamento dovuto alla replica fisica ottimizzata. I cinque titoli senza storico non ricevono score o rank fittizi.
 
 Fonte metodologica: [MSCI Momentum Indexes Methodology, aprile 2025](https://www.msci.com/indexes/documents/methodology/2_MSCI_Momentum_Indexes_Methodology_20250417.pdf); aggiornamento a ribilanciamento trimestrale e turnover parziale dal review di agosto 2025: [annuncio MSCI del 25 luglio 2025](https://app2.msci.com/webapp/index_ann/DocGet?format=html&lang=en&pub_key=kiUSObVqj%2Fs%3D).
+
+## Ricostruzione Parent MSCI World — motore proxy avviato il 5 dicembre 2026
+
+È stato aggiunto un motore indipendente (parent_universe.py) e una pagina dedicata (parent.html), con workflow feriale parent-universe.yml.
+
+### Fonte dell'universo
+
+- Fonte primaria: holdings ufficiali iShares dell'ETF SWDA, prodotto 251882.
+- SWDA replica il MSCI World e fornisce una base investibile di circa 1.250 azioni, con ticker, ISIN, settore e peso.
+- Questa fonte è un **proxy del Parent Index**, non il file ufficiale MSCI: la replica fisica ottimizzata di SWDA e i suoi pesi possono differire dai componenti e dai pesi float-adjusted dell'indice.
+- Il motore richiede almeno 800 titoli azionari e una somma dei pesi compresa tra 95% e 105%; se il download è incompleto, interrompe l'esecuzione.
+
+### Ricostruzione quantitativa preliminare
+
+- Recupera prezzi rettificati Yahoo Finance per l'intero universo, in blocchi per ridurre errori e limiti di richiesta.
+- Calcola rendimenti locali a 6 e 12 mesi escludendo l'ultimo mese e volatilità settimanale annualizzata su tre anni.
+- Standardizza i segnali risk-adjusted sull'universo SWDA disponibile, combina 6m/12m al 50%, ristandardizza, winsoriza a +/-3 e applica la trasformazione dello score MSCI.
+- Ordina i titoli e seleziona fino a 347 score positivi, coerentemente con il numero di componenti pubblicato da MSCI per MSCI World Momentum al 30 novembre 2026.
+- Calcola un peso provvisorio come peso SWDA per Momentum Score, normalizzato al 100%, e lo confronta con il peso effettivo IWMO tramite ISIN.
+
+### Limiti espliciti del primo modello
+
+Non applica ancora:
+1. tassi risk-free locali;
+2. file e pesi ufficiali MSCI World Parent;
+3. aggregazione issuer-level e cap del 5%;
+4. buffer di selezione e mantenimento MSCI;
+5. turnover mitigation del 50%;
+6. ottimizzazione e tracking del fondo IWMO.
+
+Il modello non va presentato come replica ufficiale o previsione certa delle prossime entrate. È un primo test controllato per verificare quanto la formula di selezione e ponderazione spieghi le partecipazioni effettive. Il numero 347 è il conteggio corrente dell'indice MSCI World Momentum, non una garanzia che la metodologia mantenga sempre quel numero.
+
+### Validazione necessaria
+
+Il primo workflow deve dimostrare di riuscire a:
+- scaricare almeno 800 titoli SWDA e pesi coerenti;
+- ottenere copertura prezzi significativa;
+- produrre ranking e pesi senza errori;
+- confrontare per ISIN i titoli selezionati con IWMO;
+- pubblicare i dati e i limiti in modo trasparente.
+
+Se il proxy SWDA mostra scostamenti persistenti, il passaggio successivo è recuperare il file ufficiale MSCI Parent e le serie risk-free per valuta.
