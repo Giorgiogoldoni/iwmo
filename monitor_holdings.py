@@ -102,7 +102,37 @@ def compare(old,new):
  changes.sort(key=lambda x:abs(x["delta_pp"]),reverse=True)
  return {"added":sorted(adds,key=pct,reverse=True),"removed":sorted(removes,key=pct,reverse=True),"weight_changes":changes}
 
-def yahoo_ticker(t): return (t or "").strip().replace(" ","-")
+# Yahoo Finance exchange suffixes. The ISIN country prefix supplies the default
+# primary-market venue; explicit overrides handle non-obvious listings/share classes.
+YAHOO_SUFFIX={"CH":".SW","ES":".MC","GB":".L","SE":".ST","IT":".MI","DE":".DE",
+ "NL":".AS","FR":".PA","DK":".CO","FI":".HE","IE":".IR","NO":".OL",
+ "AT":".VI","BE":".BR","PT":".LS"}
+YAHOO_OVERRIDES={
+ "CH0012032113":"ROG.SW",       # Roche participation certificate
+ "NL0000226223":"STM.PA",       # STMicroelectronics, Paris line
+ "CH1216478797":"DSFIR.AS",     # DSM-Firmenich, Amsterdam line
+ "IE00BF0L3536":"A5G.IR",       # AIB Group
+ "IE00BD1RP616":"BIRG.IR",      # Bank of Ireland
+ "IE0004906560":"KRZ.IR",       # Kerry Group
+ "CH0198251305":"CCH.L",        # Coca-Cola HBC
+ "NL0015002MS2":"MICC.AS",      # Magnum Ice Cream
+ "SE0015811963":"INVE-B.ST",
+ "SE0000242455":"SWED-A.ST",
+ "SE0007100599":"SHB-A.ST",
+ "SE0015961909":"HEXA-B.ST",
+ "SE0000107203":"INDU-C.ST",
+ "SE0000190126":"INDU-A.ST",
+ "DK0010244508":"MAERSK-B.CO",
+ "DK0010244425":"MAERSK-A.CO",
+}
+def yahoo_ticker(t, isin=None):
+    isin=(isin or "").strip().upper()
+    if isin in YAHOO_OVERRIDES: return YAHOO_OVERRIDES[isin]
+    ticker=(t or "").strip().replace(" ","-")
+    # BlackRock's terminal dot in BP. is not part of Yahoo's symbol.
+    if ticker.endswith("."): ticker=ticker[:-1]
+    suffix=YAHOO_SUFFIX.get(isin[:2],"")
+    return ticker+suffix
 
 def momentum_for(tickers):
  """Approximate MSCI-style momentum components on current holdings only.
@@ -154,7 +184,7 @@ def momentum_for(tickers):
 def write_workbook(snapshot,snapshots,mom):
  import pandas as pd
  current=pd.DataFrame(snapshot["holdings"])
- current["yahoo_symbol"]=current["ticker"].map(yahoo_ticker)
+ current["yahoo_symbol"]=[yahoo_ticker(r.get("ticker"),r.get("isin")) for r in snapshot["holdings"]]
  for field in ["momentum_6m_pct","momentum_12m_pct","volatility_3y_weekly_pct","momentum_z","momentum_proxy","momentum_data_date"]:
   current[field]=current["yahoo_symbol"].map(lambda s:mom.get(s,{}).get(field))
  current["momentum_rank"]=current["momentum_proxy"].rank(ascending=False,method="min")
@@ -211,13 +241,15 @@ def main():
  (ROOT/"changes.json").write_text(json.dumps(report,ensure_ascii=False,indent=2))
  print("Fetching approximate momentum metrics for constituents…")
  equity_holdings=[r for r in holdings if (r.get("Asset Class") or r.get("assetClass") or "").strip().lower()=="equity"]
- mom=momentum_for([r.get("ticker") for r in equity_holdings])
+ mom=momentum_for([yahoo_ticker(r.get("ticker"),r.get("isin")) for r in equity_holdings])
  for r in holdings:
-  m=mom.get(yahoo_ticker(r.get("ticker")),{});r.update(m)
+  ys=yahoo_ticker(r.get("ticker"),r.get("isin"));r["yahoo_symbol"]=ys\n  m=mom.get(ys,{});r.update(m)\n  r["yahoo_history_status"]="available" if m.get("momentum_6m_pct") is not None and m.get("momentum_12m_pct") is not None else "not_returned_by_yahoo"
  ranked=sorted([(r.get("momentum_proxy"),r) for r in holdings if r.get("momentum_proxy") is not None],reverse=True,key=lambda x:x[0])
  for rank,(_,r) in enumerate(ranked,1):r["momentum_rank"]=rank
  snapshot["momentum_note"]="Yahoo-derived approximate proxy; not MSCI's official methodology."
  snapshot["momentum_coverage"]=len(mom);snapshot["momentum"]=mom
+ snapshot["yahoo_symbol_mapping"]={"method":"ISIN country suffix with explicit primary-listing overrides","source_reference":"Yahoo Finance exchange suffix table","mapped_equities":len(equity_holdings),"history_available":sum(1 for r in equity_holdings if r.get("yahoo_history_status")=="available"),"no_history_returned":sum(1 for r in equity_holdings if r.get("yahoo_history_status")!="available")}
+ (ROOT/"yahoo_symbol_map.json").write_text(json.dumps([{"ticker":r.get("ticker"),"name":r.get("name"),"isin":r.get("isin"),"yahoo_symbol":r.get("yahoo_symbol"),"weight_pct":r.get("weight_pct"),"history_status":r.get("yahoo_history_status")} for r in equity_holdings],ensure_ascii=False,indent=2))
  path.write_text(json.dumps(snapshot,ensure_ascii=False,indent=2));(ROOT/"latest.json").write_text(json.dumps(snapshot,ensure_ascii=False,indent=2))
  all_snaps=[json.loads(p.read_text()) for p in sorted(SNAP.glob("*.json"))]
  write_workbook(snapshot,all_snaps,mom)
