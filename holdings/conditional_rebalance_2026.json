@@ -1,0 +1,28 @@
+{
+  "generated_at": "2026-12-05T19:04:29.348444+00:00",
+  "reference_proxy": "URTH (iShares MSCI World ETF), unadjusted Close",
+  "history_start": "2012-01-12",
+  "history_end": "2026-11-30",
+  "volatility_definition": "annualized standard deviation of daily local price returns over trailing 3 months, sqrt(250)",
+  "threshold_percentile": 95,
+  "threshold_monthly_change_pct": 36.25922610056122,
+  "november_2026": {
+    "v_previous_month_end": 0.11036883561980333,
+    "v_current_month_end": 0.10424569716001415,
+    "monthly_change_pct": -5.547887159815712,
+    "trigger_proxy": false
+  },
+  "april_2026_known_event_check": {
+    "v_previous_month_end": 0.10735113800941765,
+    "v_current_month_end": 0.14934739867491775,
+    "monthly_change_pct": 39.12046154724125,
+    "trigger_proxy": true,
+    "official_ad_hoc_announcement_exists": true
+  },
+  "monthly_changes_count": 176,
+  "limitations": [
+    "URTH is an ETF proxy, not the official MSCI World index series",
+    "URTH history begins in 2012, shorter than MSCI World index history",
+    "The official trigger is calculated from MSCI World Index returns; this proxy is a diagnostic only"
+  ]
+}
