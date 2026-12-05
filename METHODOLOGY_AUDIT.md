@@ -674,12 +674,12 @@ Fonte metodologia: https://www.msci.com/indexes/documents/methodology/2_MSCI_Mom
 | Azioni Parent SWDA | 1.249 |
 | Momentum calcolabile | 1.120 (89,7%) |
 | Azioni IWMO effettive | 350 |
-| Titoli selezionati coincidenti | 248 |
-| Precisione / copertura titoli | 70,86% |
-| Peso IWMO intercettato | 86,67% |
-| Correlazione pesi sui titoli comuni | 0,938 |
-| Errore assoluto medio | 0,117 pp |
-| RMSE | 0,235 pp |
+| Titoli selezionati coincidenti | 247 |
+| Precisione / copertura titoli | 70,57% |
+| Peso IWMO intercettato | 85,37% |
+| Correlazione pesi sui titoli comuni | 0,939 |
+| Errore assoluto medio | 0,115 pp |
+| RMSE | 0,233 pp |
 | Sovrapposizione Top 10 | 6/10 |
 
 La ricostruzione è promettente sui pesi e intercetta l'86,67% del peso effettivo, ma manca ancora circa il 29% dei titoli. Non è un test predittivo: confronta modello e portafoglio alla stessa data. Il nuovo test novembre 2026, che usa il paniere precedente di settembre e applica il buffer di rank e il turnover parziale del 50%, è la prova più importante per misurare la capacità di ricostruire una revisione.
