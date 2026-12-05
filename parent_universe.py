@@ -112,7 +112,8 @@ def download_prices(rows):
                     continue
                 endp, p6, p12 = float(close.iloc[-22]), float(close.iloc[-148]), float(close.iloc[-274])
                 r6, r12 = endp/p6-1, endp/p12-1
-                weekly = close.resample("W-FRI").last().dropna().pct_change().dropna()
+                vol_close = close.iloc[:-21]  # end the 3y volatility window at T-1 month, like price momentum
+                weekly = vol_close.resample("W-FRI").last().dropna().pct_change().dropna()
                 if len(weekly) < 156:
                     continue
                 vol = float(weekly.iloc[-156:].std() * math.sqrt(52))
