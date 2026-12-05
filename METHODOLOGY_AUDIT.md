@@ -661,3 +661,23 @@ La pipeline di novembre usa:
 
 Limiti residui: il paniere precedente e i pesi sono holdings ETF, non componenti/pesi ufficiali MSCI; SWDA è proxy del Parent; mancano i tassi risk-free locali e l'ottimizzazione del fondo. La pipeline è quindi un test storico controllato, non una replica ufficiale.
 Fonte metodologia: https://www.msci.com/indexes/documents/methodology/2_MSCI_Momentum_Indexes_Methodology_20250725.pdf
+
+ 
+### Ricostruzione point-in-time al 30 settembre 2026
+
+È stata eseguita una seconda prova usando il Parent SWDA storico al 30 settembre 2026 e i prezzi Yahoo disponibili fino a quella data, confrontando la selezione con le holdings IWMO dello stesso giorno. Il modello non applica il cap 5% e usa il numero di 350 azioni effettivamente detenute dal fondo come proxy del numero di componenti dell'indice.
+
+| Indicatore | Risultato |
+|---|---:|
+| Azioni Parent SWDA | 1.249 |
+| Momentum calcolabile | 1.120 (89,7%) |
+| Azioni IWMO effettive | 350 |
+| Titoli selezionati coincidenti | 242 |
+| Precisione / copertura titoli | 69,14% |
+| Peso IWMO intercettato | 84,49% |
+| Correlazione pesi sui titoli comuni | 0,941 |
+| Errore assoluto medio | 0,113 pp |
+| RMSE | 0,232 pp |
+| Sovrapposizione Top 10 | 7/10 |
+
+La ricostruzione è promettente sui pesi e intercetta oltre l'84% del peso effettivo, ma manca ancora circa il 31% dei titoli. Non è un test predittivo: confronta modello e portafoglio alla stessa data. Il nuovo test novembre 2026, che usa il paniere precedente di settembre e applica il buffer di rank e il turnover parziale del 50%, è la prova più importante per misurare la capacità di ricostruire una revisione.
