@@ -10,7 +10,7 @@ URLS=[
  "https://www.blackrock.com/uk/individual/en/products/270051/ishares-edge-msci-world-momentum-factor-ucits-etf/latest-holdings.csv",
 ]
 API_URL="https://www.ishares.com/varnish-api/blk-one01-product-data/product-data/api/v2/get-product-data"
-HEADERS={"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131 Safari/537.36","Accept":"text/csv,application/json,*/*","Referer":"https://www.ishares.com/uk/individual/en/products/270051/ishares-msci-world-momentum-factor-ucits-etf-iwmo"}
+HEADERS={"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131 Safari/537.36","Accept":"text/csv,application/json,*/*","Referer":"https://www.ishares.com/uk/individual/en/products/270051/ishares-edge-msci-world-momentum-factor-ucits-etf-iwmo"}
 ROOT=Path("holdings"); SNAP=ROOT/"snapshots"; RAW=ROOT/"raw_csv"
 
 def api_csv():
@@ -71,12 +71,11 @@ def get_csv():
    if "<html" in r.text[:500].lower() or not any(x in r.text for x in ["Weight (%)","Weight","Ticker"]): raise ValueError("not recognized holdings CSV")
    return r.text,url
   except Exception as e: errors.append(f"{url}: {e}")
- fallback=rebalix_csv()
- if fallback:
-  print("Using monthly Rebalix holdings archive as fallback source")
-  return fallback
- raise RuntimeError("Cannot fetch holdings: official BlackRock endpoints and Rebalix fallback failed; "+"; ".join(errors))
-def parse(text):
+  # Never silently publish third-party monthly data as a fresh BlackRock snapshot.
+  raise RuntimeError("OFFICIAL SOURCE UNAVAILABLE: BlackRock API and iShares holdings CSV failed. "
+                     "Rebalix fallback is intentionally disabled to protect data integrity. "
+                     + "; ".join(errors))
+ def parse(text):
  lines=text.splitlines(); hidx=next((i for i,l in enumerate(lines) if ("Issuer Ticker" in l or "Ticker" in l) and ("Weight (%)" in l or "Weight" in l)),None)
  if hidx is None: raise ValueError("CSV header missing")
  rows=[]
@@ -181,10 +180,13 @@ def write_workbook(snapshot,snapshots,mom):
  return out
 
 def main():
- raw,url=get_csv();holdings=parse(raw);now=datetime.now(timezone.utc);stamp=now.strftime("%Y%m%d")
+ raw,url=get_csv()
+ if not any(host in url.lower() for host in ("ishares.com","blackrock.com")):
+  raise RuntimeError(f"Refusing non-BlackRock holdings source: {url}")
+ holdings=parse(raw);now=datetime.now(timezone.utc);stamp=now.strftime("%Y%m%d")
  SNAP.mkdir(parents=True,exist_ok=True);RAW.mkdir(parents=True,exist_ok=True)
  (RAW/f"{stamp}.csv").write_text(raw,encoding="utf-8")
- snapshot={"downloaded_at":now.isoformat(),"source_url":url,"ticker":"IWMO","isin":"IE00BP3QZ825","count":len(holdings),"holdings":holdings}
+ snapshot={"downloaded_at":now.isoformat(),"source_url":url,"source_status":"official_blackrock","ticker":"IWMO","isin":"IE00BP3QZ825","count":len(holdings),"holdings":holdings}
  path=SNAP/f"{stamp}.json";previous_files=sorted(p for p in SNAP.glob("*.json") if p!=path)
  previous=json.loads(previous_files[-1].read_text()) if previous_files else None
  diff=compare(previous["holdings"],holdings) if previous else {"added":[],"removed":[],"weight_changes":[]}
