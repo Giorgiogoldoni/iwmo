@@ -7,7 +7,7 @@ Aggiornato: 5 dicembre 2026
 - Fondo: iShares Edge MSCI World Momentum Factor UCITS ETF (IWMO), ISIN IE00BP3QZ825.
 - Benchmark dichiarato da BlackRock: MSCI World Momentum Index (Net).
 - BlackRock dichiara ribilanciamento trimestrale e metodologia di replica ottimizzata.
-- Ultima fotografia ufficiale verificata nella scheda iShares consultata: 3 dicembre 2026, 351 partecipazioni.
+- Ultimo snapshot API ufficiale acquisito: 5 dicembre 2026, 384 righe complessive: 351 azioni e 33 righe non azionarie (cash, valute, margini e futures). Il conteggio delle azioni è quindi coerente con le 351 partecipazioni indicate dalla scheda iShares consultata il 3 dicembre.
 - Gli snapshot locali con 381 righe e fonte Rebalix sono dati di terzi e non vanno trattati come holdings ufficiali BlackRock.
 - Il monitor ora interrompe l'esecuzione se non riesce a scaricare una fonte ufficiale. Nessun fallback Rebalix può sovrascrivere l'ultimo snapshot ufficiale.
 
