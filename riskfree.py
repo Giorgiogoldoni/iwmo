@@ -12,7 +12,7 @@ COUNTRY_SERIES = {
     "Canada": ("IR3TIB01CAM156N", "Canadian 3-month bank bill", "exact"),
     "Switzerland": ("IR3TIB01CHM156N", "Swiss 3-month interbank proxy for SARON", "proxy"),
     "Australia": ("IRSTCI01AUM156N", "Australian overnight call money proxy for AONIA", "proxy"),
-    "Eurozone": ("IR3TIB01EZM156N", "Euribor 3-month", "exact"),
+    "Eurozone": ("EURIBOR3M", "Euribor 3-month (delayed EMMI fixings)", "exact"),
     "Sweden": ("IR3TIB01SEM156N", "Swedish 3-month STIBOR proxy", "proxy"),
     "Denmark": ("IR3TIB01DKM156N", "Danish 3-month interbank proxy", "proxy"),
     "Norway": ("IRSTCI01NOM156N", "Norwegian overnight call money proxy", "proxy"),
@@ -30,7 +30,7 @@ def country_for_location(location):
     return loc if loc in COUNTRY_SERIES else None
 
 def load_local_rate_series(start_date, end_date):
-    ids=sorted({v[0] for v in COUNTRY_SERIES.values()})
+    ids=sorted({v[0] for v in COUNTRY_SERIES.values() if v[0]!="EURIBOR3M"})
     result={}
     metadata={}
     for sid in ids:
@@ -54,6 +54,28 @@ def load_local_rate_series(start_date, end_date):
         except Exception as e:
             metadata[sid]={"status":"missing","error":str(e)[:200]}
             print("Risk-free series unavailable",sid,repr(e))
+    # Current daily Euribor 3M fixings; FRED's older OECD proxy series ended in Jan 2026.
+    try:
+        url="https://www.euriborday.com/data/euribor-3m.csv"
+        r=requests.get(url,timeout=35)
+        r.raise_for_status()
+        df=pd.read_csv(io.StringIO(r.text))
+        date_col=next(c for c in df.columns if "date" in str(c).lower())
+        value_cols=[c for c in df.columns if c!=date_col]
+        if not value_cols: raise ValueError("Euribor CSV has no rate column")
+        value_col=value_cols[0]
+        dates=pd.to_datetime(df[date_col],errors="coerce")
+        values=pd.to_numeric(df[value_col],errors="coerce")
+        series=pd.Series(values.values,index=dates).dropna().sort_index()
+        series=series[(series.index>=pd.Timestamp(start_date))&(series.index<=pd.Timestamp(end_date))]
+        if series.empty: raise ValueError("no Euribor observations in requested range")
+        result["EURIBOR3M"]=series
+        metadata["EURIBOR3M"]={"status":"ok","observations":len(series),
+          "last_date":str(series.index.max().date()),
+          "source":"EuriborDay delayed EMMI fixings via Deutsche Bundesbank"}
+    except Exception as e:
+        metadata["EURIBOR3M"]={"status":"missing","error":str(e)[:200]}
+        print("Risk-free series unavailable EURIBOR3M",repr(e))
     return result,metadata
 
 def risk_free_for_location(location, rates, as_of):
