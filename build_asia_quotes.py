@@ -4,7 +4,7 @@ import csv, json, time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 from pathlib import Path
-import yfinance as yf
+import yfinance as yf\nimport pandas as pd\nimport requests
 
 ROOT = Path(__file__).parent
 UNIVERSE = json.loads((ROOT / "asia_universe.json").read_text(encoding="utf-8"))
@@ -31,21 +31,86 @@ def probe(row):
     except Exception as exc:
         return {**row, "status":"error", "error":str(exc)[:240], "history_sessions":0}
 
+def add_market_rows(rows, market, region, exchange, currency, suffix, index_reference, members, source, status="index_constituent"):
+    seen={r["yahoo_ticker"] for r in rows}
+    for item in members:
+        code=str(item[0]).strip()
+        name=str(item[1]).strip()
+        if not code or not name: continue
+        ticker=code if code.endswith((".SS",".SZ")) else code+suffix
+        if ticker in seen: continue
+        seen.add(ticker)
+        rows.append({"name":name,"local_code":code,"yahoo_ticker":ticker,
+                     "market":market,"region":region,"exchange":exchange,"currency":currency,
+                     "index_reference":index_reference,"membership_status":status,"membership_source":source})
+
+def load_expanded_universes(rows):
+    sources={}
+    # Current HSI and CSI 300 constituents from a public monthly-maintained dataset.
+    for code,market,region,exchange,currency,suffix,index_ref,url in [
+        ("hsi","Hong Kong","developed_asia","Hong Kong Stock Exchange","HKD",".HK","Hang Seng Index",
+         "https://yfiua.github.io/index-constituents/constituents-hsi.json"),
+        ("csi300","China A-shares","emerging_china","Shanghai / Shenzhen Stock Exchanges","CNY","",
+         "CSI 300","https://yfiua.github.io/index-constituents/constituents-csi300.json")]:
+        try:
+            data=requests.get(url,timeout=30,headers={"User-Agent":"Mozilla/5.0"}); data.raise_for_status()
+            items=data.json()
+            members=[]
+            for x in items:
+                symbol=x.get("Symbol") or x.get("symbol") or x.get("Code")
+                name=x.get("Name") or x.get("name") or symbol
+                if symbol: members.append((symbol,name))
+            add_market_rows(rows,market,region,exchange,currency,suffix,index_ref,members,url)
+            sources[code]={"status":"ok","count":len(members),"url":url,"classification":"external constituent dataset; not MSCI membership"}
+        except Exception as exc:
+            sources[code]={"status":"failed","error":str(exc)[:240],"url":url}
+    # Nikkei 500 constituents, official Nikkei index component page.
+    url="https://indexes.nikkei.co.jp/en/nkave/index/component?idx=nk500av"
+    try:
+        tables=pd.read_html(requests.get(url,timeout=30,headers={"User-Agent":"Mozilla/5.0"}).text)
+        members=[]
+        for table in tables:
+            cols={str(c).strip().lower():c for c in table.columns}
+            code_col=next((v for k,v in cols.items() if "code" in k),None)
+            name_col=next((v for k,v in cols.items() if "company" in k or "name" in k),None)
+            if code_col is not None and name_col is not None:
+                members.extend([(str(a).split(".")[0],str(b)) for a,b in zip(table[code_col],table[name_col]) if pd.notna(a) and pd.notna(b)])
+        if not members: raise ValueError("Nikkei 500 table not detected")
+        add_market_rows(rows,"Japan","developed_asia","Tokyo Stock Exchange","JPY",".T","Nikkei 500",members,url)
+        sources["nikkei500"]={"status":"ok","count":len(members),"url":url,"classification":"official Nikkei 500 constituents"}
+    except Exception as exc:
+        sources["nikkei500"]={"status":"failed","error":str(exc)[:240],"url":url}
+    # ASX 200 list derived from SPDR STW holdings; explicitly marked as a proxy source.
+    url="https://stockanalysis.com/list/asx-200-stocks/"
+    try:
+        tables=pd.read_html(requests.get(url,timeout=30,headers={"User-Agent":"Mozilla/5.0"}).text)
+        members=[]
+        for table in tables:
+            cols={str(c).strip().lower():c for c in table.columns}
+            code_col=next((v for k,v in cols.items() if k in ("symbol","ticker")),None)
+            name_col=next((v for k,v in cols.items() if "company" in k or "name" in k),None)
+            if code_col is not None and name_col is not None:
+                members.extend([(str(a).strip(),str(b).strip()) for a,b in zip(table[code_col],table[name_col]) if pd.notna(a) and pd.notna(b)])
+        if not members: raise ValueError("ASX 200 table not detected")
+        add_market_rows(rows,"Australia","developed_asia","Australian Securities Exchange","AUD",".AX","S&P/ASX 200 (STW holdings proxy)",members,url,"constituent_proxy")
+        sources["asx200"]={"status":"ok","count":len(members),"url":url,"classification":"third-party list derived from SPDR STW holdings; not official S&P file"}
+    except Exception as exc:
+        sources["asx200"]={"status":"failed","error":str(exc)[:240],"url":url}
+    return sources
+
 def main():
     rows=[]
     for m in UNIVERSE["markets"]:
         for item in m["members"]:
             raw, name = item
-            if m["market"] == "China A-shares":
-                ticker = raw
-            else:
-                ticker = raw + m["suffix"]
+            ticker = raw if m["market"] == "China A-shares" else raw + m["suffix"]
             rows.append({"name":name, "local_code":raw, "yahoo_ticker":ticker,
                          "market":m["market"], "region":m["region"], "exchange":m["exchange"],
                          "currency":m["currency"], "index_reference":m["index_reference"],
-                         "membership_status":"seed_constituent"})
+                         "membership_status":"seed_constituent","membership_source":"initial seed basket"})
+    source_status=load_expanded_universes(rows)
     results=[]
-    with ThreadPoolExecutor(max_workers=8) as pool:
+    with ThreadPoolExecutor(max_workers=10) as pool:
         futures=[pool.submit(probe,r) for r in rows]
         for f in as_completed(futures): results.append(f.result())
     results.sort(key=lambda x:(x["region"],x["market"],x["name"]))
@@ -58,15 +123,15 @@ def main():
         summary[k]["no_history"]+=r["status"]=="no_history"
         summary[k]["history_ge_3y"]+=r.get("history_sessions",0)>=757
     payload={"generated_at":datetime.now(timezone.utc).isoformat(),
-             "source_note":UNIVERSE["as_of_note"],"source_policy":UNIVERSE["source_policy"],
+             "source_note":"Expanded index coverage. Nikkei 500 is the official Japan large-cap reference; Australia list is a third-party proxy derived from SPDR STW holdings; HSI and CSI 300 use an independent constituent dataset. These universes are not identical to the MSCI World country universes or MSCI membership.",
+             "source_policy":UNIVERSE["source_policy"],"membership_sources":source_status,
              "price_source":"Yahoo Finance via yfinance; daily adjusted close; 5-year request",
              "summary":summary,"total_symbols":len(results),
              "developed_asia":[r for r in results if r["region"]=="developed_asia"],
              "emerging_china":[r for r in results if r["region"]=="emerging_china"]}
     (OUT/"asia_quotes.json").write_text(json.dumps(payload,ensure_ascii=False,indent=2),encoding="utf-8")
-    fields=["market","region","name","local_code","yahoo_ticker","exchange","currency","index_reference","status","last_close","price_asof","history_sessions","history_start","history_years_approx","return_6m_pct","return_12m_pct","return_3y_pct","error"]
+    fields=["market","region","name","local_code","yahoo_ticker","exchange","currency","index_reference","membership_status","membership_source","status","last_close","price_asof","history_sessions","history_start","history_years_approx","return_6m_pct","return_12m_pct","return_3y_pct","error"]
     with (OUT/"asia_quotes.csv").open("w",newline="",encoding="utf-8-sig") as f:
         w=csv.DictWriter(f,fieldnames=fields,extrasaction="ignore"); w.writeheader(); w.writerows(results)
-    print(json.dumps({"summary":summary,"total":len(results)},ensure_ascii=False))
+    print(json.dumps({"summary":summary,"total":len(results),"membership_sources":source_status},ensure_ascii=False))
 
-if __name__=="__main__": main()
