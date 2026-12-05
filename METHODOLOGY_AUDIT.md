@@ -548,7 +548,11 @@ Il modello non va presentato come replica ufficiale o previsione certa delle pro
 
 ### Validazione necessaria
 
-Il primo workflow deve dimostrare di riuscire a:
+Il primo workflow ha scaricato 1.214 azioni SWDA con peso complessivo 99,757% e ha calcolato il momentum su 1.131 titoli. La selezione semplice ha intercettato 267 dei 350 titoli IWMO riconosciuti per ISIN e circa il 79,5% del peso IWMO. Questo è un confronto preliminare: non dimostra che la formula sia corretta, soprattutto perché il modello iniziale non aveva cap né buffer.
+
+Il workflow aggiornato applica il cap issuer 5% e calcola anche una variante buffer. I risultati aggiornati devono essere confrontati prima di trarre conclusioni.
+
+Il workflow deve inoltre dimostrare di riuscire a:
 - scaricare almeno 800 titoli SWDA e pesi coerenti;
 - ottenere copertura prezzi significativa;
 - produrre ranking e pesi senza errori;
