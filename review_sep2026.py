@@ -33,6 +33,11 @@ def get_historical_swda(as_of):
     if as_of not in preview:
         raise RuntimeError("SWDA CSV does not confirm requested as-of date: "+preview)
     df = pd.read_csv(io.StringIO(raw), skiprows=2).dropna(how="all")
+    current=json.loads(CURRENT_PARENT.read_text(encoding="utf-8"))
+    isin_by_tn={}
+    for item in current.get("holdings",[]):
+        if item.get("isin"):
+            isin_by_tn[normalized_name(item.get("ticker"))+"|"+normalized_name(item.get("name"))]=str(item.get("isin")).strip().upper()
     rows=[]
     for _,v in df.iterrows():
         ticker=str(v.get("Ticker") or "").strip()
@@ -42,7 +47,9 @@ def get_historical_swda(as_of):
         try: mv=float(str(v.get("Market Value")).replace(",","").strip())
         except Exception: mv=0.0
         if mv<=0: continue
-        rows.append({"ticker":ticker,"isin":str(v.get("ISIN") or "").strip().upper(),"name":str(v.get("Name") or "").strip(),
+        name=str(v.get("Name") or "").strip()
+        isin=str(v.get("ISIN") or "").strip().upper() or isin_by_tn.get(normalized_name(ticker)+"|"+normalized_name(name),"")
+        rows.append({"ticker":ticker,"isin":isin,"name":name,
                      "sector":str(v.get("Sector") or "").strip(),"asset_class":asset,
                      "market_value":mv,"location":str(v.get("Location") or "").strip(),
                      "exchange":str(v.get("Exchange") or "").strip(),
@@ -140,7 +147,10 @@ def yahoo_map():
                 if ticker not in by_ticker: by_ticker[ticker]=x["yahoo_symbol"]
                 elif by_ticker[ticker]!=x["yahoo_symbol"]: by_ticker[ticker]=None
             if ticker and exchange: by_ticker_exchange[ticker+"|"+exchange]=x["yahoo_symbol"]
-            by_name.setdefault(normalized_name(x.get("name")),x["yahoo_symbol"])
+            name_key=normalized_name(x.get("name"))
+            if name_key:
+                if name_key not in by_name: by_name[name_key]=x["yahoo_symbol"]
+                elif by_name[name_key]!=x["yahoo_symbol"]: by_name[name_key]=None
     return by_isin,by_ticker,by_ticker_exchange,by_name
 
 def prices_asof(rows, as_of, rate_data, use_6m_only=False):
@@ -284,6 +294,18 @@ def main():
     previous_doc=json.loads(PREVIOUS_SNAPSHOT.read_text(encoding="utf-8"))
     actual_eq=[x for x in actual_doc.get("holdings",[]) if str(x.get("Asset Class") or "").lower()=="equity"]
     previous_eq=[x for x in previous_doc.get("holdings",[]) if str(x.get("Asset Class") or "").lower()=="equity"]
+    # Enrich September IWMO historical holdings with verified ISINs from the current Parent
+    # universe and June BlackRock snapshot, matching on ticker + normalized company name.
+    isin_by_tn={}
+    for item in json.loads(CURRENT_PARENT.read_text(encoding="utf-8")).get("holdings",[]):
+        if item.get("isin"):
+            isin_by_tn[normalized_name(item.get("ticker"))+"|"+normalized_name(item.get("name"))]=str(item.get("isin")).strip().upper()
+    for item in previous_eq:
+        if item.get("isin"):
+            isin_by_tn[normalized_name(item.get("ticker"))+"|"+normalized_name(item.get("name"))]=str(item.get("isin")).strip().upper()
+    for item in actual_eq:
+        if not item.get("isin"):
+            item["isin"]=isin_by_tn.get(normalized_name(item.get("ticker"))+"|"+normalized_name(item.get("name")),"")
     actual_by_id=holdings_by_security(actual_eq)
     previous_by_id=holdings_by_security(previous_eq)
     actual_alias_index=build_alias_index(actual_eq)
@@ -300,7 +322,7 @@ def main():
     ranked=sorted([x for x in rows if x.get("momentum_z") is not None and x["momentum_z"]>0],
                   key=lambda x:x["momentum_z"],reverse=True)
     for i,x in enumerate(ranked,1): x["proxy_rank"]=i
-    target=351
+    target=347
     pure=ranked[:target]
     priority_count=int(math.ceil(target*0.5))
     buffer_upper=int(math.ceil(target*1.5))
@@ -325,7 +347,7 @@ def main():
             name=re.sub(r"\bCLASS\s+[A-Z0-9]+\b"," ",name)
             name=re.sub(r"\bSERIES\s+[A-Z0-9]+\b"," ",name)
             name=re.sub(r"\b(ORDINARY SHARES|ORDINARY|SPONSORED ADR|ADR|ADS)\b"," ",name)
-            return re.sub(r"\\s+"," ",re.sub(r"[^A-Z0-9]+"," ",name)).strip()
+            return re.sub(r"\s+"," ",re.sub(r"[^A-Z0-9]+"," ",name)).strip()
         groups={}
         for item in items:
             key=issuer_key(item)
@@ -421,7 +443,7 @@ def main():
       "countries":rate_country,"series_metadata":rate_series_meta}
     metrics={"as_of_date":AS_OF,"actual_holdings_as_of_date":actual_doc.get("as_of_date"),"actual_holdings_downloaded_at":actual_doc.get("downloaded_at"),
       "previous_holdings_date":"2026-06-30","parent_equities":len(rows),"momentum_valid":coverage["valid"],
-      "positive_momentum_count":len(ranked),"target_constituents":target,"target_constituents_source":"351 constituents reported for 2026-09-30 index composition by Brokerexperte; external cross-check, not an MSCI primary factsheet","actual_iwmo_equities":len(actual_by_id),
+      "positive_momentum_count":len(ranked),"target_constituents":target,"target_constituents_source":"347 constituents in the nearest available official MSCI World Momentum factsheet (2026-10-30); used as a provisional proxy for 2026-09-30, not verified by a September factsheet","actual_iwmo_equities":len(actual_by_id),
       "actual_iwmo_equity_rows":len(actual_eq),"previous_iwmo_equities":len(previous_by_id),"previous_iwmo_matched_parent_equities":len(previous_in_parent),"previous_iwmo_unmatched_parent_equities":len(previous_by_id)-len(previous_in_parent),
       "previous_iwmo_equity_rows":len(previous_eq),"priority_band_count":priority_count,
       "buffer_rank_upper":buffer_upper,"previous_constituents_retained_in_buffer":prev_in_buffer,
@@ -436,11 +458,11 @@ def main():
       "momentum_horizon":"6m_only" if use_6m_only else "50_50_6m_12m",
       "method":"MSCI July 2025 structure: unadjusted local close-price returns excluding latest month, local risk-free return subtraction (6m/12m averages of annualized short-term rates converted to cumulative horizon returns), 3y weekly volatility ending T-1 month, z-score combination and score transformation; select top N by positive un-winsorized Momentum Z; rank buffer: top 50% prioritized, previous constituents within ranks 50%-150% of N retained, then fill by rank; weight = Parent market-cap proxy x Momentum Score; apply 5% issuer cap with pro-rata redistribution; partial turnover: effective weight = previous weight + (pro-forma - previous weight)/2 for retained/additional securities; deletions are not buffered; normalize and reapply issuer cap.",
       "limitations":["Historical SWDA holdings and market values are a proxy, not official MSCI World Parent constituents/float-adjusted weights",
-       "Security matching uses ISIN, ticker+exchange, and only unambiguous ticker/name aliases; duplicate global tickers are explicitly disambiguated",
+       "Security matching uses ISIN, ticker+exchange, and only unambiguous ticker/name aliases; historical ISINs are enriched from the current Parent universe and June snapshot where ticker+name match exactly",
        "Yahoo symbol mapping uses ISIN, ticker+exchange, unambiguous ticker, then exact normalized name; ambiguous tickers are not blindly assigned a generic Yahoo symbol",
        "Risk-free series are exact for the US, UK, Canada and Eurozone; Japan, Switzerland, Australia and smaller markets use short-term-rate proxies or may have incomplete coverage. The average annualized rate is converted to cumulative 6m/12m returns as an approximation",
        "The previous holdings used by the buffer proxy are IWMO ETF holdings from 2026-06-30, not official MSCI index constituents/weights; representative sampling can differ",
-       "The 351 target constituents for 2026-09-30 is a third-party cross-check, not an MSCI primary factsheet; the ETF snapshot contains 350 equity rows and is not the index constituent list",
+       "The 347 target constituent count is proxied from the nearest official MSCI factsheet dated 2026-10-30; the exact 2026-09-30 MSCI count was not found",
        "5% issuer cap is implemented as a working assumption based on the SEC product filing; issuer grouping is inferred from normalized company names and requires validation",
        "Yahoo Finance unadjusted Close prices may be missing or mismapped for some historical securities",
        "Conditional-rebalance trigger uses URTH as a proxy for MSCI World; November 2026 shows no trigger, but the official index series is not available in this model"],
