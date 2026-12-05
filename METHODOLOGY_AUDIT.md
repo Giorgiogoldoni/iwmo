@@ -156,3 +156,22 @@ Il builder AZIONARIO è stato aggiornato per assegnare il rango all'intero unive
 ### Limite ancora decisivo
 
 AZIONARIO dispone attualmente di circa 1,5 anni di storico; l'audit Asia/Nasdaq usa circa 3 anni di volatilità settimanale. I due punteggi non vanno uniti in un unico ranking globale finché non sono ricalcolati sullo stesso periodo di volatilità, sulla stessa convenzione di prezzi e con tassi risk-free locali. Inoltre mancano Canada, Nuova Zelanda, Singapore e altri segmenti del Parent MSCI World, nonché la membership storica del Parent Index. Il passo tecnico successivo è estendere a 3 anni la serie prezzi AZIONARIO e normalizzare le valute/tassi risk-free, senza presentare i panieri attuali come universo MSCI completo.
+
+
+### Output aggiornato del builder — 5 dicembre 2026, 11:23 UTC
+
+Il nuovo run ha completato la generazione e la scrittura dei campi aggiuntivi:
+- 176 corrispondenze AZIONARIO/IWMO complessive;
+- 1.190 titoli con score su 1.242;
+- 168 match EU+USA e 5 match Italia con score disponibile (173 confrontabili; 3 match senza score);
+- rango completo assegnato anche alle partecipazioni IWMO, non soltanto ai candidati esterni;
+- peso ufficiale IWMO conservato per ogni match, così da poter calcolare la correlazione score/peso.
+
+| Universo | Rank mediano dei match | Spearman score/peso IWMO |
+|---|---:|---:|
+| EU + USA core | 135 su 925 | +0,1231 |
+| Italia estesa | 74 su 265 | +0,1000 |
+
+La correlazione EU+USA è positiva ma molto debole: il punteggio proxy non spiega il peso finale IWMO. Questo conferma che il peso del Parent Index e le regole di costruzione/replica sono determinanti. MRNA è al rango 3 su 925 nel proxy AZIONARIO, ma pesa 0,32145% nell'ETF: è un esempio concreto del fatto che una posizione molto alta nel momentum non comporta automaticamente un peso elevato.
+
+Il workflow ha generato i dati corretti, ma il primo tentativo di commit ha incontrato un conflitto perché un'altra esecuzione aveva aggiornato contemporaneamente il JSON. È stato aggiunto un passaggio di sincronizzazione del branch prima del calcolo; il run successivo è riuscito. L'ultimo run di generazione è quindi riuscito, non va confuso con il tentativo precedente fallito.
