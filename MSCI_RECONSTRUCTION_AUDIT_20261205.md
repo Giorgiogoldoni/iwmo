@@ -52,6 +52,12 @@ Il workflow GitHub Actions `IWMO November 2026 Review Reconstruction` è termina
 
 La variante con turnover parziale migliora nettamente la corrispondenza dei pesi: correlazione +0,296 rispetto al solo buffer e MAE ridotto da 0,127 a 0,038 punti percentuali. È una prova empirica forte che il mantenimento dei pesi precedenti è essenziale per spiegare l'ETF, anche se il precedente portafoglio dell'ETF è solo un proxy dei pesi ufficiali dell'indice. I risultati qui riportati sono quelli del run completato con successo il 5 dicembre alle 20:00 UTC.
 
+### Verifica separata contro la composizione ufficiale MSCI
+
+La pagina ufficiale MSCI riporta al 30 novembre 2026 347 componenti e i seguenti primi dieci pesi: MU 4,29%; AMD 3,86%; JNJ 2,94%; Alphabet A 2,76%; XOM 2,69%; ASML 2,36%; Alphabet C 2,19%; CSCO 2,00%; INTC 1,82%; Royal Bank of Canada 1,56%. Il modello con turnover parziale condivide **7 titoli su 10** con questa lista (MU, AMD, JNJ, XOM, ASML, INTC, CSCO). È un controllo indipendente più pertinente del solo confronto con IWMO, ma non equivale a una verifica completa dei 347 pesi ufficiali.
+
+Fonte: [MSCI World Momentum Index — composizione al 30 novembre 2026](https://www.msci.com/indexes/index/703755/msci-world-momentum-index).
+
 ### Principali titoli nel modello con turnover parziale
 
 | Titolo | Peso modello | Peso IWMO 5/12 |
