@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IWMO · Ricostruzione MSCI World proxy</title>
+<style>
+:root{--ink:#17212b;--muted:#65717d;--line:#dce2e8;--soft:#f5f7f9;--blue:#1769aa;--green:#16834a;--red:#c0392b;--amber:#a76500}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font:14px/1.5 system-ui,-apple-system,Segoe UI,Arial,sans-serif}
+header{background:#121a22;color:white;padding:15px 18px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}header strong{font-size:17px}header a{color:#d8e9f8;text-decoration:none;font-size:12px}
+main{max-width:1450px;margin:auto;padding:16px}.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:9px;margin:14px 0}.kpi{border:1px solid var(--line);border-radius:8px;padding:11px;background:var(--soft)}.kpi small{display:block;color:var(--muted);font-size:11px}.kpi b{font-size:21px}
+.note{padding:12px;background:#fff8e8;border-left:4px solid var(--amber);margin:12px 0;color:#59451e}.controls{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.controls input,.controls select{padding:9px;border:1px solid var(--line);border-radius:6px;min-width:145px;background:white}
+.tablewrap{overflow:auto;border:1px solid var(--line);border-radius:8px}table{border-collapse:collapse;width:100%;font-size:12px;white-space:nowrap}th,td{padding:8px;border-bottom:1px solid #e8edf1;text-align:right;font-variant-numeric:tabular-nums}th{position:sticky;top:0;background:#eef3f7;cursor:pointer}th:nth-child(-n+3),td:nth-child(-n+3){text-align:left}tr:hover td{background:#f8fafc}.pos{color:var(--green)}.neg{color:var(--red)}.tag{padding:2px 6px;border-radius:20px;background:#e8f1fa;color:#315b7e;font-size:10px}
+@media(max-width:600px){main{padding:11px}th,td{padding:7px}}
+</style></head><body>
+<header><strong>IWMO · RICOSTRUZIONE MSCI WORLD (PROXY)</strong><a href="index.html">Dashboard</a><a href="momentum.html">Momentum IWMO</a><a href="holdings.html">Portafoglio ufficiale</a><span id="asof" style="margin-left:auto;font-size:11px;color:#c5d2dd">Caricamento…</span></header>
+<main>
+<h2>Dal Parent MSCI World al portafoglio Momentum</h2>
+<p>Confronto indipendente costruito sull'universo azionario di SWDA, usato come proxy investibile del MSCI World. Il modello applica momentum 6/12 mesi corretto per volatilità e confronta i pesi teorici proxy con quelli correnti di IWMO.</p>
+<div id="kpis" class="kpis"></div>
+<div class="note"><b>Attenzione:</b> questa non è una replica ufficiale MSCI. SWDA è un ETF fisico ottimizzato, non il file completo dei componenti e dei pesi ufficiali dell'indice. Inoltre il calcolo non sottrae i tassi risk-free locali, non applica il cap per emittente, i buffer MSCI o l'implementazione del 50% del turnover. Il peso modello è quindi preliminare: peso SWDA × Momentum Score, normalizzato.</div>
+<h3>Graduatoria completa del Parent proxy</h3>
+<div class="controls"><input id="q" placeholder="Cerca ticker o società"><select id="scope"><option value="all">Tutto l'universo</option><option value="selected">Selezionati dal modello</option><option value="iwmo">Presenti in IWMO</option><option value="notiwmo">Non presenti in IWMO</option><option value="missing">Momentum non disponibile</option></select><select id="sort"><option value="rank">Rank momentum</option><option value="parent">Peso Parent proxy</option><option value="score">Momentum Score</option><option value="model">Peso modello</option><option value="actual">Peso IWMO</option><option value="delta">Differenza modello-IWMO</option></select></div>
+<div class="tablewrap"><table><thead><tr><th>Rank</th><th>Ticker</th><th>Società</th><th>Parent %</th><th>Mom. 6m %</th><th>Mom. 12m %</th><th>Vol. 3a %</th><th>Score</th><th>Modello %</th><th>IWMO %</th><th>Delta pp</th><th>Esito</th></tr></thead><tbody id="rows"><tr><td colspan="12">Caricamento…</td></tr></tbody></table></div>
+<p id="foot" style="color:#65717d;font-size:11px;margin-top:8px"></p>
+<h3>Metodo di calcolo</h3>
+<p>Per ciascun titolo: rendimento locale a 6 e 12 mesi escludendo l'ultimo mese; divisione per la volatilità annualizzata dei rendimenti settimanali degli ultimi tre anni; standardizzazione cross-section sul Parent proxy; combinazione 50/50; nuova standardizzazione, winsorization ±3 e trasformazione nello score MSCI. Il modello seleziona i 347 score positivi più alti e calcola un peso provvisorio pari a peso SWDA × score, normalizzato.</p>
+<p id="limits" style="color:#65717d;font-size:12px"></p>
+</main>
+<script>
+let data=[];
+const n=(v,d=2)=>v==null||!Number.isFinite(+v)?'—':(+v).toFixed(d);
+function render(){
+ const q=document.getElementById('q').value.toLowerCase(),scope=document.getElementById('scope').value,sort=document.getElementById('sort').value;
+ let a=data.filter(x=>(!q||((x.ticker+' '+x.name).toLowerCase().includes(q)))&&(scope==='all'||(scope==='selected'?x.selected_proxy:scope==='iwmo'?x.in_iwmo:scope==='notiwmo'?!x.in_iwmo: x.momentum_score_proxy==null)));
+ const keys={rank:'parent_proxy_rank',parent:'weight_pct',score:'momentum_score_proxy',model:'model_weight_pre_cap_pct',actual:'actual_iwmo_weight_pct',delta:'active_weight_vs_iwmo_pp'};
+ a.sort((x,y)=>{let k=keys[sort];if(x[k]==null)return 1;if(y[k]==null)return -1;return sort==='rank'?x[k]-y[k]:y[k]-x[k]});
+ document.getElementById('rows').innerHTML=a.map(x=>'<tr><td>'+n(x.parent_proxy_rank,0)+'</td><td><b>'+x.ticker+'</b></td><td>'+x.name+'</td><td>'+n(x.weight_pct,3)+'</td><td>'+n(x.momentum_6m_pct)+'</td><td>'+n(x.momentum_12m_pct)+'</td><td>'+n(x.volatility_3y_weekly_pct)+'</td><td>'+n(x.momentum_score_proxy,4)+'</td><td>'+n(x.model_weight_pre_cap_pct,3)+'</td><td>'+n(x.actual_iwmo_weight_pct,3)+'</td><td class="'+(x.active_weight_vs_iwmo_pp>=0?'pos':'neg')+'">'+n(x.active_weight_vs_iwmo_pp,3)+'</td><td>'+(x.selected_proxy?'<span class="tag">Modello</span>':x.in_iwmo?'<span class="tag">IWMO</span>':'—')+'</td></tr>').join('')||'<tr><td colspan="12">Nessun risultato</td></tr>';
+ document.getElementById('foot').textContent='Mostrati '+a.length+' titoli. Delta = peso modello proxy meno peso effettivo IWMO; non è una stima del turnover.';
+}
+fetch('holdings/parent_universe.json?t='+Date.now()).then(r=>{if(!r.ok)throw Error('Dati non ancora pubblicati');return r.json()}).then(j=>{
+ data=j.holdings;
+ document.getElementById('asof').textContent='Prezzi al '+(j.momentum_data_date||'n.d.')+' · generato '+j.generated_at.slice(0,10);
+ document.getElementById('kpis').innerHTML=[
+ ['Universo Parent proxy',j.parent_equity_count],['Momentum disponibile',j.momentum_coverage],['Selezione modello',j.selected_count],['Match con IWMO',j.parent_match_iwmo_count],['Match selezionati',j.selected_match_iwmo_count]
+ ].map(x=>'<div class="kpi"><small>'+x[0]+'</small><b>'+x[1]+'</b></div>').join('');
+ document.getElementById('limits').textContent='Limiti: '+j.limitations.join('; ')+'. Fonte universo: '+j.source_status+'.';
+ render();
+}).catch(e=>{document.getElementById('rows').innerHTML='<tr><td colspan="12">Dati non ancora disponibili: '+e.message+'</td></tr>';document.getElementById('asof').textContent='In attesa del primo aggiornamento'});
+['q','scope','sort'].forEach(id=>document.getElementById(id).addEventListener(id==='q'?'input':'change',render));
+</script></body></html>
