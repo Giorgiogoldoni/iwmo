@@ -55,3 +55,15 @@ Sono universi/proxy di copertura, non membership storica MSCI World e non vanno 
 - Verifica file: blob `0b25f32b5deb9c3bc72cbde84ab8a8f8a40949d9`.
 - Workflow di verifica automatica #24, run ID `47566332771`: avviato automaticamente dal push; al momento dell'aggiornamento è in esecuzione. Non sono ancora disponibili metriche post-fix.
 - Nessun holdings o peso del portafoglio è stato modificato. La valutazione del fix dipenderà dal confronto tra copertura e metriche pre/post.
+
+
+## Secondo controllo: regressione del resolver e correzione
+Il run #24 (`47566332771`) è terminato con successo tecnico ma ha ridotto la copertura da 1.126 a 1.080 titoli validi. L'ispezione puntuale dei simboli mancanti ha identificato due difetti nel nuovo resolver:
+1. La condizione USA cercava la sottostringa `NYSE` ovunque nel nome della borsa: classificava quindi `Nyse Euronext - Euronext Paris` come USA e restituiva il ticker senza `.PA`.
+2. I ticker londinesi che terminano con punto (es. `RR.`, `BP.`, `NG.`) producevano un doppio punto prima di `.L`.
+
+Correzione applicata nel commit `b8152bb66bf6b50afe1a08127584bf779b33a0aa`:
+- NYSE riconosciuto solo tramite identificatori esatti/iniziali USA, senza confondere NYSE Euronext;
+- rimozione del punto terminale dal ticker prima di aggiungere il suffisso di borsa.
+
+Il workflow #25 (`47566633560`) ha acquisito correttamente lo snapshot ufficiale e sta ricalcolando la ricostruzione. Il suo risultato non è ancora disponibile. La baseline #24 è conservata come prova della regressione e non va usata come modello.
