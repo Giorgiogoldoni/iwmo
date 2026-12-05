@@ -12,7 +12,7 @@ from riskfree import load_local_rate_series, risk_free_for_location
 
 AS_OF = "2026-11-30"
 SWDA_PRODUCT_ID = "251882"
-IWMO_SNAPSHOT = Path("holdings/latest.json")
+IWMO_SNAPSHOT = Path("holdings/snapshots/20261130.json")
 PREVIOUS_SNAPSHOT = Path("holdings/snapshots/20260930.json")
 CURRENT_PARENT = Path("holdings/parent_universe.json")
 OUT_JSON = Path("holdings/review_nov2026.json")
@@ -33,6 +33,11 @@ def get_historical_swda(as_of):
     if as_of not in preview:
         raise RuntimeError("SWDA CSV does not confirm requested as-of date: "+preview)
     df = pd.read_csv(io.StringIO(raw), skiprows=2).dropna(how="all")
+    current=json.loads(CURRENT_PARENT.read_text(encoding="utf-8"))
+    isin_by_tn={}
+    for item in current.get("holdings",[]):
+        if item.get("isin"):
+            isin_by_tn[normalized_name(item.get("ticker"))+"|"+normalized_name(item.get("name"))]=str(item.get("isin")).strip().upper()
     rows=[]
     for _,v in df.iterrows():
         ticker=str(v.get("Ticker") or "").strip()
@@ -42,7 +47,9 @@ def get_historical_swda(as_of):
         try: mv=float(str(v.get("Market Value")).replace(",","").strip())
         except Exception: mv=0.0
         if mv<=0: continue
-        rows.append({"ticker":ticker,"isin":str(v.get("ISIN") or "").strip().upper(),"name":str(v.get("Name") or "").strip(),
+        name=str(v.get("Name") or "").strip()
+        isin=str(v.get("ISIN") or "").strip().upper() or isin_by_tn.get(normalized_name(ticker)+"|"+normalized_name(name),"")
+        rows.append({"ticker":ticker,"isin":isin,"name":name,
                      "sector":str(v.get("Sector") or "").strip(),"asset_class":asset,
                      "market_value":mv,"location":str(v.get("Location") or "").strip(),
                      "exchange":str(v.get("Exchange") or "").strip(),
@@ -72,17 +79,25 @@ def security_key(row):
     isin=str(row.get("isin") or row.get("ISIN") or "").strip().upper()
     if isin:
         return "ISIN:"+isin
-    ticker=normalized_name(row.get("ticker"))
+    ticker=normalized_name(row.get("ticker") or row.get("Issuer Ticker"))
+    exchange=normalized_name(row.get("exchange") or row.get("Exchange"))
+    name=normalized_name(row.get("name") or row.get("Name"))
+    if ticker and exchange:
+        return "TICKEREX:"+ticker+"|"+exchange
+    if ticker and name:
+        return "TICKERNAME:"+ticker+"|"+name
     if ticker:
         return "TICKER:"+ticker
-    return "NAME:"+normalized_name(row.get("name"))
+    return "NAME:"+name
 
 def alias_keys(row):
     isin=str(row.get("isin") or row.get("ISIN") or "").strip().upper()
     ticker=normalized_name(row.get("ticker") or row.get("Issuer Ticker"))
+    exchange=normalized_name(row.get("exchange") or row.get("Exchange"))
     name=normalized_name(row.get("name") or row.get("Name"))
     keys=[]
     if isin: keys.append("ISIN:"+isin)
+    if ticker and exchange: keys.append("TICKEREX:"+ticker+"|"+exchange)
     if ticker: keys.append("TICKER:"+ticker)
     if name: keys.append("NAME:"+name)
     return keys
@@ -120,23 +135,35 @@ def yahoo_map():
     current=json.loads(CURRENT_PARENT.read_text(encoding="utf-8"))
     by_isin={}
     by_ticker={}
+    by_ticker_exchange={}
     by_name={}
     for x in current.get("holdings",[]):
         if x.get("yahoo_symbol"):
             isin=str(x.get("isin") or "").upper()
+            ticker=normalized_name(x.get("ticker"))
+            exchange=normalized_name(x.get("exchange"))
             if isin: by_isin[isin]=x["yahoo_symbol"]
-            by_ticker.setdefault(str(x.get("ticker") or "").upper(),x["yahoo_symbol"])
-            by_name.setdefault(normalized_name(x.get("name")),x["yahoo_symbol"])
-    return by_isin,by_ticker,by_name
+            if ticker:
+                if ticker not in by_ticker: by_ticker[ticker]=x["yahoo_symbol"]
+                elif by_ticker[ticker]!=x["yahoo_symbol"]: by_ticker[ticker]=None
+            if ticker and exchange: by_ticker_exchange[ticker+"|"+exchange]=x["yahoo_symbol"]
+            name_key=normalized_name(x.get("name"))
+            if name_key:
+                if name_key not in by_name: by_name[name_key]=x["yahoo_symbol"]
+                elif by_name[name_key]!=x["yahoo_symbol"]: by_name[name_key]=None
+    return by_isin,by_ticker,by_ticker_exchange,by_name
 
 def prices_asof(rows, as_of, rate_data, use_6m_only=False):
-    by_isin,by_ticker,by_name=yahoo_map()
+    by_isin,by_ticker,by_ticker_exchange,by_name=yahoo_map()
     symbol_rows={}
     unmapped=[]
     for row in rows:
-        ticker=str(row["ticker"]).upper()
+        ticker=normalized_name(row["ticker"])
         isin=str(row.get("isin") or "").upper()
-        sym=by_isin.get(isin) or by_ticker.get(ticker) or by_name.get(normalized_name(row["name"])) or yahoo_ticker(ticker)
+        exchange_key=ticker+"|"+normalized_name(row.get("exchange"))
+        sym=by_isin.get(isin) or by_ticker_exchange.get(exchange_key) or by_ticker.get(ticker) or by_name.get(normalized_name(row["name"]))
+        if not sym and ticker not in by_ticker:
+            sym=yahoo_ticker(ticker)
         if not sym:
             unmapped.append(ticker); continue
         row["yahoo_symbol"]=sym
@@ -267,11 +294,26 @@ def main():
     previous_doc=json.loads(PREVIOUS_SNAPSHOT.read_text(encoding="utf-8"))
     actual_eq=[x for x in actual_doc.get("holdings",[]) if str(x.get("Asset Class") or "").lower()=="equity"]
     previous_eq=[x for x in previous_doc.get("holdings",[]) if str(x.get("Asset Class") or "").lower()=="equity"]
+    # Enrich September IWMO historical holdings with verified ISINs from the current Parent
+    # universe and June BlackRock snapshot, matching on ticker + normalized company name.
+    isin_by_tn={}
+    for item in json.loads(CURRENT_PARENT.read_text(encoding="utf-8")).get("holdings",[]):
+        if item.get("isin"):
+            isin_by_tn[normalized_name(item.get("ticker"))+"|"+normalized_name(item.get("name"))]=str(item.get("isin")).strip().upper()
+    for item in previous_eq:
+        if item.get("isin"):
+            isin_by_tn[normalized_name(item.get("ticker"))+"|"+normalized_name(item.get("name"))]=str(item.get("isin")).strip().upper()
+    for item in actual_eq:
+        if not item.get("isin"):
+            item["isin"]=isin_by_tn.get(normalized_name(item.get("ticker"))+"|"+normalized_name(item.get("name")),"")
     actual_by_id=holdings_by_security(actual_eq)
     previous_by_id=holdings_by_security(previous_eq)
     actual_alias_index=build_alias_index(actual_eq)
     previous_alias_index=build_alias_index(previous_eq)
     rows,source_url,source_meta=get_historical_swda(AS_OF)
+    parent_archive={"downloaded_at":datetime.now(timezone.utc).isoformat(),"source_status":"official_blackrock_historical",
+      "source_url":source_url,"as_of_date":AS_OF,"holdings":rows}
+    Path("holdings/parent_snapshots/20261130.json").write_text(json.dumps(clean_json(parent_archive),ensure_ascii=False,indent=2),encoding="utf-8")
     rates,rate_series_meta=load_local_rate_series("2025-10-01","2026-10-31")
     trigger_path=Path("holdings/conditional_rebalance_2026.json")
     trigger_doc=json.loads(trigger_path.read_text(encoding="utf-8")) if trigger_path.exists() else None
@@ -305,7 +347,7 @@ def main():
             name=re.sub(r"\bCLASS\s+[A-Z0-9]+\b"," ",name)
             name=re.sub(r"\bSERIES\s+[A-Z0-9]+\b"," ",name)
             name=re.sub(r"\b(ORDINARY SHARES|ORDINARY|SPONSORED ADR|ADR|ADS)\b"," ",name)
-            return re.sub(r"\\s+"," ",re.sub(r"[^A-Z0-9]+"," ",name)).strip()
+            return re.sub(r"\s+"," ",re.sub(r"[^A-Z0-9]+"," ",name)).strip()
         groups={}
         for item in items:
             key=issuer_key(item)
@@ -376,9 +418,15 @@ def main():
     pure_metrics=scenario_metrics(pure,actual_by_id,actual_alias_index,"pure_proforma_weight_pct")
     buffer_metrics=scenario_metrics(buffered,actual_by_id,actual_alias_index,"buffer_proforma_weight_pct")
     partial_metrics=scenario_metrics(buffered,actual_by_id,actual_alias_index,"buffer_partial50_weight_pct")
-    prev_in_buffer=sum(1 for x in buffered if resolve_key(x,previous_alias_index) is not None)
-    prev_selected_pure=sum(1 for x in pure if security_key(x) in previous_by_id)
-    previous_deletions=len(previous_by_id)-prev_in_buffer
+    previous_in_parent={resolve_key(x,previous_alias_index) for x in rows}
+    previous_in_parent.discard(None)
+    prev_in_buffer_keys={resolve_key(x,previous_alias_index) for x in buffered}
+    prev_in_buffer_keys.discard(None)
+    prev_selected_pure_keys={resolve_key(x,previous_alias_index) for x in pure}
+    prev_selected_pure_keys.discard(None)
+    prev_in_buffer=len(prev_in_buffer_keys)
+    prev_selected_pure=len(prev_selected_pure_keys)
+    previous_deletions=len(previous_in_parent-prev_in_buffer_keys)
     valid_rate_rows=[x for x in rows if x.get("risk_free_status") is not None]
     rate_total=sum(float(x.get("parent_weight_pct") or 0) for x in valid_rate_rows)
     rate_ok=sum(float(x.get("parent_weight_pct") or 0) for x in valid_rate_rows if x.get("risk_free_status")=="ok")
@@ -393,10 +441,10 @@ def main():
       "covered_partial_weight_pct":rate_partial,"missing_weight_pct":rate_missing,
       "covered_pct_of_eligible_weight":(rate_ok+rate_partial)/rate_total*100 if rate_total else 0,
       "countries":rate_country,"series_metadata":rate_series_meta}
-    metrics={"as_of_date":AS_OF,"actual_holdings_date":actual_doc.get("downloaded_at"),
+    metrics={"as_of_date":AS_OF,"actual_holdings_as_of_date":actual_doc.get("as_of_date"),"actual_holdings_downloaded_at":actual_doc.get("downloaded_at"),
       "previous_holdings_date":"2026-09-30","parent_equities":len(rows),"momentum_valid":coverage["valid"],
-      "positive_momentum_count":len(ranked),"target_constituents":target,"actual_iwmo_equities":len(actual_by_id),
-      "actual_iwmo_equity_rows":len(actual_eq),"previous_iwmo_equities":len(previous_by_id),
+      "positive_momentum_count":len(ranked),"target_constituents":target,"target_constituents_source":"347 constituents in the official MSCI World Momentum factsheet as of 2026-11-30","actual_iwmo_equities":len(actual_by_id),
+      "actual_iwmo_equity_rows":len(actual_eq),"previous_iwmo_equities":len(previous_by_id),"previous_iwmo_matched_parent_equities":len(previous_in_parent),"previous_iwmo_unmatched_parent_equities":len(previous_by_id)-len(previous_in_parent),
       "previous_iwmo_equity_rows":len(previous_eq),"priority_band_count":priority_count,
       "buffer_rank_upper":buffer_upper,"previous_constituents_retained_in_buffer":prev_in_buffer,
       "previous_constituents_selected_pure":prev_selected_pure,"previous_constituents_deleted_by_buffer":previous_deletions,
@@ -410,10 +458,11 @@ def main():
       "momentum_horizon":"6m_only" if use_6m_only else "50_50_6m_12m",
       "method":"MSCI July 2025 structure: unadjusted local close-price returns excluding latest month, local risk-free return subtraction (6m/12m averages of annualized short-term rates converted to cumulative horizon returns), 3y weekly volatility ending T-1 month, z-score combination and score transformation; select top N by positive un-winsorized Momentum Z; rank buffer: top 50% prioritized, previous constituents within ranks 50%-150% of N retained, then fill by rank; weight = Parent market-cap proxy x Momentum Score; apply 5% issuer cap with pro-rata redistribution; partial turnover: effective weight = previous weight + (pro-forma - previous weight)/2 for retained/additional securities; deletions are not buffered; normalize and reapply issuer cap.",
       "limitations":["Historical SWDA holdings and market values are a proxy, not official MSCI World Parent constituents/float-adjusted weights",
-       "Security matching is by ISIN; Yahoo symbol mapping uses ISIN first and ticker/name only as fallback",
+       "Security matching uses ISIN, ticker+exchange, and only unambiguous ticker/name aliases; historical ISINs are enriched from the current Parent universe and September snapshot where ticker+name match exactly",
+       "Yahoo symbol mapping uses ISIN, ticker+exchange, unambiguous ticker, then exact normalized name; ambiguous tickers are not blindly assigned a generic Yahoo symbol",
        "Risk-free series are exact for the US, UK, Canada and Eurozone; Japan, Switzerland, Australia and smaller markets use short-term-rate proxies or may have incomplete coverage. The average annualized rate is converted to cumulative 6m/12m returns as an approximation",
-       "The previous constituent set and weights are IWMO ETF holdings from 2026-09-30, not the official MSCI index constituents/weights; representative sampling can differ",
-       "The official 347 constituent count is used from MSCI 2026-11-30 data; the ETF has 351 equity holdings",
+       "The previous holdings used by the buffer proxy are IWMO ETF holdings from 2026-09-30, not official MSCI index constituents/weights; representative sampling can differ",
+       "The target count of 347 is from the official MSCI World Momentum factsheet as of 2026-11-30; the ETF snapshot is not the index constituent list",
        "5% issuer cap is implemented as a working assumption based on the SEC product filing; issuer grouping is inferred from normalized company names and requires validation",
        "Yahoo Finance unadjusted Close prices may be missing or mismapped for some historical securities",
        "Conditional-rebalance trigger uses URTH as a proxy for MSCI World; November 2026 shows no trigger, but the official index series is not available in this model"],
