@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Historical point-in-time reconstruction of MSCI World Momentum using SWDA proxy holdings."""
 import csv, io, json, math, re
-from datetime import date, datetime, timedelta
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 import requests
 import pandas as pd
