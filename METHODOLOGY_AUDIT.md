@@ -279,3 +279,35 @@ Non possiamo ancora produrre una ricostruzione quantitativa ufficiale del Parent
 ### Vincolo di licenza del portale pubblico MSCI Constituents
 
 Il portale MSCI Equity Index Constituents è accessibile per consultare i pesi di chiusura, ma il testo legale visibile sulla pagina specifica che i dati sono forniti solo per finalità informative e che l'utente può visualizzarli soltanto nella forma presentata. Il testo vieta di usare le informazioni per trading, per verificare/correggere altri dataset o per creare indici; precisa inoltre che la visualizzazione non sostituisce una sottoscrizione ai dati MSCI. Pertanto il portale non è una fonte da automatizzare o riutilizzare per il motore IWMO. Per procedere alla replica quantitativa occorre una licenza/subscription MSCI o un dataset con diritti d'uso equivalenti. Fonti: https://www-cdn.msci.com/web/msci/index-tools/constituents e https://developer.msci.com/apis/index-api.
+
+## Audit empirico iniziale su snapshot ufficiale BlackRock — 5 dicembre 2026
+
+### Correzione della serie storica
+
+L'archivio contiene snapshot dal 27 novembre al 4 dicembre 2026 provenienti da Rebalix. Questi file non riportano `source_status: official_blackrock` e non sono una fonte primaria BlackRock. Il 5 dicembre 2026 è stato acquisito il primo snapshot verificato direttamente dall'API iShares/BlackRock.
+
+- Snapshot ufficiale: 5 dicembre 2026, ore 12:01 UTC.
+- Fonte: API iShares, `portfolioId=270051`, stato `official_blackrock`.
+- 384 righe complessive: 351 azioni e 33 righe non azionarie.
+- I precedenti snapshot Rebalix sono mantenuti come archivio storico di terzi, ma non vengono usati come baseline per calcolare ingressi, uscite o variazioni di peso.
+- Non è quindi disponibile, al 5 dicembre, un confronto ufficiale precedente: `comparison_status=first_official_snapshot`. Il report corretto riporta zero ingressi, zero uscite e zero variazioni calcolate, non perché il portafoglio sia rimasto invariato, ma perché manca una baseline ufficiale comparabile.
+
+Il monitor è stato corretto: ora cerca esclusivamente il più recente snapshot precedente con `source_status=official_blackrock` e URL iShares/BlackRock. Anche il foglio Excel "Weight history" usa soltanto snapshot ufficiali; il foglio "Daily raw history" conserva gli archivi precedenti indicando la fonte e lo stato di verifica.
+
+### Primo confronto trasversale fra peso e momentum proxy
+
+Nel primo snapshot ufficiale, le metriche proxy sono disponibili per 183 azioni per i rendimenti a 6/12 mesi e per 181 azioni con rank completo. Limitatamente a questi 181 titoli già presenti nell'ETF:
+
+- Spearman fra peso IWMO e rank momentum proxy: **-0,2797**. Il segno negativo significa che, in media, i titoli con rank migliore tendono ad avere peso più alto; l'associazione è comunque soltanto moderata.
+- Esempi che mostrano perché il rank non determina da solo il peso: Micron (MU) pesa 5,2349% con rank proxy 34; AMD pesa 4,1082% con rank 127; Johnson & Johnson pesa 3,1254% con rank 21; ASML pesa 2,2170% con rank 154.
+
+**Limite decisivo:** il rank è calcolato soltanto sul sottoinsieme dei titoli IWMO per i quali Yahoo restituisce dati sufficienti, non sull'universo Parent MSCI World. Il campione è quindi selezionato ex post sulle partecipazioni correnti e soffre di survivorship/selection bias. Il coefficiente non prova la formula di ponderazione MSCI né quella di ottimizzazione BlackRock; è una descrizione del solo campione osservato.
+
+### Stato della fase empirica
+
+1. È stato eliminato il confronto improprio tra archivi Rebalix e snapshot ufficiali.
+2. Il primo snapshot ufficiale costituisce il punto zero della serie comparabile.
+3. Il monitor giornaliero continuerà ad archiviare snapshot ufficiali e dal prossimo snapshot ufficiale potrà misurare ingressi, uscite e delta peso senza mescolare fonti.
+4. Per distinguere ribilanciamenti da drift di mercato occorrerà osservare più date e confrontare variazioni di peso con i rendimenti dei titoli; una variazione di peso giornaliera non equivale automaticamente a un acquisto o a una vendita.
+
+Run di verifica del monitor: 47517371344, concluso con successo il 5 dicembre 2026.
