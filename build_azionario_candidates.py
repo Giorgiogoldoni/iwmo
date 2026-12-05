@@ -193,7 +193,10 @@ def main():
             "azionario_signal": row.get("segnale"), "azionario_score": row.get("score"),
             "perf_1m_pct": row.get("perf_1m"), "perf_3m_pct": row.get("perf_3m"),
             "perf_6m_pct": row.get("perf_6m"), "iwmo_match": bool(matched.get(t)),
-            "match_method": matched.get(t), "momentum": m,
+            "match_method": matched.get(t, {}).get("method"),
+            "iwmo_weight_pct": (matched.get(t, {}).get("holding") or {}).get("weight_pct"),
+            "iwmo_match_name": (matched.get(t, {}).get("holding") or {}).get("name") or (matched.get(t, {}).get("holding") or {}).get("Name"),
+            "momentum": m,
             "data_error": errors.get(t),
         })
     # Assign a complete within-universe rank to every scored security, including current IWMO holdings.
@@ -220,6 +223,59 @@ def main():
     for row in held:
         row["candidate_rank"] = None
 
+
+    def average_ranks(values):
+        order = sorted(range(len(values)), key=lambda i: values[i])
+        ranks = [0.0] * len(values)
+        i = 0
+        while i < len(order):
+            j = i + 1
+            while j < len(order) and values[order[j]] == values[order[i]]:
+                j += 1
+            rank = (i + j - 1) / 2 + 1
+            for k in range(i, j):
+                ranks[order[k]] = rank
+            i = j
+        return ranks
+
+    def spearman(a, b):
+        if len(a) < 3:
+            return None
+        x, y = average_ranks(a), average_ranks(b)
+        mx, my = sum(x) / len(x), sum(y) / len(y)
+        num = sum((u - mx) * (v - my) for u, v in zip(x, y))
+        dx = sum((u - mx) ** 2 for u in x)
+        dy = sum((v - my) ** 2 for v in y)
+        return round(num / math.sqrt(dx * dy), 4) if dx and dy else None
+
+    overlap_audit = {}
+    for group_regions, group_name in (({"EU", "US"}, "core_eu_us"), ({"IT"}, "italy_extended")):
+        group = [x for x in output if x["region"] in group_regions and x["momentum"]]
+        matches_in_group = [x for x in group if x["iwmo_match"]]
+        sorted_group = sorted(group, key=lambda x: x["momentum"]["momentum_score_proxy"], reverse=True)
+        buckets = {}
+        for pct in (10, 20, 30):
+            size = math.ceil(len(group) * pct / 100)
+            top = sorted_group[:size]
+            hits = sum(1 for x in top if x["iwmo_match"])
+            buckets[str(pct)] = {
+                "top_n": size, "iwmo_hits": hits,
+                "recall_pct": round(hits / len(matches_in_group) * 100, 1) if matches_in_group else None,
+                "precision_pct": round(hits / size * 100, 1) if size else None,
+            }
+        weighted = [x for x in matches_in_group if x.get("iwmo_weight_pct") is not None]
+        overlap_audit[group_name] = {
+            "scored_universe": len(group),
+            "iwmo_matches_with_score": len(matches_in_group),
+            "median_match_rank": sorted([x["momentum_rank_in_universe"] for x in matches_in_group])[len(matches_in_group)//2] if matches_in_group else None,
+            "top_buckets": buckets,
+            "spearman_score_vs_iwmo_weight": spearman(
+                [x["momentum"]["z_momentum_proxy"] for x in weighted],
+                [float(x["iwmo_weight_pct"]) for x in weighted]
+            ),
+            "weighted_matches": len(weighted),
+        }
+
     payload = {
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "azionario_generated_at": generated,
@@ -236,6 +292,7 @@ def main():
         "italy_extended_candidate_count": len(italy_eligible),
         "charts_calculated": len(results),
         "chart_errors": len(errors),
+        "overlap_audit": overlap_audit,
         "method": {
             "description": "Independent candidate radar; not an MSCI replication or official MSCI score.",
             "returns": "6m and 12m price returns ending at T-1 month, approximate trading-session offsets.",
@@ -258,7 +315,7 @@ def main():
     }
     (OUT / "azionario_candidates.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
     with (OUT / "azionario_candidates.csv").open("w", newline="", encoding="utf-8-sig") as f:
-        fields = ["candidate_rank", "ticker", "name", "region", "country", "sector",
+        fields = ["candidate_rank", "ticker", "name", "region", "country", "sector", "momentum_rank_in_universe", "momentum_universe_size", "iwmo_weight_pct",
                   "return_6m_ex_last_month_pct", "return_12m_ex_last_month_pct",
                   "volatility_approx_1y_pct", "z_momentum_proxy", "momentum_score_proxy",
                   "azionario_signal", "azionario_score", "iwmo_match", "price_asof"]
