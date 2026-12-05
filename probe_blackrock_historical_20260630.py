@@ -6,7 +6,8 @@ from datetime import datetime,timezone
 import requests,pandas as pd
 from monitor_holdings import HEADERS
 OUT=Path("holdings"); (OUT/"snapshots").mkdir(parents=True,exist_ok=True); (OUT/"parent_snapshots").mkdir(parents=True,exist_ok=True); (OUT/"raw_csv").mkdir(parents=True,exist_ok=True)
-ASOF="20260630"\nASOF_DISPLAY="2026-06-30"
+ASOF="20260630"
+ASOF_DISPLAY="2026-06-30"
 BASE="https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document"
 def fetch(pid,label):
  params={"appType":"PRODUCT_PAGE","appSubType":"ISHARES","targetSite":"uk-ishares","locale":"en_GB","portfolioId":pid,"userType":"individual","asOfDate":ASOF,"component":"holdings"}
