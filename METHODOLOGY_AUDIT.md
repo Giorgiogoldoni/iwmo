@@ -379,3 +379,119 @@ Snapshot BlackRock/iShares ufficiale del 5 dicembre 2026 alle 15:21:17 UTC:
 Gli ultimi due snapshot ufficiali disponibili sono del 5 dicembre alle 15:19:13 e 15:21:17 UTC, distanti circa 2,1 minuti. Il confronto non rileva ingressi, uscite, variazioni di quantità o residui oltre il drift; questo risultato descrive soltanto quell'intervallo intraday e **non** dimostra assenza di turnover tra sedute. Per la prima analisi effettiva servono snapshot ufficiali su giornate diverse, preferibilmente consecutivi e con orari comparabili.
 
 Il radar candidati AZIONARIO e quello Asia/Nasdaq restano separati dal ranking delle holdings: i loro score non sono comparabili direttamente e non sono segnali di inclusione MSCI.
+
+
+---
+
+## Ricostruzione strategia IWMO — selezione, punteggio e ponderazione (5 dicembre 2026)
+
+### Sintesi esecutiva
+
+IWMO non applica una selezione discrezionale autonoma di BlackRock: il benchmark dichiarato è **MSCI World Momentum Index (Net)**. La regola pubblica di selezione e ponderazione è quindi quella MSCI. BlackRock dichiara per il fondo una replica **fisica ottimizzata**: il portafoglio effettivo può differire dalla composizione e dai pesi dell'indice. Di conseguenza, non si deve descrivere il peso osservato nell'ETF come una decisione discrezionale BlackRock né come una traduzione esatta del Momentum Score.
+
+### 1. Universo di partenza
+
+- L'universo eleggibile è costituito dai componenti dell'indice Parent MSCI World alla data di riferimento: azioni large e mid cap dei mercati sviluppati.
+- Non è l'intero universo mondiale, non include automaticamente ogni titolo quotato e non coincide con gli universi di ricerca AZIONARIO o Asia/Nasdaq.
+- Per ricostruire la selezione occorrono membership e pesi flottanti storici del Parent MSCI World, non soltanto le holdings IWMO.
+
+### 2. Come viene misurato il momentum
+
+Per le revisioni ordinarie MSCI usa prezzi locali e due orizzonti che escludono l'ultimo mese:
+
+- 6 mesi: prezzo a T-1 / prezzo a T-7 - 1, meno il tasso privo di rischio locale.
+- 12 mesi: prezzo a T-1 / prezzo a T-13 - 1, meno il tasso privo di rischio locale.
+- Ogni rendimento è diviso per la volatilità annualizzata della serie dei rendimenti settimanali locali su tre anni.
+- I due segnali risk-adjusted sono standardizzati separatamente in z-score, combinati 50% / 50%, e il composito viene nuovamente standardizzato.
+- Lo Z finale è winsorizzato a +/-3 e trasformato in Momentum Score: 1+Z se Z>0; 1/(1-Z) se Z<0.
+- Se manca il 12 mesi, MSCI consente di usare il solo 6 mesi. Se manca il 6 mesi, il titolo non riceve un Momentum Value e non è eleggibile.
+
+Il rank di selezione usa lo Z-score non winsorizzato; il Momentum Score winsorizzato è usato per ponderare. Non confondere le due grandezze.
+
+### 3. Come vengono scelti i titoli
+
+- MSCI ordina in modo decrescente i componenti del Parent per Z-score momentum non winsorizzato.
+- L'indice Momentum seleziona un numero obiettivo prefissato di titoli; il numero è determinato con le regole MSCI di copertura della capitalizzazione flottante e non è una semplice soglia di score scelta ad hoc.
+- A parità di Z-score, prevale il titolo con peso maggiore nel Parent.
+- I buffer riducono il turnover: con N titoli obiettivo, i nuovi candidati con rank entro il primo 50% di N hanno priorità; i componenti già presenti possono essere mantenuti nel corridoio fino a 1,5N; si completa poi il numero N con i migliori titoli rimanenti.
+- Le regole di corporate action e le modifiche del Parent fuori dalle review limitano ulteriormente le entrate/uscite tra una revisione e l'altra.
+
+### 4. Come vengono determinati i pesi teorici dell'indice
+
+La formula MSCI pubblicata è:
+
+`Peso grezzo_i = Momentum Score_i × Peso flottante_i nel Parent MSCI World`
+
+I pesi grezzi vengono normalizzati al 100% e sottoposti alle regole di cap per emittente applicabili all'indice specifico. Quindi il peso non dipende dal solo momentum: combina **forza del momentum e dimensione flottante relativa nel Parent**. Due titoli con Momentum Score simile possono avere pesi molto diversi se il loro peso nel Parent è diverso.
+
+Non applicare automaticamente un cap del 5% al MSCI World Momentum: nel rulebook aprile 2025 il 5% è esplicitato per alcuni indici broad regional/country (tra cui ACWI Momentum e USA Momentum), non come regola generale dimostrata per World Momentum. Il limite specifico va verificato sulla versione metodologica applicabile.
+
+### 5. Frequenza e mitigazione del turnover
+
+- BlackRock indica per IWMO una frequenza di ribilanciamento trimestrale.
+- MSCI ha reso trimestrale la revisione Momentum dall'Index Review di agosto 2025.
+- Dalla stessa review è stata introdotta l'implementazione parziale del turnover: variazioni di peso e aggiunte sono applicate a metà strada tra peso corrente e peso pro-forma, per ridurre il turnover.
+- Il rulebook aprile 2025 contiene ancora in alcuni passaggi riferimenti alla precedente cadenza semestrale: per frequenza e calendario operativo prevalgono l'annuncio MSCI del 25 luglio 2025 e la documentazione aggiornata applicabile.
+- Il rulebook descrive inoltre un possibile ribilanciamento condizionale ad hoc: il trigger è monitorato mensilmente sulla volatilità a tre mesi del Parent; se l'aumento mensile supera la soglia storica del 95° percentile, può scattare una revisione straordinaria. In tale revisione il punteggio usa il solo momentum a 6 mesi. Non va confuso con il normale review trimestrale.
+
+### 6. Perché i pesi del fondo possono differire da quelli MSCI
+
+BlackRock dichiara per IWMO:
+- benchmark: MSCI World Momentum Index (Net);
+- struttura: fisica;
+- metodologia di replica: ottimizzazione.
+
+Pertanto occorre mantenere distinti tre livelli:
+1. **Indice Parent:** peso flottante di ogni titolo nell'MSCI World.
+2. **Indice Momentum:** selezione MSCI e peso teorico derivato da Momentum Score × peso Parent, con normalizzazione, buffer, cap e turnover parziale.
+3. **ETF IWMO:** holdings e pesi effettivi implementati da BlackRock tramite replica ottimizzata, soggetti anche a liquidità, costi, tracking, operatività e caratteristiche del fondo.
+
+Il numero di holdings dell'ETF non deve essere forzato a coincidere con il numero di componenti pubblicato per l'indice alla stessa data: prima si verificano data, definizione di holding, righe non azionarie e campionamento ottimizzato.
+
+### 7. Protocollo empirico per capire la ponderazione osservata
+
+Per ogni review trimestrale, quando saranno disponibili dati autorizzati e sincronizzati:
+
+1. Ricostruire l'universo Parent alla data di selezione, con ISIN, prezzi locali, pesi flottanti e tassi risk-free.
+2. Calcolare 6m, 12m, volatilità triennale settimanale, z-score e Momentum Score secondo la versione metodologica vigente.
+3. Ricostruire ranking, numero N, buffer, peso pro-forma MSCI e applicazione del turnover parziale.
+4. Abbinare l'indice pro-forma e l'indice effettivo ai due snapshot ufficiali BlackRock più vicini alla review.
+5. Confrontare peso teorico MSCI e peso IWMO per ISIN; misurare copertura, tracking difference per titolo, errore assoluto e correlazione.
+6. Separare il drift da prezzo dalle variazioni di quantità e dalle operazioni stimate; trattare split, fusioni e conversioni come corporate action, non come trading automatico.
+7. Analizzare separatamente le differenze persistenti per titolo: possono riflettere ottimizzazione del fondo e non una diversa valutazione del momentum.
+
+### 8. Cosa possiamo e non possiamo concludere oggi
+
+**Documentato da fonti primarie**
+- La formula MSCI del momentum risk-adjusted, gli orizzonti 6/12 mesi, l'esclusione dell'ultimo mese, il risk-free locale, la volatilità settimanale triennale, la combinazione 50/50, la trasformazione dello score, il ranking, i buffer e la formula di ponderazione.
+- Il passaggio alla review trimestrale e l'implementazione parziale del turnover da agosto 2025.
+- BlackRock dichiara benchmark MSCI World Momentum Net, replica fisica e metodologia ottimizzata.
+
+**Inferenza da verificare sui dati**
+- Quanto del peso effettivo di ciascuna azione dipenda dal peso Parent, dal Momentum Score e dall'ottimizzazione.
+- Se gli scostamenti tra indice e ETF siano persistenti e quali vincoli operativi li spieghino.
+- Se un proxy indipendente possa anticipare entrate/uscite prima degli annunci MSCI.
+
+**Non dimostrabile con le sole holdings IWMO**
+- La graduatoria completa dei candidati esclusi.
+- Il Momentum Score ufficiale di ogni titolo del Parent.
+- I pesi pro-forma MSCI storici e il contributo separato di ogni vincolo.
+- La formula proprietaria di ottimizzazione del portafoglio BlackRock.
+
+### 9. Regole per il motore IWMO del repository
+
+- Chiamare il calcolo interno **Momentum proxy**, mai Momentum Score ufficiale MSCI.
+- Chiamare le metriche confrontate con le holdings **ETF holdings overlap**, mai accuratezza della selezione MSCI.
+- Non usare i titoli già detenuti come unico universo per validare il ranking: genera selezione ex post e survivorship bias.
+- Non usare il peso IWMO corrente come sostituto del peso Parent MSCI.
+- Non attribuire a BlackRock una decisione attiva quando il dato deriva dalla formula dell'indice o da una differenza di replica ottimizzata.
+- Conservare sempre versione della metodologia, data di osservazione, fonte, valuta, ISIN e stato di qualità dei dati.
+
+### Fonti primarie
+
+- MSCI, *MSCI Momentum Indexes Methodology*, aprile 2025: https://www.msci.com/indexes/documents/methodology/2_MSCI_Momentum_Indexes_Methodology_20250417.pdf
+- MSCI, conclusioni della consultazione su frequenza e turnover, 14 febbraio 2025: https://app2.msci.com/webapp/index_ann/DocGet?format=html&lang=en&pub_key=vXBeNkI7Sxg%3D
+- MSCI, aggiornamento della metodologia con efficacia da agosto 2025, 25 luglio 2025: https://app2.msci.com/webapp/index_ann/DocGet?pub_key=kiUSObVqj%2Fs%3D
+- MSCI, profilo MSCI World Momentum Index: https://www.msci.com/indexes/index/703755/msci-world-momentum-index
+- BlackRock, scheda ufficiale IWMO: https://www.blackrock.com/it/consulenti/products/270051/ishares-msci-world-momentum-factor-ucits-etf
+
