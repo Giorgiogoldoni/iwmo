@@ -1,5 +1,5 @@
 {
-  "downloaded_at": "2026-12-05T20:23:52.141945+00:00",
+  "downloaded_at": "2026-12-05T20:32:42.444222+00:00",
   "source_status": "official_blackrock_historical",
   "source_url": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=uk-ishares&locale=en_GB&portfolioId=251882&userType=individual&asOfDate=20260930&component=holdings",
   "as_of_date": "2026-09-30",
