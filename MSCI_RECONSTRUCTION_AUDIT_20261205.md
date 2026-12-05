@@ -189,7 +189,7 @@ Il recupero degli snapshot ufficiali BlackRock consente anche un confronto diret
 | Ticker unici | 352 | 349 |
 | Peso delle azioni sul NAV, secondo i valori di mercato | 99,74% | 99,64% |
 
-Matching per ticker: 253 titoli comuni, 96 presenti a settembre ma non a giugno, 99 presenti a giugno ma non a settembre. Questi numeri descrivono il portafoglio effettivo dell'ETF a replica ottimizzata: **non sono il turnover dell'indice MSCI**, né provano che tutte le entrate/uscite siano state decise nella revisione trimestrale.
+Matching per ticker ed exchange: 254 titoli comuni, 96 presenti a settembre ma non a giugno, 100 presenti a giugno ma non a settembre. La chiave exchange-specific evita di confondere simboli riutilizzati da società diverse (per esempio MRK, ROP, SAN e SU). Questi numeri descrivono il portafoglio effettivo dell'ETF a replica ottimizzata: **non sono il turnover dell'indice MSCI**, né provano che tutte le entrate/uscite siano state decise nella revisione trimestrale.
 
 Variazioni di peso più rilevanti fra i titoli comuni (punti percentuali del fondo):
 
