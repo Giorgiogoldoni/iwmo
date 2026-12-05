@@ -43,6 +43,6 @@ fetch('holdings/parent_universe.json?t='+Date.now()).then(r=>{if(!r.ok)throw Err
  ].map(x=>'<div class="kpi"><small>'+x[0]+'</small><b>'+x[1]+'</b></div>').join('');
  document.getElementById('limits').textContent='Limiti: '+j.limitations.join('; ')+'. Fonte universo: '+j.source_status+'.';
  render();
-}).catch(e=>{document.getElementById('rows').innerHTML='<tr><td colspan="12">Dati non ancora disponibili: '+e.message+'</td></tr>';document.getElementById('asof').textContent='In attesa del primo aggiornamento'});
+}).catch(e=>{document.getElementById('rows').innerHTML='<tr><td colspan="13">Dati non ancora disponibili: '+e.message+'</td></tr>';document.getElementById('asof').textContent='In attesa del primo aggiornamento'});
 ['q','scope','sort'].forEach(id=>document.getElementById(id).addEventListener(id==='q'?'input':'change',render));
 </script></body></html>
