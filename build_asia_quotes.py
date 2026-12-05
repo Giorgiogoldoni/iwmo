@@ -66,7 +66,7 @@ def main():
     (OUT/"asia_quotes.json").write_text(json.dumps(payload,ensure_ascii=False,indent=2),encoding="utf-8")
     fields=["market","region","name","local_code","yahoo_ticker","exchange","currency","index_reference","status","last_close","price_asof","history_sessions","history_start","history_years_approx","return_6m_pct","return_12m_pct","return_3y_pct","error"]
     with (OUT/"asia_quotes.csv").open("w",newline="",encoding="utf-8-sig") as f:
-        w=csv.DictWriter(f,fieldnames=fields); w.writeheader(); w.writerows(results)
+        w=csv.DictWriter(f,fieldnames=fields,extrasaction="ignore"); w.writeheader(); w.writerows(results)
     print(json.dumps({"summary":summary,"total":len(results)},ensure_ascii=False))
 
 if __name__=="__main__": main()
