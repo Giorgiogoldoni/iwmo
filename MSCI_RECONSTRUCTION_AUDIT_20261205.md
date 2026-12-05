@@ -167,7 +167,7 @@ L'audit del workbook è salvato in `holdings/iwmo_history_workbook_audit.json`; 
 
 **Conseguenza metodologica:** non sostituire le date mancanti con le cinque fotografie legacy e non usare il 31/12/2025 come se fosse il precedente portafoglio trimestrale del 30/06/2026. Il dato mancante è stato recuperato: IWMO 30/06/2026 contiene 354 azioni, con peso azionario 99,735% ricalcolato dal valore di mercato e 342 ISIN mappati; SWDA 30/06/2026 contiene 1.283 azioni, con pesi Parent normalizzati sul valore di mercato e 1.196 ISIN mappati. I pesi `Weight (%)` originari del CSV sono arrotondati all'intero e sono conservati separatamente, non usati per il modello.
 
-## 7.4 Avvio ricostruzione della revisione di settembre 2026
+## 7.4 Dati di input della ricostruzione settembre 2026
 
 Con gli snapshot ufficiali del 30/06/2026 e 30/09/2026 disponibili, è stato creato `review_sep2026.py` e il workflow GitHub Actions `IWMO September 2026 Review Reconstruction`. Il test usa:
 - IWMO al 30/09/2026 come portafoglio da spiegare;
@@ -175,11 +175,9 @@ Con gli snapshot ufficiali del 30/06/2026 e 30/09/2026 disponibili, è stato cre
 - SWDA storico al 30/09/2026 come proxy del Parent, recuperato dallo stesso endpoint BlackRock;
 - prezzi locali disponibili fino al mese precedente il review e tassi risk-free con finestra storica adeguata.
 
-Per il numero target di componenti è stato impostato **351**, valore riportato per la composizione dell'indice al 30/09/2026 da una fonte esterna che riprende la composizione del benchmark; non è stato trovato un factsheet primario MSCI completo per quella specifica data. Il numero va quindi considerato un parametro provvisorio e il confronto con l'indice ufficiale resta da verificare. IWMO aveva 354 righe azionarie nel proprio snapshot, differenza compatibile con scostamenti tra fondo e indice ma da non assumere automaticamente come replica perfetta.
+Per il numero target di componenti è stato usato **347**, valore della più vicina scheda ufficiale MSCI World Momentum disponibile (30/10/2026). Non è stato reperito il factsheet primario del 30/09: 347 resta quindi un proxy, non il numero certo di componenti a settembre. Una fonte terza riporta 351, valore mantenuto come controllo esterno. Il workflow è stato completato con matching corretto; le metriche sono riportate nella sezione 7.7. La ricostruzione resta proxy perché SWDA non coincide con i pesi float-adjusted ufficiali MSCI.
 
-Il workflow è in esecuzione; finché non termina con esito positivo e non viene verificato il JSON prodotto, non si riportano metriche di selezione o ponderazione per settembre. Questa sarà la prima prova storica con un vero portafoglio IWMO precedente disponibile, ma resta una ricostruzione proxy perché SWDA non coincide con i pesi float-adjusted ufficiali MSCI e il target count è provvisorio.
-
-## 7.4 Confronto effettivo IWMO: 30 giugno vs 30 settembre 2026
+## 7.5 Confronto effettivo IWMO: 30 giugno vs 30 settembre 2026
 
 Il recupero degli snapshot ufficiali BlackRock consente anche un confronto diretto del portafoglio del fondo (non dell'indice teorico):
 
@@ -206,7 +204,7 @@ Variazioni di peso più rilevanti fra i titoli comuni (punti percentuali del fon
 
 L'osservazione è interessante: il peso di MU è sceso di circa 1,81 punti, mentre AMD è salito di circa 1,27 punti. Per interpretare questi movimenti occorre separare rendimento del titolo, variazione della capitalizzazione flottante, ribilanciamento dell'indice e ottimizzazione/negoziazione del fondo. La sola differenza dei pesi non permette di attribuire tutto al momentum o al turnover MSCI.
 
-## 7.5 Controllo qualità del matching: collisioni ticker
+## 7.6 Controllo qualità del matching: collisioni ticker
 
 Il primo output della ricostruzione settembre è stato messo in quarantena prima di usarne le metriche. Il controllo ha trovato collisioni reali nei simboli globali: per esempio `MRK` identifica sia Merck & Co (NYSE) sia Merck (Xetra); `ROP` può identificare Roche (SIX) o Roper Technologies (NASDAQ); `SAN`, `SU`, `1928` e altri ticker sono anch'essi riutilizzati in mercati diversi. Il matching per solo ticker produceva associazioni errate e poteva anche assegnare prezzi Yahoo della società sbagliata.
 
@@ -214,7 +212,7 @@ La versione aggiornata di `review_sep2026.py` usa ISIN quando disponibili, arric
 
 Per il numero target, la ricostruzione usa provvisoriamente **347 componenti**, il valore della più vicina scheda ufficiale MSCI World Momentum disponibile (30 ottobre 2026; [factsheet MSCI](https://www.msci.com/documents/10199/904e031c-94e4-4dbc-a314-7c373446dffa#page=2)). Non è una conferma del numero esatto al 30 settembre: la scheda di settembre non è stata reperita. Il dato terzo di 351 componenti al 30 settembre resta un controllo esterno, non il parametro base.
 
-**Conseguenza:** le metriche della prima esecuzione di settembre (precisione, recall, peso catturato e turnover) non sono da utilizzare. È in corso una nuova ricostruzione con matching ISIN/exchange e prezzi senza fallback ambiguo. I risultati saranno considerati validi solo dopo il completamento di questo workflow.
+**Conseguenza:** le metriche della prima esecuzione di settembre (precisione, recall, peso catturato e turnover) sono state scartate. Il workflow aggiornato con matching ISIN/exchange e prezzi senza fallback ambiguo è terminato con successo; i risultati validati nei limiti del proxy sono riportati nella sezione 7.7.
 
 ## 8. Decisione operativa
 
