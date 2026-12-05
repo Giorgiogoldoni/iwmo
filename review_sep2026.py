@@ -380,7 +380,7 @@ def main():
     buffer_metrics=scenario_metrics(buffered,actual_by_id,actual_alias_index,"buffer_proforma_weight_pct")
     partial_metrics=scenario_metrics(buffered,actual_by_id,actual_alias_index,"buffer_partial50_weight_pct")
     prev_in_buffer=sum(1 for x in buffered if resolve_key(x,previous_alias_index) is not None)
-    prev_selected_pure=sum(1 for x in pure if security_key(x) in previous_by_id)
+    prev_selected_pure=sum(1 for x in pure if resolve_key(x,previous_alias_index) is not None)
     previous_deletions=len(previous_by_id)-prev_in_buffer
     valid_rate_rows=[x for x in rows if x.get("risk_free_status") is not None]
     rate_total=sum(float(x.get("parent_weight_pct") or 0) for x in valid_rate_rows)
@@ -396,7 +396,7 @@ def main():
       "covered_partial_weight_pct":rate_partial,"missing_weight_pct":rate_missing,
       "covered_pct_of_eligible_weight":(rate_ok+rate_partial)/rate_total*100 if rate_total else 0,
       "countries":rate_country,"series_metadata":rate_series_meta}
-    metrics={"as_of_date":AS_OF,"actual_holdings_date":actual_doc.get("downloaded_at"),
+    metrics={"as_of_date":AS_OF,"actual_holdings_as_of_date":actual_doc.get("as_of_date"),"actual_holdings_downloaded_at":actual_doc.get("downloaded_at"),
       "previous_holdings_date":"2026-06-30","parent_equities":len(rows),"momentum_valid":coverage["valid"],
       "positive_momentum_count":len(ranked),"target_constituents":target,"target_constituents_source":"351 constituents reported for 2026-09-30 index composition by Brokerexperte; external cross-check, not an MSCI primary factsheet","actual_iwmo_equities":len(actual_by_id),
       "actual_iwmo_equity_rows":len(actual_eq),"previous_iwmo_equities":len(previous_by_id),
