@@ -1,7 +1,7 @@
 {
-  "as_of": "2026-12-04T18:02:27.136367+00:00",
+  "as_of": "2026-12-05T08:58:22.164927+00:00",
   "source": "https://rebalix.com/api/etf/composizione?isin=IE00BP3QZ825&lang=en",
-  "previous_snapshot": "2026-12-03T11:40:12.007924+00:00",
+  "previous_snapshot": "2026-12-04T18:02:27.136367+00:00",
   "holding_count": 381,
   "composition_changed": false,
   "added": [],
