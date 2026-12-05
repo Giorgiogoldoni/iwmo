@@ -16,6 +16,7 @@ def main():
     if data is None or data.empty:
         raise RuntimeError("No URTH daily price data")
     close=data["Close"].dropna()
+    if isinstance(close,pd.DataFrame): close=close.iloc[:,0]
     close.index=pd.to_datetime(close.index).tz_localize(None)
     returns=close.pct_change().dropna()
     vol={}
