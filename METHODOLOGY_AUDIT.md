@@ -77,7 +77,7 @@ Il repository [Giorgiogoldoni/azionario](https://giorgiogoldoni.github.io/aziona
 - Il processo legge soltanto le sezioni azionarie EU, IT e US; esclude ETF, leva, ETP e liste tematiche.
 - I ticker vengono confrontati con le partecipazioni IWMO ufficiali usando ticker esatto, nome normalizzato e, in modo conservativo, ticker-base più similarità del nome.
 - Per i titoli non abbinati vengono calcolati rendimenti a 6 e 12 mesi con esclusione approssimata dell'ultimo mese e volatilità stimata su circa un anno di prezzi giornalieri campionati settimanalmente.
-- Il ranking separato usa Z-score cross-sectional dei due rendimenti aggiustati per volatilità, combinati 50/50 e trasformati in un punteggio leggibile.
+- Il ranking principale normalizza separatamente il gruppo Europa+USA; la watchlist italiana estesa ha una graduatoria autonoma, per non mescolare universi di ampiezza e liquidità molto diversi. In entrambi i gruppi si usano Z-score cross-sectional dei due rendimenti aggiustati per volatilità, combinati 50/50 e trasformati in un punteggio leggibile.
 - Output: `holdings/azionario_candidates.json`, `holdings/azionario_candidates.csv` e pagina `candidates.html`.
 
 Questo radar è intenzionalmente chiamato **Momentum proxy AZIONARIO**. Non è un Momentum Score MSCI: non dispone di membership storica Parent MSCI World, risk-free locale, volatilità settimanale a 3 anni, pesi Parent, buffer o regole complete di turnover. I titoli non presenti in IWMO non vanno interpretati come esclusioni MSCI. La copertura e la data di ogni storico sono esposte nel file di output.
