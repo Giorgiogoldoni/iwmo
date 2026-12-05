@@ -689,16 +689,16 @@ Il calcolo point-in-time è riuscito con Parent SWDA storico al 30 novembre 2026
 
 | Indicatore | Selezione pura | Buffer rank | Buffer rank + turnover 50% |
 |---|---:|---:|---:|
-| Titoli in comune con IWMO | 290 | 314 | 314 |
-| Precisione | 83,57% | 90,49% | 90,49% |
-| Copertura dei titoli IWMO | 82,86% | 89,71% | 89,71% |
-| Peso IWMO intercettato | 89,11% | 95,05% | 95,05% |
+| Titoli in comune con IWMO | 290 | 313 | 313 |
+| Precisione | 83,57% | 90,20% | 90,20% |
+| Copertura dei titoli IWMO | 82,86% | 89,43% | 89,43% |
+| Peso IWMO intercettato | 89,11% | 95,04% | 95,04% |
 | Correlazione pesi | 0,679 | 0,676 | 0,880 |
-| Errore assoluto medio | 0,139 pp | 0,137 pp | 0,059 pp |
+| Errore assoluto medio | 0,139 pp | 0,138 pp | 0,060 pp |
 | RMSE | 0,727 pp | 0,716 pp | 0,353 pp |
 | Top 10 comune | 7/10 | 7/10 | 8/10 |
 
-Il rank buffer recupera 24 titoli rispetto alla selezione pura. Dei 350 componenti azionari precedenti, 236 rientrano nella selezione buffer e 114 sono esclusi. La regola di turnover parziale migliora sensibilmente l'allineamento dei pesi: la correlazione sale a 0,880 e l'errore assoluto medio scende a 0,059 punti.
+Il rank buffer recupera 23 titoli rispetto alla selezione pura. Dei 350 componenti azionari precedenti, 236 rientrano nella selezione buffer e 114 sono esclusi. La seconda esecuzione, pubblicata nel repository, ha prodotto un match in meno rispetto al primo calcolo; uso qui i valori dell'output finale archiviato. La regola di turnover parziale migliora sensibilmente l'allineamento dei pesi: la correlazione sale a 0,880 e l'errore assoluto medio scende a 0,060 punti.
 
 Resta un errore evidente: Apple pesa circa 8,67% nel modello post-buffer contro 2,78% nel fondo effettivo. Il modello sovrastima quindi alcuni titoli a grande capitalizzazione e non replica ancora i pesi ufficiali. Possibili cause residue: peso SWDA invece di float-adjusted MSCI, assenza dei tassi risk-free locali, proxy ETF per il paniere e pesi precedenti, campionamento/ottimizzazione di iShares.
 
