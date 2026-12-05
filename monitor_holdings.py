@@ -285,35 +285,62 @@ def write_workbook(snapshot,snapshots,mom):
  return out
 
 def fetch_historical_blackrock_20251231():
- """Fetch the official iShares holdings snapshot for 2025-12-31."""
- url=("https://www.ishares.com/uk/individual/en/products/270051/"
-      "ishares-msci-world-momentum-factor-ucits-etf/1467271812596.ajax")
- params={"fileType":"json","tab":"all","asOfDate":"20251231"}
- r=requests.get(url,params=params,headers=HEADERS,timeout=60)
- r.raise_for_status()
- payload=r.json()
- items=payload.get("aaData",[])
- if len(items)<100:
-  raise RuntimeError(f"Historical iShares response has too few rows: {len(items)}")
- fields=["Issuer Ticker","Name","Sector","Asset Class","Market Value","Weight (%)",
-         "Notional Value","Nominal","CUSIP","ISIN","SEDOL","Price","Location",
-         "Exchange","Market Currency","FX Rate","Maturity"]
- rows=[]
- for item in items:
-  if len(item)<17: continue
-  row={}
-  for i,name in enumerate(fields):
-   value=item[i]
-   if isinstance(value,dict): value=value.get("raw",value.get("formatted",""))
-   row[name]=value
-  row["ticker"]=str(row.get("Issuer Ticker") or "").strip()
-  row["name"]=str(row.get("Name") or "").strip()
-  row["isin"]=str(row.get("ISIN") or "").strip()
-  try: row["weight_pct"]=float(str(row.get("Weight (%)") or "").replace(",",""))
-  except Exception: row["weight_pct"]=None
-  rows.append(row)
- if len(rows)<100: raise RuntimeError("Historical response could not be normalized")
- return rows,url,payload
+ """Fetch the official iShares holdings snapshot for 2025-12-31 using current and legacy endpoints."""
+ bases=[
+  "https://www.ishares.com/uk/professionals/en/products/270051/ishares-edge-msci-world-momentum-factor-ucits-etf",
+  "https://www.ishares.com/uk/professionals/en/products/270051/ishares-msci-world-momentum-factor-ucits-etf",
+  "https://www.ishares.com/uk/individual/en/products/270051/ishares-edge-msci-world-momentum-factor-ucits-etf",
+  "https://www.ishares.com/uk/individual/en/products/270051/ishares-msci-world-momentum-factor-ucits-etf",
+ ]
+ attempts=[]
+ for base in bases:
+  for endpoint in ("1467271812596.ajax","1506575576011.ajax"):
+   url=base+"/"+endpoint
+   for params in (
+    {"fileType":"json","tab":"all","asOfDate":"20251231"},
+    {"fileType":"csv","fileName":"IWMO_holdings","dataType":"fund","asOfDate":"20251231"},
+   ):
+    try:
+     r=requests.get(url,params=params,headers=HEADERS,timeout=45)
+     attempts.append((r.status_code,r.headers.get("content-type",""),r.url,r.text[:100].replace("\\n"," ")))
+     if r.status_code!=200 or len(r.content)<1000: continue
+     if params["fileType"]=="json":
+      try: payload=r.json()
+      except Exception: continue
+      items=payload.get("aaData",[])
+      if len(items)<100: continue
+      fields=["Issuer Ticker","Name","Sector","Asset Class","Market Value","Weight (%)",
+              "Notional Value","Nominal","CUSIP","ISIN","SEDOL","Price","Location",
+              "Exchange","Market Currency","FX Rate","Maturity"]
+      rows=[]
+      for item in items:
+       if len(item)<17: continue
+       row={}
+       for i,name in enumerate(fields):
+        value=item[i]
+        if isinstance(value,dict): value=value.get("raw",value.get("formatted",""))
+        row[name]=value
+       row.update(ticker=str(row.get("Issuer Ticker") or "").strip(),
+                  name=str(row.get("Name") or "").strip(),
+                  isin=str(row.get("ISIN") or "").strip())
+       try: row["weight_pct"]=float(str(row.get("Weight (%)") or "").replace(",",""))
+       except Exception: row["weight_pct"]=None
+       rows.append(row)
+      if len(rows)>=100: return rows,r.url,payload
+     else:
+      text=r.text
+      try: rows=parse(text)
+      except Exception: continue
+      # Accept only if the historical date is echoed by the downloaded file.
+      head=" ".join(text.splitlines()[:8]).lower()
+      if "2025" not in head and "31 dec" not in head and "31/dec" not in head:
+       print("Historical CSV response did not echo requested as-of date; refusing it:",r.url,head[:220])
+       continue
+      return rows,r.url,{"source":"historical_csv","header":head[:500]}
+    except Exception as e:
+     attempts.append(("error",str(e),url,""))
+ print("Historical endpoint diagnostics:",attempts[-12:])
+ raise RuntimeError("No verifiable official iShares holdings response for 2025-12-31")
 
 def main():
  raw,url=get_csv()
