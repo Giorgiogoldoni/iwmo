@@ -1,0 +1,56 @@
+<!DOCTYPE html><html lang="it"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IWMO — Revisione MSCI novembre 2026</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fff;color:#20242a;font:14px/1.45 Arial,sans-serif}
+header{background:#12161a;color:#fff;padding:18px 20px;border-bottom:4px solid #1769aa}h1{font-size:20px;margin:0 0 5px}header p{margin:0;color:#cbd5e1;font-size:12px}
+nav{display:flex;flex-wrap:wrap;gap:12px;padding:12px 20px;border-bottom:1px solid #e4e7ec}nav a{font-size:12px;color:#1769aa;text-decoration:none;font-weight:bold}
+main{max-width:1400px;margin:auto;padding:16px}.notice{background:#f4f8fc;border-left:4px solid #1769aa;padding:12px;margin:12px 0;color:#344054}
+h2{font-size:16px;margin:24px 0 10px}.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:9px}.kpi{border:1px solid #e4e7ec;border-radius:7px;padding:11px}.kpi small{display:block;color:#667085;font-size:10px;text-transform:uppercase}.kpi b{font-size:20px}
+.scenarios{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}.scenario{border:1px solid #e4e7ec;border-radius:8px;padding:12px}.scenario h3{font-size:14px;margin:0 0 8px}.scenario table{width:100%;font-size:12px}
+table{width:100%;border-collapse:collapse;font-size:12px}th,td{padding:7px 6px;border-bottom:1px solid #e4e7ec;text-align:left}th{background:#f8fafc;color:#475467;position:sticky;top:0}.num{text-align:right;font-variant-numeric:tabular-nums}.green{color:#16834a}.red{color:#b42318}
+.controls{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.controls input,.controls select{padding:9px;border:1px solid #d0d5dd;border-radius:6px;font-size:13px;background:#fff}
+.tablewrap{overflow:auto;max-height:680px;border:1px solid #e4e7ec;border-radius:7px}.tag{display:inline-block;background:#eef4fb;color:#175a91;border-radius:4px;padding:2px 5px;font-size:10px}
+.small{color:#667085;font-size:11px}.loading{padding:20px;color:#667085}
+@media(max-width:640px){main{padding:11px}.tablewrap{max-height:560px}table{font-size:11px}th,td{padding:6px 4px}}
+</style></head><body>
+<header><h1>IWMO — Ricostruzione revisione MSCI novembre 2026</h1><p>Parent SWDA storico · momentum al 30/11/2026 · holdings precedenti 30/09 · portafoglio successivo 05/12</p></header>
+<nav><a href="index.html">Dashboard</a><a href="holdings.html">Portafoglio e turnover storico</a><a href="parent.html">Parent proxy</a><a href="reviews.html">Revisioni MSCI</a><a href="METHODOLOGY_AUDIT.md">Audit metodologia</a></nav>
+<main><div id="status" class="loading">Caricamento della ricostruzione storica…</div>
+<div id="content" style="display:none">
+<div class="notice"><b>Test più vicino alla revisione reale:</b> il modello usa il paniere IWMO del 30 settembre come proxy dei componenti precedenti, calcola il momentum con prezzi fino al 30 ottobre e ricostruisce la selezione di novembre. Il target è 347 componenti, come pubblicato da MSCI al 30 novembre. Le holdings iShares sono un proxy dell'indice, non il file ufficiale MSCI.</div>
+<div class="kpis" id="kpis"></div>
+<h2>Confronto dei tre scenari</h2><div class="scenarios" id="scenarios"></div>
+<h2>Top 10: scenario con buffer e turnover 50%</h2><div class="tablewrap"><table id="top10"><thead><tr><th>Titolo</th><th class="num">Peso modello %</th><th class="num">Peso IWMO %</th><th class="num">Rank</th></tr></thead><tbody></tbody></table></div>
+<h2>Universo Parent e selezione</h2>
+<div class="controls"><input id="search" type="search" placeholder="Cerca ticker o società"><select id="filter"><option value="all">Tutti i titoli con momentum</option><option value="pure">Selezione pura</option><option value="buffer">Selezione con buffer</option><option value="previous">Presenti il 30 settembre</option><option value="actual">Presenti in IWMO il 5 dicembre</option><option value="new">Nuovi nella selezione buffer</option><option value="deleted">Precedenti esclusi</option></select><select id="sort"><option value="rank">Ordina per rank momentum</option><option value="parent">Ordina per peso Parent</option><option value="actual">Ordina per peso IWMO attuale</option><option value="partial">Ordina per peso modello post-buffer</option></select></div>
+<div class="small" id="count"></div>
+<div class="tablewrap"><table id="holdings"><thead><tr><th>Rank</th><th>Ticker</th><th>Società</th><th class="num">Parent %</th><th class="num">Score</th><th class="num">Precedente %</th><th class="num">Puro %</th><th class="num">Buffer %</th><th class="num">Buffer + 50% %</th><th class="num">IWMO attuale %</th><th>Stato</th></tr></thead><tbody></tbody></table></div>
+<h2>Limiti da tenere presenti</h2><ul class="small"><li>SWDA è un proxy del Parent MSCI World e i pesi storici sono normalizzati dai Market Value pubblicati.</li><li>I tassi risk-free locali previsti da MSCI non sono ancora sottratti.</li><li>Il paniere precedente e i pesi precedenti provengono dall'ETF IWMO, non dai componenti ufficiali dell'indice MSCI.</li><li>Il fondo può usare representative sampling e detenere strumenti non inclusi nell'indice.</li><li>Il cap 5% non viene applicato nel modello principale: la metodologia MSCI luglio 2025 non lo elenca esplicitamente per MSCI World Momentum.</li></ul>
+</div></main>
+<script>
+(async()=>{
+ const data=await fetch('holdings/review_nov2026.json').then(r=>{if(!r.ok)throw new Error('Dati storici non ancora pubblicati');return r.json()});
+ const m=data.metrics, p=m.pure_selection, b=m.rank_buffer_selection, t=m.rank_buffer_plus_partial_turnover_50;
+ const fmt=(v,d=2)=>v==null||!Number.isFinite(Number(v))?'—':Number(v).toFixed(d);
+ document.getElementById('status').style.display='none';document.getElementById('content').style.display='block';
+ const kpis=[['Parent equities',m.parent_equities],['Momentum valido',m.momentum_valid],['Score positivo',m.positive_momentum_count],['Target MSCI',m.target_constituents],['IWMO attuale',m.actual_iwmo_equities],['IWMO precedente',m.previous_iwmo_equities],['Componenti precedenti nel buffer',m.previous_constituents_retained_in_buffer],['Precedenti esclusi',m.previous_constituents_deleted_by_buffer]];
+ document.getElementById('kpis').innerHTML=kpis.map(x=>'<div class="kpi"><small>'+x[0]+'</small><b>'+x[1]+'</b></div>').join('');
+ const scen=[['Pura top 347',p],['Buffer rank',b],['Buffer rank + turnover 50%',t]];
+ document.getElementById('scenarios').innerHTML=scen.map(([name,x])=>'<div class="scenario"><h3>'+name+'</h3><table><tr><td>Selezionati</td><td class="num">'+x.selected_count+'</td></tr><tr><td>In comune con IWMO</td><td class="num">'+x.matched_count+'</td></tr><tr><td>Precisione</td><td class="num">'+fmt(x.precision_pct)+'%</td></tr><tr><td>Copertura titoli</td><td class="num">'+fmt(x.recall_pct)+'%</td></tr><tr><td>Peso IWMO intercettato</td><td class="num">'+fmt(x.actual_weight_captured_pct)+'%</td></tr><tr><td>Correlazione pesi</td><td class="num">'+fmt(x.weight_correlation_on_matches,3)+'</td></tr><tr><td>MAE</td><td class="num">'+fmt(x.weight_mae_pp,3)+' pp</td></tr><tr><td>RMSE</td><td class="num">'+fmt(x.weight_rmse_pp,3)+' pp</td></tr><tr><td>Top 10 comune</td><td class="num">'+x.top10_overlap+'/10</td></tr></table></div>').join('');
+ document.querySelector('#top10 tbody').innerHTML=t.model_top10.map(x=>'<tr><td><b>'+x.ticker+'</b> '+x.name+'</td><td class="num">'+fmt(x.weight_pct,3)+'</td><td class="num">'+fmt(x.actual_iwmo_weight_pct,3)+'</td><td class="num">'+x.rank+'</td></tr>').join('');
+ const rows=data.holdings.filter(x=>x.momentum_z!=null);
+ const search=document.getElementById('search'),filter=document.getElementById('filter'),sort=document.getElementById('sort');
+ function render(){
+  const q=search.value.toLowerCase(),f=filter.value,s=sort.value;
+  let a=rows.filter(x=>(!q||(x.ticker+' '+x.name).toLowerCase().includes(q)));
+  if(f==='pure')a=a.filter(x=>x.selected_pure);if(f==='buffer')a=a.filter(x=>x.selected_buffer);
+  if(f==='previous')a=a.filter(x=>x.in_previous_iwmo);if(f==='actual')a=a.filter(x=>x.in_actual_iwmo);
+  if(f==='new')a=a.filter(x=>x.selected_buffer&&!x.in_previous_iwmo);if(f==='deleted')a=a.filter(x=>x.in_previous_iwmo&&!x.selected_buffer);
+  const keys={rank:'proxy_rank',parent:'parent_weight_pct',actual:'actual_iwmo_weight_pct',partial:'buffer_partial50_weight_pct'};
+  a.sort((x,y)=>{const u=Number(x[keys[s]]??(s==='rank'?999999:-1)),v=Number(y[keys[s]]??(s==='rank'?999999:-1));return s==='rank'?u-v:v-u});
+  document.getElementById('count').textContent=a.length+' titoli mostrati su '+rows.length+' con momentum calcolabile';
+  document.querySelector('#holdings tbody').innerHTML=a.slice(0,600).map(x=>'<tr><td class="num">'+(x.proxy_rank||'—')+'</td><td><b>'+x.ticker+'</b></td><td>'+x.name+'</td><td class="num">'+fmt(x.parent_weight_pct,3)+'</td><td class="num">'+fmt(x.momentum_score_proxy,3)+'</td><td class="num">'+fmt(x.previous_iwmo_weight_pct,3)+'</td><td class="num">'+fmt(x.pure_proforma_weight_pct,3)+'</td><td class="num">'+fmt(x.buffer_proforma_weight_pct,3)+'</td><td class="num">'+fmt(x.buffer_partial50_weight_pct,3)+'</td><td class="num">'+fmt(x.actual_iwmo_weight_pct,3)+'</td><td>'+(x.selected_buffer?'<span class="tag">Buffer</span>':x.in_previous_iwmo?'<span class="tag">Uscita</span>':'—')+(x.in_actual_iwmo?' <span class="tag">IWMO</span>':'')+'</td></tr>').join('');
+ }
+ search.addEventListener('input',render);filter.addEventListener('change',render);sort.addEventListener('change',render);render();
+})().catch(e=>{document.getElementById('status').textContent='Ricostruzione non disponibile: '+e.message});
+</script></body></html>
