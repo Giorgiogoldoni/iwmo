@@ -689,18 +689,18 @@ Il calcolo point-in-time è riuscito con Parent SWDA storico al 30 novembre 2026
 
 | Indicatore | Selezione pura | Buffer rank | Buffer rank + turnover 50% |
 |---|---:|---:|---:|
-| Titoli in comune con IWMO | 290 | 313 | 313 |
-| Precisione | 83,57% | 90,20% | 90,20% |
-| Copertura dei titoli IWMO | 82,86% | 89,43% | 89,43% |
-| Peso IWMO intercettato | 89,11% | 95,04% | 95,04% |
-| Correlazione pesi | 0,679 | 0,676 | 0,880 |
-| Errore assoluto medio | 0,139 pp | 0,138 pp | 0,060 pp |
-| RMSE | 0,727 pp | 0,716 pp | 0,353 pp |
+| Titoli in comune con IWMO | 291 | 315 | 315 |
+| Precisione | 83,86% | 90,78% | 90,78% |
+| Copertura dei titoli IWMO | 83,14% | 90,00% | 90,00% |
+| Peso IWMO intercettato | 91,39% | 95,17% | 95,17% |
+| Correlazione pesi | 0,665 | 0,667 | 0,875 |
+| Errore assoluto medio | 0,145 pp | 0,140 pp | 0,063 pp |
+| RMSE | 0,750 pp | 0,726 pp | 0,358 pp |
 | Top 10 comune | 7/10 | 7/10 | 8/10 |
 
-Il rank buffer recupera 23 titoli rispetto alla selezione pura. Dei 350 componenti azionari precedenti, 236 rientrano nella selezione buffer e 114 sono esclusi. La seconda esecuzione, pubblicata nel repository, ha prodotto un match in meno rispetto al primo calcolo; uso qui i valori dell'output finale archiviato. La regola di turnover parziale migliora sensibilmente l'allineamento dei pesi: la correlazione sale a 0,880 e l'errore assoluto medio scende a 0,060 punti.
+Il rank buffer recupera 24 titoli rispetto alla selezione pura. Dei 350 componenti azionari precedenti, 238 rientrano nella selezione buffer e 112 sono esclusi. I valori riportati sono quelli dell'output finale archiviato con prezzi locali Close non rettificati. La regola di turnover parziale migliora sensibilmente l'allineamento dei pesi: la correlazione sale a 0,875 e l'errore assoluto medio scende a 0,063 punti.
 
-Resta un errore evidente: Apple pesa circa 8,67% nel modello post-buffer contro 2,78% nel fondo effettivo. Il modello sovrastima quindi alcuni titoli a grande capitalizzazione e non replica ancora i pesi ufficiali. Possibili cause residue: peso SWDA invece di float-adjusted MSCI, assenza dei tassi risk-free locali, proxy ETF per il paniere e pesi precedenti, campionamento/ottimizzazione di iShares.
+Resta un errore evidente: Apple pesa circa 8,67% nel modello post-buffer contro 2,78% nel fondo effettivo. Il modello sovrastima quindi alcuni titoli a grande capitalizzazione (Apple circa 8,78% contro 2,78% effettivo) e non replica ancora i pesi ufficiali. Possibili cause residue: peso SWDA invece di float-adjusted MSCI, assenza dei tassi risk-free locali, proxy ETF per il paniere e pesi precedenti, campionamento/ottimizzazione di iShares.
 
 Il risultato è la prova più forte finora a favore della metodologia combinata: il solo momentum non basta; il buffer di rank spiega la permanenza dei titoli e il turnover parziale del 50% spiega una parte importante della variazione dei pesi. Non è ancora una replica MSCI perché il Parent, il paniere precedente e i pesi precedenti non sono quelli ufficiali dell'indice.
 
