@@ -298,10 +298,46 @@ def main():
         if len(buffered)>=target: break
         if security_key(x) not in buffered_ids:
             buffered.append(x);buffered_ids.add(security_key(x))
+    def cap_issuer_weights(items, weights, cap=5.0):
+        """Apply a 5% cap by issuer and redistribute excess pro-rata."""
+        def issuer_key(item):
+            name=str(item.get("name") or item.get("Name") or item.get("ticker") or "").upper()
+            name=re.sub(r"\\bCLASS\\s+[A-Z0-9]+\\b"," ",name)
+            name=re.sub(r"\\bSERIES\\s+[A-Z0-9]+\\b"," ",name)
+            name=re.sub(r"\\b(ORDINARY SHARES|ORDINARY|SPONSORED ADR|ADR|ADS)\\b"," ",name)
+            return re.sub(r"\\s+"," ",re.sub(r"[^A-Z0-9]+"," ",name)).strip()
+        groups={}
+        for item in items:
+            key=issuer_key(item)
+            groups.setdefault(key,[]).append((item,max(0.0,float(weights.get(security_key(item),0.0)))))
+        totals={key:sum(value for _,value in members) for key,members in groups.items()}
+        allocated,active,remaining={},set(totals),100.0
+        while active:
+            denom=sum(totals[key] for key in active)
+            if denom<=0: break
+            scale=remaining/denom
+            over=[key for key in active if totals[key]*scale>cap+1e-10]
+            if not over:
+                for key in active: allocated[key]=totals[key]*scale
+                break
+            for key in over:
+                allocated[key]=cap
+                remaining-=cap
+                active.remove(key)
+        out={}
+        for key,members in groups.items():
+            total=totals[key]
+            issuer_weight=allocated.get(key,0.0)
+            for item,value in members:
+                out[security_key(item)]=issuer_weight*value/total if total else 0.0
+        return out
+
     def assign_proforma(selected, field):
         raw=[max(0,float(x["parent_weight_pct"]))*max(0,float(x.get("momentum_score_proxy") or 0)) for x in selected]
         denom=sum(raw)
-        for x,w in zip(selected,raw): x[field]=w/denom*100 if denom else 0.0
+        base={security_key(x):(w/denom*100 if denom else 0.0) for x,w in zip(selected,raw)}
+        capped=cap_issuer_weights(selected,base)
+        for x in selected: x[field]=capped.get(security_key(x),0.0)
     assign_proforma(pure,"pure_proforma_weight_pct")
     assign_proforma(buffered,"buffer_proforma_weight_pct")
     previous_total=sum(float(x.get("weight_pct") or 0) for x in previous_by_id.values())
@@ -309,13 +345,16 @@ def main():
                       for key,x in previous_by_id.items()}
     effective_raw={}
     for x in buffered:
-        key=security_key(x)
-        old_weight=previous_weights.get(key,0.0)
+        previous_key=resolve_key(x,previous_alias_index)
+        old_weight=previous_weights.get(previous_key,0.0) if previous_key else 0.0
         proforma=float(x.get("buffer_proforma_weight_pct") or 0)
-        effective_raw[key]=old_weight+(proforma-old_weight)*0.5
+        effective_raw[security_key(x)]=old_weight+(proforma-old_weight)*0.5
     effective_total=sum(effective_raw.values())
+    normalized_effective={key:(value/effective_total*100 if effective_total else 0.0)
+                          for key,value in effective_raw.items()}
+    capped_effective=cap_issuer_weights(buffered,normalized_effective)
     for x in buffered:
-        x["buffer_partial50_weight_pct"]=effective_raw[security_key(x)]/effective_total*100 if effective_total else 0.0
+        x["buffer_partial50_weight_pct"]=capped_effective.get(security_key(x),0.0)
     pure_ids={security_key(x) for x in pure}
     for x in rows:
         key=security_key(x)
@@ -369,13 +408,13 @@ def main():
       "source_url":source_url,"source_metadata":source_meta,"price_coverage":coverage,
       "risk_free_rate_coverage":risk_free_coverage,"conditional_rebalance_diagnostic":trigger_doc,
       "momentum_horizon":"6m_only" if use_6m_only else "50_50_6m_12m",
-      "method":"MSCI July 2025 structure: unadjusted local close-price returns excluding latest month, local risk-free return subtraction (6m/12m averages of annualized short-term rates converted to cumulative horizon returns), 3y weekly volatility ending T-1 month, z-score combination and score transformation; select top N by positive un-winsorized Momentum Z; rank buffer: top 50% prioritized, previous constituents within ranks 50%-150% of N retained, then fill by rank; weight = Parent market-cap proxy x Momentum Score; partial turnover: effective weight = previous weight + (pro-forma - previous weight)/2 for retained/additional securities; deletions are not buffered; normalize to 100%.",
+      "method":"MSCI July 2025 structure: unadjusted local close-price returns excluding latest month, local risk-free return subtraction (6m/12m averages of annualized short-term rates converted to cumulative horizon returns), 3y weekly volatility ending T-1 month, z-score combination and score transformation; select top N by positive un-winsorized Momentum Z; rank buffer: top 50% prioritized, previous constituents within ranks 50%-150% of N retained, then fill by rank; weight = Parent market-cap proxy x Momentum Score; apply 5% issuer cap with pro-rata redistribution; partial turnover: effective weight = previous weight + (pro-forma - previous weight)/2 for retained/additional securities; deletions are not buffered; normalize and reapply issuer cap.",
       "limitations":["Historical SWDA holdings and market values are a proxy, not official MSCI World Parent constituents/float-adjusted weights",
        "Security matching is by ISIN; Yahoo symbol mapping uses ISIN first and ticker/name only as fallback",
        "Risk-free series are exact for the US, UK, Canada and Eurozone; Japan, Switzerland, Australia and smaller markets use short-term-rate proxies or may have incomplete coverage. The average annualized rate is converted to cumulative 6m/12m returns as an approximation",
        "The previous constituent set and weights are IWMO ETF holdings from 2026-09-30, not the official MSCI index constituents/weights; representative sampling can differ",
        "The official 347 constituent count is used from MSCI 2026-11-30 data; the ETF has 351 equity holdings",
-       "Issuer cap is not imposed in the primary MSCI World model; the July 2025 methodology Appendix II names ACWI Momentum and USA Momentum for the 5% cap, not MSCI World",
+       "5% issuer cap is implemented as a working assumption based on the SEC product filing; issuer grouping is inferred from normalized company names and requires validation",
        "Yahoo Finance unadjusted Close prices may be missing or mismapped for some historical securities",
        "Conditional-rebalance trigger uses URTH as a proxy for MSCI World; November 2026 shows no trigger, but the official index series is not available in this model"],
       "metrics":metrics,"holdings":rows}
