@@ -23,13 +23,27 @@ def probe(row):
             return {**row, "status":"no_history", "history_sessions":0}
         close = float(hist["Close"].iloc[-1])
         asof = hist.index[-1].date().isoformat()
+        # MSCI-style momentum window: end one month before the latest close.
+        end_idx=len(hist)-22
+        end_price=float(hist["Close"].iloc[end_idx]) if end_idx>0 else None
+        r6=None; r12=None
+        if end_price is not None and end_idx>=126:
+            r6=round((end_price/float(hist["Close"].iloc[end_idx-126])-1)*100,2)
+        if end_price is not None and end_idx>=252:
+            r12=round((end_price/float(hist["Close"].iloc[end_idx-252])-1)*100,2)
+        weekly=hist["Close"].iloc[:end_idx+1].resample("W-FRI").last().dropna()
+        weekly_returns=weekly.pct_change().dropna().tail(156)
+        vol3y=round(float(weekly_returns.std(ddof=1)*(52**0.5)*100),2) if len(weekly_returns)>=130 else None
+        ra6=round(r6/vol3y,4) if r6 is not None and vol3y and vol3y>0 else None
+        ra12=round(r12/vol3y,4) if r12 is not None and vol3y and vol3y>0 else None
         return {**row, "status":"ok", "last_close":round(close, 6),
                 "price_currency":row["currency"], "price_asof":asof,
                 "history_sessions":int(len(hist)),
                 "history_start":hist.index[0].date().isoformat(),
                 "history_years_approx":round(len(hist)/252, 2),
-                "return_6m_pct":round((close/float(hist["Close"].iloc[-127])-1)*100,2) if len(hist)>=127 else None,
-                "return_12m_pct":round((close/float(hist["Close"].iloc[-253])-1)*100,2) if len(hist)>=253 else None,
+                "return_6m_pct":r6,"return_12m_pct":r12,
+                "volatility_3y_weekly_pct":vol3y,
+                "risk_adjusted_6m":ra6,"risk_adjusted_12m":ra12,
                 "return_3y_pct":round((close/float(hist["Close"].iloc[-757])-1)*100,2) if len(hist)>=757 else None}
     except Exception as exc:
         return {**row, "status":"error", "error":str(exc)[:240], "history_sessions":0}
@@ -170,6 +184,23 @@ def main():
             row["iwmo_match_name"]=hit.get("name") or hit.get("Name")
         else:
             row["iwmo_match"]="no"
+    # Cross-sectional proxy score, calculated separately within each market.
+    # This avoids presenting incomplete regional universes as one MSCI World ranking.
+    import numpy as np
+    for market in sorted({r["market"] for r in results}):
+        eligible=[r for r in results if r["market"]==market and r["status"]=="ok" and r.get("risk_adjusted_6m") is not None and r.get("risk_adjusted_12m") is not None]
+        if not eligible:
+            continue
+        a6=np.array([r["risk_adjusted_6m"] for r in eligible],dtype=float)
+        a12=np.array([r["risk_adjusted_12m"] for r in eligible],dtype=float)
+        z6=(a6-a6.mean())/(a6.std(ddof=0) or 1.0)
+        z12=(a12-a12.mean())/(a12.std(ddof=0) or 1.0)
+        combined=np.clip((z6+z12)/2,-3,3)
+        ranked=sorted(zip(eligible,combined),key=lambda x:x[1],reverse=True)
+        for rank,(row,score) in enumerate(ranked,1):
+            row["momentum_proxy_z"]=round(float(score),4)
+            row["momentum_proxy_rank"]=rank
+            row["momentum_proxy_universe_size"]=len(ranked)
     summary={}
     for r in results:
         k=r["market"]; summary.setdefault(k,{"universe":0,"quotes_ok":0,"errors":0,"no_history":0,"history_ge_3y":0})
@@ -183,12 +214,12 @@ def main():
              "source_policy":UNIVERSE["source_policy"],"membership_sources":source_status,
              "price_source":"Yahoo Finance via yfinance; daily adjusted close; 5-year request",
              "iwmo_snapshot_at":iwmo_snapshot,"iwmo_source":"BlackRock official IWMO holdings snapshot stored in holdings/latest.json",
-             "summary":summary,"total_symbols":len(results),
+             "summary":summary,"total_symbols":len(results),\n             "momentum_proxy_method":"6m and 12m local-currency returns ending T-1 month, divided by 3y weekly volatility; equal-weight z-scores, winsorized at +/-3; ranks are calculated separately within each market and are not official MSCI scores.",
              "us_nasdaq100":[r for r in results if r["region"]=="us_nasdaq100"],
              "developed_asia":[r for r in results if r["region"]=="developed_asia"],
              "emerging_china":[r for r in results if r["region"]=="emerging_china"]}
     (OUT/"asia_quotes.json").write_text(json.dumps(payload,ensure_ascii=False,indent=2),encoding="utf-8")
-    fields=["market","region","name","local_code","yahoo_ticker","exchange","currency","index_reference","membership_status","membership_source","iwmo_match","iwmo_weight_pct","iwmo_match_method","iwmo_match_name","status","last_close","price_asof","history_sessions","history_start","history_years_approx","return_6m_pct","return_12m_pct","return_3y_pct","error"]
+    fields=["market","region","name","local_code","yahoo_ticker","exchange","currency","index_reference","membership_status","membership_source","iwmo_match","iwmo_weight_pct","iwmo_match_method","iwmo_match_name","momentum_proxy_z","momentum_proxy_rank","momentum_proxy_universe_size","volatility_3y_weekly_pct","risk_adjusted_6m","risk_adjusted_12m","status","last_close","price_asof","history_sessions","history_start","history_years_approx","return_6m_pct","return_12m_pct","return_3y_pct","error"]
     with (OUT/"asia_quotes.csv").open("w",newline="",encoding="utf-8-sig") as f:
         w=csv.DictWriter(f,fieldnames=fields,extrasaction="ignore"); w.writeheader(); w.writerows(results)
     print(json.dumps({"summary":summary,"total":len(results),"membership_sources":source_status},ensure_ascii=False))
