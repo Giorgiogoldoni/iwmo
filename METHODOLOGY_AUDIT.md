@@ -534,23 +534,25 @@ Fonte metodologica: [MSCI Momentum Indexes Methodology, aprile 2025](https://www
 - Ordina i titoli e seleziona fino a 347 score positivi, coerentemente con il numero di componenti pubblicato da MSCI per MSCI World Momentum al 30 novembre 2026.
 - Calcola un peso provvisorio come peso SWDA per Momentum Score, normalizzato al 100%, e lo confronta con il peso effettivo IWMO tramite ISIN.
 
-### Limiti espliciti del primo modello
+### Limiti espliciti del modello attuale
 
-Non applica ancora:
-1. tassi risk-free locali;
-2. file e pesi ufficiali MSCI World Parent;
-3. aggregazione issuer-level e cap del 5%;
-4. buffer di selezione e mantenimento MSCI;
-5. turnover mitigation del 50%;
+Il modello applica:
+- pesi non capped e scenario alternativo con cap ipotetico del 5% per emittente;
+- una selezione pura top-347 e una variante con priorità ai primi 50% dei rank e mantenimento dei componenti IWMO correnti entro la fascia rank 150% del target.
+
+Restano da implementare o verificare:
+1. tassi risk-free locali per paese secondo l'Appendice IV MSCI;
+2. file e pesi float-adjusted ufficiali MSCI World Parent;
+3. conferma dell'applicabilità del cap 5% al MSCI World Momentum: l'Appendice II 2025 elenca esplicitamente ACWI Momentum e USA Momentum, non MSCI World;
+4. lista ufficiale dei componenti prima della revisione, necessaria per simulare il buffer senza usare la composizione IWMO corrente;
+5. turnover mitigation parziale del 50% sui pesi, distinta dal buffer di selezione;
 6. ottimizzazione e tracking del fondo IWMO.
 
-Il modello non va presentato come replica ufficiale o previsione certa delle prossime entrate. È un primo test controllato per verificare quanto la formula di selezione e ponderazione spieghi le partecipazioni effettive. Il numero 347 è il conteggio corrente dell'indice MSCI World Momentum, non una garanzia che la metodologia mantenga sempre quel numero.
+Il modello non va presentato come replica ufficiale o previsione certa delle prossime entrate. È un test di ricostruzione quantitativa. Il numero 347 è il conteggio corrente pubblicato per MSCI World Momentum al 30 novembre 2026, non una garanzia che la metodologia mantenga sempre quel numero.
 
 ### Validazione necessaria
 
-Il primo workflow ha scaricato 1.214 azioni SWDA con peso complessivo 99,757% e ha calcolato il momentum su 1.131 titoli. La selezione semplice ha intercettato 267 dei 350 titoli IWMO riconosciuti per ISIN e circa il 79,5% del peso IWMO. Questo è un confronto preliminare: non dimostra che la formula sia corretta, soprattutto perché il modello iniziale non aveva cap né buffer.
-
-Il workflow aggiornato applica il cap issuer 5% e calcola anche una variante buffer. I risultati aggiornati devono essere confrontati prima di trarre conclusioni.
+Il workflow ha scaricato 1.214 azioni SWDA con peso complessivo 99,757% e ha calcolato il momentum su 1.131 titoli. La selezione pura ha intercettato 267 dei 350 titoli IWMO riconosciuti per ISIN e il 79,11% del peso IWMO. La variante buffer proxy intercetta 308 titoli e l'88,28% del peso IWMO. I pesi sono disponibili sia senza cap sia con cap ipotetico del 5%.
 
 Il workflow deve inoltre dimostrare di riuscire a:
 - scaricare almeno 800 titoli SWDA e pesi coerenti;
