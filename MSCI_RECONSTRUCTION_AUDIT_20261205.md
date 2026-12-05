@@ -206,6 +206,14 @@ Variazioni di peso più rilevanti fra i titoli comuni (punti percentuali del fon
 
 L'osservazione è interessante: il peso di MU è sceso di circa 1,81 punti, mentre AMD è salito di circa 1,27 punti. Per interpretare questi movimenti occorre separare rendimento del titolo, variazione della capitalizzazione flottante, ribilanciamento dell'indice e ottimizzazione/negoziazione del fondo. La sola differenza dei pesi non permette di attribuire tutto al momentum o al turnover MSCI.
 
+## 7.5 Controllo qualità del matching: collisioni ticker
+
+Il primo output della ricostruzione settembre è stato messo in quarantena prima di usarne le metriche. Il controllo ha trovato collisioni reali nei simboli globali: per esempio `MRK` identifica sia Merck & Co (NYSE) sia Merck (Xetra); `ROP` può identificare Roche (SIX) o Roper Technologies (NASDAQ); `SAN`, `SU`, `1928` e altri ticker sono anch'essi riutilizzati in mercati diversi. Il matching per solo ticker produceva associazioni errate e poteva anche assegnare prezzi Yahoo della società sbagliata.
+
+La versione aggiornata di `review_sep2026.py` usa quindi, in ordine, ISIN, ticker+exchange e alias ticker/nome solo quando non ambigui. Per i prezzi, un ticker ambiguo non riceve più automaticamente il simbolo Yahoo generico: viene usato un mapping specifico o il titolo resta non coperto. I conteggi delle posizioni precedenti sono deduplicati per chiave di titolo e limitati ai titoli effettivamente presenti nel Parent SWDA storico.
+
+**Conseguenza:** le metriche della prima esecuzione di settembre (precisione, recall, peso catturato e turnover) non sono da utilizzare. Il workflow viene rieseguito con il matching corretto; fino alla sua conclusione non pubblichiamo nuovi valori di performance del modello. Questo controllo è necessario per non confondere società diverse che condividono lo stesso ticker.
+
 ## 8. Decisione operativa
 
 Nessuna modifica ai pesi IWMO o ai portafogli dell'utente. Il lavoro prosegue sulla ricostruzione storica review-by-review, usando le formule MSCI correnti e tenendo distinti:
