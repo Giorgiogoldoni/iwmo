@@ -1,5 +1,5 @@
 {
-  "downloaded_at": "2026-12-05T12:01:11.169530+00:00",
+  "downloaded_at": "2026-12-05T13:30:27.011549+00:00",
   "source_url": "https://www.ishares.com/varnish-api/blk-one01-product-data/product-data/api/v2/get-product-data?appSubType=ISHARES&appType=PRODUCT_PAGE&component=holdings.all&locale=en_GB&portfolioId=270051&targetSite=uk-ishares&userType=individual&excludeContent=true",
   "source_status": "official_blackrock",
   "ticker": "IWMO",
@@ -24,12 +24,12 @@
       "momentum_6m_pct": 19.34,
       "momentum_12m_pct": 239.21,
       "volatility_3y_weekly_pct": 67.79,
-      "risk_adjusted_6m": 0.28521332706497016,
-      "risk_adjusted_12m": 3.5286058866280925,
+      "risk_adjusted_6m": 0.2852134674945473,
+      "risk_adjusted_12m": 3.52860595497909,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.7631,
-      "momentum_proxy": 1.7631,
-      "momentum_rank": 34
+      "momentum_z": 0.7521,
+      "momentum_proxy": 1.7521,
+      "momentum_rank": 33
     },
     {
       "Issuer Ticker": "AMD",
@@ -52,9 +52,9 @@
       "risk_adjusted_6m": 0.27305250338443454,
       "risk_adjusted_12m": 1.5067066197405727,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.3889,
-      "momentum_proxy": 0.72,
-      "momentum_rank": 127
+      "momentum_z": -0.424,
+      "momentum_proxy": 0.7023,
+      "momentum_rank": 126
     },
     {
       "Issuer Ticker": "XOM",
@@ -74,12 +74,12 @@
       "momentum_6m_pct": 15.36,
       "momentum_12m_pct": 53.11,
       "volatility_3y_weekly_pct": 24.89,
-      "risk_adjusted_6m": 0.6168480030841225,
-      "risk_adjusted_12m": 2.133387575146269,
+      "risk_adjusted_6m": 0.6168474360568214,
+      "risk_adjusted_12m": 2.1333868640146547,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.2245,
-      "momentum_proxy": 1.2245,
-      "momentum_rank": 86
+      "momentum_z": 0.201,
+      "momentum_proxy": 1.201,
+      "momentum_rank": 85
     },
     {
       "Issuer Ticker": "JNJ",
@@ -99,11 +99,11 @@
       "momentum_6m_pct": 24.33,
       "momentum_12m_pct": 51.69,
       "volatility_3y_weekly_pct": 18.9,
-      "risk_adjusted_6m": 1.2872918330144667,
-      "risk_adjusted_12m": 2.734677530303232,
+      "risk_adjusted_6m": 1.2872916761426525,
+      "risk_adjusted_12m": 2.7346762329177325,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 1.0697,
-      "momentum_proxy": 2.0697,
+      "momentum_z": 1.0617,
+      "momentum_proxy": 2.0617,
       "momentum_rank": 21
     },
     {
@@ -124,12 +124,12 @@
       "momentum_6m_pct": 21.78,
       "momentum_12m_pct": 30.39,
       "volatility_3y_weekly_pct": 26.91,
-      "risk_adjusted_6m": 0.8093697060036575,
-      "risk_adjusted_12m": 1.129072438563313,
+      "risk_adjusted_6m": 0.8093694897373488,
+      "risk_adjusted_12m": 1.1290715848739157,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.1981,
-      "momentum_proxy": 0.8347,
-      "momentum_rank": 113
+      "momentum_z": -0.231,
+      "momentum_proxy": 0.8123,
+      "momentum_rank": 112
     },
     {
       "Issuer Ticker": "LLY",
@@ -149,12 +149,12 @@
       "momentum_6m_pct": 44.11,
       "momentum_12m_pct": 59.16,
       "volatility_3y_weekly_pct": 37.16,
-      "risk_adjusted_6m": 1.1871198281662216,
-      "risk_adjusted_12m": 1.592098347446064,
+      "risk_adjusted_6m": 1.1871198121131856,
+      "risk_adjusted_12m": 1.592098942739238,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.3484,
-      "momentum_proxy": 1.3484,
-      "momentum_rank": 63
+      "momentum_z": 0.3256,
+      "momentum_proxy": 1.3256,
+      "momentum_rank": 62
     },
     {
       "Issuer Ticker": "ASML",
@@ -174,12 +174,12 @@
       "momentum_6m_pct": -2.88,
       "momentum_12m_pct": 41.12,
       "volatility_3y_weekly_pct": 40.32,
-      "risk_adjusted_6m": -0.07148733626167156,
-      "risk_adjusted_12m": 1.0197102221365804,
+      "risk_adjusted_6m": -0.07148714671532999,
+      "risk_adjusted_12m": 1.0197098374615141,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.9239,
-      "momentum_proxy": 0.5198,
-      "momentum_rank": 154
+      "momentum_z": -0.969,
+      "momentum_proxy": 0.5079,
+      "momentum_rank": 153
     },
     {
       "Issuer Ticker": "CSCO",
@@ -199,12 +199,12 @@
       "momentum_6m_pct": 13.92,
       "momentum_12m_pct": 41.74,
       "volatility_3y_weekly_pct": 28.65,
-      "risk_adjusted_6m": 0.4860378332278018,
-      "risk_adjusted_12m": 1.4570316998787005,
+      "risk_adjusted_6m": 0.4860378628550034,
+      "risk_adjusted_12m": 1.4570317886943625,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.2564,
-      "momentum_proxy": 0.7959,
-      "momentum_rank": 118
+      "momentum_z": -0.2895,
+      "momentum_proxy": 0.7755,
+      "momentum_rank": 117
     },
     {
       "Issuer Ticker": "PANW",
@@ -227,8 +227,8 @@
       "risk_adjusted_6m": 1.8938964323775882,
       "risk_adjusted_12m": 1.2435737692469613,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.6842,
-      "momentum_proxy": 1.6842,
+      "momentum_z": 0.6659,
+      "momentum_proxy": 1.6659,
       "momentum_rank": 36
     },
     {
@@ -249,11 +249,11 @@
       "momentum_6m_pct": 34.15,
       "momentum_12m_pct": 87.63,
       "volatility_3y_weekly_pct": 28.87,
-      "risk_adjusted_6m": 1.1827230670045776,
-      "risk_adjusted_12m": 3.0353037544210952,
+      "risk_adjusted_6m": 1.1827227102073334,
+      "risk_adjusted_12m": 3.0353036504204525,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 1.1609,
-      "momentum_proxy": 2.1609,
+      "momentum_z": 1.1551,
+      "momentum_proxy": 2.1551,
       "momentum_rank": 17
     },
     {
@@ -274,11 +274,11 @@
       "momentum_6m_pct": 16.93,
       "momentum_12m_pct": 45.06,
       "volatility_3y_weekly_pct": 15.92,
-      "risk_adjusted_6m": 1.0630667727646739,
-      "risk_adjusted_12m": 2.8295871929716387,
+      "risk_adjusted_6m": 1.0630665406191984,
+      "risk_adjusted_12m": 2.8295865750651434,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.9544,
-      "momentum_proxy": 1.9544,
+      "momentum_z": 0.9447,
+      "momentum_proxy": 1.9447,
       "momentum_rank": 25
     },
     {
@@ -299,12 +299,12 @@
       "momentum_6m_pct": 19.28,
       "momentum_12m_pct": 46.4,
       "volatility_3y_weekly_pct": 23.67,
-      "risk_adjusted_6m": 0.8146621343279011,
-      "risk_adjusted_12m": 1.9604999680826598,
+      "risk_adjusted_6m": 0.8146619487616515,
+      "risk_adjusted_12m": 1.9605001637204174,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.2759,
-      "momentum_proxy": 1.2759,
-      "momentum_rank": 78
+      "momentum_z": 0.2528,
+      "momentum_proxy": 1.2528,
+      "momentum_rank": 76
     },
     {
       "Issuer Ticker": "ROP",
@@ -324,12 +324,12 @@
       "momentum_6m_pct": 41.24,
       "momentum_12m_pct": 10.8,
       "volatility_3y_weekly_pct": 23.13,
-      "risk_adjusted_6m": 1.7829886333142253,
-      "risk_adjusted_12m": 0.4668791440987708,
+      "risk_adjusted_6m": 1.782988893622828,
+      "risk_adjusted_12m": 0.4668788831686668,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.1615,
-      "momentum_proxy": 1.1615,
-      "momentum_rank": 88
+      "momentum_z": 0.1327,
+      "momentum_proxy": 1.1327,
+      "momentum_rank": 87
     },
     {
       "Issuer Ticker": "V",
@@ -349,11 +349,11 @@
       "momentum_6m_pct": 37.48,
       "momentum_12m_pct": 30.62,
       "volatility_3y_weekly_pct": 19.77,
-      "risk_adjusted_6m": 1.8962624356869546,
-      "risk_adjusted_12m": 1.5492085521360017,
+      "risk_adjusted_6m": 1.89626406321103,
+      "risk_adjusted_12m": 1.5492098817906785,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.8587,
-      "momentum_proxy": 1.8587,
+      "momentum_z": 0.8441,
+      "momentum_proxy": 1.8441,
       "momentum_rank": 27
     },
     {
@@ -374,11 +374,11 @@
       "momentum_6m_pct": 22.42,
       "momentum_12m_pct": 44.69,
       "volatility_3y_weekly_pct": 15.56,
-      "risk_adjusted_6m": 1.440753000742101,
-      "risk_adjusted_12m": 2.871878275662929,
+      "risk_adjusted_6m": 1.4407534012146883,
+      "risk_adjusted_12m": 2.8718743045784323,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 1.263,
-      "momentum_proxy": 2.263,
+      "momentum_z": 1.2584,
+      "momentum_proxy": 2.2584,
       "momentum_rank": 13
     },
     {
@@ -402,8 +402,8 @@
       "risk_adjusted_6m": 1.9738518345308973,
       "risk_adjusted_12m": 1.3909464979938924,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.8277,
-      "momentum_proxy": 1.8277,
+      "momentum_z": 0.8122,
+      "momentum_proxy": 1.8122,
       "momentum_rank": 28
     },
     {
@@ -424,12 +424,12 @@
       "momentum_6m_pct": -13.62,
       "momentum_12m_pct": 56.26,
       "volatility_3y_weekly_pct": 48.28,
-      "risk_adjusted_6m": -0.2820455986784061,
-      "risk_adjusted_12m": 1.16527669126475,
+      "risk_adjusted_6m": -0.2820456161568853,
+      "risk_adjusted_12m": 1.1652765542569077,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -1.0003,
-      "momentum_proxy": 0.4999,
-      "momentum_rank": 160
+      "momentum_z": -1.0463,
+      "momentum_proxy": 0.4887,
+      "momentum_rank": 159
     },
     {
       "Issuer Ticker": "TD",
@@ -449,11 +449,11 @@
       "momentum_6m_pct": 19.66,
       "momentum_12m_pct": 59.87,
       "volatility_3y_weekly_pct": 19.09,
-      "risk_adjusted_6m": 1.0299805882054924,
-      "risk_adjusted_12m": 3.1365731509403214,
+      "risk_adjusted_6m": 1.0299801205947907,
+      "risk_adjusted_12m": 3.1365717269375883,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 1.103,
-      "momentum_proxy": 2.103,
+      "momentum_z": 1.0965,
+      "momentum_proxy": 2.0965,
       "momentum_rank": 20
     },
     {
@@ -474,12 +474,12 @@
       "momentum_6m_pct": 18.9,
       "momentum_12m_pct": 42.02,
       "volatility_3y_weekly_pct": 21.09,
-      "risk_adjusted_6m": 0.8964180366549668,
-      "risk_adjusted_12m": 1.9925988907189396,
+      "risk_adjusted_6m": 0.8964178602131869,
+      "risk_adjusted_12m": 1.9925992206214318,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.3556,
-      "momentum_proxy": 1.3556,
-      "momentum_rank": 61
+      "momentum_z": 0.334,
+      "momentum_proxy": 1.334,
+      "momentum_rank": 60
     },
     {
       "Issuer Ticker": "NOVN",
@@ -515,11 +515,11 @@
       "momentum_6m_pct": 45.71,
       "momentum_12m_pct": 43.26,
       "volatility_3y_weekly_pct": 26.34,
-      "risk_adjusted_6m": 1.7352526850229124,
-      "risk_adjusted_12m": 1.6421999622525323,
+      "risk_adjusted_6m": 1.7352524819295472,
+      "risk_adjusted_12m": 1.6421997700500248,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.7899,
-      "momentum_proxy": 1.7899,
+      "momentum_z": 0.7744,
+      "momentum_proxy": 1.7744,
       "momentum_rank": 30
     },
     {
@@ -540,12 +540,12 @@
       "momentum_6m_pct": 8.7,
       "momentum_12m_pct": 97.12,
       "volatility_3y_weekly_pct": 36.15,
-      "risk_adjusted_6m": 0.24058398730128588,
-      "risk_adjusted_12m": 2.6866730384970032,
+      "risk_adjusted_6m": 0.24058392912762752,
+      "risk_adjusted_12m": 2.6866723888544346,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.2536,
-      "momentum_proxy": 1.2536,
-      "momentum_rank": 80
+      "momentum_z": 0.2321,
+      "momentum_proxy": 1.2321,
+      "momentum_rank": 79
     },
     {
       "Issuer Ticker": "MA",
@@ -565,11 +565,11 @@
       "momentum_6m_pct": 37.19,
       "momentum_12m_pct": 24.43,
       "volatility_3y_weekly_pct": 19.84,
-      "risk_adjusted_6m": 1.8743099256219806,
-      "risk_adjusted_12m": 1.231358491283938,
+      "risk_adjusted_6m": 1.874309534609169,
+      "risk_adjusted_12m": 1.2313589424248534,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.6625,
-      "momentum_proxy": 1.6625,
+      "momentum_z": 0.6439,
+      "momentum_proxy": 1.6439,
       "momentum_rank": 37
     },
     {
@@ -590,12 +590,12 @@
       "momentum_6m_pct": -29.06,
       "momentum_12m_pct": 111.01,
       "volatility_3y_weekly_pct": 56.91,
-      "risk_adjusted_6m": -0.5106354908446002,
-      "risk_adjusted_12m": 1.9508354312162304,
+      "risk_adjusted_6m": -0.510635523891139,
+      "risk_adjusted_12m": 1.95083598612777,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.7286,
-      "momentum_proxy": 0.5785,
-      "momentum_rank": 141
+      "momentum_z": -0.7681,
+      "momentum_proxy": 0.5656,
+      "momentum_rank": 140
     },
     {
       "Issuer Ticker": "8306",
@@ -631,12 +631,12 @@
       "momentum_6m_pct": 1.74,
       "momentum_12m_pct": 52.55,
       "volatility_3y_weekly_pct": 23.18,
-      "risk_adjusted_6m": 0.07507536931217137,
-      "risk_adjusted_12m": 2.267371993495979,
+      "risk_adjusted_6m": 0.07507536093520893,
+      "risk_adjusted_12m": 2.2673717405010194,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.1082,
-      "momentum_proxy": 0.9024,
-      "momentum_rank": 108
+      "momentum_z": -0.1367,
+      "momentum_proxy": 0.8797,
+      "momentum_rank": 107
     },
     {
       "Issuer Ticker": "WDC",
@@ -656,12 +656,12 @@
       "momentum_6m_pct": -32.94,
       "momentum_12m_pct": 105.31,
       "volatility_3y_weekly_pct": 62.32,
-      "risk_adjusted_6m": -0.5284781512824408,
-      "risk_adjusted_12m": 1.6897824613019563,
+      "risk_adjusted_6m": -0.5284780505994171,
+      "risk_adjusted_12m": 1.689781719199106,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.8896,
-      "momentum_proxy": 0.5292,
-      "momentum_rank": 153
+      "momentum_z": -0.9324,
+      "momentum_proxy": 0.5175,
+      "momentum_rank": 151
     },
     {
       "Issuer Ticker": "IBE",
@@ -719,12 +719,12 @@
       "momentum_6m_pct": -1.69,
       "momentum_12m_pct": 76.07,
       "volatility_3y_weekly_pct": 35.03,
-      "risk_adjusted_6m": -0.048323814958071934,
-      "risk_adjusted_12m": 2.1714722825037995,
+      "risk_adjusted_6m": -0.048323806597884184,
+      "risk_adjusted_12m": 2.17147157444178,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.2554,
-      "momentum_proxy": 0.7966,
-      "momentum_rank": 117
+      "momentum_z": -0.2866,
+      "momentum_proxy": 0.7773,
+      "momentum_rank": 116
     },
     {
       "Issuer Ticker": "VLO",
@@ -744,11 +744,11 @@
       "momentum_6m_pct": 55.69,
       "momentum_12m_pct": 117.42,
       "volatility_3y_weekly_pct": 37.08,
-      "risk_adjusted_6m": 1.5017674315573843,
-      "risk_adjusted_12m": 3.166504714207183,
+      "risk_adjusted_6m": 1.5017671775728245,
+      "risk_adjusted_12m": 3.1665047564260114,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 1.4755,
-      "momentum_proxy": 2.4755,
+      "momentum_z": 1.4752,
+      "momentum_proxy": 2.4752,
       "momentum_rank": 6
     },
     {
@@ -785,12 +785,12 @@
       "momentum_6m_pct": 16.8,
       "momentum_12m_pct": 59.49,
       "volatility_3y_weekly_pct": 30.19,
-      "risk_adjusted_6m": 0.5566303133009306,
-      "risk_adjusted_12m": 1.9706918071789765,
+      "risk_adjusted_6m": 0.5566302832850192,
+      "risk_adjusted_12m": 1.97069170091076,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.0871,
-      "momentum_proxy": 1.0871,
-      "momentum_rank": 90
+      "momentum_z": 0.061,
+      "momentum_proxy": 1.061,
+      "momentum_rank": 89
     },
     {
       "Issuer Ticker": "WELL",
@@ -810,12 +810,12 @@
       "momentum_6m_pct": 15.39,
       "momentum_12m_pct": 38.02,
       "volatility_3y_weekly_pct": 20.65,
-      "risk_adjusted_6m": 0.7450984200544458,
-      "risk_adjusted_12m": 1.8412783168178986,
+      "risk_adjusted_6m": 0.7450990141016871,
+      "risk_adjusted_12m": 1.8412793706695083,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.1561,
-      "momentum_proxy": 1.1561,
-      "momentum_rank": 89
+      "momentum_z": 0.1307,
+      "momentum_proxy": 1.1307,
+      "momentum_rank": 88
     },
     {
       "Issuer Ticker": "PM",
@@ -835,11 +835,11 @@
       "momentum_6m_pct": 25.99,
       "momentum_12m_pct": 51.28,
       "volatility_3y_weekly_pct": 24.01,
-      "risk_adjusted_6m": 1.0826782305851728,
-      "risk_adjusted_12m": 2.135903572539623,
+      "risk_adjusted_6m": 1.082677615137652,
+      "risk_adjusted_12m": 2.1359039888363007,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.5771,
-      "momentum_proxy": 1.5771,
+      "momentum_z": 0.5594,
+      "momentum_proxy": 1.5594,
       "momentum_rank": 41
     },
     {
@@ -860,12 +860,12 @@
       "momentum_6m_pct": -2.89,
       "momentum_12m_pct": 48.71,
       "volatility_3y_weekly_pct": 30.52,
-      "risk_adjusted_6m": -0.09484028009338535,
-      "risk_adjusted_12m": 1.595952007007566,
+      "risk_adjusted_6m": -0.09484028496230952,
+      "risk_adjusted_12m": 1.5959520889407834,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.6158,
-      "momentum_proxy": 0.6189,
-      "momentum_rank": 138
+      "momentum_z": -0.6543,
+      "momentum_proxy": 0.6045,
+      "momentum_rank": 137
     },
     {
       "Issuer Ticker": "AMGN",
@@ -885,11 +885,11 @@
       "momentum_6m_pct": 46.45,
       "momentum_12m_pct": 65.96,
       "volatility_3y_weekly_pct": 28.3,
-      "risk_adjusted_6m": 1.6414569929894887,
-      "risk_adjusted_12m": 2.3310659652693624,
+      "risk_adjusted_6m": 1.6414565634960696,
+      "risk_adjusted_12m": 2.3310660457914687,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 1.1086,
-      "momentum_proxy": 2.1086,
+      "momentum_z": 1.1001,
+      "momentum_proxy": 2.1001,
       "momentum_rank": 19
     },
     {
@@ -910,11 +910,11 @@
       "momentum_6m_pct": 56.4,
       "momentum_12m_pct": 135.02,
       "volatility_3y_weekly_pct": 66.55,
-      "risk_adjusted_6m": 0.8475432934678179,
-      "risk_adjusted_12m": 2.0288258511535444,
+      "risk_adjusted_6m": 0.8475430884295088,
+      "risk_adjusted_12m": 2.028825720907401,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.3393,
-      "momentum_proxy": 1.3393,
+      "momentum_z": 0.3174,
+      "momentum_proxy": 1.3174,
       "momentum_rank": 65
     },
     {
@@ -935,11 +935,11 @@
       "momentum_6m_pct": 60.82,
       "momentum_12m_pct": 103.91,
       "volatility_3y_weekly_pct": 37.38,
-      "risk_adjusted_6m": 1.6271583049530587,
-      "risk_adjusted_12m": 2.7801226929030687,
+      "risk_adjusted_6m": 1.627158221096207,
+      "risk_adjusted_12m": 2.7801225224403585,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 1.3516,
-      "momentum_proxy": 2.3516,
+      "momentum_z": 1.3483,
+      "momentum_proxy": 2.3483,
       "momentum_rank": 10
     },
     {
@@ -976,12 +976,12 @@
       "momentum_6m_pct": -7.13,
       "momentum_12m_pct": 77.13,
       "volatility_3y_weekly_pct": 63.76,
-      "risk_adjusted_6m": -0.11183426649788107,
-      "risk_adjusted_12m": 1.2096034152044415,
+      "risk_adjusted_6m": -0.11183427580248878,
+      "risk_adjusted_12m": 1.2096037507632147,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.847,
-      "momentum_proxy": 0.5414,
-      "momentum_rank": 148
+      "momentum_z": -0.8903,
+      "momentum_proxy": 0.529,
+      "momentum_rank": 147
     },
     {
       "Issuer Ticker": "285A",
@@ -1017,11 +1017,11 @@
       "momentum_6m_pct": 25.17,
       "momentum_12m_pct": 51.19,
       "volatility_3y_weekly_pct": 16.88,
-      "risk_adjusted_6m": 1.4910730930610556,
-      "risk_adjusted_12m": 3.0322613839291335,
+      "risk_adjusted_6m": 1.4910726192962267,
+      "risk_adjusted_12m": 3.0322598848343834,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 1.3916,
-      "momentum_proxy": 2.3916,
+      "momentum_z": 1.3895,
+      "momentum_proxy": 2.3895,
       "momentum_rank": 8
     },
     {
@@ -1042,11 +1042,11 @@
       "momentum_6m_pct": 53.1,
       "momentum_12m_pct": 93.82,
       "volatility_3y_weekly_pct": 34.51,
-      "risk_adjusted_6m": 1.538583332738931,
-      "risk_adjusted_12m": 2.7185008729863642,
+      "risk_adjusted_6m": 1.5385833788260606,
+      "risk_adjusted_12m": 2.718501597427865,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 1.25,
-      "momentum_proxy": 2.25,
+      "momentum_z": 1.2449,
+      "momentum_proxy": 2.2449,
       "momentum_rank": 14
     },
     {
@@ -1099,12 +1099,12 @@
       "momentum_6m_pct": 8.25,
       "momentum_12m_pct": 46.14,
       "volatility_3y_weekly_pct": 19.05,
-      "risk_adjusted_6m": 0.4331861597155685,
-      "risk_adjusted_12m": 2.422506965276988,
+      "risk_adjusted_6m": 0.4331860623965078,
+      "risk_adjusted_12m": 2.422506421039604,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.2495,
-      "momentum_proxy": 1.2495,
-      "momentum_rank": 82
+      "momentum_z": 0.2272,
+      "momentum_proxy": 1.2272,
+      "momentum_rank": 81
     },
     {
       "Issuer Ticker": "TMO",
@@ -1124,12 +1124,12 @@
       "momentum_6m_pct": 49.57,
       "momentum_12m_pct": 25.45,
       "volatility_3y_weekly_pct": 29.02,
-      "risk_adjusted_6m": 1.7082579705005658,
-      "risk_adjusted_12m": 0.8769743332821017,
+      "risk_adjusted_6m": 1.7082578261767105,
+      "risk_adjusted_12m": 0.8769742591900623,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.337,
-      "momentum_proxy": 1.337,
-      "momentum_rank": 67
+      "momentum_z": 0.3121,
+      "momentum_proxy": 1.3121,
+      "momentum_rank": 66
     },
     {
       "Issuer Ticker": "UNP",
@@ -1149,12 +1149,12 @@
       "momentum_6m_pct": 16.16,
       "momentum_12m_pct": 43.97,
       "volatility_3y_weekly_pct": 20.94,
-      "risk_adjusted_6m": 0.7714924938855149,
-      "risk_adjusted_12m": 2.099294095120439,
+      "risk_adjusted_6m": 0.7714923079682657,
+      "risk_adjusted_12m": 2.099292605745519,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.3218,
-      "momentum_proxy": 1.3218,
-      "momentum_rank": 71
+      "momentum_z": 0.2998,
+      "momentum_proxy": 1.2998,
+      "momentum_rank": 70
     },
     {
       "Issuer Ticker": "O39",
@@ -1190,12 +1190,12 @@
       "momentum_6m_pct": 5.18,
       "momentum_12m_pct": 7.9,
       "volatility_3y_weekly_pct": 26.17,
-      "risk_adjusted_6m": 0.19810834127122828,
-      "risk_adjusted_12m": 0.3020478226408246,
+      "risk_adjusted_6m": 0.19810842379643379,
+      "risk_adjusted_12m": 0.3020479484636874,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -1.1263,
-      "momentum_proxy": 0.4703,
-      "momentum_rank": 167
+      "momentum_z": -1.1766,
+      "momentum_proxy": 0.4594,
+      "momentum_rank": 166
     },
     {
       "Issuer Ticker": "8411",
@@ -1231,12 +1231,12 @@
       "momentum_6m_pct": 10.94,
       "momentum_12m_pct": 59.78,
       "volatility_3y_weekly_pct": 30.43,
-      "risk_adjusted_6m": 0.3594541417379436,
-      "risk_adjusted_12m": 1.964442195432402,
+      "risk_adjusted_6m": 0.35945414103340084,
+      "risk_adjusted_12m": 1.9644425139347412,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.065,
-      "momentum_proxy": 0.9389,
-      "momentum_rank": 100
+      "momentum_z": -0.0936,
+      "momentum_proxy": 0.9144,
+      "momentum_rank": 98
     },
     {
       "Issuer Ticker": "SU",
@@ -1252,16 +1252,7 @@
       "weight_pct": 0.48108,
       "ticker": "SU",
       "name": "SUNCOR ENERGY",
-      "isin": "CA8672241079",
-      "momentum_6m_pct": 13.47,
-      "momentum_12m_pct": 85.59,
-      "volatility_3y_weekly_pct": 30.26,
-      "risk_adjusted_6m": 0.445144050642652,
-      "risk_adjusted_12m": 2.82863345631817,
-      "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.488,
-      "momentum_proxy": 1.488,
-      "momentum_rank": 48
+      "isin": "CA8672241079"
     },
     {
       "Issuer Ticker": "GILD",
@@ -1281,11 +1272,11 @@
       "momentum_6m_pct": 29.58,
       "momentum_12m_pct": 46.49,
       "volatility_3y_weekly_pct": 24.79,
-      "risk_adjusted_6m": 1.1933861077209749,
-      "risk_adjusted_12m": 1.8757193221428226,
+      "risk_adjusted_6m": 1.1933868401439287,
+      "risk_adjusted_12m": 1.8757199207527517,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.5134,
-      "momentum_proxy": 1.5134,
+      "momentum_z": 0.494,
+      "momentum_proxy": 1.494,
       "momentum_rank": 47
     },
     {
@@ -1306,12 +1297,12 @@
       "momentum_6m_pct": 16.78,
       "momentum_12m_pct": 36.7,
       "volatility_3y_weekly_pct": 31.1,
-      "risk_adjusted_6m": 0.5395185112114483,
-      "risk_adjusted_12m": 1.1800821137203046,
+      "risk_adjusted_6m": 0.5395184256620764,
+      "risk_adjusted_12m": 1.1800819265992297,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.3727,
-      "momentum_proxy": 0.7285,
-      "momentum_rank": 124
+      "momentum_z": -0.4083,
+      "momentum_proxy": 0.7101,
+      "momentum_rank": 123
     },
     {
       "Issuer Ticker": "BNY",
@@ -1331,12 +1322,12 @@
       "momentum_6m_pct": 15.23,
       "momentum_12m_pct": 43.83,
       "volatility_3y_weekly_pct": 20.8,
-      "risk_adjusted_6m": 0.7321529106740742,
-      "risk_adjusted_12m": 2.1068119202509776,
+      "risk_adjusted_6m": 0.7321532106528974,
+      "risk_adjusted_12m": 2.1068104516620267,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.2964,
-      "momentum_proxy": 1.2964,
-      "momentum_rank": 73
+      "momentum_z": 0.274,
+      "momentum_proxy": 1.274,
+      "momentum_rank": 72
     },
     {
       "Issuer Ticker": "8035",
@@ -1372,12 +1363,12 @@
       "momentum_6m_pct": 16.09,
       "momentum_12m_pct": 45.34,
       "volatility_3y_weekly_pct": 19.75,
-      "risk_adjusted_6m": 0.8147522701260432,
-      "risk_adjusted_12m": 2.295761218753451,
+      "risk_adjusted_6m": 0.8147521998974383,
+      "risk_adjusted_12m": 2.295761020867402,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.4655,
-      "momentum_proxy": 1.4655,
-      "momentum_rank": 50
+      "momentum_z": 0.4464,
+      "momentum_proxy": 1.4464,
+      "momentum_rank": 49
     },
     {
       "Issuer Ticker": "CSX",
@@ -1397,12 +1388,12 @@
       "momentum_6m_pct": 14.81,
       "momentum_12m_pct": 47.14,
       "volatility_3y_weekly_pct": 20.51,
-      "risk_adjusted_6m": 0.7220068520146148,
-      "risk_adjusted_12m": 2.2982683635950045,
+      "risk_adjusted_6m": 0.7220067811418881,
+      "risk_adjusted_12m": 2.2982696894469483,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.397,
-      "momentum_proxy": 1.397,
-      "momentum_rank": 56
+      "momentum_z": 0.3768,
+      "momentum_proxy": 1.3768,
+      "momentum_rank": 55
     },
     {
       "Issuer Ticker": "FTNT",
@@ -1425,9 +1416,9 @@
       "risk_adjusted_6m": 0.9015552422489111,
       "risk_adjusted_12m": 0.9836764175881401,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.2108,
-      "momentum_proxy": 0.8259,
-      "momentum_rank": 114
+      "momentum_z": -0.2443,
+      "momentum_proxy": 0.8037,
+      "momentum_rank": 113
     },
     {
       "Issuer Ticker": "BP.",
@@ -1463,12 +1454,12 @@
       "momentum_6m_pct": 15.9,
       "momentum_12m_pct": 45.69,
       "volatility_3y_weekly_pct": 27.86,
-      "risk_adjusted_6m": 0.5706249477643212,
-      "risk_adjusted_12m": 1.639882141603561,
+      "risk_adjusted_6m": 0.5706247795693731,
+      "risk_adjusted_12m": 1.6398816582389748,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.0893,
-      "momentum_proxy": 0.918,
-      "momentum_rank": 104
+      "momentum_z": -0.1192,
+      "momentum_proxy": 0.8935,
+      "momentum_rank": 103
     },
     {
       "Issuer Ticker": "LITE",
@@ -1491,9 +1482,9 @@
       "risk_adjusted_6m": -0.4683896430583484,
       "risk_adjusted_12m": 2.9813090982183077,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.1143,
-      "momentum_proxy": 0.8974,
-      "momentum_rank": 109
+      "momentum_z": -0.141,
+      "momentum_proxy": 0.8764,
+      "momentum_rank": 108
     },
     {
       "Issuer Ticker": "4502",
@@ -1529,11 +1520,11 @@
       "momentum_6m_pct": 65.83,
       "momentum_12m_pct": 108.14,
       "volatility_3y_weekly_pct": 49.99,
-      "risk_adjusted_6m": 1.3169009649772325,
-      "risk_adjusted_12m": 2.16309295000157,
+      "risk_adjusted_6m": 1.3169009964915022,
+      "risk_adjusted_12m": 2.163093001765747,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.769,
-      "momentum_proxy": 1.769,
+      "momentum_z": 0.7545,
+      "momentum_proxy": 1.7545,
       "momentum_rank": 32
     },
     {
@@ -1554,11 +1545,11 @@
       "momentum_6m_pct": 18.8,
       "momentum_12m_pct": 62.34,
       "volatility_3y_weekly_pct": 24.94,
-      "risk_adjusted_6m": 0.7539883328961368,
-      "risk_adjusted_12m": 2.499938627266066,
+      "risk_adjusted_6m": 0.7539878492320637,
+      "risk_adjusted_12m": 2.4999383738167724,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.5351,
-      "momentum_proxy": 1.5351,
+      "momentum_z": 0.5176,
+      "momentum_proxy": 1.5176,
       "momentum_rank": 44
     },
     {
@@ -1595,11 +1586,11 @@
       "momentum_6m_pct": 36.73,
       "momentum_12m_pct": 55.24,
       "volatility_3y_weekly_pct": 20.91,
-      "risk_adjusted_6m": 1.7569286026114037,
-      "risk_adjusted_12m": 2.6420915642615697,
+      "risk_adjusted_6m": 1.7569291675295204,
+      "risk_adjusted_12m": 2.642092413792614,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 1.3714,
-      "momentum_proxy": 2.3714,
+      "momentum_z": 1.3681,
+      "momentum_proxy": 2.3681,
       "momentum_rank": 9
     },
     {
@@ -1620,12 +1611,12 @@
       "momentum_6m_pct": 15.22,
       "momentum_12m_pct": 86.03,
       "volatility_3y_weekly_pct": 33.81,
-      "risk_adjusted_6m": 0.4503047241402546,
-      "risk_adjusted_12m": 2.544523847745904,
+      "risk_adjusted_6m": 0.4503050425053588,
+      "risk_adjusted_12m": 2.5445244586689624,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.3313,
-      "momentum_proxy": 1.3313,
-      "momentum_rank": 69
+      "momentum_z": 0.3107,
+      "momentum_proxy": 1.3107,
+      "momentum_rank": 67
     },
     {
       "Issuer Ticker": "TGT",
@@ -1645,11 +1636,11 @@
       "momentum_6m_pct": 27.43,
       "momentum_12m_pct": 85.57,
       "volatility_3y_weekly_pct": 28.88,
-      "risk_adjusted_6m": 0.9500261015803644,
-      "risk_adjusted_12m": 2.9634130014779156,
+      "risk_adjusted_6m": 0.9500262829467433,
+      "risk_adjusted_12m": 2.963413567213409,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.9448,
-      "momentum_proxy": 1.9448,
+      "momentum_z": 0.9353,
+      "momentum_proxy": 1.9353,
       "momentum_rank": 26
     },
     {
@@ -1695,12 +1686,12 @@
       "momentum_6m_pct": 10.73,
       "momentum_12m_pct": 43.64,
       "volatility_3y_weekly_pct": 28.47,
-      "risk_adjusted_6m": 0.3770942330284393,
-      "risk_adjusted_12m": 1.532974524057392,
+      "risk_adjusted_6m": 0.37709415157017717,
+      "risk_adjusted_12m": 1.5329738168963565,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.2956,
-      "momentum_proxy": 0.7718,
-      "momentum_rank": 120
+      "momentum_z": -0.3291,
+      "momentum_proxy": 0.7524,
+      "momentum_rank": 119
     },
     {
       "Issuer Ticker": "9983",
@@ -1784,12 +1775,12 @@
       "momentum_6m_pct": -1.28,
       "momentum_12m_pct": 25.24,
       "volatility_3y_weekly_pct": 29.13,
-      "risk_adjusted_6m": -0.04381370546891024,
-      "risk_adjusted_12m": 0.8666490621588108,
+      "risk_adjusted_6m": -0.04381370094343703,
+      "risk_adjusted_12m": 0.8666489726435079,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.9895,
-      "momentum_proxy": 0.5026,
-      "momentum_rank": 158
+      "momentum_z": -1.0361,
+      "momentum_proxy": 0.4911,
+      "momentum_rank": 157
     },
     {
       "Issuer Ticker": "ROST",
@@ -1809,12 +1800,12 @@
       "momentum_6m_pct": 7.77,
       "momentum_12m_pct": 53.71,
       "volatility_3y_weekly_pct": 24.98,
-      "risk_adjusted_6m": 0.31104511040272553,
-      "risk_adjusted_12m": 2.1500447007678907,
+      "risk_adjusted_6m": 0.3110451002154273,
+      "risk_adjusted_12m": 2.1500452176146383,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.0034,
-      "momentum_proxy": 1.0034,
-      "momentum_rank": 94
+      "momentum_z": -0.0236,
+      "momentum_proxy": 0.9769,
+      "momentum_rank": 93
     },
     {
       "Issuer Ticker": "NA",
@@ -1837,9 +1828,9 @@
       "risk_adjusted_6m": -0.11929168574622102,
       "risk_adjusted_12m": -0.3347601367522582,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -1.7255,
-      "momentum_proxy": 0.3669,
-      "momentum_rank": 178
+      "momentum_z": -1.7873,
+      "momentum_proxy": 0.3588,
+      "momentum_rank": 176
     },
     {
       "Issuer Ticker": "ENI",
@@ -1875,12 +1866,12 @@
       "momentum_6m_pct": 14.91,
       "momentum_12m_pct": 48.12,
       "volatility_3y_weekly_pct": 27.91,
-      "risk_adjusted_6m": 0.5343867165847185,
-      "risk_adjusted_12m": 1.7242515845164057,
+      "risk_adjusted_6m": 0.5343869603624051,
+      "risk_adjusted_12m": 1.724250638973087,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.0689,
-      "momentum_proxy": 0.9355,
-      "momentum_rank": 102
+      "momentum_z": -0.0982,
+      "momentum_proxy": 0.9106,
+      "momentum_rank": 101
     },
     {
       "Issuer Ticker": "FDX",
@@ -1900,12 +1891,12 @@
       "momentum_6m_pct": 9.21,
       "momentum_12m_pct": 64.32,
       "volatility_3y_weekly_pct": 30.71,
-      "risk_adjusted_6m": 0.29996432749905094,
-      "risk_adjusted_12m": 2.094868139421915,
+      "risk_adjusted_6m": 0.2999646933843153,
+      "risk_adjusted_12m": 2.094868181435167,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.0362,
-      "momentum_proxy": 0.9651,
-      "momentum_rank": 97
+      "momentum_z": -0.0639,
+      "momentum_proxy": 0.9399,
+      "momentum_rank": 96
     },
     {
       "Issuer Ticker": "USD",
@@ -1921,16 +1912,7 @@
       "weight_pct": 0.26337,
       "ticker": "USD",
       "name": "USD CASH",
-      "isin": "",
-      "momentum_6m_pct": -26.15,
-      "momentum_12m_pct": 6.47,
-      "volatility_3y_weekly_pct": 80.5,
-      "risk_adjusted_6m": -0.3248828867191206,
-      "risk_adjusted_12m": 0.08038218876625089,
-      "momentum_data_date": "2026-11-04",
-      "momentum_z": -1.6458,
-      "momentum_proxy": 0.378,
-      "momentum_rank": 177
+      "isin": ""
     },
     {
       "Issuer Ticker": "NUE",
@@ -1950,12 +1932,12 @@
       "momentum_6m_pct": 14.94,
       "momentum_12m_pct": 82.99,
       "volatility_3y_weekly_pct": 33.68,
-      "risk_adjusted_6m": 0.4435274117458421,
-      "risk_adjusted_12m": 2.4642019400594486,
+      "risk_adjusted_6m": 0.44352755182657816,
+      "risk_adjusted_12m": 2.4642032846232804,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.2808,
-      "momentum_proxy": 1.2808,
-      "momentum_rank": 75
+      "momentum_z": 0.2592,
+      "momentum_proxy": 1.2592,
+      "momentum_rank": 74
     },
     {
       "Issuer Ticker": "NET",
@@ -1978,9 +1960,9 @@
       "risk_adjusted_6m": 0.1257054255927156,
       "risk_adjusted_12m": 0.12930908500872831,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -1.2785,
-      "momentum_proxy": 0.4389,
-      "momentum_rank": 170
+      "momentum_z": -1.3318,
+      "momentum_proxy": 0.4289,
+      "momentum_rank": 169
     },
     {
       "Issuer Ticker": "ADP",
@@ -2000,11 +1982,11 @@
       "momentum_6m_pct": 48.55,
       "momentum_12m_pct": 21.46,
       "volatility_3y_weekly_pct": 21.85,
-      "risk_adjusted_6m": 2.221740093407125,
-      "risk_adjusted_12m": 0.9818415592790338,
+      "risk_adjusted_6m": 2.221740012361553,
+      "risk_adjusted_12m": 0.9818418627982336,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.7834,
-      "momentum_proxy": 1.7834,
+      "momentum_z": 0.766,
+      "momentum_proxy": 1.766,
       "momentum_rank": 31
     },
     {
@@ -2060,8 +2042,8 @@
       "risk_adjusted_6m": 0.9258977524773099,
       "risk_adjusted_12m": 0.9421179777796437,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.2159,
-      "momentum_proxy": 0.8224,
+      "momentum_z": -0.2497,
+      "momentum_proxy": 0.8002,
       "momentum_rank": 115
     },
     {
@@ -2114,12 +2096,12 @@
       "momentum_6m_pct": -8.41,
       "momentum_12m_pct": -1.32,
       "volatility_3y_weekly_pct": 44.06,
-      "risk_adjusted_6m": -0.19096144797109132,
-      "risk_adjusted_12m": -0.029850036502475055,
+      "risk_adjusted_6m": -0.19096144854237562,
+      "risk_adjusted_12m": -0.029850036591775056,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -1.6072,
-      "momentum_proxy": 0.3836,
-      "momentum_rank": 175
+      "momentum_z": -1.6662,
+      "momentum_proxy": 0.3751,
+      "momentum_rank": 174
     },
     {
       "Issuer Ticker": "2914",
@@ -2158,9 +2140,9 @@
       "risk_adjusted_6m": 1.8978776334034606,
       "risk_adjusted_12m": 0.08538083683397749,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.0325,
-      "momentum_proxy": 1.0325,
-      "momentum_rank": 92
+      "momentum_z": 0.0006,
+      "momentum_proxy": 1.0006,
+      "momentum_rank": 91
     },
     {
       "Issuer Ticker": "CB",
@@ -2180,12 +2162,12 @@
       "momentum_6m_pct": 16.95,
       "momentum_12m_pct": 35.7,
       "volatility_3y_weekly_pct": 17.78,
-      "risk_adjusted_6m": 0.9535322182332787,
-      "risk_adjusted_12m": 2.007931058383917,
+      "risk_adjusted_6m": 0.9535320758758409,
+      "risk_adjusted_12m": 2.0079299138632516,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.4074,
-      "momentum_proxy": 1.4074,
-      "momentum_rank": 54
+      "momentum_z": 0.3866,
+      "momentum_proxy": 1.3866,
+      "momentum_rank": 53
     },
     {
       "Issuer Ticker": "DDOG",
@@ -2208,8 +2190,8 @@
       "risk_adjusted_6m": 0.5428414498387103,
       "risk_adjusted_12m": 0.2848759779746435,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.8762,
-      "momentum_proxy": 0.533,
+      "momentum_z": -0.9224,
+      "momentum_proxy": 0.5202,
       "momentum_rank": 149
     },
     {
@@ -2246,11 +2228,11 @@
       "momentum_6m_pct": 17.1,
       "momentum_12m_pct": 43.16,
       "volatility_3y_weekly_pct": 20.96,
-      "risk_adjusted_6m": 0.8156267478490451,
-      "risk_adjusted_12m": 2.058806019725675,
+      "risk_adjusted_6m": 0.815626818560903,
+      "risk_adjusted_12m": 2.0588061982166317,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.3322,
-      "momentum_proxy": 1.3322,
+      "momentum_z": 0.3103,
+      "momentum_proxy": 1.3103,
       "momentum_rank": 68
     },
     {
@@ -2271,12 +2253,12 @@
       "momentum_6m_pct": 17.19,
       "momentum_12m_pct": 25.1,
       "volatility_3y_weekly_pct": 27.98,
-      "risk_adjusted_6m": 0.6141401016612081,
-      "risk_adjusted_12m": 0.8969726310753597,
+      "risk_adjusted_6m": 0.6141402427985846,
+      "risk_adjusted_12m": 0.8969721789155181,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.4764,
-      "momentum_proxy": 0.6773,
-      "momentum_rank": 132
+      "momentum_z": -0.5145,
+      "momentum_proxy": 0.6603,
+      "momentum_rank": 131
     },
     {
       "Issuer Ticker": "POW",
@@ -2315,9 +2297,9 @@
       "risk_adjusted_6m": -0.5572514000894137,
       "risk_adjusted_12m": 1.3536129025315058,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -1.1013,
-      "momentum_proxy": 0.4759,
-      "momentum_rank": 166
+      "momentum_z": -1.1484,
+      "momentum_proxy": 0.4655,
+      "momentum_rank": 165
     },
     {
       "Issuer Ticker": "GM",
@@ -2337,12 +2319,12 @@
       "momentum_6m_pct": 17.94,
       "momentum_12m_pct": 36.66,
       "volatility_3y_weekly_pct": 31.93,
-      "risk_adjusted_6m": 0.5620600251020932,
-      "risk_adjusted_12m": 1.1482101210406919,
+      "risk_adjusted_6m": 0.5620599561727824,
+      "risk_adjusted_12m": 1.1482094963180483,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.3737,
-      "momentum_proxy": 0.728,
-      "momentum_rank": 125
+      "momentum_z": -0.4095,
+      "momentum_proxy": 0.7095,
+      "momentum_rank": 124
     },
     {
       "Issuer Ticker": "TEVA",
@@ -2365,9 +2347,9 @@
       "risk_adjusted_6m": 0.36751338670424666,
       "risk_adjusted_12m": 2.5195331109164885,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.2548,
-      "momentum_proxy": 1.2548,
-      "momentum_rank": 79
+      "momentum_z": 0.2329,
+      "momentum_proxy": 1.2329,
+      "momentum_rank": 78
     },
     {
       "Issuer Ticker": "CP",
@@ -2387,12 +2369,12 @@
       "momentum_6m_pct": 10.28,
       "momentum_12m_pct": 34.4,
       "volatility_3y_weekly_pct": 20.21,
-      "risk_adjusted_6m": 0.5088574928867851,
-      "risk_adjusted_12m": 1.7021537355715937,
+      "risk_adjusted_6m": 0.5088572066936842,
+      "risk_adjusted_12m": 1.702154405100913,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.1007,
-      "momentum_proxy": 0.9085,
-      "momentum_rank": 105
+      "momentum_z": -0.1305,
+      "momentum_proxy": 0.8845,
+      "momentum_rank": 104
     },
     {
       "Issuer Ticker": "RVMD",
@@ -2415,8 +2397,8 @@
       "risk_adjusted_6m": 0.5429179031648725,
       "risk_adjusted_12m": 3.9903239932164927,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 1.2184,
-      "momentum_proxy": 2.2184,
+      "momentum_z": 1.216,
+      "momentum_proxy": 2.216,
       "momentum_rank": 15
     },
     {
@@ -2437,12 +2419,12 @@
       "momentum_6m_pct": 70.22,
       "momentum_12m_pct": 51.07,
       "volatility_3y_weekly_pct": 44.49,
-      "risk_adjusted_6m": 1.5780745647893277,
-      "risk_adjusted_12m": 1.1477040675097678,
+      "risk_adjusted_6m": 1.5780746112387887,
+      "risk_adjusted_12m": 1.1477041012915905,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.3919,
-      "momentum_proxy": 1.3919,
-      "momentum_rank": 57
+      "momentum_z": 0.3686,
+      "momentum_proxy": 1.3686,
+      "momentum_rank": 56
     },
     {
       "Issuer Ticker": "TRP",
@@ -2462,12 +2444,12 @@
       "momentum_6m_pct": -2.5,
       "momentum_12m_pct": 28.84,
       "volatility_3y_weekly_pct": 19.87,
-      "risk_adjusted_6m": -0.1257454048865962,
-      "risk_adjusted_12m": 1.4514371449526027,
+      "risk_adjusted_6m": -0.12574546624947658,
+      "risk_adjusted_12m": 1.4514383622272078,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.7207,
-      "momentum_proxy": 0.5811,
-      "momentum_rank": 140
+      "momentum_z": -0.7614,
+      "momentum_proxy": 0.5677,
+      "momentum_rank": 139
     },
     {
       "Issuer Ticker": "ALL",
@@ -2487,12 +2469,12 @@
       "momentum_6m_pct": 24.63,
       "momentum_12m_pct": 43.41,
       "volatility_3y_weekly_pct": 22.62,
-      "risk_adjusted_6m": 1.0891545809925611,
-      "risk_adjusted_12m": 1.9191332643607906,
+      "risk_adjusted_6m": 1.0891551154305663,
+      "risk_adjusted_12m": 1.9191335170355286,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.4594,
-      "momentum_proxy": 1.4594,
-      "momentum_rank": 52
+      "momentum_z": 0.4392,
+      "momentum_proxy": 1.4392,
+      "momentum_rank": 51
     },
     {
       "Issuer Ticker": "RPRX",
@@ -2512,11 +2494,11 @@
       "momentum_6m_pct": 34.33,
       "momentum_12m_pct": 84.64,
       "volatility_3y_weekly_pct": 21.31,
-      "risk_adjusted_6m": 1.6109883552719273,
-      "risk_adjusted_12m": 3.9718278667354574,
+      "risk_adjusted_6m": 1.6109882481622908,
+      "risk_adjusted_12m": 3.9718285090604897,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 2.013,
-      "momentum_proxy": 3.013,
+      "momentum_z": 2.0236,
+      "momentum_proxy": 3.0236,
       "momentum_rank": 3
     },
     {
@@ -2537,12 +2519,12 @@
       "momentum_6m_pct": -1.16,
       "momentum_12m_pct": 69.39,
       "volatility_3y_weekly_pct": 36.21,
-      "risk_adjusted_6m": -0.031903762003093084,
-      "risk_adjusted_12m": 1.9165128754633425,
+      "risk_adjusted_6m": -0.031903759591609356,
+      "risk_adjusted_12m": 1.9165127306014411,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.3871,
-      "momentum_proxy": 0.7209,
-      "momentum_rank": 126
+      "momentum_z": -0.4211,
+      "momentum_proxy": 0.7037,
+      "momentum_rank": 125
     },
     {
       "Issuer Ticker": "8591",
@@ -2581,9 +2563,9 @@
       "risk_adjusted_6m": 1.0993106993494786,
       "risk_adjusted_12m": 1.947942886998681,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.4833,
-      "momentum_proxy": 1.4833,
-      "momentum_rank": 49
+      "momentum_z": 0.4637,
+      "momentum_proxy": 1.4637,
+      "momentum_rank": 48
     },
     {
       "Issuer Ticker": "SDZ",
@@ -2641,12 +2623,12 @@
       "momentum_6m_pct": 27.82,
       "momentum_12m_pct": 55.4,
       "volatility_3y_weekly_pct": 23.65,
-      "risk_adjusted_6m": 1.1762304913706492,
-      "risk_adjusted_12m": 2.3424594469643716,
+      "risk_adjusted_6m": 1.1762302043827768,
+      "risk_adjusted_12m": 2.342458875428897,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.7643,
-      "momentum_proxy": 1.7643,
-      "momentum_rank": 33
+      "momentum_z": 0.7503,
+      "momentum_proxy": 1.7503,
+      "momentum_rank": 34
     },
     {
       "Issuer Ticker": "REGN",
@@ -2666,12 +2648,12 @@
       "momentum_6m_pct": 29.42,
       "momentum_12m_pct": 45.65,
       "volatility_3y_weekly_pct": 33.85,
-      "risk_adjusted_6m": 0.8690659008328283,
-      "risk_adjusted_12m": 1.3487422362397612,
+      "risk_adjusted_6m": 0.869065929318089,
+      "risk_adjusted_12m": 1.348742691912486,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.0289,
-      "momentum_proxy": 0.9719,
-      "momentum_rank": 96
+      "momentum_z": -0.0585,
+      "momentum_proxy": 0.9447,
+      "momentum_rank": 95
     },
     {
       "Issuer Ticker": "OKTA",
@@ -2694,8 +2676,8 @@
       "risk_adjusted_6m": 2.570323518078898,
       "risk_adjusted_12m": 1.9230175711657675,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 1.5781,
-      "momentum_proxy": 2.5781,
+      "momentum_z": 1.5762,
+      "momentum_proxy": 2.5762,
       "momentum_rank": 5
     },
     {
@@ -2716,12 +2698,12 @@
       "momentum_6m_pct": 15.84,
       "momentum_12m_pct": 52.13,
       "volatility_3y_weekly_pct": 23.78,
-      "risk_adjusted_6m": 0.6660232703530059,
-      "risk_adjusted_12m": 2.191996866443392,
+      "risk_adjusted_6m": 0.6660232804238747,
+      "risk_adjusted_12m": 2.191997327735185,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.2947,
-      "momentum_proxy": 1.2947,
-      "momentum_rank": 74
+      "momentum_z": 0.2725,
+      "momentum_proxy": 1.2725,
+      "momentum_rank": 73
     },
     {
       "Issuer Ticker": "BIIB",
@@ -2744,8 +2726,8 @@
       "risk_adjusted_6m": 1.0910824869835203,
       "risk_adjusted_12m": 2.2190089639777844,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.6304,
-      "momentum_proxy": 1.6304,
+      "momentum_z": 0.6138,
+      "momentum_proxy": 1.6138,
       "momentum_rank": 39
     },
     {
@@ -2766,12 +2748,12 @@
       "momentum_6m_pct": -10.59,
       "momentum_12m_pct": 8.92,
       "volatility_3y_weekly_pct": 39.19,
-      "risk_adjusted_6m": -0.2703097543724203,
-      "risk_adjusted_12m": 0.2275233235218602,
+      "risk_adjusted_6m": -0.27030976111426847,
+      "risk_adjusted_12m": 0.22752349654037937,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -1.5215,
-      "momentum_proxy": 0.3966,
-      "momentum_rank": 174
+      "momentum_z": -1.5785,
+      "momentum_proxy": 0.3878,
+      "momentum_rank": 173
     },
     {
       "Issuer Ticker": "DHL",
@@ -2871,12 +2853,12 @@
       "momentum_6m_pct": 9.3,
       "momentum_12m_pct": 44.62,
       "volatility_3y_weekly_pct": 26.2,
-      "risk_adjusted_6m": 0.3548475023285288,
-      "risk_adjusted_12m": 1.7031812345089692,
+      "risk_adjusted_6m": 0.3548475081343667,
+      "risk_adjusted_12m": 1.703181675808217,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.2162,
-      "momentum_proxy": 0.8222,
-      "momentum_rank": 116
+      "momentum_z": -0.2479,
+      "momentum_proxy": 0.8013,
+      "momentum_rank": 114
     },
     {
       "Issuer Ticker": "GALD",
@@ -2912,12 +2894,12 @@
       "momentum_6m_pct": 13.61,
       "momentum_12m_pct": 35.33,
       "volatility_3y_weekly_pct": 21.16,
-      "risk_adjusted_6m": 0.6433070817555938,
-      "risk_adjusted_12m": 1.6695331136023204,
+      "risk_adjusted_6m": 0.643307474911682,
+      "risk_adjusted_12m": 1.6695330768036416,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.0178,
-      "momentum_proxy": 0.9826,
-      "momentum_rank": 95
+      "momentum_z": -0.0464,
+      "momentum_proxy": 0.9557,
+      "momentum_rank": 94
     },
     {
       "Issuer Ticker": "NTAP",
@@ -2937,11 +2919,11 @@
       "momentum_6m_pct": 68.84,
       "momentum_12m_pct": 62.95,
       "volatility_3y_weekly_pct": 40.9,
-      "risk_adjusted_6m": 1.6832381791173605,
-      "risk_adjusted_12m": 1.5392157991797613,
+      "risk_adjusted_6m": 1.6832385868537603,
+      "risk_adjusted_12m": 1.5392167047273366,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.6925,
-      "momentum_proxy": 1.6925,
+      "momentum_z": 0.6751,
+      "momentum_proxy": 1.6751,
       "momentum_rank": 35
     },
     {
@@ -2962,12 +2944,12 @@
       "momentum_6m_pct": -4.03,
       "momentum_12m_pct": 37.86,
       "volatility_3y_weekly_pct": 36.1,
-      "risk_adjusted_6m": -0.11165205793219715,
-      "risk_adjusted_12m": 1.0485847827318033,
+      "risk_adjusted_6m": -0.11165206695472145,
+      "risk_adjusted_12m": 1.0485844123313925,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.9378,
-      "momentum_proxy": 0.516,
-      "momentum_rank": 155
+      "momentum_z": -0.9831,
+      "momentum_proxy": 0.5043,
+      "momentum_rank": 154
     },
     {
       "Issuer Ticker": "8750",
@@ -3003,12 +2985,12 @@
       "momentum_6m_pct": 4.97,
       "momentum_12m_pct": 42.89,
       "volatility_3y_weekly_pct": 31.45,
-      "risk_adjusted_6m": 0.1579993486314417,
-      "risk_adjusted_12m": 1.3637603340912763,
+      "risk_adjusted_6m": 0.15799932103736164,
+      "risk_adjusted_12m": 1.3637596639443252,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.5564,
-      "momentum_proxy": 0.6425,
-      "momentum_rank": 136
+      "momentum_z": -0.5946,
+      "momentum_proxy": 0.6271,
+      "momentum_rank": 135
     },
     {
       "Issuer Ticker": "SLF",
@@ -3028,12 +3010,12 @@
       "momentum_6m_pct": 14.22,
       "momentum_12m_pct": 38.26,
       "volatility_3y_weekly_pct": 19.03,
-      "risk_adjusted_6m": 0.7470658176704751,
-      "risk_adjusted_12m": 2.010472150871456,
+      "risk_adjusted_6m": 0.747066088948361,
+      "risk_adjusted_12m": 2.0104728809231083,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.2532,
-      "momentum_proxy": 1.2532,
-      "momentum_rank": 81
+      "momentum_z": 0.2299,
+      "momentum_proxy": 1.2299,
+      "momentum_rank": 80
     },
     {
       "Issuer Ticker": "NTRA",
@@ -3056,8 +3038,8 @@
       "risk_adjusted_6m": 1.7528409749147245,
       "risk_adjusted_12m": 2.084182764990402,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 1.053,
-      "momentum_proxy": 2.053,
+      "momentum_z": 1.043,
+      "momentum_proxy": 2.043,
       "momentum_rank": 22
     },
     {
@@ -3126,12 +3108,12 @@
       "momentum_6m_pct": 17.22,
       "momentum_12m_pct": 45.61,
       "volatility_3y_weekly_pct": 20.96,
-      "risk_adjusted_6m": 0.8215140598660352,
-      "risk_adjusted_12m": 2.1759567640011217,
+      "risk_adjusted_6m": 0.821513891864833,
+      "risk_adjusted_12m": 2.1759577267904957,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.4028,
-      "momentum_proxy": 1.4028,
-      "momentum_rank": 55
+      "momentum_z": 0.3824,
+      "momentum_proxy": 1.3824,
+      "momentum_rank": 54
     },
     {
       "Issuer Ticker": "4503",
@@ -3167,12 +3149,12 @@
       "momentum_6m_pct": 14.8,
       "momentum_12m_pct": 87.25,
       "volatility_3y_weekly_pct": 34.59,
-      "risk_adjusted_6m": 0.42776801002151654,
-      "risk_adjusted_12m": 2.5220986945493244,
+      "risk_adjusted_6m": 0.4277679952697279,
+      "risk_adjusted_12m": 2.5220986075735197,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.3017,
-      "momentum_proxy": 1.3017,
-      "momentum_rank": 72
+      "momentum_z": 0.2805,
+      "momentum_proxy": 1.2805,
+      "momentum_rank": 71
     },
     {
       "Issuer Ticker": "8309",
@@ -3208,12 +3190,12 @@
       "momentum_6m_pct": -1.7,
       "momentum_12m_pct": 38.11,
       "volatility_3y_weekly_pct": 33.18,
-      "risk_adjusted_6m": -0.051134981229973,
-      "risk_adjusted_12m": 1.148730230302904,
+      "risk_adjusted_6m": -0.05113497098039509,
+      "risk_adjusted_12m": 1.1487302549490812,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.8356,
-      "momentum_proxy": 0.5448,
-      "momentum_rank": 147
+      "momentum_z": -0.8789,
+      "momentum_proxy": 0.5322,
+      "momentum_rank": 146
     },
     {
       "Issuer Ticker": "6971",
@@ -3252,8 +3234,8 @@
       "risk_adjusted_6m": 2.465393718965734,
       "risk_adjusted_12m": 2.322856472856686,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 1.725,
-      "momentum_proxy": 2.725,
+      "momentum_z": 1.7266,
+      "momentum_proxy": 2.7266,
       "momentum_rank": 4
     },
     {
@@ -3274,11 +3256,11 @@
       "momentum_6m_pct": 46.39,
       "momentum_12m_pct": 53.83,
       "volatility_3y_weekly_pct": 24.08,
-      "risk_adjusted_6m": 1.9264049421247635,
-      "risk_adjusted_12m": 2.2356696807312972,
+      "risk_adjusted_6m": 1.926405759127017,
+      "risk_adjusted_12m": 2.235670628894961,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 1.2694,
-      "momentum_proxy": 2.2694,
+      "momentum_z": 1.2633,
+      "momentum_proxy": 2.2633,
       "momentum_rank": 12
     },
     {
@@ -3318,8 +3300,8 @@
       "risk_adjusted_6m": 1.2913749828502303,
       "risk_adjusted_12m": 1.9473633349067017,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.6278,
-      "momentum_proxy": 1.6278,
+      "momentum_z": 0.6105,
+      "momentum_proxy": 1.6105,
       "momentum_rank": 40
     },
     {
@@ -3340,12 +3322,12 @@
       "momentum_6m_pct": 12.21,
       "momentum_12m_pct": 40.69,
       "volatility_3y_weekly_pct": 31.05,
-      "risk_adjusted_6m": 0.3931924600316147,
-      "risk_adjusted_12m": 1.31052461164719,
+      "risk_adjusted_6m": 0.39319275078076404,
+      "risk_adjusted_12m": 1.3105238311049687,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.4092,
-      "momentum_proxy": 0.7096,
-      "momentum_rank": 128
+      "momentum_z": -0.4452,
+      "momentum_proxy": 0.692,
+      "momentum_rank": 127
     },
     {
       "Issuer Ticker": "4578",
@@ -3413,12 +3395,12 @@
       "momentum_6m_pct": -0.25,
       "momentum_12m_pct": 55.6,
       "volatility_3y_weekly_pct": 34.8,
-      "risk_adjusted_6m": -0.007237877957115128,
-      "risk_adjusted_12m": 1.5976767958262892,
+      "risk_adjusted_6m": -0.007237878409560493,
+      "risk_adjusted_12m": 1.597676453604735,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.5488,
-      "momentum_proxy": 0.6457,
-      "momentum_rank": 135
+      "momentum_z": -0.5862,
+      "momentum_proxy": 0.6304,
+      "momentum_rank": 134
     },
     {
       "Issuer Ticker": "CSL",
@@ -3438,11 +3420,11 @@
       "momentum_6m_pct": 7.38,
       "momentum_12m_pct": 24.1,
       "volatility_3y_weekly_pct": 34.3,
-      "risk_adjusted_6m": 0.21515159307574905,
-      "risk_adjusted_12m": 0.7027200971088476,
+      "risk_adjusted_6m": 0.21515161892967072,
+      "risk_adjusted_12m": 0.7027201815519609,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.887,
-      "momentum_proxy": 0.5299,
+      "momentum_z": -0.9323,
+      "momentum_proxy": 0.5175,
       "momentum_rank": 152
     },
     {
@@ -3463,12 +3445,12 @@
       "momentum_6m_pct": 35.95,
       "momentum_12m_pct": 27.08,
       "volatility_3y_weekly_pct": 23.32,
-      "risk_adjusted_6m": 1.5417758201364111,
-      "risk_adjusted_12m": 1.161202465931405,
+      "risk_adjusted_6m": 1.5417751509832012,
+      "risk_adjusted_12m": 1.1612032854617969,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.3722,
-      "momentum_proxy": 1.3722,
-      "momentum_rank": 59
+      "momentum_z": 0.3486,
+      "momentum_proxy": 1.3486,
+      "momentum_rank": 58
     },
     {
       "Issuer Ticker": "EXPD",
@@ -3488,11 +3470,11 @@
       "momentum_6m_pct": 31.39,
       "momentum_12m_pct": 63.12,
       "volatility_3y_weekly_pct": 24.3,
-      "risk_adjusted_6m": 1.2916721549217196,
-      "risk_adjusted_12m": 2.597603311119396,
+      "risk_adjusted_6m": 1.2916723481547603,
+      "risk_adjusted_12m": 2.5976041240419523,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.9956,
-      "momentum_proxy": 1.9956,
+      "momentum_z": 0.9859,
+      "momentum_proxy": 1.9859,
       "momentum_rank": 23
     },
     {
@@ -3513,11 +3495,11 @@
       "momentum_6m_pct": 37.4,
       "momentum_12m_pct": 39.0,
       "volatility_3y_weekly_pct": 25.1,
-      "risk_adjusted_6m": 1.4900481797071183,
-      "risk_adjusted_12m": 1.5537227281044819,
+      "risk_adjusted_6m": 1.4900485309205476,
+      "risk_adjusted_12m": 1.5537235427350375,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.5551,
-      "momentum_proxy": 1.5551,
+      "momentum_z": 0.5355,
+      "momentum_proxy": 1.5355,
       "momentum_rank": 42
     },
     {
@@ -3554,11 +3536,11 @@
       "momentum_6m_pct": 36.24,
       "momentum_12m_pct": 45.37,
       "volatility_3y_weekly_pct": 19.36,
-      "risk_adjusted_6m": 1.8724020242772899,
-      "risk_adjusted_12m": 2.3440191791091842,
+      "risk_adjusted_6m": 1.8724018318284836,
+      "risk_adjusted_12m": 2.344018938186729,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 1.29,
-      "momentum_proxy": 2.29,
+      "momentum_z": 1.2845,
+      "momentum_proxy": 2.2845,
       "momentum_rank": 11
     },
     {
@@ -3595,12 +3577,12 @@
       "momentum_6m_pct": 47.33,
       "momentum_12m_pct": 20.08,
       "volatility_3y_weekly_pct": 26.1,
-      "risk_adjusted_6m": 1.813594364118421,
-      "risk_adjusted_12m": 0.7694195604255331,
+      "risk_adjusted_6m": 1.81359419320271,
+      "risk_adjusted_12m": 0.7694194879143399,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.3556,
-      "momentum_proxy": 1.3556,
-      "momentum_rank": 62
+      "momentum_z": 0.3308,
+      "momentum_proxy": 1.3308,
+      "momentum_rank": 61
     },
     {
       "Issuer Ticker": "8015",
@@ -3636,12 +3618,12 @@
       "momentum_6m_pct": -0.51,
       "momentum_12m_pct": 65.95,
       "volatility_3y_weekly_pct": 37.68,
-      "risk_adjusted_6m": -0.013453138179595637,
-      "risk_adjusted_12m": 1.7501203749945864,
+      "risk_adjusted_6m": -0.013453141576128615,
+      "risk_adjusted_12m": 1.750120816849973,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.4673,
-      "momentum_proxy": 0.6815,
-      "momentum_rank": 131
+      "momentum_z": -0.503,
+      "momentum_proxy": 0.6653,
+      "momentum_rank": 130
     },
     {
       "Issuer Ticker": "FANG",
@@ -3661,12 +3643,12 @@
       "momentum_6m_pct": -5.22,
       "momentum_12m_pct": 32.57,
       "volatility_3y_weekly_pct": 35.42,
-      "risk_adjusted_6m": -0.14735488575783023,
-      "risk_adjusted_12m": 0.9196386145137739,
+      "risk_adjusted_6m": -0.1473548955415197,
+      "risk_adjusted_12m": 0.9196382588306706,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -1.0376,
-      "momentum_proxy": 0.4908,
-      "momentum_rank": 162
+      "momentum_z": -1.0849,
+      "momentum_proxy": 0.4796,
+      "momentum_rank": 161
     },
     {
       "Issuer Ticker": "4062",
@@ -3750,12 +3732,12 @@
       "momentum_6m_pct": 22.01,
       "momentum_12m_pct": 8.71,
       "volatility_3y_weekly_pct": 35.04,
-      "risk_adjusted_6m": 0.6280740023451997,
-      "risk_adjusted_12m": 0.24870817497502254,
+      "risk_adjusted_6m": 0.6280740806208066,
+      "risk_adjusted_12m": 0.248708205971025,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.8324,
-      "momentum_proxy": 0.5457,
-      "momentum_rank": 146
+      "momentum_z": -0.878,
+      "momentum_proxy": 0.5325,
+      "momentum_rank": 145
     },
     {
       "Issuer Ticker": "CNC",
@@ -3778,8 +3760,8 @@
       "risk_adjusted_6m": 0.8166979568103871,
       "risk_adjusted_12m": 2.629088911563076,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.6553,
-      "momentum_proxy": 1.6553,
+      "momentum_z": 0.6402,
+      "momentum_proxy": 1.6402,
       "momentum_rank": 38
     },
     {
@@ -3803,8 +3785,8 @@
       "risk_adjusted_6m": 0.9341946736512406,
       "risk_adjusted_12m": 2.7195590794627065,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.795,
-      "momentum_proxy": 1.795,
+      "momentum_z": 0.7824,
+      "momentum_proxy": 1.7824,
       "momentum_rank": 29
     },
     {
@@ -3825,12 +3807,12 @@
       "momentum_6m_pct": 20.07,
       "momentum_12m_pct": 39.61,
       "volatility_3y_weekly_pct": 34.84,
-      "risk_adjusted_6m": 0.5760174579301813,
-      "risk_adjusted_12m": 1.1366936042149376,
+      "risk_adjusted_6m": 0.5760174682435575,
+      "risk_adjusted_12m": 1.1366936245670094,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.3697,
-      "momentum_proxy": 0.7301,
-      "momentum_rank": 123
+      "momentum_z": -0.4054,
+      "momentum_proxy": 0.7115,
+      "momentum_rank": 122
     },
     {
       "Issuer Ticker": "A",
@@ -3850,12 +3832,12 @@
       "momentum_6m_pct": 51.05,
       "momentum_12m_pct": 23.37,
       "volatility_3y_weekly_pct": 30.58,
-      "risk_adjusted_6m": 1.6697115201167754,
-      "risk_adjusted_12m": 0.7642093312771064,
+      "risk_adjusted_6m": 1.6697119750521632,
+      "risk_adjusted_12m": 0.7642095394962296,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.2442,
-      "momentum_proxy": 1.2442,
-      "momentum_rank": 83
+      "momentum_z": 0.2175,
+      "momentum_proxy": 1.2175,
+      "momentum_rank": 82
     },
     {
       "Issuer Ticker": "SN",
@@ -3878,8 +3860,8 @@
       "risk_adjusted_6m": 2.0984064922749908,
       "risk_adjusted_12m": 3.667732755790559,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 2.2086,
-      "momentum_proxy": 3.2086,
+      "momentum_z": 2.2215,
+      "momentum_proxy": 3.2215,
       "momentum_rank": 2
     },
     {
@@ -3900,12 +3882,12 @@
       "momentum_6m_pct": 30.91,
       "momentum_12m_pct": 34.39,
       "volatility_3y_weekly_pct": 23.6,
-      "risk_adjusted_6m": 1.309975813098495,
-      "risk_adjusted_12m": 1.4575939557073454,
+      "risk_adjusted_6m": 1.3099762422161745,
+      "risk_adjusted_12m": 1.457593833939185,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.365,
-      "momentum_proxy": 1.365,
-      "momentum_rank": 60
+      "momentum_z": 0.3421,
+      "momentum_proxy": 1.3421,
+      "momentum_rank": 59
     },
     {
       "Issuer Ticker": "ALAB",
@@ -3928,9 +3910,9 @@
       "risk_adjusted_6m": 0.05095285275390828,
       "risk_adjusted_12m": 0.19275925254699589,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -1.299,
-      "momentum_proxy": 0.435,
-      "momentum_rank": 171
+      "momentum_z": -1.3524,
+      "momentum_proxy": 0.4251,
+      "momentum_rank": 170
     },
     {
       "Issuer Ticker": "ABN",
@@ -3969,8 +3951,8 @@
       "risk_adjusted_6m": 2.173549919415866,
       "risk_adjusted_12m": 0.15532918328024387,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.2798,
-      "momentum_proxy": 1.2798,
+      "momentum_z": 0.2521,
+      "momentum_proxy": 1.2521,
       "momentum_rank": 77
     },
     {
@@ -3994,9 +3976,9 @@
       "risk_adjusted_6m": -0.5593196143874063,
       "risk_adjusted_12m": 1.3593407026202993,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -1.0996,
-      "momentum_proxy": 0.4763,
-      "momentum_rank": 165
+      "momentum_z": -1.1467,
+      "momentum_proxy": 0.4658,
+      "momentum_rank": 164
     },
     {
       "Issuer Ticker": "WAT",
@@ -4019,9 +4001,9 @@
       "risk_adjusted_6m": 0.9724092374741856,
       "risk_adjusted_12m": 1.016314777384984,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.1389,
-      "momentum_proxy": 0.878,
-      "momentum_rank": 110
+      "momentum_z": -0.1712,
+      "momentum_proxy": 0.8538,
+      "momentum_rank": 109
     },
     {
       "Issuer Ticker": "8308",
@@ -4060,8 +4042,8 @@
       "risk_adjusted_6m": 1.3176848776745438,
       "risk_adjusted_12m": 0.6214212545930379,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.1019,
-      "momentum_proxy": 0.9076,
+      "momentum_z": -0.1346,
+      "momentum_proxy": 0.8814,
       "momentum_rank": 106
     },
     {
@@ -4098,12 +4080,12 @@
       "momentum_6m_pct": 10.31,
       "momentum_12m_pct": 27.54,
       "volatility_3y_weekly_pct": 22.7,
-      "risk_adjusted_6m": 0.45430481858440347,
-      "risk_adjusted_12m": 1.2132709430585957,
+      "risk_adjusted_6m": 0.45430476315379437,
+      "risk_adjusted_12m": 1.2132701336769516,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.4181,
-      "momentum_proxy": 0.7052,
-      "momentum_rank": 129
+      "momentum_z": -0.4545,
+      "momentum_proxy": 0.6875,
+      "momentum_rank": 128
     },
     {
       "Issuer Ticker": "4004",
@@ -4158,9 +4140,9 @@
       "risk_adjusted_6m": -0.7130003785888155,
       "risk_adjusted_12m": -0.4115456569121721,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -2.2165,
-      "momentum_proxy": 0.3109,
-      "momentum_rank": 185
+      "momentum_z": -2.2864,
+      "momentum_proxy": 0.3043,
+      "momentum_rank": 179
     },
     {
       "Issuer Ticker": "PPL",
@@ -4180,12 +4162,12 @@
       "momentum_6m_pct": -1.55,
       "momentum_12m_pct": 1.28,
       "volatility_3y_weekly_pct": 17.31,
-      "risk_adjusted_6m": -0.08980644504090804,
-      "risk_adjusted_12m": 0.07400010013556314,
+      "risk_adjusted_6m": -0.08980590061132401,
+      "risk_adjusted_12m": 0.07400014408386499,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -1.4722,
-      "momentum_proxy": 0.4045,
-      "momentum_rank": 173
+      "momentum_z": -1.5288,
+      "momentum_proxy": 0.3954,
+      "momentum_rank": 172
     },
     {
       "Issuer Ticker": "DSFIR",
@@ -4221,12 +4203,12 @@
       "momentum_6m_pct": 10.05,
       "momentum_12m_pct": 42.38,
       "volatility_3y_weekly_pct": 22.85,
-      "risk_adjusted_6m": 0.4397559892476322,
-      "risk_adjusted_12m": 1.8542878628418704,
+      "risk_adjusted_6m": 0.43975545381899794,
+      "risk_adjusted_12m": 1.8542879124491238,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.0668,
-      "momentum_proxy": 0.9374,
-      "momentum_rank": 101
+      "momentum_z": -0.0957,
+      "momentum_proxy": 0.9127,
+      "momentum_rank": 100
     },
     {
       "Issuer Ticker": "BBD.B",
@@ -4294,11 +4276,11 @@
       "momentum_6m_pct": 30.67,
       "momentum_12m_pct": 42.5,
       "volatility_3y_weekly_pct": 23.9,
-      "risk_adjusted_6m": 1.2832220225519202,
-      "risk_adjusted_12m": 1.7779195185711827,
+      "risk_adjusted_6m": 1.2832217192104343,
+      "risk_adjusted_12m": 1.777919611402593,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.5259,
-      "momentum_proxy": 1.5259,
+      "momentum_z": 0.5064,
+      "momentum_proxy": 1.5064,
       "momentum_rank": 45
     },
     {
@@ -4319,11 +4301,11 @@
       "momentum_6m_pct": 43.84,
       "momentum_12m_pct": 44.09,
       "volatility_3y_weekly_pct": 22.2,
-      "risk_adjusted_6m": 1.97472550113182,
-      "risk_adjusted_12m": 1.9856304998801477,
+      "risk_adjusted_6m": 1.9747252074208401,
+      "risk_adjusted_12m": 1.9856298166913704,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 1.1645,
-      "momentum_proxy": 2.1645,
+      "momentum_z": 1.1561,
+      "momentum_proxy": 2.1561,
       "momentum_rank": 16
     },
     {
@@ -4344,12 +4326,12 @@
       "momentum_6m_pct": -12.65,
       "momentum_12m_pct": 53.71,
       "volatility_3y_weekly_pct": 36.65,
-      "risk_adjusted_6m": -0.3452746634479061,
-      "risk_adjusted_12m": 1.4655706758423872,
+      "risk_adjusted_6m": -0.34527464378758266,
+      "risk_adjusted_12m": 1.465571355581566,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.8782,
-      "momentum_proxy": 0.5324,
-      "momentum_rank": 150
+      "momentum_z": -0.9214,
+      "momentum_proxy": 0.5204,
+      "momentum_rank": 148
     },
     {
       "Issuer Ticker": "ESLT",
@@ -4369,12 +4351,12 @@
       "momentum_6m_pct": -15.02,
       "momentum_12m_pct": 47.02,
       "volatility_3y_weekly_pct": 38.46,
-      "risk_adjusted_6m": -0.39037119397572345,
-      "risk_adjusted_12m": 1.2225171387820815,
+      "risk_adjusted_6m": -0.3903711996188495,
+      "risk_adjusted_12m": 1.2225171564545385,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -1.0496,
-      "momentum_proxy": 0.4879,
-      "momentum_rank": 164
+      "momentum_z": -1.0962,
+      "momentum_proxy": 0.477,
+      "momentum_rank": 163
     },
     {
       "Issuer Ticker": "TECK.B",
@@ -4413,9 +4395,9 @@
       "risk_adjusted_6m": 0.19051494049316955,
       "risk_adjusted_12m": 1.8321141233956355,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.2672,
-      "momentum_proxy": 0.7892,
-      "momentum_rank": 119
+      "momentum_z": -0.2994,
+      "momentum_proxy": 0.7696,
+      "momentum_rank": 118
     },
     {
       "Issuer Ticker": "IMO",
@@ -4435,12 +4417,12 @@
       "momentum_6m_pct": 0.69,
       "momentum_12m_pct": 44.82,
       "volatility_3y_weekly_pct": 29.91,
-      "risk_adjusted_6m": 0.023034869443565344,
-      "risk_adjusted_12m": 1.4984810953779717,
+      "risk_adjusted_6m": 0.023034868988013477,
+      "risk_adjusted_12m": 1.498481487493984,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.582,
-      "momentum_proxy": 0.6321,
-      "momentum_rank": 137
+      "momentum_z": -0.6203,
+      "momentum_proxy": 0.6172,
+      "momentum_rank": 136
     },
     {
       "Issuer Ticker": "L",
@@ -4460,12 +4442,12 @@
       "momentum_6m_pct": 6.18,
       "momentum_12m_pct": 12.58,
       "volatility_3y_weekly_pct": 16.56,
-      "risk_adjusted_6m": 0.3732518268183701,
-      "risk_adjusted_12m": 0.759757045345015,
+      "risk_adjusted_6m": 0.3732512739162607,
+      "risk_adjusted_12m": 0.7597563440996582,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.7356,
-      "momentum_proxy": 0.5762,
-      "momentum_rank": 142
+      "momentum_z": -0.7783,
+      "momentum_proxy": 0.5623,
+      "momentum_rank": 141
     },
     {
       "Issuer Ticker": "WST",
@@ -4485,12 +4467,12 @@
       "momentum_6m_pct": 30.87,
       "momentum_12m_pct": 46.56,
       "volatility_3y_weekly_pct": 38.32,
-      "risk_adjusted_6m": 0.8056102985831012,
-      "risk_adjusted_12m": 1.2149985131768737,
+      "risk_adjusted_6m": 0.8056103527743692,
+      "risk_adjusted_12m": 1.2149985949066011,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.1523,
-      "momentum_proxy": 0.8678,
-      "momentum_rank": 112
+      "momentum_z": -0.1843,
+      "momentum_proxy": 0.8444,
+      "momentum_rank": 111
     },
     {
       "Issuer Ticker": "ICSUAGD",
@@ -4526,12 +4508,12 @@
       "momentum_6m_pct": -15.76,
       "momentum_12m_pct": 6.08,
       "volatility_3y_weekly_pct": 48.58,
-      "risk_adjusted_6m": -0.3244004066268418,
-      "risk_adjusted_12m": 0.1250819339594833,
+      "risk_adjusted_6m": -0.32440040543376103,
+      "risk_adjusted_12m": 0.12508193349945662,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -1.6202,
-      "momentum_proxy": 0.3816,
-      "momentum_rank": 176
+      "momentum_z": -1.679,
+      "momentum_proxy": 0.3733,
+      "momentum_rank": 175
     },
     {
       "Issuer Ticker": "VOD",
@@ -4551,12 +4533,12 @@
       "momentum_6m_pct": 2.82,
       "momentum_12m_pct": 48.89,
       "volatility_3y_weekly_pct": 27.04,
-      "risk_adjusted_6m": 0.10416197289820152,
-      "risk_adjusted_12m": 1.8084182651901748,
+      "risk_adjusted_6m": 0.10416200812999911,
+      "risk_adjusted_12m": 1.8084188768704694,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.3457,
-      "momentum_proxy": 0.7431,
-      "momentum_rank": 122
+      "momentum_z": -0.3793,
+      "momentum_proxy": 0.725,
+      "momentum_rank": 120
     },
     {
       "Issuer Ticker": "WCP",
@@ -4592,11 +4574,11 @@
       "momentum_6m_pct": 23.65,
       "momentum_12m_pct": 20.99,
       "volatility_3y_weekly_pct": 16.6,
-      "risk_adjusted_6m": 1.4247349565241159,
-      "risk_adjusted_12m": 1.263992782561257,
+      "risk_adjusted_6m": 1.4247353393237188,
+      "risk_adjusted_12m": 1.2639930820182377,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.3421,
-      "momentum_proxy": 1.3421,
+      "momentum_z": 0.3183,
+      "momentum_proxy": 1.3183,
       "momentum_rank": 64
     },
     {
@@ -4620,9 +4602,9 @@
       "risk_adjusted_6m": 0.20796573474517657,
       "risk_adjusted_12m": 1.0242927352303108,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.7106,
-      "momentum_proxy": 0.5846,
-      "momentum_rank": 139
+      "momentum_z": -0.7522,
+      "momentum_proxy": 0.5707,
+      "momentum_rank": 138
     },
     {
       "Issuer Ticker": "2503",
@@ -4690,12 +4672,12 @@
       "momentum_6m_pct": 16.39,
       "momentum_12m_pct": 53.13,
       "volatility_3y_weekly_pct": 28.85,
-      "risk_adjusted_6m": 0.5681297252871973,
-      "risk_adjusted_12m": 1.8413388749399981,
+      "risk_adjusted_6m": 0.5681295144648707,
+      "risk_adjusted_12m": 1.8413386251600272,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.0227,
-      "momentum_proxy": 1.0227,
-      "momentum_rank": 93
+      "momentum_z": -0.0048,
+      "momentum_proxy": 0.9952,
+      "momentum_rank": 92
     },
     {
       "Issuer Ticker": "UTHR",
@@ -4718,9 +4700,9 @@
       "risk_adjusted_6m": 0.05570203558578733,
       "risk_adjusted_12m": 1.0971343869665116,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.7842,
-      "momentum_proxy": 0.5605,
-      "momentum_rank": 145
+      "momentum_z": -0.8269,
+      "momentum_proxy": 0.5474,
+      "momentum_rank": 144
     },
     {
       "Issuer Ticker": "1",
@@ -4756,12 +4738,12 @@
       "momentum_6m_pct": 18.14,
       "momentum_12m_pct": 59.45,
       "volatility_3y_weekly_pct": 25.46,
-      "risk_adjusted_6m": 0.7125890831730903,
-      "risk_adjusted_12m": 2.33508113461303,
+      "risk_adjusted_6m": 0.7125882844462718,
+      "risk_adjusted_12m": 2.3350797615621963,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.4107,
-      "momentum_proxy": 1.4107,
-      "momentum_rank": 53
+      "momentum_z": 0.3908,
+      "momentum_proxy": 1.3908,
+      "momentum_rank": 52
     },
     {
       "Issuer Ticker": "DD",
@@ -4781,12 +4763,12 @@
       "momentum_6m_pct": 1.19,
       "momentum_12m_pct": 47.38,
       "volatility_3y_weekly_pct": 29.51,
-      "risk_adjusted_6m": 0.040237517487907215,
-      "risk_adjusted_12m": 1.6054171732482592,
+      "risk_adjusted_6m": 0.040237870359185725,
+      "risk_adjusted_12m": 1.605417560715238,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.5086,
-      "momentum_proxy": 0.6629,
-      "momentum_rank": 134
+      "momentum_z": -0.5454,
+      "momentum_proxy": 0.6471,
+      "momentum_rank": 133
     },
     {
       "Issuer Ticker": "HPQ",
@@ -4806,11 +4788,11 @@
       "momentum_6m_pct": 42.87,
       "momentum_12m_pct": 16.46,
       "volatility_3y_weekly_pct": 37.71,
-      "risk_adjusted_6m": 1.1368625020196244,
-      "risk_adjusted_12m": 0.4364321434167637,
+      "risk_adjusted_6m": 1.1368626302582794,
+      "risk_adjusted_12m": 0.436432289416471,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.3427,
-      "momentum_proxy": 0.7448,
+      "momentum_z": -0.3799,
+      "momentum_proxy": 0.7247,
       "momentum_rank": 121
     },
     {
@@ -4834,8 +4816,8 @@
       "risk_adjusted_6m": 0.7802879948466545,
       "risk_adjusted_12m": 0.20774830123247406,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.7408,
-      "momentum_proxy": 0.5745,
+      "momentum_z": -0.785,
+      "momentum_proxy": 0.5602,
       "momentum_rank": 143
     },
     {
@@ -4891,9 +4873,9 @@
       "risk_adjusted_6m": 1.773269601896117,
       "risk_adjusted_12m": 0.12209325080896723,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.0407,
-      "momentum_proxy": 0.9609,
-      "momentum_rank": 98
+      "momentum_z": -0.0737,
+      "momentum_proxy": 0.9314,
+      "momentum_rank": 97
     },
     {
       "Issuer Ticker": "7832",
@@ -4932,9 +4914,9 @@
       "risk_adjusted_6m": -0.09748205186650251,
       "risk_adjusted_12m": 0.9530668411571037,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.9811,
-      "momentum_proxy": 0.5048,
-      "momentum_rank": 157
+      "momentum_z": -1.0274,
+      "momentum_proxy": 0.4933,
+      "momentum_rank": 156
     },
     {
       "Issuer Ticker": "9735",
@@ -4970,12 +4952,12 @@
       "momentum_6m_pct": -5.88,
       "momentum_12m_pct": 35.04,
       "volatility_3y_weekly_pct": 33.76,
-      "risk_adjusted_6m": -0.17427627979256938,
-      "risk_adjusted_12m": 1.0380382542665378,
+      "risk_adjusted_6m": -0.17427630043593037,
+      "risk_adjusted_12m": 1.0380383772241684,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.991,
-      "momentum_proxy": 0.5023,
-      "momentum_rank": 159
+      "momentum_z": -1.0372,
+      "momentum_proxy": 0.4909,
+      "momentum_rank": 158
     },
     {
       "Issuer Ticker": "CPAY",
@@ -4998,9 +4980,9 @@
       "risk_adjusted_6m": 1.1559922123831636,
       "risk_adjusted_12m": 1.8390313191737764,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.4645,
-      "momentum_proxy": 1.4645,
-      "momentum_rank": 51
+      "momentum_z": 0.4442,
+      "momentum_proxy": 1.4442,
+      "momentum_rank": 50
     },
     {
       "Issuer Ticker": "4661",
@@ -5036,12 +5018,12 @@
       "momentum_6m_pct": 7.75,
       "momentum_12m_pct": 11.47,
       "volatility_3y_weekly_pct": 12.94,
-      "risk_adjusted_6m": 0.5987441029456976,
-      "risk_adjusted_12m": 0.8865701090633752,
+      "risk_adjusted_6m": 0.5987441572468738,
+      "risk_adjusted_12m": 0.88657095354632,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.4939,
-      "momentum_proxy": 0.6694,
-      "momentum_rank": 133
+      "momentum_z": -0.5323,
+      "momentum_proxy": 0.6526,
+      "momentum_rank": 132
     },
     {
       "Issuer Ticker": "PFG",
@@ -5061,12 +5043,12 @@
       "momentum_6m_pct": 17.33,
       "momentum_12m_pct": 46.17,
       "volatility_3y_weekly_pct": 23.29,
-      "risk_adjusted_6m": 0.7440264984360231,
-      "risk_adjusted_12m": 1.9828052755045014,
+      "risk_adjusted_6m": 0.7440267992711349,
+      "risk_adjusted_12m": 1.9828056460963535,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.2352,
-      "momentum_proxy": 1.2352,
-      "momentum_rank": 85
+      "momentum_z": 0.2116,
+      "momentum_proxy": 1.2116,
+      "momentum_rank": 84
     },
     {
       "Issuer Ticker": "HBAN",
@@ -5086,12 +5068,12 @@
       "momentum_6m_pct": -1.65,
       "momentum_12m_pct": 8.51,
       "volatility_3y_weekly_pct": 29.0,
-      "risk_adjusted_6m": -0.05691119192497785,
-      "risk_adjusted_12m": 0.2933346229765867,
+      "risk_adjusted_6m": -0.056911189514873825,
+      "risk_adjusted_12m": 0.29333461055430327,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -1.3235,
-      "momentum_proxy": 0.4304,
-      "momentum_rank": 172
+      "momentum_z": -1.377,
+      "momentum_proxy": 0.4207,
+      "momentum_rank": 171
     },
     {
       "Issuer Ticker": "BIRG",
@@ -5219,13 +5201,7 @@
       "weight_pct": 0.05396,
       "ticker": "JPY",
       "name": "JPY CASH",
-      "isin": "",
-      "momentum_6m_pct": 6.0,
-      "momentum_12m_pct": 19.86,
-      "volatility_3y_weekly_pct": null,
-      "risk_adjusted_6m": null,
-      "risk_adjusted_12m": null,
-      "momentum_data_date": "2026-11-04"
+      "isin": ""
     },
     {
       "Issuer Ticker": "3407",
@@ -5261,12 +5237,12 @@
       "momentum_6m_pct": -22.09,
       "momentum_12m_pct": 5.83,
       "volatility_3y_weekly_pct": 31.72,
-      "risk_adjusted_6m": -0.6963089463063444,
-      "risk_adjusted_12m": 0.1836910255158485,
+      "risk_adjusted_6m": -0.6963091806369124,
+      "risk_adjusted_12m": 0.18369080763562967,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -1.8674,
-      "momentum_proxy": 0.3487,
-      "momentum_rank": 179
+      "momentum_z": -1.9301,
+      "momentum_proxy": 0.3413,
+      "momentum_rank": 177
     },
     {
       "Issuer Ticker": "5108",
@@ -5305,9 +5281,9 @@
       "risk_adjusted_6m": -0.6635501653319902,
       "risk_adjusted_12m": 2.1293092599408117,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.743,
-      "momentum_proxy": 0.5737,
-      "momentum_rank": 144
+      "momentum_z": -0.7822,
+      "momentum_proxy": 0.5611,
+      "momentum_rank": 142
     },
     {
       "Issuer Ticker": "QBE",
@@ -5346,9 +5322,9 @@
       "risk_adjusted_6m": 1.383501073793789,
       "risk_adjusted_12m": 1.2101586160025026,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.2805,
-      "momentum_proxy": 1.2805,
-      "momentum_rank": 76
+      "momentum_z": 0.2556,
+      "momentum_proxy": 1.2556,
+      "momentum_rank": 75
     },
     {
       "Issuer Ticker": "MRK",
@@ -5368,11 +5344,11 @@
       "momentum_6m_pct": 34.15,
       "momentum_12m_pct": 87.63,
       "volatility_3y_weekly_pct": 28.87,
-      "risk_adjusted_6m": 1.1827230670045776,
-      "risk_adjusted_12m": 3.0353037544210952,
+      "risk_adjusted_6m": 1.1827227102073334,
+      "risk_adjusted_12m": 3.0353036504204525,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 1.1609,
-      "momentum_proxy": 2.1609,
+      "momentum_z": 1.1551,
+      "momentum_proxy": 2.1551,
       "momentum_rank": 18
     },
     {
@@ -5393,12 +5369,12 @@
       "momentum_6m_pct": 35.07,
       "momentum_12m_pct": 18.94,
       "volatility_3y_weekly_pct": 20.91,
-      "risk_adjusted_6m": 1.676924004898753,
-      "risk_adjusted_12m": 0.9055831051909523,
+      "risk_adjusted_6m": 1.6769236050024499,
+      "risk_adjusted_12m": 0.9055824482358164,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.3296,
-      "momentum_proxy": 1.3296,
-      "momentum_rank": 70
+      "momentum_z": 0.3046,
+      "momentum_proxy": 1.3046,
+      "momentum_rank": 69
     },
     {
       "Issuer Ticker": "MG",
@@ -5421,9 +5397,9 @@
       "risk_adjusted_6m": 0.23527111231059739,
       "risk_adjusted_12m": 2.8452366946178276,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.3392,
-      "momentum_proxy": 1.3392,
-      "momentum_rank": 66
+      "momentum_z": 0.3195,
+      "momentum_proxy": 1.3195,
+      "momentum_rank": 63
     },
     {
       "Issuer Ticker": "6326",
@@ -5475,11 +5451,11 @@
       "momentum_6m_pct": 23.11,
       "momentum_12m_pct": 37.97,
       "volatility_3y_weekly_pct": 19.46,
-      "risk_adjusted_6m": 1.1878385596550767,
-      "risk_adjusted_12m": 1.9518272415737903,
+      "risk_adjusted_6m": 1.187838690091045,
+      "risk_adjusted_12m": 1.951826601146432,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.5523,
-      "momentum_proxy": 1.5523,
+      "momentum_z": 0.5337,
+      "momentum_proxy": 1.5337,
       "momentum_rank": 43
     },
     {
@@ -5580,12 +5556,12 @@
       "momentum_6m_pct": 6.78,
       "momentum_12m_pct": 44.36,
       "volatility_3y_weekly_pct": 30.4,
-      "risk_adjusted_6m": 0.2229429983899625,
-      "risk_adjusted_12m": 1.4593337135111302,
+      "risk_adjusted_6m": 0.22294328887472056,
+      "risk_adjusted_12m": 1.4593331802955298,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.4534,
-      "momentum_proxy": 0.688,
-      "momentum_rank": 130
+      "momentum_z": -0.4897,
+      "momentum_proxy": 0.6713,
+      "momentum_rank": 129
     },
     {
       "Issuer Ticker": "IHG",
@@ -5605,12 +5581,12 @@
       "momentum_6m_pct": 21.4,
       "momentum_12m_pct": 45.71,
       "volatility_3y_weekly_pct": 22.93,
-      "risk_adjusted_6m": 0.9335009413612444,
-      "risk_adjusted_12m": 1.993898250528504,
+      "risk_adjusted_6m": 0.9335005783758374,
+      "risk_adjusted_12m": 1.9938970737644572,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.3843,
-      "momentum_proxy": 1.3843,
-      "momentum_rank": 58
+      "momentum_z": 0.3631,
+      "momentum_proxy": 1.3631,
+      "momentum_rank": 57
     },
     {
       "Issuer Ticker": "7186",
@@ -5713,9 +5689,9 @@
       "risk_adjusted_6m": 1.0206053107439386,
       "risk_adjusted_12m": 1.0168854117667547,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.1023,
-      "momentum_proxy": 0.9072,
-      "momentum_rank": 107
+      "momentum_z": -0.1339,
+      "momentum_proxy": 0.8819,
+      "momentum_rank": 105
     },
     {
       "Issuer Ticker": "LYB",
@@ -5735,12 +5711,12 @@
       "momentum_6m_pct": -12.53,
       "momentum_12m_pct": 44.65,
       "volatility_3y_weekly_pct": 35.58,
-      "risk_adjusted_6m": -0.3520936709681656,
-      "risk_adjusted_12m": 1.2548627129243184,
+      "risk_adjusted_6m": -0.352093664313681,
+      "risk_adjusted_12m": 1.254862328593496,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -1.0025,
-      "momentum_proxy": 0.4994,
-      "momentum_rank": 161
+      "momentum_z": -1.0483,
+      "momentum_proxy": 0.4882,
+      "momentum_rank": 160
     },
     {
       "Issuer Ticker": "ALA",
@@ -5843,9 +5819,9 @@
       "risk_adjusted_6m": -0.08898695512962972,
       "risk_adjusted_12m": 0.8234129216219367,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -1.048,
-      "momentum_proxy": 0.4883,
-      "momentum_rank": 163
+      "momentum_z": -1.0957,
+      "momentum_proxy": 0.4772,
+      "momentum_rank": 162
     },
     {
       "Issuer Ticker": "8331",
@@ -5881,12 +5857,12 @@
       "momentum_6m_pct": 11.23,
       "momentum_12m_pct": 97.68,
       "volatility_3y_weekly_pct": 39.47,
-      "risk_adjusted_6m": 0.2844611387655694,
-      "risk_adjusted_12m": 2.4747736885894556,
+      "risk_adjusted_6m": 0.2844611377378442,
+      "risk_adjusted_12m": 2.4747736796483846,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.1669,
-      "momentum_proxy": 1.1669,
-      "momentum_rank": 87
+      "momentum_z": 0.1434,
+      "momentum_proxy": 1.1434,
+      "momentum_rank": 86
     },
     {
       "Issuer Ticker": "AKRBP",
@@ -5938,11 +5914,11 @@
       "momentum_6m_pct": 76.84,
       "momentum_12m_pct": 30.96,
       "volatility_3y_weekly_pct": 38.37,
-      "risk_adjusted_6m": 2.0026375380519807,
-      "risk_adjusted_12m": 0.8068966896426818,
+      "risk_adjusted_6m": 2.002637673522704,
+      "risk_adjusted_12m": 0.8068967442261378,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.5193,
-      "momentum_proxy": 1.5193,
+      "momentum_z": 0.4972,
+      "momentum_proxy": 1.4972,
       "momentum_rank": 46
     },
     {
@@ -5979,12 +5955,12 @@
       "momentum_6m_pct": 15.76,
       "momentum_12m_pct": 35.86,
       "volatility_3y_weekly_pct": 23.55,
-      "risk_adjusted_6m": 0.6694465190580384,
-      "risk_adjusted_12m": 1.5231248193469267,
+      "risk_adjusted_6m": 0.6694462842311995,
+      "risk_adjusted_12m": 1.5231242850688678,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.0808,
-      "momentum_proxy": 0.9252,
-      "momentum_rank": 103
+      "momentum_z": -0.1108,
+      "momentum_proxy": 0.9002,
+      "momentum_rank": 102
     },
     {
       "Issuer Ticker": "5713",
@@ -6100,11 +6076,11 @@
       "momentum_6m_pct": 45.76,
       "momentum_12m_pct": 42.12,
       "volatility_3y_weekly_pct": 42.16,
-      "risk_adjusted_6m": 1.0854344480333529,
-      "risk_adjusted_12m": 0.9989772282178089,
+      "risk_adjusted_6m": 1.0854347185084334,
+      "risk_adjusted_12m": 0.9989774771489598,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.0635,
-      "momentum_proxy": 0.9403,
+      "momentum_z": -0.0946,
+      "momentum_proxy": 0.9136,
       "momentum_rank": 99
     },
     {
@@ -6205,12 +6181,12 @@
       "momentum_6m_pct": -8.02,
       "momentum_12m_pct": 21.33,
       "volatility_3y_weekly_pct": 30.88,
-      "risk_adjusted_6m": -0.2598858122779489,
-      "risk_adjusted_12m": 0.6909822612698295,
+      "risk_adjusted_6m": -0.259885765954238,
+      "risk_adjusted_12m": 0.6909821381047279,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -1.2517,
-      "momentum_proxy": 0.4441,
-      "momentum_rank": 169
+      "momentum_z": -1.303,
+      "momentum_proxy": 0.4342,
+      "momentum_rank": 168
     },
     {
       "Issuer Ticker": "KEY",
@@ -6230,12 +6206,12 @@
       "momentum_6m_pct": -1.16,
       "momentum_12m_pct": 27.92,
       "volatility_3y_weekly_pct": 29.62,
-      "risk_adjusted_6m": -0.03920075909638478,
-      "risk_adjusted_12m": 0.9425509584070146,
+      "risk_adjusted_6m": -0.03920105260108143,
+      "risk_adjusted_12m": 0.9425499367073298,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.9432,
-      "momentum_proxy": 0.5146,
-      "momentum_rank": 156
+      "momentum_z": -0.9888,
+      "momentum_proxy": 0.5028,
+      "momentum_rank": 155
     },
     {
       "Issuer Ticker": "BCP",
@@ -6303,12 +6279,12 @@
       "momentum_6m_pct": 22.65,
       "momentum_12m_pct": 54.18,
       "volatility_3y_weekly_pct": 36.81,
-      "risk_adjusted_6m": 0.6152229797902112,
-      "risk_adjusted_12m": 1.4717384138453837,
+      "risk_adjusted_6m": 0.6152230243575769,
+      "risk_adjusted_12m": 1.471738520459581,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.1507,
-      "momentum_proxy": 0.869,
-      "momentum_rank": 111
+      "momentum_z": -0.182,
+      "momentum_proxy": 0.846,
+      "momentum_rank": 110
     },
     {
       "Issuer Ticker": "FPH",
@@ -6331,9 +6307,9 @@
       "risk_adjusted_6m": -0.17174645120775583,
       "risk_adjusted_12m": -0.5256878091590598,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -1.873,
-      "momentum_proxy": 0.3481,
-      "momentum_rank": 180
+      "momentum_z": -1.9376,
+      "momentum_proxy": 0.3404,
+      "momentum_rank": 178
     },
     {
       "Issuer Ticker": "SCMN",
@@ -6369,12 +6345,12 @@
       "momentum_6m_pct": 0.01,
       "momentum_12m_pct": 12.69,
       "volatility_3y_weekly_pct": 25.1,
-      "risk_adjusted_6m": 0.0005649667057021838,
-      "risk_adjusted_12m": 0.5056264138262659,
+      "risk_adjusted_6m": 0.0005649670144222582,
+      "risk_adjusted_12m": 0.505626690120466,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -1.1601,
-      "momentum_proxy": 0.4629,
-      "momentum_rank": 168
+      "momentum_z": -1.2105,
+      "momentum_proxy": 0.4524,
+      "momentum_rank": 167
     },
     {
       "Issuer Ticker": "EMSN",
@@ -6506,12 +6482,12 @@
       "momentum_6m_pct": 15.92,
       "momentum_12m_pct": 45.79,
       "volatility_3y_weekly_pct": 25.16,
-      "risk_adjusted_6m": 0.6328651420778403,
-      "risk_adjusted_12m": 1.8197246712773272,
+      "risk_adjusted_6m": 0.6328648522180047,
+      "risk_adjusted_12m": 1.8197252549570402,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.0593,
-      "momentum_proxy": 1.0593,
-      "momentum_rank": 91
+      "momentum_z": 0.0323,
+      "momentum_proxy": 1.0323,
+      "momentum_rank": 90
     },
     {
       "Issuer Ticker": "4307",
@@ -6659,12 +6635,12 @@
       "momentum_6m_pct": 21.09,
       "momentum_12m_pct": 36.8,
       "volatility_3y_weekly_pct": 21.77,
-      "risk_adjusted_6m": 0.9689787486961515,
-      "risk_adjusted_12m": 1.6903516755036172,
+      "risk_adjusted_6m": 0.9689775459919467,
+      "risk_adjusted_12m": 1.6903504327402417,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.2395,
-      "momentum_proxy": 1.2395,
-      "momentum_rank": 84
+      "momentum_z": 0.2151,
+      "momentum_proxy": 1.2151,
+      "momentum_rank": 83
     },
     {
       "Issuer Ticker": "1308",
@@ -6844,11 +6820,11 @@
       "momentum_6m_pct": 25.43,
       "momentum_12m_pct": 42.73,
       "volatility_3y_weekly_pct": 15.06,
-      "risk_adjusted_6m": 1.689429660538063,
-      "risk_adjusted_12m": 2.838123309484424,
+      "risk_adjusted_6m": 1.6894299708886331,
+      "risk_adjusted_12m": 2.8381238308516092,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 1.4313,
-      "momentum_proxy": 2.4313,
+      "momentum_z": 1.4295,
+      "momentum_proxy": 2.4295,
       "momentum_rank": 7
     },
     {
@@ -7029,12 +7005,12 @@
       "momentum_6m_pct": 10.11,
       "momentum_12m_pct": 27.24,
       "volatility_3y_weekly_pct": 40.53,
-      "risk_adjusted_6m": 0.24932514502273062,
-      "risk_adjusted_12m": 0.6720508884376237,
+      "risk_adjusted_6m": 0.2493253862651302,
+      "risk_adjusted_12m": 0.6720508508953301,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.8786,
-      "momentum_proxy": 0.5323,
-      "momentum_rank": 151
+      "momentum_z": -0.9238,
+      "momentum_proxy": 0.5198,
+      "momentum_rank": 150
     },
     {
       "Issuer Ticker": "GET",
@@ -7089,8 +7065,8 @@
       "risk_adjusted_6m": 1.8256443850166855,
       "risk_adjusted_12m": 1.8267027637146964,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.9623,
-      "momentum_proxy": 1.9623,
+      "momentum_z": 0.9501,
+      "momentum_proxy": 1.9501,
       "momentum_rank": 24
     },
     {
@@ -7242,9 +7218,9 @@
       "risk_adjusted_6m": -0.8067695240953765,
       "risk_adjusted_12m": -0.953933403210575,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -2.5937,
-      "momentum_proxy": 0.2783,
-      "momentum_rank": 186
+      "momentum_z": -2.6713,
+      "momentum_proxy": 0.2724,
+      "momentum_rank": 180
     },
     {
       "Issuer Ticker": "DHER",
@@ -7388,16 +7364,7 @@
       "weight_pct": 0.00253,
       "ticker": "HKD",
       "name": "HKD CASH",
-      "isin": "",
-      "momentum_6m_pct": -14.86,
-      "momentum_12m_pct": -37.92,
-      "volatility_3y_weekly_pct": 67.22,
-      "risk_adjusted_6m": -0.22103117381298043,
-      "risk_adjusted_12m": -0.564090026315636,
-      "momentum_data_date": "2026-11-04",
-      "momentum_z": -1.9318,
-      "momentum_proxy": 0.3411,
-      "momentum_rank": 183
+      "isin": ""
     },
     {
       "Issuer Ticker": "ILS",
@@ -7413,13 +7380,7 @@
       "weight_pct": 0.00245,
       "ticker": "ILS",
       "name": "ILS CASH",
-      "isin": "",
-      "momentum_6m_pct": 6.66,
-      "momentum_12m_pct": 9.08,
-      "volatility_3y_weekly_pct": null,
-      "risk_adjusted_6m": null,
-      "risk_adjusted_12m": null,
-      "momentum_data_date": "2026-11-04"
+      "isin": ""
     },
     {
       "Issuer Ticker": "NOK",
@@ -7435,16 +7396,7 @@
       "weight_pct": 0.00193,
       "ticker": "NOK",
       "name": "NOK CASH",
-      "isin": "",
-      "momentum_6m_pct": -37.38,
-      "momentum_12m_pct": 15.52,
-      "volatility_3y_weekly_pct": 41.3,
-      "risk_adjusted_6m": -0.9050729521565188,
-      "risk_adjusted_12m": 0.3759226463885195,
-      "momentum_data_date": "2026-11-04",
-      "momentum_z": -1.9161,
-      "momentum_proxy": 0.3429,
-      "momentum_rank": 181
+      "isin": ""
     },
     {
       "Issuer Ticker": "SEK",
@@ -7556,13 +7508,7 @@
       "weight_pct": 0.0,
       "ticker": "JPY",
       "name": "JPY/USD",
-      "isin": "",
-      "momentum_6m_pct": 6.0,
-      "momentum_12m_pct": 19.86,
-      "volatility_3y_weekly_pct": null,
-      "risk_adjusted_6m": null,
-      "risk_adjusted_12m": null,
-      "momentum_data_date": "2026-11-04"
+      "isin": ""
     },
     {
       "Issuer Ticker": "EUR",
@@ -7706,16 +7652,7 @@
       "weight_pct": 0.0,
       "ticker": "HKD",
       "name": "HKD/USD",
-      "isin": "",
-      "momentum_6m_pct": -14.86,
-      "momentum_12m_pct": -37.92,
-      "volatility_3y_weekly_pct": 67.22,
-      "risk_adjusted_6m": -0.22103117381298043,
-      "risk_adjusted_12m": -0.564090026315636,
-      "momentum_data_date": "2026-11-04",
-      "momentum_z": -1.9318,
-      "momentum_proxy": 0.3411,
-      "momentum_rank": 184
+      "isin": ""
     },
     {
       "Issuer Ticker": "ILS",
@@ -7731,13 +7668,7 @@
       "weight_pct": 0.0,
       "ticker": "ILS",
       "name": "ILS/USD",
-      "isin": "",
-      "momentum_6m_pct": 6.66,
-      "momentum_12m_pct": 9.08,
-      "volatility_3y_weekly_pct": null,
-      "risk_adjusted_6m": null,
-      "risk_adjusted_12m": null,
-      "momentum_data_date": "2026-11-04"
+      "isin": ""
     },
     {
       "Issuer Ticker": "NOK",
@@ -7753,16 +7684,7 @@
       "weight_pct": 0.0,
       "ticker": "NOK",
       "name": "NOK/USD",
-      "isin": "",
-      "momentum_6m_pct": -37.38,
-      "momentum_12m_pct": 15.52,
-      "volatility_3y_weekly_pct": 41.3,
-      "risk_adjusted_6m": -0.9050729521565188,
-      "risk_adjusted_12m": 0.3759226463885195,
-      "momentum_data_date": "2026-11-04",
-      "momentum_z": -1.9161,
-      "momentum_proxy": 0.3429,
-      "momentum_rank": 182
+      "isin": ""
     },
     {
       "Issuer Ticker": "NZD",
@@ -7861,25 +7783,25 @@
       "isin": ""
     }
   ],
-  "comparison_date": null,
-  "comparison_status": "first_official_snapshot",
+  "comparison_date": "2026-12-05T12:01:11.169530+00:00",
+  "comparison_status": "compared_with_previous_official",
   "changes": {
     "added": [],
     "removed": [],
     "weight_changes": []
   },
   "momentum_note": "Yahoo-derived approximate proxy; not MSCI's official methodology.",
-  "momentum_coverage": 187,
+  "momentum_coverage": 181,
   "momentum": {
     "MU": {
       "momentum_6m_pct": 19.34,
       "momentum_12m_pct": 239.21,
       "volatility_3y_weekly_pct": 67.79,
-      "risk_adjusted_6m": 0.28521332706497016,
-      "risk_adjusted_12m": 3.5286058866280925,
+      "risk_adjusted_6m": 0.2852134674945473,
+      "risk_adjusted_12m": 3.52860595497909,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.7631,
-      "momentum_proxy": 1.7631
+      "momentum_z": 0.7521,
+      "momentum_proxy": 1.7521
     },
     "AMD": {
       "momentum_6m_pct": 15.99,
@@ -7888,68 +7810,68 @@
       "risk_adjusted_6m": 0.27305250338443454,
       "risk_adjusted_12m": 1.5067066197405727,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.3889,
-      "momentum_proxy": 0.72
+      "momentum_z": -0.424,
+      "momentum_proxy": 0.7023
     },
     "XOM": {
       "momentum_6m_pct": 15.36,
       "momentum_12m_pct": 53.11,
       "volatility_3y_weekly_pct": 24.89,
-      "risk_adjusted_6m": 0.6168480030841225,
-      "risk_adjusted_12m": 2.133387575146269,
+      "risk_adjusted_6m": 0.6168474360568214,
+      "risk_adjusted_12m": 2.1333868640146547,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.2245,
-      "momentum_proxy": 1.2245
+      "momentum_z": 0.201,
+      "momentum_proxy": 1.201
     },
     "JNJ": {
       "momentum_6m_pct": 24.33,
       "momentum_12m_pct": 51.69,
       "volatility_3y_weekly_pct": 18.9,
-      "risk_adjusted_6m": 1.2872918330144667,
-      "risk_adjusted_12m": 2.734677530303232,
+      "risk_adjusted_6m": 1.2872916761426525,
+      "risk_adjusted_12m": 2.7346762329177325,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 1.0697,
-      "momentum_proxy": 2.0697
+      "momentum_z": 1.0617,
+      "momentum_proxy": 2.0617
     },
     "AAPL": {
       "momentum_6m_pct": 21.78,
       "momentum_12m_pct": 30.39,
       "volatility_3y_weekly_pct": 26.91,
-      "risk_adjusted_6m": 0.8093697060036575,
-      "risk_adjusted_12m": 1.129072438563313,
+      "risk_adjusted_6m": 0.8093694897373488,
+      "risk_adjusted_12m": 1.1290715848739157,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.1981,
-      "momentum_proxy": 0.8347
+      "momentum_z": -0.231,
+      "momentum_proxy": 0.8123
     },
     "LLY": {
       "momentum_6m_pct": 44.11,
       "momentum_12m_pct": 59.16,
       "volatility_3y_weekly_pct": 37.16,
-      "risk_adjusted_6m": 1.1871198281662216,
-      "risk_adjusted_12m": 1.592098347446064,
+      "risk_adjusted_6m": 1.1871198121131856,
+      "risk_adjusted_12m": 1.592098942739238,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.3484,
-      "momentum_proxy": 1.3484
+      "momentum_z": 0.3256,
+      "momentum_proxy": 1.3256
     },
     "ASML": {
       "momentum_6m_pct": -2.88,
       "momentum_12m_pct": 41.12,
       "volatility_3y_weekly_pct": 40.32,
-      "risk_adjusted_6m": -0.07148733626167156,
-      "risk_adjusted_12m": 1.0197102221365804,
+      "risk_adjusted_6m": -0.07148714671532999,
+      "risk_adjusted_12m": 1.0197098374615141,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.9239,
-      "momentum_proxy": 0.5198
+      "momentum_z": -0.969,
+      "momentum_proxy": 0.5079
     },
     "CSCO": {
       "momentum_6m_pct": 13.92,
       "momentum_12m_pct": 41.74,
       "volatility_3y_weekly_pct": 28.65,
-      "risk_adjusted_6m": 0.4860378332278018,
-      "risk_adjusted_12m": 1.4570316998787005,
+      "risk_adjusted_6m": 0.4860378628550034,
+      "risk_adjusted_12m": 1.4570317886943625,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.2564,
-      "momentum_proxy": 0.7959
+      "momentum_z": -0.2895,
+      "momentum_proxy": 0.7755
     },
     "PANW": {
       "momentum_6m_pct": 89.48,
@@ -7958,68 +7880,68 @@
       "risk_adjusted_6m": 1.8938964323775882,
       "risk_adjusted_12m": 1.2435737692469613,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.6842,
-      "momentum_proxy": 1.6842
+      "momentum_z": 0.6659,
+      "momentum_proxy": 1.6659
     },
     "MRK": {
       "momentum_6m_pct": 34.15,
       "momentum_12m_pct": 87.63,
       "volatility_3y_weekly_pct": 28.87,
-      "risk_adjusted_6m": 1.1827230670045776,
-      "risk_adjusted_12m": 3.0353037544210952,
+      "risk_adjusted_6m": 1.1827227102073334,
+      "risk_adjusted_12m": 3.0353036504204525,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 1.1609,
-      "momentum_proxy": 2.1609
+      "momentum_z": 1.1551,
+      "momentum_proxy": 2.1551
     },
     "RY": {
       "momentum_6m_pct": 16.93,
       "momentum_12m_pct": 45.06,
       "volatility_3y_weekly_pct": 15.92,
-      "risk_adjusted_6m": 1.0630667727646739,
-      "risk_adjusted_12m": 2.8295871929716387,
+      "risk_adjusted_6m": 1.0630665406191984,
+      "risk_adjusted_12m": 2.8295865750651434,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.9544,
-      "momentum_proxy": 1.9544
+      "momentum_z": 0.9447,
+      "momentum_proxy": 1.9447
     },
     "CVX": {
       "momentum_6m_pct": 19.28,
       "momentum_12m_pct": 46.4,
       "volatility_3y_weekly_pct": 23.67,
-      "risk_adjusted_6m": 0.8146621343279011,
-      "risk_adjusted_12m": 1.9604999680826598,
+      "risk_adjusted_6m": 0.8146619487616515,
+      "risk_adjusted_12m": 1.9605001637204174,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.2759,
-      "momentum_proxy": 1.2759
+      "momentum_z": 0.2528,
+      "momentum_proxy": 1.2528
     },
     "ROP": {
       "momentum_6m_pct": 41.24,
       "momentum_12m_pct": 10.8,
       "volatility_3y_weekly_pct": 23.13,
-      "risk_adjusted_6m": 1.7829886333142253,
-      "risk_adjusted_12m": 0.4668791440987708,
+      "risk_adjusted_6m": 1.782988893622828,
+      "risk_adjusted_12m": 0.4668788831686668,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.1615,
-      "momentum_proxy": 1.1615
+      "momentum_z": 0.1327,
+      "momentum_proxy": 1.1327
     },
     "V": {
       "momentum_6m_pct": 37.48,
       "momentum_12m_pct": 30.62,
       "volatility_3y_weekly_pct": 19.77,
-      "risk_adjusted_6m": 1.8962624356869546,
-      "risk_adjusted_12m": 1.5492085521360017,
+      "risk_adjusted_6m": 1.89626406321103,
+      "risk_adjusted_12m": 1.5492098817906785,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.8587,
-      "momentum_proxy": 1.8587
+      "momentum_z": 0.8441,
+      "momentum_proxy": 1.8441
     },
     "KO": {
       "momentum_6m_pct": 22.42,
       "momentum_12m_pct": 44.69,
       "volatility_3y_weekly_pct": 15.56,
-      "risk_adjusted_6m": 1.440753000742101,
-      "risk_adjusted_12m": 2.871878275662929,
+      "risk_adjusted_6m": 1.4407534012146883,
+      "risk_adjusted_12m": 2.8718743045784323,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 1.263,
-      "momentum_proxy": 2.263
+      "momentum_z": 1.2584,
+      "momentum_proxy": 2.2584
     },
     "CRWD": {
       "momentum_6m_pct": 105.95,
@@ -8028,98 +7950,98 @@
       "risk_adjusted_6m": 1.9738518345308973,
       "risk_adjusted_12m": 1.3909464979938924,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.8277,
-      "momentum_proxy": 1.8277
+      "momentum_z": 0.8122,
+      "momentum_proxy": 1.8122
     },
     "AMAT": {
       "momentum_6m_pct": -13.62,
       "momentum_12m_pct": 56.26,
       "volatility_3y_weekly_pct": 48.28,
-      "risk_adjusted_6m": -0.2820455986784061,
-      "risk_adjusted_12m": 1.16527669126475,
+      "risk_adjusted_6m": -0.2820456161568853,
+      "risk_adjusted_12m": 1.1652765542569077,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -1.0003,
-      "momentum_proxy": 0.4999
+      "momentum_z": -1.0463,
+      "momentum_proxy": 0.4887
     },
     "TD": {
       "momentum_6m_pct": 19.66,
       "momentum_12m_pct": 59.87,
       "volatility_3y_weekly_pct": 19.09,
-      "risk_adjusted_6m": 1.0299805882054924,
-      "risk_adjusted_12m": 3.1365731509403214,
+      "risk_adjusted_6m": 1.0299801205947907,
+      "risk_adjusted_12m": 3.1365717269375883,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 1.103,
-      "momentum_proxy": 2.103
+      "momentum_z": 1.0965,
+      "momentum_proxy": 2.0965
     },
     "SHEL": {
       "momentum_6m_pct": 18.9,
       "momentum_12m_pct": 42.02,
       "volatility_3y_weekly_pct": 21.09,
-      "risk_adjusted_6m": 0.8964180366549668,
-      "risk_adjusted_12m": 1.9925988907189396,
+      "risk_adjusted_6m": 0.8964178602131869,
+      "risk_adjusted_12m": 1.9925992206214318,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.3556,
-      "momentum_proxy": 1.3556
+      "momentum_z": 0.334,
+      "momentum_proxy": 1.334
     },
     "ABBV": {
       "momentum_6m_pct": 45.71,
       "momentum_12m_pct": 43.26,
       "volatility_3y_weekly_pct": 26.34,
-      "risk_adjusted_6m": 1.7352526850229124,
-      "risk_adjusted_12m": 1.6421999622525323,
+      "risk_adjusted_6m": 1.7352524819295472,
+      "risk_adjusted_12m": 1.6421997700500248,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.7899,
-      "momentum_proxy": 1.7899
+      "momentum_z": 0.7744,
+      "momentum_proxy": 1.7744
     },
     "TXN": {
       "momentum_6m_pct": 8.7,
       "momentum_12m_pct": 97.12,
       "volatility_3y_weekly_pct": 36.15,
-      "risk_adjusted_6m": 0.24058398730128588,
-      "risk_adjusted_12m": 2.6866730384970032,
+      "risk_adjusted_6m": 0.24058392912762752,
+      "risk_adjusted_12m": 2.6866723888544346,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.2536,
-      "momentum_proxy": 1.2536
+      "momentum_z": 0.2321,
+      "momentum_proxy": 1.2321
     },
     "MA": {
       "momentum_6m_pct": 37.19,
       "momentum_12m_pct": 24.43,
       "volatility_3y_weekly_pct": 19.84,
-      "risk_adjusted_6m": 1.8743099256219806,
-      "risk_adjusted_12m": 1.231358491283938,
+      "risk_adjusted_6m": 1.874309534609169,
+      "risk_adjusted_12m": 1.2313589424248534,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.6625,
-      "momentum_proxy": 1.6625
+      "momentum_z": 0.6439,
+      "momentum_proxy": 1.6439
     },
     "STX": {
       "momentum_6m_pct": -29.06,
       "momentum_12m_pct": 111.01,
       "volatility_3y_weekly_pct": 56.91,
-      "risk_adjusted_6m": -0.5106354908446002,
-      "risk_adjusted_12m": 1.9508354312162304,
+      "risk_adjusted_6m": -0.510635523891139,
+      "risk_adjusted_12m": 1.95083598612777,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.7286,
-      "momentum_proxy": 0.5785
+      "momentum_z": -0.7681,
+      "momentum_proxy": 0.5656
     },
     "TTE": {
       "momentum_6m_pct": 1.74,
       "momentum_12m_pct": 52.55,
       "volatility_3y_weekly_pct": 23.18,
-      "risk_adjusted_6m": 0.07507536931217137,
-      "risk_adjusted_12m": 2.267371993495979,
+      "risk_adjusted_6m": 0.07507536093520893,
+      "risk_adjusted_12m": 2.2673717405010194,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.1082,
-      "momentum_proxy": 0.9024
+      "momentum_z": -0.1367,
+      "momentum_proxy": 0.8797
     },
     "WDC": {
       "momentum_6m_pct": -32.94,
       "momentum_12m_pct": 105.31,
       "volatility_3y_weekly_pct": 62.32,
-      "risk_adjusted_6m": -0.5284781512824408,
-      "risk_adjusted_12m": 1.6897824613019563,
+      "risk_adjusted_6m": -0.5284780505994171,
+      "risk_adjusted_12m": 1.689781719199106,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.8896,
-      "momentum_proxy": 0.5292
+      "momentum_z": -0.9324,
+      "momentum_proxy": 0.5175
     },
     "SNDK": {
       "momentum_6m_pct": -26.42,
@@ -8133,231 +8055,221 @@
       "momentum_6m_pct": -1.69,
       "momentum_12m_pct": 76.07,
       "volatility_3y_weekly_pct": 35.03,
-      "risk_adjusted_6m": -0.048323814958071934,
-      "risk_adjusted_12m": 2.1714722825037995,
+      "risk_adjusted_6m": -0.048323806597884184,
+      "risk_adjusted_12m": 2.17147157444178,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.2554,
-      "momentum_proxy": 0.7966
+      "momentum_z": -0.2866,
+      "momentum_proxy": 0.7773
     },
     "VLO": {
       "momentum_6m_pct": 55.69,
       "momentum_12m_pct": 117.42,
       "volatility_3y_weekly_pct": 37.08,
-      "risk_adjusted_6m": 1.5017674315573843,
-      "risk_adjusted_12m": 3.166504714207183,
+      "risk_adjusted_6m": 1.5017671775728245,
+      "risk_adjusted_12m": 3.1665047564260114,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 1.4755,
-      "momentum_proxy": 2.4755
+      "momentum_z": 1.4752,
+      "momentum_proxy": 2.4752
     },
     "COP": {
       "momentum_6m_pct": 16.8,
       "momentum_12m_pct": 59.49,
       "volatility_3y_weekly_pct": 30.19,
-      "risk_adjusted_6m": 0.5566303133009306,
-      "risk_adjusted_12m": 1.9706918071789765,
+      "risk_adjusted_6m": 0.5566302832850192,
+      "risk_adjusted_12m": 1.97069170091076,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.0871,
-      "momentum_proxy": 1.0871
+      "momentum_z": 0.061,
+      "momentum_proxy": 1.061
     },
     "WELL": {
       "momentum_6m_pct": 15.39,
       "momentum_12m_pct": 38.02,
       "volatility_3y_weekly_pct": 20.65,
-      "risk_adjusted_6m": 0.7450984200544458,
-      "risk_adjusted_12m": 1.8412783168178986,
+      "risk_adjusted_6m": 0.7450990141016871,
+      "risk_adjusted_12m": 1.8412793706695083,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.1561,
-      "momentum_proxy": 1.1561
+      "momentum_z": 0.1307,
+      "momentum_proxy": 1.1307
     },
     "PM": {
       "momentum_6m_pct": 25.99,
       "momentum_12m_pct": 51.28,
       "volatility_3y_weekly_pct": 24.01,
-      "risk_adjusted_6m": 1.0826782305851728,
-      "risk_adjusted_12m": 2.135903572539623,
+      "risk_adjusted_6m": 1.082677615137652,
+      "risk_adjusted_12m": 2.1359039888363007,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.5771,
-      "momentum_proxy": 1.5771
+      "momentum_z": 0.5594,
+      "momentum_proxy": 1.5594
     },
     "BHP": {
       "momentum_6m_pct": -2.89,
       "momentum_12m_pct": 48.71,
       "volatility_3y_weekly_pct": 30.52,
-      "risk_adjusted_6m": -0.09484028009338535,
-      "risk_adjusted_12m": 1.595952007007566,
+      "risk_adjusted_6m": -0.09484028496230952,
+      "risk_adjusted_12m": 1.5959520889407834,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.6158,
-      "momentum_proxy": 0.6189
+      "momentum_z": -0.6543,
+      "momentum_proxy": 0.6045
     },
     "AMGN": {
       "momentum_6m_pct": 46.45,
       "momentum_12m_pct": 65.96,
       "volatility_3y_weekly_pct": 28.3,
-      "risk_adjusted_6m": 1.6414569929894887,
-      "risk_adjusted_12m": 2.3310659652693624,
+      "risk_adjusted_6m": 1.6414565634960696,
+      "risk_adjusted_12m": 2.3310660457914687,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 1.1086,
-      "momentum_proxy": 2.1086
+      "momentum_z": 1.1001,
+      "momentum_proxy": 2.1001
     },
     "DELL": {
       "momentum_6m_pct": 56.4,
       "momentum_12m_pct": 135.02,
       "volatility_3y_weekly_pct": 66.55,
-      "risk_adjusted_6m": 0.8475432934678179,
-      "risk_adjusted_12m": 2.0288258511535444,
+      "risk_adjusted_6m": 0.8475430884295088,
+      "risk_adjusted_12m": 2.028825720907401,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.3393,
-      "momentum_proxy": 1.3393
+      "momentum_z": 0.3174,
+      "momentum_proxy": 1.3174
     },
     "MPC": {
       "momentum_6m_pct": 60.82,
       "momentum_12m_pct": 103.91,
       "volatility_3y_weekly_pct": 37.38,
-      "risk_adjusted_6m": 1.6271583049530587,
-      "risk_adjusted_12m": 2.7801226929030687,
+      "risk_adjusted_6m": 1.627158221096207,
+      "risk_adjusted_12m": 2.7801225224403585,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 1.3516,
-      "momentum_proxy": 2.3516
+      "momentum_z": 1.3483,
+      "momentum_proxy": 2.3483
     },
     "MRVL": {
       "momentum_6m_pct": -7.13,
       "momentum_12m_pct": 77.13,
       "volatility_3y_weekly_pct": 63.76,
-      "risk_adjusted_6m": -0.11183426649788107,
-      "risk_adjusted_12m": 1.2096034152044415,
+      "risk_adjusted_6m": -0.11183427580248878,
+      "risk_adjusted_12m": 1.2096037507632147,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.847,
-      "momentum_proxy": 0.5414
+      "momentum_z": -0.8903,
+      "momentum_proxy": 0.529
     },
     "BNS": {
       "momentum_6m_pct": 25.17,
       "momentum_12m_pct": 51.19,
       "volatility_3y_weekly_pct": 16.88,
-      "risk_adjusted_6m": 1.4910730930610556,
-      "risk_adjusted_12m": 3.0322613839291335,
+      "risk_adjusted_6m": 1.4910726192962267,
+      "risk_adjusted_12m": 3.0322598848343834,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 1.3916,
-      "momentum_proxy": 2.3916
+      "momentum_z": 1.3895,
+      "momentum_proxy": 2.3895
     },
     "PSX": {
       "momentum_6m_pct": 53.1,
       "momentum_12m_pct": 93.82,
       "volatility_3y_weekly_pct": 34.51,
-      "risk_adjusted_6m": 1.538583332738931,
-      "risk_adjusted_12m": 2.7185008729863642,
+      "risk_adjusted_6m": 1.5385833788260606,
+      "risk_adjusted_12m": 2.718501597427865,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 1.25,
-      "momentum_proxy": 2.25
+      "momentum_z": 1.2449,
+      "momentum_proxy": 2.2449
     },
     "CM": {
       "momentum_6m_pct": 8.25,
       "momentum_12m_pct": 46.14,
       "volatility_3y_weekly_pct": 19.05,
-      "risk_adjusted_6m": 0.4331861597155685,
-      "risk_adjusted_12m": 2.422506965276988,
+      "risk_adjusted_6m": 0.4331860623965078,
+      "risk_adjusted_12m": 2.422506421039604,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.2495,
-      "momentum_proxy": 1.2495
+      "momentum_z": 0.2272,
+      "momentum_proxy": 1.2272
     },
     "TMO": {
       "momentum_6m_pct": 49.57,
       "momentum_12m_pct": 25.45,
       "volatility_3y_weekly_pct": 29.02,
-      "risk_adjusted_6m": 1.7082579705005658,
-      "risk_adjusted_12m": 0.8769743332821017,
+      "risk_adjusted_6m": 1.7082578261767105,
+      "risk_adjusted_12m": 0.8769742591900623,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.337,
-      "momentum_proxy": 1.337
+      "momentum_z": 0.3121,
+      "momentum_proxy": 1.3121
     },
     "UNP": {
       "momentum_6m_pct": 16.16,
       "momentum_12m_pct": 43.97,
       "volatility_3y_weekly_pct": 20.94,
-      "risk_adjusted_6m": 0.7714924938855149,
-      "risk_adjusted_12m": 2.099294095120439,
+      "risk_adjusted_6m": 0.7714923079682657,
+      "risk_adjusted_12m": 2.099292605745519,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.3218,
-      "momentum_proxy": 1.3218
+      "momentum_z": 0.2998,
+      "momentum_proxy": 1.2998
     },
     "ALV": {
       "momentum_6m_pct": 5.18,
       "momentum_12m_pct": 7.9,
       "volatility_3y_weekly_pct": 26.17,
-      "risk_adjusted_6m": 0.19810834127122828,
-      "risk_adjusted_12m": 0.3020478226408246,
+      "risk_adjusted_6m": 0.19810842379643379,
+      "risk_adjusted_12m": 0.3020479484636874,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -1.1263,
-      "momentum_proxy": 0.4703
+      "momentum_z": -1.1766,
+      "momentum_proxy": 0.4594
     },
     "CNQ": {
       "momentum_6m_pct": 10.94,
       "momentum_12m_pct": 59.78,
       "volatility_3y_weekly_pct": 30.43,
-      "risk_adjusted_6m": 0.3594541417379436,
-      "risk_adjusted_12m": 1.964442195432402,
+      "risk_adjusted_6m": 0.35945414103340084,
+      "risk_adjusted_12m": 1.9644425139347412,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.065,
-      "momentum_proxy": 0.9389
-    },
-    "SU": {
-      "momentum_6m_pct": 13.47,
-      "momentum_12m_pct": 85.59,
-      "volatility_3y_weekly_pct": 30.26,
-      "risk_adjusted_6m": 0.445144050642652,
-      "risk_adjusted_12m": 2.82863345631817,
-      "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.488,
-      "momentum_proxy": 1.488
+      "momentum_z": -0.0936,
+      "momentum_proxy": 0.9144
     },
     "GILD": {
       "momentum_6m_pct": 29.58,
       "momentum_12m_pct": 46.49,
       "volatility_3y_weekly_pct": 24.79,
-      "risk_adjusted_6m": 1.1933861077209749,
-      "risk_adjusted_12m": 1.8757193221428226,
+      "risk_adjusted_6m": 1.1933868401439287,
+      "risk_adjusted_12m": 1.8757199207527517,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.5134,
-      "momentum_proxy": 1.5134
+      "momentum_z": 0.494,
+      "momentum_proxy": 1.494
     },
     "BBVA": {
       "momentum_6m_pct": 16.78,
       "momentum_12m_pct": 36.7,
       "volatility_3y_weekly_pct": 31.1,
-      "risk_adjusted_6m": 0.5395185112114483,
-      "risk_adjusted_12m": 1.1800821137203046,
+      "risk_adjusted_6m": 0.5395184256620764,
+      "risk_adjusted_12m": 1.1800819265992297,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.3727,
-      "momentum_proxy": 0.7285
+      "momentum_z": -0.4083,
+      "momentum_proxy": 0.7101
     },
     "BNY": {
       "momentum_6m_pct": 15.23,
       "momentum_12m_pct": 43.83,
       "volatility_3y_weekly_pct": 20.8,
-      "risk_adjusted_6m": 0.7321529106740742,
-      "risk_adjusted_12m": 2.1068119202509776,
+      "risk_adjusted_6m": 0.7321532106528974,
+      "risk_adjusted_12m": 2.1068104516620267,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.2964,
-      "momentum_proxy": 1.2964
+      "momentum_z": 0.274,
+      "momentum_proxy": 1.274
     },
     "BMO": {
       "momentum_6m_pct": 16.09,
       "momentum_12m_pct": 45.34,
       "volatility_3y_weekly_pct": 19.75,
-      "risk_adjusted_6m": 0.8147522701260432,
-      "risk_adjusted_12m": 2.295761218753451,
+      "risk_adjusted_6m": 0.8147521998974383,
+      "risk_adjusted_12m": 2.295761020867402,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.4655,
-      "momentum_proxy": 1.4655
+      "momentum_z": 0.4464,
+      "momentum_proxy": 1.4464
     },
     "CSX": {
       "momentum_6m_pct": 14.81,
       "momentum_12m_pct": 47.14,
       "volatility_3y_weekly_pct": 20.51,
-      "risk_adjusted_6m": 0.7220068520146148,
-      "risk_adjusted_12m": 2.2982683635950045,
+      "risk_adjusted_6m": 0.7220067811418881,
+      "risk_adjusted_12m": 2.2982696894469483,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.397,
-      "momentum_proxy": 1.397
+      "momentum_z": 0.3768,
+      "momentum_proxy": 1.3768
     },
     "FTNT": {
       "momentum_6m_pct": 43.85,
@@ -8366,18 +8278,18 @@
       "risk_adjusted_6m": 0.9015552422489111,
       "risk_adjusted_12m": 0.9836764175881401,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.2108,
-      "momentum_proxy": 0.8259
+      "momentum_z": -0.2443,
+      "momentum_proxy": 0.8037
     },
     "BMY": {
       "momentum_6m_pct": 15.9,
       "momentum_12m_pct": 45.69,
       "volatility_3y_weekly_pct": 27.86,
-      "risk_adjusted_6m": 0.5706249477643212,
-      "risk_adjusted_12m": 1.639882141603561,
+      "risk_adjusted_6m": 0.5706247795693731,
+      "risk_adjusted_12m": 1.6398816582389748,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.0893,
-      "momentum_proxy": 0.918
+      "momentum_z": -0.1192,
+      "momentum_proxy": 0.8935
     },
     "LITE": {
       "momentum_6m_pct": -33.63,
@@ -8386,58 +8298,58 @@
       "risk_adjusted_6m": -0.4683896430583484,
       "risk_adjusted_12m": 2.9813090982183077,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.1143,
-      "momentum_proxy": 0.8974
+      "momentum_z": -0.141,
+      "momentum_proxy": 0.8764
     },
     "HPE": {
       "momentum_6m_pct": 65.83,
       "momentum_12m_pct": 108.14,
       "volatility_3y_weekly_pct": 49.99,
-      "risk_adjusted_6m": 1.3169009649772325,
-      "risk_adjusted_12m": 2.16309295000157,
+      "risk_adjusted_6m": 1.3169009964915022,
+      "risk_adjusted_12m": 2.163093001765747,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.769,
-      "momentum_proxy": 1.769
+      "momentum_z": 0.7545,
+      "momentum_proxy": 1.7545
     },
     "MAR": {
       "momentum_6m_pct": 18.8,
       "momentum_12m_pct": 62.34,
       "volatility_3y_weekly_pct": 24.94,
-      "risk_adjusted_6m": 0.7539883328961368,
-      "risk_adjusted_12m": 2.499938627266066,
+      "risk_adjusted_6m": 0.7539878492320637,
+      "risk_adjusted_12m": 2.4999383738167724,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.5351,
-      "momentum_proxy": 1.5351
+      "momentum_z": 0.5176,
+      "momentum_proxy": 1.5176
     },
     "TRV": {
       "momentum_6m_pct": 36.73,
       "momentum_12m_pct": 55.24,
       "volatility_3y_weekly_pct": 20.91,
-      "risk_adjusted_6m": 1.7569286026114037,
-      "risk_adjusted_12m": 2.6420915642615697,
+      "risk_adjusted_6m": 1.7569291675295204,
+      "risk_adjusted_12m": 2.642092413792614,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 1.3714,
-      "momentum_proxy": 2.3714
+      "momentum_z": 1.3681,
+      "momentum_proxy": 2.3681
     },
     "TRGP": {
       "momentum_6m_pct": 15.22,
       "momentum_12m_pct": 86.03,
       "volatility_3y_weekly_pct": 33.81,
-      "risk_adjusted_6m": 0.4503047241402546,
-      "risk_adjusted_12m": 2.544523847745904,
+      "risk_adjusted_6m": 0.4503050425053588,
+      "risk_adjusted_12m": 2.5445244586689624,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.3313,
-      "momentum_proxy": 1.3313
+      "momentum_z": 0.3107,
+      "momentum_proxy": 1.3107
     },
     "TGT": {
       "momentum_6m_pct": 27.43,
       "momentum_12m_pct": 85.57,
       "volatility_3y_weekly_pct": 28.88,
-      "risk_adjusted_6m": 0.9500261015803644,
-      "risk_adjusted_12m": 2.9634130014779156,
+      "risk_adjusted_6m": 0.9500262829467433,
+      "risk_adjusted_12m": 2.963413567213409,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.9448,
-      "momentum_proxy": 1.9448
+      "momentum_z": 0.9353,
+      "momentum_proxy": 1.9353
     },
     "MRNA": {
       "momentum_6m_pct": 429.58,
@@ -8453,31 +8365,31 @@
       "momentum_6m_pct": 10.73,
       "momentum_12m_pct": 43.64,
       "volatility_3y_weekly_pct": 28.47,
-      "risk_adjusted_6m": 0.3770942330284393,
-      "risk_adjusted_12m": 1.532974524057392,
+      "risk_adjusted_6m": 0.37709415157017717,
+      "risk_adjusted_12m": 1.5329738168963565,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.2956,
-      "momentum_proxy": 0.7718
+      "momentum_z": -0.3291,
+      "momentum_proxy": 0.7524
     },
     "JCI": {
       "momentum_6m_pct": -1.28,
       "momentum_12m_pct": 25.24,
       "volatility_3y_weekly_pct": 29.13,
-      "risk_adjusted_6m": -0.04381370546891024,
-      "risk_adjusted_12m": 0.8666490621588108,
+      "risk_adjusted_6m": -0.04381370094343703,
+      "risk_adjusted_12m": 0.8666489726435079,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.9895,
-      "momentum_proxy": 0.5026
+      "momentum_z": -1.0361,
+      "momentum_proxy": 0.4911
     },
     "ROST": {
       "momentum_6m_pct": 7.77,
       "momentum_12m_pct": 53.71,
       "volatility_3y_weekly_pct": 24.98,
-      "risk_adjusted_6m": 0.31104511040272553,
-      "risk_adjusted_12m": 2.1500447007678907,
+      "risk_adjusted_6m": 0.3110451002154273,
+      "risk_adjusted_12m": 2.1500452176146383,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.0034,
-      "momentum_proxy": 1.0034
+      "momentum_z": -0.0236,
+      "momentum_proxy": 0.9769
     },
     "NA": {
       "momentum_6m_pct": -22.12,
@@ -8486,48 +8398,38 @@
       "risk_adjusted_6m": -0.11929168574622102,
       "risk_adjusted_12m": -0.3347601367522582,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -1.7255,
-      "momentum_proxy": 0.3669
+      "momentum_z": -1.7873,
+      "momentum_proxy": 0.3588
     },
     "DE": {
       "momentum_6m_pct": 14.91,
       "momentum_12m_pct": 48.12,
       "volatility_3y_weekly_pct": 27.91,
-      "risk_adjusted_6m": 0.5343867165847185,
-      "risk_adjusted_12m": 1.7242515845164057,
+      "risk_adjusted_6m": 0.5343869603624051,
+      "risk_adjusted_12m": 1.724250638973087,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.0689,
-      "momentum_proxy": 0.9355
+      "momentum_z": -0.0982,
+      "momentum_proxy": 0.9106
     },
     "FDX": {
       "momentum_6m_pct": 9.21,
       "momentum_12m_pct": 64.32,
       "volatility_3y_weekly_pct": 30.71,
-      "risk_adjusted_6m": 0.29996432749905094,
-      "risk_adjusted_12m": 2.094868139421915,
+      "risk_adjusted_6m": 0.2999646933843153,
+      "risk_adjusted_12m": 2.094868181435167,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.0362,
-      "momentum_proxy": 0.9651
-    },
-    "USD": {
-      "momentum_6m_pct": -26.15,
-      "momentum_12m_pct": 6.47,
-      "volatility_3y_weekly_pct": 80.5,
-      "risk_adjusted_6m": -0.3248828867191206,
-      "risk_adjusted_12m": 0.08038218876625089,
-      "momentum_data_date": "2026-11-04",
-      "momentum_z": -1.6458,
-      "momentum_proxy": 0.378
+      "momentum_z": -0.0639,
+      "momentum_proxy": 0.9399
     },
     "NUE": {
       "momentum_6m_pct": 14.94,
       "momentum_12m_pct": 82.99,
       "volatility_3y_weekly_pct": 33.68,
-      "risk_adjusted_6m": 0.4435274117458421,
-      "risk_adjusted_12m": 2.4642019400594486,
+      "risk_adjusted_6m": 0.44352755182657816,
+      "risk_adjusted_12m": 2.4642032846232804,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.2808,
-      "momentum_proxy": 1.2808
+      "momentum_z": 0.2592,
+      "momentum_proxy": 1.2592
     },
     "NET": {
       "momentum_6m_pct": 7.24,
@@ -8536,18 +8438,18 @@
       "risk_adjusted_6m": 0.1257054255927156,
       "risk_adjusted_12m": 0.12930908500872831,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -1.2785,
-      "momentum_proxy": 0.4389
+      "momentum_z": -1.3318,
+      "momentum_proxy": 0.4289
     },
     "ADP": {
       "momentum_6m_pct": 48.55,
       "momentum_12m_pct": 21.46,
       "volatility_3y_weekly_pct": 21.85,
-      "risk_adjusted_6m": 2.221740093407125,
-      "risk_adjusted_12m": 0.9818415592790338,
+      "risk_adjusted_6m": 2.221740012361553,
+      "risk_adjusted_12m": 0.9818418627982336,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.7834,
-      "momentum_proxy": 1.7834
+      "momentum_z": 0.766,
+      "momentum_proxy": 1.766
     },
     "VRTX": {
       "momentum_6m_pct": 28.39,
@@ -8556,18 +8458,18 @@
       "risk_adjusted_6m": 0.9258977524773099,
       "risk_adjusted_12m": 0.9421179777796437,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.2159,
-      "momentum_proxy": 0.8224
+      "momentum_z": -0.2497,
+      "momentum_proxy": 0.8002
     },
     "CNR": {
       "momentum_6m_pct": -8.41,
       "momentum_12m_pct": -1.32,
       "volatility_3y_weekly_pct": 44.06,
-      "risk_adjusted_6m": -0.19096144797109132,
-      "risk_adjusted_12m": -0.029850036502475055,
+      "risk_adjusted_6m": -0.19096144854237562,
+      "risk_adjusted_12m": -0.029850036591775056,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -1.6072,
-      "momentum_proxy": 0.3836
+      "momentum_z": -1.6662,
+      "momentum_proxy": 0.3751
     },
     "SNOW": {
       "momentum_6m_pct": 107.96,
@@ -8576,18 +8478,18 @@
       "risk_adjusted_6m": 1.8978776334034606,
       "risk_adjusted_12m": 0.08538083683397749,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.0325,
-      "momentum_proxy": 1.0325
+      "momentum_z": 0.0006,
+      "momentum_proxy": 1.0006
     },
     "CB": {
       "momentum_6m_pct": 16.95,
       "momentum_12m_pct": 35.7,
       "volatility_3y_weekly_pct": 17.78,
-      "risk_adjusted_6m": 0.9535322182332787,
-      "risk_adjusted_12m": 2.007931058383917,
+      "risk_adjusted_6m": 0.9535320758758409,
+      "risk_adjusted_12m": 2.0079299138632516,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.4074,
-      "momentum_proxy": 1.4074
+      "momentum_z": 0.3866,
+      "momentum_proxy": 1.3866
     },
     "DDOG": {
       "momentum_6m_pct": 31.32,
@@ -8596,28 +8498,28 @@
       "risk_adjusted_6m": 0.5428414498387103,
       "risk_adjusted_12m": 0.2848759779746435,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.8762,
-      "momentum_proxy": 0.533
+      "momentum_z": -0.9224,
+      "momentum_proxy": 0.5202
     },
     "MFC": {
       "momentum_6m_pct": 17.1,
       "momentum_12m_pct": 43.16,
       "volatility_3y_weekly_pct": 20.96,
-      "risk_adjusted_6m": 0.8156267478490451,
-      "risk_adjusted_12m": 2.058806019725675,
+      "risk_adjusted_6m": 0.815626818560903,
+      "risk_adjusted_12m": 2.0588061982166317,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.3322,
-      "momentum_proxy": 1.3322
+      "momentum_z": 0.3103,
+      "momentum_proxy": 1.3103
     },
     "LMT": {
       "momentum_6m_pct": 17.19,
       "momentum_12m_pct": 25.1,
       "volatility_3y_weekly_pct": 27.98,
-      "risk_adjusted_6m": 0.6141401016612081,
-      "risk_adjusted_12m": 0.8969726310753597,
+      "risk_adjusted_6m": 0.6141402427985846,
+      "risk_adjusted_12m": 0.8969721789155181,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.4764,
-      "momentum_proxy": 0.6773
+      "momentum_z": -0.5145,
+      "momentum_proxy": 0.6603
     },
     "KEYS": {
       "momentum_6m_pct": -22.04,
@@ -8626,18 +8528,18 @@
       "risk_adjusted_6m": -0.5572514000894137,
       "risk_adjusted_12m": 1.3536129025315058,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -1.1013,
-      "momentum_proxy": 0.4759
+      "momentum_z": -1.1484,
+      "momentum_proxy": 0.4655
     },
     "GM": {
       "momentum_6m_pct": 17.94,
       "momentum_12m_pct": 36.66,
       "volatility_3y_weekly_pct": 31.93,
-      "risk_adjusted_6m": 0.5620600251020932,
-      "risk_adjusted_12m": 1.1482101210406919,
+      "risk_adjusted_6m": 0.5620599561727824,
+      "risk_adjusted_12m": 1.1482094963180483,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.3737,
-      "momentum_proxy": 0.728
+      "momentum_z": -0.4095,
+      "momentum_proxy": 0.7095
     },
     "TEVA": {
       "momentum_6m_pct": 15.16,
@@ -8646,18 +8548,18 @@
       "risk_adjusted_6m": 0.36751338670424666,
       "risk_adjusted_12m": 2.5195331109164885,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.2548,
-      "momentum_proxy": 1.2548
+      "momentum_z": 0.2329,
+      "momentum_proxy": 1.2329
     },
     "CP": {
       "momentum_6m_pct": 10.28,
       "momentum_12m_pct": 34.4,
       "volatility_3y_weekly_pct": 20.21,
-      "risk_adjusted_6m": 0.5088574928867851,
-      "risk_adjusted_12m": 1.7021537355715937,
+      "risk_adjusted_6m": 0.5088572066936842,
+      "risk_adjusted_12m": 1.702154405100913,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.1007,
-      "momentum_proxy": 0.9085
+      "momentum_z": -0.1305,
+      "momentum_proxy": 0.8845
     },
     "RVMD": {
       "momentum_6m_pct": 32.19,
@@ -8666,58 +8568,58 @@
       "risk_adjusted_6m": 0.5429179031648725,
       "risk_adjusted_12m": 3.9903239932164927,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 1.2184,
-      "momentum_proxy": 2.2184
+      "momentum_z": 1.216,
+      "momentum_proxy": 2.216
     },
     "HUM": {
       "momentum_6m_pct": 70.22,
       "momentum_12m_pct": 51.07,
       "volatility_3y_weekly_pct": 44.49,
-      "risk_adjusted_6m": 1.5780745647893277,
-      "risk_adjusted_12m": 1.1477040675097678,
+      "risk_adjusted_6m": 1.5780746112387887,
+      "risk_adjusted_12m": 1.1477041012915905,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.3919,
-      "momentum_proxy": 1.3919
+      "momentum_z": 0.3686,
+      "momentum_proxy": 1.3686
     },
     "TRP": {
       "momentum_6m_pct": -2.5,
       "momentum_12m_pct": 28.84,
       "volatility_3y_weekly_pct": 19.87,
-      "risk_adjusted_6m": -0.1257454048865962,
-      "risk_adjusted_12m": 1.4514371449526027,
+      "risk_adjusted_6m": -0.12574546624947658,
+      "risk_adjusted_12m": 1.4514383622272078,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.7207,
-      "momentum_proxy": 0.5811
+      "momentum_z": -0.7614,
+      "momentum_proxy": 0.5677
     },
     "ALL": {
       "momentum_6m_pct": 24.63,
       "momentum_12m_pct": 43.41,
       "volatility_3y_weekly_pct": 22.62,
-      "risk_adjusted_6m": 1.0891545809925611,
-      "risk_adjusted_12m": 1.9191332643607906,
+      "risk_adjusted_6m": 1.0891551154305663,
+      "risk_adjusted_12m": 1.9191335170355286,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.4594,
-      "momentum_proxy": 1.4594
+      "momentum_z": 0.4392,
+      "momentum_proxy": 1.4392
     },
     "RPRX": {
       "momentum_6m_pct": 34.33,
       "momentum_12m_pct": 84.64,
       "volatility_3y_weekly_pct": 21.31,
-      "risk_adjusted_6m": 1.6109883552719273,
-      "risk_adjusted_12m": 3.9718278667354574,
+      "risk_adjusted_6m": 1.6109882481622908,
+      "risk_adjusted_12m": 3.9718285090604897,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 2.013,
-      "momentum_proxy": 3.013
+      "momentum_z": 2.0236,
+      "momentum_proxy": 3.0236
     },
     "CVE": {
       "momentum_6m_pct": -1.16,
       "momentum_12m_pct": 69.39,
       "volatility_3y_weekly_pct": 36.21,
-      "risk_adjusted_6m": -0.031903762003093084,
-      "risk_adjusted_12m": 1.9165128754633425,
+      "risk_adjusted_6m": -0.031903759591609356,
+      "risk_adjusted_12m": 1.9165127306014411,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.3871,
-      "momentum_proxy": 0.7209
+      "momentum_z": -0.4211,
+      "momentum_proxy": 0.7037
     },
     "MNST": {
       "momentum_6m_pct": 26.3,
@@ -8726,8 +8628,8 @@
       "risk_adjusted_6m": 1.0993106993494786,
       "risk_adjusted_12m": 1.947942886998681,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.4833,
-      "momentum_proxy": 1.4833
+      "momentum_z": 0.4637,
+      "momentum_proxy": 1.4637
     },
     "ABI": {
       "momentum_6m_pct": 1.67,
@@ -8741,21 +8643,21 @@
       "momentum_6m_pct": 27.82,
       "momentum_12m_pct": 55.4,
       "volatility_3y_weekly_pct": 23.65,
-      "risk_adjusted_6m": 1.1762304913706492,
-      "risk_adjusted_12m": 2.3424594469643716,
+      "risk_adjusted_6m": 1.1762302043827768,
+      "risk_adjusted_12m": 2.342458875428897,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.7643,
-      "momentum_proxy": 1.7643
+      "momentum_z": 0.7503,
+      "momentum_proxy": 1.7503
     },
     "REGN": {
       "momentum_6m_pct": 29.42,
       "momentum_12m_pct": 45.65,
       "volatility_3y_weekly_pct": 33.85,
-      "risk_adjusted_6m": 0.8690659008328283,
-      "risk_adjusted_12m": 1.3487422362397612,
+      "risk_adjusted_6m": 0.869065929318089,
+      "risk_adjusted_12m": 1.348742691912486,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.0289,
-      "momentum_proxy": 0.9719
+      "momentum_z": -0.0585,
+      "momentum_proxy": 0.9447
     },
     "OKTA": {
       "momentum_6m_pct": 146.71,
@@ -8764,18 +8666,18 @@
       "risk_adjusted_6m": 2.570323518078898,
       "risk_adjusted_12m": 1.9230175711657675,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 1.5781,
-      "momentum_proxy": 2.5781
+      "momentum_z": 1.5762,
+      "momentum_proxy": 2.5762
     },
     "STT": {
       "momentum_6m_pct": 15.84,
       "momentum_12m_pct": 52.13,
       "volatility_3y_weekly_pct": 23.78,
-      "risk_adjusted_6m": 0.6660232703530059,
-      "risk_adjusted_12m": 2.191996866443392,
+      "risk_adjusted_6m": 0.6660232804238747,
+      "risk_adjusted_12m": 2.191997327735185,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.2947,
-      "momentum_proxy": 1.2947
+      "momentum_z": 0.2725,
+      "momentum_proxy": 1.2725
     },
     "BIIB": {
       "momentum_6m_pct": 33.45,
@@ -8784,78 +8686,78 @@
       "risk_adjusted_6m": 1.0910824869835203,
       "risk_adjusted_12m": 2.2190089639777844,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.6304,
-      "momentum_proxy": 1.6304
+      "momentum_z": 0.6138,
+      "momentum_proxy": 1.6138
     },
     "OR": {
       "momentum_6m_pct": -10.59,
       "momentum_12m_pct": 8.92,
       "volatility_3y_weekly_pct": 39.19,
-      "risk_adjusted_6m": -0.2703097543724203,
-      "risk_adjusted_12m": 0.2275233235218602,
+      "risk_adjusted_6m": -0.27030976111426847,
+      "risk_adjusted_12m": 0.22752349654037937,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -1.5215,
-      "momentum_proxy": 0.3966
+      "momentum_z": -1.5785,
+      "momentum_proxy": 0.3878
     },
     "WAB": {
       "momentum_6m_pct": 9.3,
       "momentum_12m_pct": 44.62,
       "volatility_3y_weekly_pct": 26.2,
-      "risk_adjusted_6m": 0.3548475023285288,
-      "risk_adjusted_12m": 1.7031812345089692,
+      "risk_adjusted_6m": 0.3548475081343667,
+      "risk_adjusted_12m": 1.703181675808217,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.2162,
-      "momentum_proxy": 0.8222
+      "momentum_z": -0.2479,
+      "momentum_proxy": 0.8013
     },
     "SPG": {
       "momentum_6m_pct": 13.61,
       "momentum_12m_pct": 35.33,
       "volatility_3y_weekly_pct": 21.16,
-      "risk_adjusted_6m": 0.6433070817555938,
-      "risk_adjusted_12m": 1.6695331136023204,
+      "risk_adjusted_6m": 0.643307474911682,
+      "risk_adjusted_12m": 1.6695330768036416,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.0178,
-      "momentum_proxy": 0.9826
+      "momentum_z": -0.0464,
+      "momentum_proxy": 0.9557
     },
     "NTAP": {
       "momentum_6m_pct": 68.84,
       "momentum_12m_pct": 62.95,
       "volatility_3y_weekly_pct": 40.9,
-      "risk_adjusted_6m": 1.6832381791173605,
-      "risk_adjusted_12m": 1.5392157991797613,
+      "risk_adjusted_6m": 1.6832385868537603,
+      "risk_adjusted_12m": 1.5392167047273366,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.6925,
-      "momentum_proxy": 1.6925
+      "momentum_z": 0.6751,
+      "momentum_proxy": 1.6751
     },
     "DVN": {
       "momentum_6m_pct": -4.03,
       "momentum_12m_pct": 37.86,
       "volatility_3y_weekly_pct": 36.1,
-      "risk_adjusted_6m": -0.11165205793219715,
-      "risk_adjusted_12m": 1.0485847827318033,
+      "risk_adjusted_6m": -0.11165206695472145,
+      "risk_adjusted_12m": 1.0485844123313925,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.9378,
-      "momentum_proxy": 0.516
+      "momentum_z": -0.9831,
+      "momentum_proxy": 0.5043
     },
     "OXY": {
       "momentum_6m_pct": 4.97,
       "momentum_12m_pct": 42.89,
       "volatility_3y_weekly_pct": 31.45,
-      "risk_adjusted_6m": 0.1579993486314417,
-      "risk_adjusted_12m": 1.3637603340912763,
+      "risk_adjusted_6m": 0.15799932103736164,
+      "risk_adjusted_12m": 1.3637596639443252,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.5564,
-      "momentum_proxy": 0.6425
+      "momentum_z": -0.5946,
+      "momentum_proxy": 0.6271
     },
     "SLF": {
       "momentum_6m_pct": 14.22,
       "momentum_12m_pct": 38.26,
       "volatility_3y_weekly_pct": 19.03,
-      "risk_adjusted_6m": 0.7470658176704751,
-      "risk_adjusted_12m": 2.010472150871456,
+      "risk_adjusted_6m": 0.747066088948361,
+      "risk_adjusted_12m": 2.0104728809231083,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.2532,
-      "momentum_proxy": 1.2532
+      "momentum_z": 0.2299,
+      "momentum_proxy": 1.2299
     },
     "NTRA": {
       "momentum_6m_pct": 81.8,
@@ -8864,38 +8766,38 @@
       "risk_adjusted_6m": 1.7528409749147245,
       "risk_adjusted_12m": 2.084182764990402,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 1.053,
-      "momentum_proxy": 2.053
+      "momentum_z": 1.043,
+      "momentum_proxy": 2.043
     },
     "HLT": {
       "momentum_6m_pct": 17.22,
       "momentum_12m_pct": 45.61,
       "volatility_3y_weekly_pct": 20.96,
-      "risk_adjusted_6m": 0.8215140598660352,
-      "risk_adjusted_12m": 2.1759567640011217,
+      "risk_adjusted_6m": 0.821513891864833,
+      "risk_adjusted_12m": 2.1759577267904957,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.4028,
-      "momentum_proxy": 1.4028
+      "momentum_z": 0.3824,
+      "momentum_proxy": 1.3824
     },
     "EQNR": {
       "momentum_6m_pct": 14.8,
       "momentum_12m_pct": 87.25,
       "volatility_3y_weekly_pct": 34.59,
-      "risk_adjusted_6m": 0.42776801002151654,
-      "risk_adjusted_12m": 2.5220986945493244,
+      "risk_adjusted_6m": 0.4277679952697279,
+      "risk_adjusted_12m": 2.5220986075735197,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.3017,
-      "momentum_proxy": 1.3017
+      "momentum_z": 0.2805,
+      "momentum_proxy": 1.2805
     },
     "WDS": {
       "momentum_6m_pct": -1.7,
       "momentum_12m_pct": 38.11,
       "volatility_3y_weekly_pct": 33.18,
-      "risk_adjusted_6m": -0.051134981229973,
-      "risk_adjusted_12m": 1.148730230302904,
+      "risk_adjusted_6m": -0.05113497098039509,
+      "risk_adjusted_12m": 1.1487302549490812,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.8356,
-      "momentum_proxy": 0.5448
+      "momentum_z": -0.8789,
+      "momentum_proxy": 0.5322
     },
     "GMAB": {
       "momentum_6m_pct": 97.63,
@@ -8904,18 +8806,18 @@
       "risk_adjusted_6m": 2.465393718965734,
       "risk_adjusted_12m": 2.322856472856686,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 1.725,
-      "momentum_proxy": 2.725
+      "momentum_z": 1.7266,
+      "momentum_proxy": 2.7266
     },
     "BDX": {
       "momentum_6m_pct": 46.39,
       "momentum_12m_pct": 53.83,
       "volatility_3y_weekly_pct": 24.08,
-      "risk_adjusted_6m": 1.9264049421247635,
-      "risk_adjusted_12m": 2.2356696807312972,
+      "risk_adjusted_6m": 1.926405759127017,
+      "risk_adjusted_12m": 2.235670628894961,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 1.2694,
-      "momentum_proxy": 2.2694
+      "momentum_z": 1.2633,
+      "momentum_proxy": 2.2633
     },
     "ILMN": {
       "momentum_6m_pct": 58.89,
@@ -8924,118 +8826,118 @@
       "risk_adjusted_6m": 1.2913749828502303,
       "risk_adjusted_12m": 1.9473633349067017,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.6278,
-      "momentum_proxy": 1.6278
+      "momentum_z": 0.6105,
+      "momentum_proxy": 1.6105
     },
     "LNG": {
       "momentum_6m_pct": 12.21,
       "momentum_12m_pct": 40.69,
       "volatility_3y_weekly_pct": 31.05,
-      "risk_adjusted_6m": 0.3931924600316147,
-      "risk_adjusted_12m": 1.31052461164719,
+      "risk_adjusted_6m": 0.39319275078076404,
+      "risk_adjusted_12m": 1.3105238311049687,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.4092,
-      "momentum_proxy": 0.7096
+      "momentum_z": -0.4452,
+      "momentum_proxy": 0.692
     },
     "STLD": {
       "momentum_6m_pct": -0.25,
       "momentum_12m_pct": 55.6,
       "volatility_3y_weekly_pct": 34.8,
-      "risk_adjusted_6m": -0.007237877957115128,
-      "risk_adjusted_12m": 1.5976767958262892,
+      "risk_adjusted_6m": -0.007237878409560493,
+      "risk_adjusted_12m": 1.597676453604735,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.5488,
-      "momentum_proxy": 0.6457
+      "momentum_z": -0.5862,
+      "momentum_proxy": 0.6304
     },
     "CSL": {
       "momentum_6m_pct": 7.38,
       "momentum_12m_pct": 24.1,
       "volatility_3y_weekly_pct": 34.3,
-      "risk_adjusted_6m": 0.21515159307574905,
-      "risk_adjusted_12m": 0.7027200971088476,
+      "risk_adjusted_6m": 0.21515161892967072,
+      "risk_adjusted_12m": 0.7027201815519609,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.887,
-      "momentum_proxy": 0.5299
+      "momentum_z": -0.9323,
+      "momentum_proxy": 0.5175
     },
     "CTAS": {
       "momentum_6m_pct": 35.95,
       "momentum_12m_pct": 27.08,
       "volatility_3y_weekly_pct": 23.32,
-      "risk_adjusted_6m": 1.5417758201364111,
-      "risk_adjusted_12m": 1.161202465931405,
+      "risk_adjusted_6m": 1.5417751509832012,
+      "risk_adjusted_12m": 1.1612032854617969,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.3722,
-      "momentum_proxy": 1.3722
+      "momentum_z": 0.3486,
+      "momentum_proxy": 1.3486
     },
     "EXPD": {
       "momentum_6m_pct": 31.39,
       "momentum_12m_pct": 63.12,
       "volatility_3y_weekly_pct": 24.3,
-      "risk_adjusted_6m": 1.2916721549217196,
-      "risk_adjusted_12m": 2.597603311119396,
+      "risk_adjusted_6m": 1.2916723481547603,
+      "risk_adjusted_12m": 2.5976041240419523,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.9956,
-      "momentum_proxy": 1.9956
+      "momentum_z": 0.9859,
+      "momentum_proxy": 1.9859
     },
     "CAH": {
       "momentum_6m_pct": 37.4,
       "momentum_12m_pct": 39.0,
       "volatility_3y_weekly_pct": 25.1,
-      "risk_adjusted_6m": 1.4900481797071183,
-      "risk_adjusted_12m": 1.5537227281044819,
+      "risk_adjusted_6m": 1.4900485309205476,
+      "risk_adjusted_12m": 1.5537235427350375,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.5551,
-      "momentum_proxy": 1.5551
+      "momentum_z": 0.5355,
+      "momentum_proxy": 1.5355
     },
     "DGX": {
       "momentum_6m_pct": 36.24,
       "momentum_12m_pct": 45.37,
       "volatility_3y_weekly_pct": 19.36,
-      "risk_adjusted_6m": 1.8724020242772899,
-      "risk_adjusted_12m": 2.3440191791091842,
+      "risk_adjusted_6m": 1.8724018318284836,
+      "risk_adjusted_12m": 2.344018938186729,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 1.29,
-      "momentum_proxy": 2.29
+      "momentum_z": 1.2845,
+      "momentum_proxy": 2.2845
     },
     "AJG": {
       "momentum_6m_pct": 47.33,
       "momentum_12m_pct": 20.08,
       "volatility_3y_weekly_pct": 26.1,
-      "risk_adjusted_6m": 1.813594364118421,
-      "risk_adjusted_12m": 0.7694195604255331,
+      "risk_adjusted_6m": 1.81359419320271,
+      "risk_adjusted_12m": 0.7694194879143399,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.3556,
-      "momentum_proxy": 1.3556
+      "momentum_z": 0.3308,
+      "momentum_proxy": 1.3308
     },
     "MT": {
       "momentum_6m_pct": -0.51,
       "momentum_12m_pct": 65.95,
       "volatility_3y_weekly_pct": 37.68,
-      "risk_adjusted_6m": -0.013453138179595637,
-      "risk_adjusted_12m": 1.7501203749945864,
+      "risk_adjusted_6m": -0.013453141576128615,
+      "risk_adjusted_12m": 1.750120816849973,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.4673,
-      "momentum_proxy": 0.6815
+      "momentum_z": -0.503,
+      "momentum_proxy": 0.6653
     },
     "FANG": {
       "momentum_6m_pct": -5.22,
       "momentum_12m_pct": 32.57,
       "volatility_3y_weekly_pct": 35.42,
-      "risk_adjusted_6m": -0.14735488575783023,
-      "risk_adjusted_12m": 0.9196386145137739,
+      "risk_adjusted_6m": -0.1473548955415197,
+      "risk_adjusted_12m": 0.9196382588306706,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -1.0376,
-      "momentum_proxy": 0.4908
+      "momentum_z": -1.0849,
+      "momentum_proxy": 0.4796
     },
     "G": {
       "momentum_6m_pct": 22.01,
       "momentum_12m_pct": 8.71,
       "volatility_3y_weekly_pct": 35.04,
-      "risk_adjusted_6m": 0.6280740023451997,
-      "risk_adjusted_12m": 0.24870817497502254,
+      "risk_adjusted_6m": 0.6280740806208066,
+      "risk_adjusted_12m": 0.248708205971025,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.8324,
-      "momentum_proxy": 0.5457
+      "momentum_z": -0.878,
+      "momentum_proxy": 0.5325
     },
     "CNC": {
       "momentum_6m_pct": 37.38,
@@ -9044,8 +8946,8 @@
       "risk_adjusted_6m": 0.8166979568103871,
       "risk_adjusted_12m": 2.629088911563076,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.6553,
-      "momentum_proxy": 1.6553
+      "momentum_z": 0.6402,
+      "momentum_proxy": 1.6402
     },
     "ROIV": {
       "momentum_6m_pct": 32.65,
@@ -9054,28 +8956,28 @@
       "risk_adjusted_6m": 0.9341946736512406,
       "risk_adjusted_12m": 2.7195590794627065,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.795,
-      "momentum_proxy": 1.795
+      "momentum_z": 0.7824,
+      "momentum_proxy": 1.7824
     },
     "GRMN": {
       "momentum_6m_pct": 20.07,
       "momentum_12m_pct": 39.61,
       "volatility_3y_weekly_pct": 34.84,
-      "risk_adjusted_6m": 0.5760174579301813,
-      "risk_adjusted_12m": 1.1366936042149376,
+      "risk_adjusted_6m": 0.5760174682435575,
+      "risk_adjusted_12m": 1.1366936245670094,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.3697,
-      "momentum_proxy": 0.7301
+      "momentum_z": -0.4054,
+      "momentum_proxy": 0.7115
     },
     "A": {
       "momentum_6m_pct": 51.05,
       "momentum_12m_pct": 23.37,
       "volatility_3y_weekly_pct": 30.58,
-      "risk_adjusted_6m": 1.6697115201167754,
-      "risk_adjusted_12m": 0.7642093312771064,
+      "risk_adjusted_6m": 1.6697119750521632,
+      "risk_adjusted_12m": 0.7642095394962296,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.2442,
-      "momentum_proxy": 1.2442
+      "momentum_z": 0.2175,
+      "momentum_proxy": 1.2175
     },
     "SN": {
       "momentum_6m_pct": 89.84,
@@ -9084,18 +8986,18 @@
       "risk_adjusted_6m": 2.0984064922749908,
       "risk_adjusted_12m": 3.667732755790559,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 2.2086,
-      "momentum_proxy": 3.2086
+      "momentum_z": 2.2215,
+      "momentum_proxy": 3.2215
     },
     "MET": {
       "momentum_6m_pct": 30.91,
       "momentum_12m_pct": 34.39,
       "volatility_3y_weekly_pct": 23.6,
-      "risk_adjusted_6m": 1.309975813098495,
-      "risk_adjusted_12m": 1.4575939557073454,
+      "risk_adjusted_6m": 1.3099762422161745,
+      "risk_adjusted_12m": 1.457593833939185,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.365,
-      "momentum_proxy": 1.365
+      "momentum_z": 0.3421,
+      "momentum_proxy": 1.3421
     },
     "ALAB": {
       "momentum_6m_pct": 4.38,
@@ -9104,8 +9006,8 @@
       "risk_adjusted_6m": 0.05095285275390828,
       "risk_adjusted_12m": 0.19275925254699589,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -1.299,
-      "momentum_proxy": 0.435
+      "momentum_z": -1.3524,
+      "momentum_proxy": 0.4251
     },
     "VEEV": {
       "momentum_6m_pct": 85.62,
@@ -9114,8 +9016,8 @@
       "risk_adjusted_6m": 2.173549919415866,
       "risk_adjusted_12m": 0.15532918328024387,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.2798,
-      "momentum_proxy": 1.2798
+      "momentum_z": 0.2521,
+      "momentum_proxy": 1.2521
     },
     "TSEM": {
       "momentum_6m_pct": -31.39,
@@ -9124,8 +9026,8 @@
       "risk_adjusted_6m": -0.5593196143874063,
       "risk_adjusted_12m": 1.3593407026202993,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -1.0996,
-      "momentum_proxy": 0.4763
+      "momentum_z": -1.1467,
+      "momentum_proxy": 0.4658
     },
     "WAT": {
       "momentum_6m_pct": 33.78,
@@ -9134,8 +9036,8 @@
       "risk_adjusted_6m": 0.9724092374741856,
       "risk_adjusted_12m": 1.016314777384984,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.1389,
-      "momentum_proxy": 0.878
+      "momentum_z": -0.1712,
+      "momentum_proxy": 0.8538
     },
     "IQV": {
       "momentum_6m_pct": 49.48,
@@ -9144,18 +9046,18 @@
       "risk_adjusted_6m": 1.3176848776745438,
       "risk_adjusted_12m": 0.6214212545930379,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.1019,
-      "momentum_proxy": 0.9076
+      "momentum_z": -0.1346,
+      "momentum_proxy": 0.8814
     },
     "AER": {
       "momentum_6m_pct": 10.31,
       "momentum_12m_pct": 27.54,
       "volatility_3y_weekly_pct": 22.7,
-      "risk_adjusted_6m": 0.45430481858440347,
-      "risk_adjusted_12m": 1.2132709430585957,
+      "risk_adjusted_6m": 0.45430476315379437,
+      "risk_adjusted_12m": 1.2132701336769516,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.4181,
-      "momentum_proxy": 0.7052
+      "momentum_z": -0.4545,
+      "momentum_proxy": 0.6875
     },
     "NN": {
       "momentum_6m_pct": -54.68,
@@ -9164,68 +9066,68 @@
       "risk_adjusted_6m": -0.7130003785888155,
       "risk_adjusted_12m": -0.4115456569121721,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -2.2165,
-      "momentum_proxy": 0.3109
+      "momentum_z": -2.2864,
+      "momentum_proxy": 0.3043
     },
     "PPL": {
       "momentum_6m_pct": -1.55,
       "momentum_12m_pct": 1.28,
       "volatility_3y_weekly_pct": 17.31,
-      "risk_adjusted_6m": -0.08980644504090804,
-      "risk_adjusted_12m": 0.07400010013556314,
+      "risk_adjusted_6m": -0.08980590061132401,
+      "risk_adjusted_12m": 0.07400014408386499,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -1.4722,
-      "momentum_proxy": 0.4045
+      "momentum_z": -1.5288,
+      "momentum_proxy": 0.3954
     },
     "NTRS": {
       "momentum_6m_pct": 10.05,
       "momentum_12m_pct": 42.38,
       "volatility_3y_weekly_pct": 22.85,
-      "risk_adjusted_6m": 0.4397559892476322,
-      "risk_adjusted_12m": 1.8542878628418704,
+      "risk_adjusted_6m": 0.43975545381899794,
+      "risk_adjusted_12m": 1.8542879124491238,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.0668,
-      "momentum_proxy": 0.9374
+      "momentum_z": -0.0957,
+      "momentum_proxy": 0.9127
     },
     "KDP": {
       "momentum_6m_pct": 30.67,
       "momentum_12m_pct": 42.5,
       "volatility_3y_weekly_pct": 23.9,
-      "risk_adjusted_6m": 1.2832220225519202,
-      "risk_adjusted_12m": 1.7779195185711827,
+      "risk_adjusted_6m": 1.2832217192104343,
+      "risk_adjusted_12m": 1.777919611402593,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.5259,
-      "momentum_proxy": 1.5259
+      "momentum_z": 0.5064,
+      "momentum_proxy": 1.5064
     },
     "LH": {
       "momentum_6m_pct": 43.84,
       "momentum_12m_pct": 44.09,
       "volatility_3y_weekly_pct": 22.2,
-      "risk_adjusted_6m": 1.97472550113182,
-      "risk_adjusted_12m": 1.9856304998801477,
+      "risk_adjusted_6m": 1.9747252074208401,
+      "risk_adjusted_12m": 1.9856298166913704,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 1.1645,
-      "momentum_proxy": 2.1645
+      "momentum_z": 1.1561,
+      "momentum_proxy": 2.1561
     },
     "FTI": {
       "momentum_6m_pct": -12.65,
       "momentum_12m_pct": 53.71,
       "volatility_3y_weekly_pct": 36.65,
-      "risk_adjusted_6m": -0.3452746634479061,
-      "risk_adjusted_12m": 1.4655706758423872,
+      "risk_adjusted_6m": -0.34527464378758266,
+      "risk_adjusted_12m": 1.465571355581566,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.8782,
-      "momentum_proxy": 0.5324
+      "momentum_z": -0.9214,
+      "momentum_proxy": 0.5204
     },
     "ESLT": {
       "momentum_6m_pct": -15.02,
       "momentum_12m_pct": 47.02,
       "volatility_3y_weekly_pct": 38.46,
-      "risk_adjusted_6m": -0.39037119397572345,
-      "risk_adjusted_12m": 1.2225171387820815,
+      "risk_adjusted_6m": -0.3903711996188495,
+      "risk_adjusted_12m": 1.2225171564545385,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -1.0496,
-      "momentum_proxy": 0.4879
+      "momentum_z": -1.0962,
+      "momentum_proxy": 0.477
     },
     "ATI": {
       "momentum_6m_pct": 8.49,
@@ -9234,68 +9136,68 @@
       "risk_adjusted_6m": 0.19051494049316955,
       "risk_adjusted_12m": 1.8321141233956355,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.2672,
-      "momentum_proxy": 0.7892
+      "momentum_z": -0.2994,
+      "momentum_proxy": 0.7696
     },
     "IMO": {
       "momentum_6m_pct": 0.69,
       "momentum_12m_pct": 44.82,
       "volatility_3y_weekly_pct": 29.91,
-      "risk_adjusted_6m": 0.023034869443565344,
-      "risk_adjusted_12m": 1.4984810953779717,
+      "risk_adjusted_6m": 0.023034868988013477,
+      "risk_adjusted_12m": 1.498481487493984,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.582,
-      "momentum_proxy": 0.6321
+      "momentum_z": -0.6203,
+      "momentum_proxy": 0.6172
     },
     "L": {
       "momentum_6m_pct": 6.18,
       "momentum_12m_pct": 12.58,
       "volatility_3y_weekly_pct": 16.56,
-      "risk_adjusted_6m": 0.3732518268183701,
-      "risk_adjusted_12m": 0.759757045345015,
+      "risk_adjusted_6m": 0.3732512739162607,
+      "risk_adjusted_12m": 0.7597563440996582,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.7356,
-      "momentum_proxy": 0.5762
+      "momentum_z": -0.7783,
+      "momentum_proxy": 0.5623
     },
     "WST": {
       "momentum_6m_pct": 30.87,
       "momentum_12m_pct": 46.56,
       "volatility_3y_weekly_pct": 38.32,
-      "risk_adjusted_6m": 0.8056102985831012,
-      "risk_adjusted_12m": 1.2149985131768737,
+      "risk_adjusted_6m": 0.8056103527743692,
+      "risk_adjusted_12m": 1.2149985949066011,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.1523,
-      "momentum_proxy": 0.8678
+      "momentum_z": -0.1843,
+      "momentum_proxy": 0.8444
     },
     "ELE": {
       "momentum_6m_pct": -15.76,
       "momentum_12m_pct": 6.08,
       "volatility_3y_weekly_pct": 48.58,
-      "risk_adjusted_6m": -0.3244004066268418,
-      "risk_adjusted_12m": 0.1250819339594833,
+      "risk_adjusted_6m": -0.32440040543376103,
+      "risk_adjusted_12m": 0.12508193349945662,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -1.6202,
-      "momentum_proxy": 0.3816
+      "momentum_z": -1.679,
+      "momentum_proxy": 0.3733
     },
     "VOD": {
       "momentum_6m_pct": 2.82,
       "momentum_12m_pct": 48.89,
       "volatility_3y_weekly_pct": 27.04,
-      "risk_adjusted_6m": 0.10416197289820152,
-      "risk_adjusted_12m": 1.8084182651901748,
+      "risk_adjusted_6m": 0.10416200812999911,
+      "risk_adjusted_12m": 1.8084188768704694,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.3457,
-      "momentum_proxy": 0.7431
+      "momentum_z": -0.3793,
+      "momentum_proxy": 0.725
     },
     "RSG": {
       "momentum_6m_pct": 23.65,
       "momentum_12m_pct": 20.99,
       "volatility_3y_weekly_pct": 16.6,
-      "risk_adjusted_6m": 1.4247349565241159,
-      "risk_adjusted_12m": 1.263992782561257,
+      "risk_adjusted_6m": 1.4247353393237188,
+      "risk_adjusted_12m": 1.2639930820182377,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.3421,
-      "momentum_proxy": 1.3421
+      "momentum_z": 0.3183,
+      "momentum_proxy": 1.3183
     },
     "TWLO": {
       "momentum_6m_pct": 11.55,
@@ -9304,18 +9206,18 @@
       "risk_adjusted_6m": 0.20796573474517657,
       "risk_adjusted_12m": 1.0242927352303108,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.7106,
-      "momentum_proxy": 0.5846
+      "momentum_z": -0.7522,
+      "momentum_proxy": 0.5707
     },
     "EBAY": {
       "momentum_6m_pct": 16.39,
       "momentum_12m_pct": 53.13,
       "volatility_3y_weekly_pct": 28.85,
-      "risk_adjusted_6m": 0.5681297252871973,
-      "risk_adjusted_12m": 1.8413388749399981,
+      "risk_adjusted_6m": 0.5681295144648707,
+      "risk_adjusted_12m": 1.8413386251600272,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.0227,
-      "momentum_proxy": 1.0227
+      "momentum_z": -0.0048,
+      "momentum_proxy": 0.9952
     },
     "UTHR": {
       "momentum_6m_pct": 1.97,
@@ -9324,38 +9226,38 @@
       "risk_adjusted_6m": 0.05570203558578733,
       "risk_adjusted_12m": 1.0971343869665116,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.7842,
-      "momentum_proxy": 0.5605
+      "momentum_z": -0.8269,
+      "momentum_proxy": 0.5474
     },
     "RS": {
       "momentum_6m_pct": 18.14,
       "momentum_12m_pct": 59.45,
       "volatility_3y_weekly_pct": 25.46,
-      "risk_adjusted_6m": 0.7125890831730903,
-      "risk_adjusted_12m": 2.33508113461303,
+      "risk_adjusted_6m": 0.7125882844462718,
+      "risk_adjusted_12m": 2.3350797615621963,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.4107,
-      "momentum_proxy": 1.4107
+      "momentum_z": 0.3908,
+      "momentum_proxy": 1.3908
     },
     "DD": {
       "momentum_6m_pct": 1.19,
       "momentum_12m_pct": 47.38,
       "volatility_3y_weekly_pct": 29.51,
-      "risk_adjusted_6m": 0.040237517487907215,
-      "risk_adjusted_12m": 1.6054171732482592,
+      "risk_adjusted_6m": 0.040237870359185725,
+      "risk_adjusted_12m": 1.605417560715238,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.5086,
-      "momentum_proxy": 0.6629
+      "momentum_z": -0.5454,
+      "momentum_proxy": 0.6471
     },
     "HPQ": {
       "momentum_6m_pct": 42.87,
       "momentum_12m_pct": 16.46,
       "volatility_3y_weekly_pct": 37.71,
-      "risk_adjusted_6m": 1.1368625020196244,
-      "risk_adjusted_12m": 0.4364321434167637,
+      "risk_adjusted_6m": 1.1368626302582794,
+      "risk_adjusted_12m": 0.436432289416471,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.3427,
-      "momentum_proxy": 0.7448
+      "momentum_z": -0.3799,
+      "momentum_proxy": 0.7247
     },
     "P": {
       "momentum_6m_pct": 50.17,
@@ -9364,8 +9266,8 @@
       "risk_adjusted_6m": 0.7802879948466545,
       "risk_adjusted_12m": 0.20774830123247406,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.7408,
-      "momentum_proxy": 0.5745
+      "momentum_z": -0.785,
+      "momentum_proxy": 0.5602
     },
     "TEAM": {
       "momentum_6m_pct": 113.83,
@@ -9374,8 +9276,8 @@
       "risk_adjusted_6m": 1.773269601896117,
       "risk_adjusted_12m": 0.12209325080896723,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.0407,
-      "momentum_proxy": 0.9609
+      "momentum_z": -0.0737,
+      "momentum_proxy": 0.9314
     },
     "FFIV": {
       "momentum_6m_pct": -3.31,
@@ -9384,18 +9286,18 @@
       "risk_adjusted_6m": -0.09748205186650251,
       "risk_adjusted_12m": 0.9530668411571037,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.9811,
-      "momentum_proxy": 0.5048
+      "momentum_z": -1.0274,
+      "momentum_proxy": 0.4933
     },
     "CF": {
       "momentum_6m_pct": -5.88,
       "momentum_12m_pct": 35.04,
       "volatility_3y_weekly_pct": 33.76,
-      "risk_adjusted_6m": -0.17427627979256938,
-      "risk_adjusted_12m": 1.0380382542665378,
+      "risk_adjusted_6m": -0.17427630043593037,
+      "risk_adjusted_12m": 1.0380383772241684,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.991,
-      "momentum_proxy": 0.5023
+      "momentum_z": -1.0372,
+      "momentum_proxy": 0.4909
     },
     "CPAY": {
       "momentum_6m_pct": 37.05,
@@ -9404,56 +9306,48 @@
       "risk_adjusted_6m": 1.1559922123831636,
       "risk_adjusted_12m": 1.8390313191737764,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.4645,
-      "momentum_proxy": 1.4645
+      "momentum_z": 0.4442,
+      "momentum_proxy": 1.4442
     },
     "PST": {
       "momentum_6m_pct": 7.75,
       "momentum_12m_pct": 11.47,
       "volatility_3y_weekly_pct": 12.94,
-      "risk_adjusted_6m": 0.5987441029456976,
-      "risk_adjusted_12m": 0.8865701090633752,
+      "risk_adjusted_6m": 0.5987441572468738,
+      "risk_adjusted_12m": 0.88657095354632,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.4939,
-      "momentum_proxy": 0.6694
+      "momentum_z": -0.5323,
+      "momentum_proxy": 0.6526
     },
     "PFG": {
       "momentum_6m_pct": 17.33,
       "momentum_12m_pct": 46.17,
       "volatility_3y_weekly_pct": 23.29,
-      "risk_adjusted_6m": 0.7440264984360231,
-      "risk_adjusted_12m": 1.9828052755045014,
+      "risk_adjusted_6m": 0.7440267992711349,
+      "risk_adjusted_12m": 1.9828056460963535,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.2352,
-      "momentum_proxy": 1.2352
+      "momentum_z": 0.2116,
+      "momentum_proxy": 1.2116
     },
     "HBAN": {
       "momentum_6m_pct": -1.65,
       "momentum_12m_pct": 8.51,
       "volatility_3y_weekly_pct": 29.0,
-      "risk_adjusted_6m": -0.05691119192497785,
-      "risk_adjusted_12m": 0.2933346229765867,
+      "risk_adjusted_6m": -0.056911189514873825,
+      "risk_adjusted_12m": 0.29333461055430327,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -1.3235,
-      "momentum_proxy": 0.4304
-    },
-    "JPY": {
-      "momentum_6m_pct": 6.0,
-      "momentum_12m_pct": 19.86,
-      "volatility_3y_weekly_pct": null,
-      "risk_adjusted_6m": null,
-      "risk_adjusted_12m": null,
-      "momentum_data_date": "2026-11-04"
+      "momentum_z": -1.377,
+      "momentum_proxy": 0.4207
     },
     "BG": {
       "momentum_6m_pct": -22.09,
       "momentum_12m_pct": 5.83,
       "volatility_3y_weekly_pct": 31.72,
-      "risk_adjusted_6m": -0.6963089463063444,
-      "risk_adjusted_12m": 0.1836910255158485,
+      "risk_adjusted_6m": -0.6963091806369124,
+      "risk_adjusted_12m": 0.18369080763562967,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -1.8674,
-      "momentum_proxy": 0.3487
+      "momentum_z": -1.9301,
+      "momentum_proxy": 0.3413
     },
     "ENLT": {
       "momentum_6m_pct": -27.72,
@@ -9462,8 +9356,8 @@
       "risk_adjusted_6m": -0.6635501653319902,
       "risk_adjusted_12m": 2.1293092599408117,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.743,
-      "momentum_proxy": 0.5737
+      "momentum_z": -0.7822,
+      "momentum_proxy": 0.5611
     },
     "DLTR": {
       "momentum_6m_pct": 52.32,
@@ -9472,18 +9366,18 @@
       "risk_adjusted_6m": 1.383501073793789,
       "risk_adjusted_12m": 1.2101586160025026,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.2805,
-      "momentum_proxy": 1.2805
+      "momentum_z": 0.2556,
+      "momentum_proxy": 1.2556
     },
     "VLTO": {
       "momentum_6m_pct": 35.07,
       "momentum_12m_pct": 18.94,
       "volatility_3y_weekly_pct": 20.91,
-      "risk_adjusted_6m": 1.676924004898753,
-      "risk_adjusted_12m": 0.9055831051909523,
+      "risk_adjusted_6m": 1.6769236050024499,
+      "risk_adjusted_12m": 0.9055824482358164,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.3296,
-      "momentum_proxy": 1.3296
+      "momentum_z": 0.3046,
+      "momentum_proxy": 1.3046
     },
     "MG": {
       "momentum_6m_pct": 9.17,
@@ -9492,38 +9386,38 @@
       "risk_adjusted_6m": 0.23527111231059739,
       "risk_adjusted_12m": 2.8452366946178276,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.3392,
-      "momentum_proxy": 1.3392
+      "momentum_z": 0.3195,
+      "momentum_proxy": 1.3195
     },
     "CCEP": {
       "momentum_6m_pct": 23.11,
       "momentum_12m_pct": 37.97,
       "volatility_3y_weekly_pct": 19.46,
-      "risk_adjusted_6m": 1.1878385596550767,
-      "risk_adjusted_12m": 1.9518272415737903,
+      "risk_adjusted_6m": 1.187838690091045,
+      "risk_adjusted_12m": 1.951826601146432,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.5523,
-      "momentum_proxy": 1.5523
+      "momentum_z": 0.5337,
+      "momentum_proxy": 1.5337
     },
     "IFF": {
       "momentum_6m_pct": 6.78,
       "momentum_12m_pct": 44.36,
       "volatility_3y_weekly_pct": 30.4,
-      "risk_adjusted_6m": 0.2229429983899625,
-      "risk_adjusted_12m": 1.4593337135111302,
+      "risk_adjusted_6m": 0.22294328887472056,
+      "risk_adjusted_12m": 1.4593331802955298,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.4534,
-      "momentum_proxy": 0.688
+      "momentum_z": -0.4897,
+      "momentum_proxy": 0.6713
     },
     "IHG": {
       "momentum_6m_pct": 21.4,
       "momentum_12m_pct": 45.71,
       "volatility_3y_weekly_pct": 22.93,
-      "risk_adjusted_6m": 0.9335009413612444,
-      "risk_adjusted_12m": 1.993898250528504,
+      "risk_adjusted_6m": 0.9335005783758374,
+      "risk_adjusted_12m": 1.9938970737644572,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.3843,
-      "momentum_proxy": 1.3843
+      "momentum_z": 0.3631,
+      "momentum_proxy": 1.3631
     },
     "DXCM": {
       "momentum_6m_pct": 46.59,
@@ -9532,18 +9426,18 @@
       "risk_adjusted_6m": 1.0206053107439386,
       "risk_adjusted_12m": 1.0168854117667547,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.1023,
-      "momentum_proxy": 0.9072
+      "momentum_z": -0.1339,
+      "momentum_proxy": 0.8819
     },
     "LYB": {
       "momentum_6m_pct": -12.53,
       "momentum_12m_pct": 44.65,
       "volatility_3y_weekly_pct": 35.58,
-      "risk_adjusted_6m": -0.3520936709681656,
-      "risk_adjusted_12m": 1.2548627129243184,
+      "risk_adjusted_6m": -0.352093664313681,
+      "risk_adjusted_12m": 1.254862328593496,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -1.0025,
-      "momentum_proxy": 0.4994
+      "momentum_z": -1.0483,
+      "momentum_proxy": 0.4882
     },
     "IAG": {
       "momentum_6m_pct": -5.57,
@@ -9552,78 +9446,78 @@
       "risk_adjusted_6m": -0.08898695512962972,
       "risk_adjusted_12m": 0.8234129216219367,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -1.048,
-      "momentum_proxy": 0.4883
+      "momentum_z": -1.0957,
+      "momentum_proxy": 0.4772
     },
     "TEN": {
       "momentum_6m_pct": 11.23,
       "momentum_12m_pct": 97.68,
       "volatility_3y_weekly_pct": 39.47,
-      "risk_adjusted_6m": 0.2844611387655694,
-      "risk_adjusted_12m": 2.4747736885894556,
+      "risk_adjusted_6m": 0.2844611377378442,
+      "risk_adjusted_12m": 2.4747736796483846,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.1669,
-      "momentum_proxy": 1.1669
+      "momentum_z": 0.1434,
+      "momentum_proxy": 1.1434
     },
     "BBY": {
       "momentum_6m_pct": 76.84,
       "momentum_12m_pct": 30.96,
       "volatility_3y_weekly_pct": 38.37,
-      "risk_adjusted_6m": 2.0026375380519807,
-      "risk_adjusted_12m": 0.8068966896426818,
+      "risk_adjusted_6m": 2.002637673522704,
+      "risk_adjusted_12m": 0.8068967442261378,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.5193,
-      "momentum_proxy": 1.5193
+      "momentum_z": 0.4972,
+      "momentum_proxy": 1.4972
     },
     "PKG": {
       "momentum_6m_pct": 15.76,
       "momentum_12m_pct": 35.86,
       "volatility_3y_weekly_pct": 23.55,
-      "risk_adjusted_6m": 0.6694465190580384,
-      "risk_adjusted_12m": 1.5231248193469267,
+      "risk_adjusted_6m": 0.6694462842311995,
+      "risk_adjusted_12m": 1.5231242850688678,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.0808,
-      "momentum_proxy": 0.9252
+      "momentum_z": -0.1108,
+      "momentum_proxy": 0.9002
     },
     "WSM": {
       "momentum_6m_pct": 45.76,
       "momentum_12m_pct": 42.12,
       "volatility_3y_weekly_pct": 42.16,
-      "risk_adjusted_6m": 1.0854344480333529,
-      "risk_adjusted_12m": 0.9989772282178089,
+      "risk_adjusted_6m": 1.0854347185084334,
+      "risk_adjusted_12m": 0.9989774771489598,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.0635,
-      "momentum_proxy": 0.9403
+      "momentum_z": -0.0946,
+      "momentum_proxy": 0.9136
     },
     "ADM": {
       "momentum_6m_pct": -8.02,
       "momentum_12m_pct": 21.33,
       "volatility_3y_weekly_pct": 30.88,
-      "risk_adjusted_6m": -0.2598858122779489,
-      "risk_adjusted_12m": 0.6909822612698295,
+      "risk_adjusted_6m": -0.259885765954238,
+      "risk_adjusted_12m": 0.6909821381047279,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -1.2517,
-      "momentum_proxy": 0.4441
+      "momentum_z": -1.303,
+      "momentum_proxy": 0.4342
     },
     "KEY": {
       "momentum_6m_pct": -1.16,
       "momentum_12m_pct": 27.92,
       "volatility_3y_weekly_pct": 29.62,
-      "risk_adjusted_6m": -0.03920075909638478,
-      "risk_adjusted_12m": 0.9425509584070146,
+      "risk_adjusted_6m": -0.03920105260108143,
+      "risk_adjusted_12m": 0.9425499367073298,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.9432,
-      "momentum_proxy": 0.5146
+      "momentum_z": -0.9888,
+      "momentum_proxy": 0.5028
     },
     "DAL": {
       "momentum_6m_pct": 22.65,
       "momentum_12m_pct": 54.18,
       "volatility_3y_weekly_pct": 36.81,
-      "risk_adjusted_6m": 0.6152229797902112,
-      "risk_adjusted_12m": 1.4717384138453837,
+      "risk_adjusted_6m": 0.6152230243575769,
+      "risk_adjusted_12m": 1.471738520459581,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.1507,
-      "momentum_proxy": 0.869
+      "momentum_z": -0.182,
+      "momentum_proxy": 0.846
     },
     "FPH": {
       "momentum_6m_pct": -7.06,
@@ -9632,58 +9526,58 @@
       "risk_adjusted_6m": -0.17174645120775583,
       "risk_adjusted_12m": -0.5256878091590598,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -1.873,
-      "momentum_proxy": 0.3481
+      "momentum_z": -1.9376,
+      "momentum_proxy": 0.3404
     },
     "IGM": {
       "momentum_6m_pct": 0.01,
       "momentum_12m_pct": 12.69,
       "volatility_3y_weekly_pct": 25.1,
-      "risk_adjusted_6m": 0.0005649667057021838,
-      "risk_adjusted_12m": 0.5056264138262659,
+      "risk_adjusted_6m": 0.0005649670144222582,
+      "risk_adjusted_12m": 0.505626690120466,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -1.1601,
-      "momentum_proxy": 0.4629
+      "momentum_z": -1.2105,
+      "momentum_proxy": 0.4524
     },
     "NDSN": {
       "momentum_6m_pct": 15.92,
       "momentum_12m_pct": 45.79,
       "volatility_3y_weekly_pct": 25.16,
-      "risk_adjusted_6m": 0.6328651420778403,
-      "risk_adjusted_12m": 1.8197246712773272,
+      "risk_adjusted_6m": 0.6328648522180047,
+      "risk_adjusted_12m": 1.8197252549570402,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.0593,
-      "momentum_proxy": 1.0593
+      "momentum_z": 0.0323,
+      "momentum_proxy": 1.0323
     },
     "EG": {
       "momentum_6m_pct": 21.09,
       "momentum_12m_pct": 36.8,
       "volatility_3y_weekly_pct": 21.77,
-      "risk_adjusted_6m": 0.9689787486961515,
-      "risk_adjusted_12m": 1.6903516755036172,
+      "risk_adjusted_6m": 0.9689775459919467,
+      "risk_adjusted_12m": 1.6903504327402417,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.2395,
-      "momentum_proxy": 1.2395
+      "momentum_z": 0.2151,
+      "momentum_proxy": 1.2151
     },
     "HARL": {
       "momentum_6m_pct": 25.43,
       "momentum_12m_pct": 42.73,
       "volatility_3y_weekly_pct": 15.06,
-      "risk_adjusted_6m": 1.689429660538063,
-      "risk_adjusted_12m": 2.838123309484424,
+      "risk_adjusted_6m": 1.6894299708886331,
+      "risk_adjusted_12m": 2.8381238308516092,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 1.4313,
-      "momentum_proxy": 2.4313
+      "momentum_z": 1.4295,
+      "momentum_proxy": 2.4295
     },
     "SW": {
       "momentum_6m_pct": 10.11,
       "momentum_12m_pct": 27.24,
       "volatility_3y_weekly_pct": 40.53,
-      "risk_adjusted_6m": 0.24932514502273062,
-      "risk_adjusted_12m": 0.6720508884376237,
+      "risk_adjusted_6m": 0.2493253862651302,
+      "risk_adjusted_12m": 0.6720508508953301,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -0.8786,
-      "momentum_proxy": 0.5323
+      "momentum_z": -0.9238,
+      "momentum_proxy": 0.5198
     },
     "BMED": {
       "momentum_6m_pct": 32.28,
@@ -9692,8 +9586,8 @@
       "risk_adjusted_6m": 1.8256443850166855,
       "risk_adjusted_12m": 1.8267027637146964,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": 0.9623,
-      "momentum_proxy": 1.9623
+      "momentum_z": 0.9501,
+      "momentum_proxy": 1.9501
     },
     "EVO": {
       "momentum_6m_pct": -51.54,
@@ -9702,36 +9596,8 @@
       "risk_adjusted_6m": -0.8067695240953765,
       "risk_adjusted_12m": -0.953933403210575,
       "momentum_data_date": "2026-11-04",
-      "momentum_z": -2.5937,
-      "momentum_proxy": 0.2783
-    },
-    "HKD": {
-      "momentum_6m_pct": -14.86,
-      "momentum_12m_pct": -37.92,
-      "volatility_3y_weekly_pct": 67.22,
-      "risk_adjusted_6m": -0.22103117381298043,
-      "risk_adjusted_12m": -0.564090026315636,
-      "momentum_data_date": "2026-11-04",
-      "momentum_z": -1.9318,
-      "momentum_proxy": 0.3411
-    },
-    "ILS": {
-      "momentum_6m_pct": 6.66,
-      "momentum_12m_pct": 9.08,
-      "volatility_3y_weekly_pct": null,
-      "risk_adjusted_6m": null,
-      "risk_adjusted_12m": null,
-      "momentum_data_date": "2026-11-04"
-    },
-    "NOK": {
-      "momentum_6m_pct": -37.38,
-      "momentum_12m_pct": 15.52,
-      "volatility_3y_weekly_pct": 41.3,
-      "risk_adjusted_6m": -0.9050729521565188,
-      "risk_adjusted_12m": 0.3759226463885195,
-      "momentum_data_date": "2026-11-04",
-      "momentum_z": -1.9161,
-      "momentum_proxy": 0.3429
+      "momentum_z": -2.6713,
+      "momentum_proxy": 0.2724
     }
   }
 }
