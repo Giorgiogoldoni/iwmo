@@ -24,6 +24,8 @@ jobs:
           python-version: "3.11"
       - name: Install dependencies
         run: pip install requests
+      - name: Sync latest main before building
+        run: git pull --rebase origin main
       - name: Build separate AZIONARIO candidate radar
         run: python build_azionario_candidates.py
       - name: Commit candidate audit with retry
