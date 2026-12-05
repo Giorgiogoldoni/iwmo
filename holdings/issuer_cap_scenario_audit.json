@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T20:31:49.572710+00:00",
+  "generated_at": "2026-12-05T20:35:10.700294+00:00",
   "purpose": "Sensitivity test: no issuer cap versus 5% issuer cap, holding selection, buffer and 50% partial turnover constant",
   "cases": [
     {
@@ -7,16 +7,17 @@
       "target_constituents": 347,
       "issuer_cap_pct": 5.0,
       "previous_equity_weight_total_pct": 99.28244759047503,
-      "stored_cap_vs_recalculated_max_abs_diff_pp": 0.005631484058459257,
+      "previous_isin_mapped_count": 342,
+      "stored_cap_vs_recalculated_max_abs_diff_pp": 0.005631484058456593,
       "no_cap": {
         "selected_count": 347,
         "matched_count": 274,
         "precision_pct": 78.96253602305475,
         "recall_pct": 78.51002865329512,
         "actual_weight_captured_pct": 90.41465670684035,
-        "weight_correlation_on_matches": 0.9810946591418711,
-        "weight_mae_pp": 0.050526835942070775,
-        "weight_rmse_pp": 0.1538073074680747,
+        "weight_correlation_on_matches": 0.9810940548496013,
+        "weight_mae_pp": 0.05053173644563648,
+        "weight_rmse_pp": 0.15382525200904876,
         "top10_overlap": 9
       },
       "cap_5pct": {
@@ -25,9 +26,9 @@
         "precision_pct": 78.96253602305475,
         "recall_pct": 78.51002865329512,
         "actual_weight_captured_pct": 90.41465670684035,
-        "weight_correlation_on_matches": 0.9907153366836005,
-        "weight_mae_pp": 0.03754163705822092,
-        "weight_rmse_pp": 0.08549316828981116,
+        "weight_correlation_on_matches": 0.9907121956589384,
+        "weight_mae_pp": 0.03754815023425786,
+        "weight_rmse_pp": 0.0855089283598399,
         "top10_overlap": 9
       }
     },
@@ -35,17 +36,18 @@
       "as_of_date": "2026-11-30",
       "target_constituents": 347,
       "issuer_cap_pct": 5.0,
-      "previous_equity_weight_total_pct": 99.64377345454814,
-      "stored_cap_vs_recalculated_max_abs_diff_pp": 3.552713678800501e-15,
+      "previous_equity_weight_total_pct": 99.29273890975254,
+      "previous_isin_mapped_count": 332,
+      "stored_cap_vs_recalculated_max_abs_diff_pp": 0.004311617866428641,
       "no_cap": {
         "selected_count": 347,
         "matched_count": 324,
         "precision_pct": 93.37175792507205,
         "recall_pct": 92.04545454545455,
         "actual_weight_captured_pct": 96.31186234996935,
-        "weight_correlation_on_matches": 0.8879051426008105,
-        "weight_mae_pp": 0.06354526463680957,
-        "weight_rmse_pp": 0.33497736430849695,
+        "weight_correlation_on_matches": 0.8882292057910928,
+        "weight_mae_pp": 0.06358053222381004,
+        "weight_rmse_pp": 0.3343739535907361,
         "top10_overlap": 8
       },
       "cap_5pct": {
@@ -54,9 +56,9 @@
         "precision_pct": 93.37175792507205,
         "recall_pct": 92.04545454545455,
         "actual_weight_captured_pct": 96.31186234996935,
-        "weight_correlation_on_matches": 0.9858188544785803,
-        "weight_mae_pp": 0.03255984488773301,
-        "weight_rmse_pp": 0.0948562150288037,
+        "weight_correlation_on_matches": 0.98577375100112,
+        "weight_mae_pp": 0.0326077340063969,
+        "weight_rmse_pp": 0.09500515845031211,
         "top10_overlap": 9
       }
     }
