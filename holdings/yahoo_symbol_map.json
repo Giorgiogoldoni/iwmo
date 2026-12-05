@@ -1195,9 +1195,9 @@
     "ticker": "STMPA",
     "name": "STMICROELECTRONICS",
     "isin": "NL0000226223",
-    "yahoo_symbol": "STM.PA",
+    "yahoo_symbol": "STMMI.MI",
     "weight_pct": 0.12737,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "SWED A",
@@ -1373,7 +1373,7 @@
     "isin": "US00846U1016",
     "yahoo_symbol": "A",
     "weight_pct": 0.10392,
-    "history_status": "available"
+    "history_status": "not_returned_by_yahoo"
   },
   {
     "ticker": "SN",
@@ -1691,9 +1691,9 @@
     "ticker": "1",
     "name": "CK HUTCHISON HOLDINGS",
     "isin": "KYG217651051",
-    "yahoo_symbol": "1",
+    "yahoo_symbol": "0001.HK",
     "weight_pct": 0.06808,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "RS",
@@ -2099,9 +2099,9 @@
     "ticker": "669",
     "name": "TECHTRONIC INDUSTRIES",
     "isin": "HK0669013440",
-    "yahoo_symbol": "669.HK",
+    "yahoo_symbol": "0669.HK",
     "weight_pct": 0.04296,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "HEXA B",
@@ -2275,9 +2275,9 @@
     "ticker": "RO",
     "name": "ROCHE HOLDING AG",
     "isin": "CH0012032113",
-    "yahoo_symbol": "ROG.SW",
+    "yahoo_symbol": "RO.SW",
     "weight_pct": 0.03521,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "CPU",
@@ -2443,9 +2443,9 @@
     "ticker": "19",
     "name": "SWIRE PACIFIC LTD A",
     "isin": "HK0019000162",
-    "yahoo_symbol": "19.HK",
+    "yahoo_symbol": "0019.HK",
     "weight_pct": 0.02762,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "HEN3",
@@ -2491,9 +2491,9 @@
     "ticker": "1308",
     "name": "SITC INTERNATIONAL HOLDINGS LTD",
     "isin": "KYG8187G1055",
-    "yahoo_symbol": "1308",
+    "yahoo_symbol": "1308.HK",
     "weight_pct": 0.02544,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "ERF",
@@ -2771,17 +2771,17 @@
     "ticker": "1997",
     "name": "WHARF REAL ESTATE INVESTMENT COMPA",
     "isin": "KYG9593A1040",
-    "yahoo_symbol": "1997",
+    "yahoo_symbol": "1997.HK",
     "weight_pct": 0.0107,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "1038",
     "name": "CHEUNG KONG INFRASTRUCTURE HOLDING",
     "isin": "BMG2178K1009",
-    "yahoo_symbol": "1038",
+    "yahoo_symbol": "1038.HK",
     "weight_pct": 0.00908,
-    "history_status": "not_returned_by_yahoo"
+    "history_status": "available"
   },
   {
     "ticker": "5019",
