@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IWMO · Espansione Momentum 40–200</title>
+<style>
+:root{color-scheme:light;--ink:#17202a;--muted:#667085;--line:#e4e7ec;--bg:#fff;--soft:#f7f8fa;--green:#067647;--red:#b42318;--blue:#175cd3}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+main{max-width:1180px;margin:auto;padding:20px 16px 48px}h1{font-size:25px;line-height:1.2;margin:4px 0 8px}h2{font-size:19px;margin:28px 0 10px}.sub{color:var(--muted);font-size:13px}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:18px 0}
+.card{border:1px solid var(--line);border-radius:12px;padding:13px;background:#fff}.k{font-size:12px;color:var(--muted)}.v{font-size:24px;font-weight:700;font-variant-numeric:tabular-nums;margin-top:3px}
+.note{padding:13px 15px;border:1px solid var(--line);border-radius:12px;background:var(--soft);margin:16px 0}.controls{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:12px 0}
+select,input{font:inherit;border:1px solid #d0d5dd;border-radius:8px;padding:9px 10px;background:#fff;color:var(--ink)}input{min-width:190px;flex:1}
+.wrap{overflow:auto;border:1px solid var(--line);border-radius:10px}table{border-collapse:collapse;width:100%;min-width:850px;font-size:13px}th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}th{background:var(--soft);color:#475467;font-weight:600;position:sticky;top:0}td:first-child,th:first-child,td:nth-child(2),th:nth-child(2){text-align:left}td.name{text-align:left;white-space:normal;min-width:190px}tr:last-child td{border-bottom:0}.yes{color:var(--green);font-weight:650}.no{color:var(--red);font-weight:650}.pill{display:inline-block;padding:2px 7px;border-radius:99px;background:#ecfdf3;color:#067647;font-size:11px}.muted{color:var(--muted)}.small{font-size:12px;color:var(--muted)}.stats td:first-child{text-align:left}.stats table{min-width:620px}.footer{border-top:1px solid var(--line);margin-top:30px;padding-top:14px;color:var(--muted);font-size:12px}
+@media(max-width:720px){main{padding:16px 12px 36px}h1{font-size:22px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.v{font-size:21px}.card{padding:11px}}
+</style></head><body><main>
+<h1>IWMO · Espansione del ranking momentum</h1>
+<div class="sub">Analisi aggiornata al 6 dicembre 2026 · confronto ISIN con snapshot ufficiale IWMO del 5 dicembre 2026</div>
+<div class="grid" id="kpis"></div>
+<div class="note"><b>Risultato centrale.</b> I primi 60 titoli del ranking filtrato risultano tutti già presenti in IWMO. Le prime esclusioni dal fondo emergono al rango 80. Il modello individua quindi soprattutto differenze di intensità e di peso, non una lista di titoli alternativi completamente esterna all'ETF.</div>
+<h2>Copertura IWMO per ampiezza del ranking</h2><div class="wrap stats"><table><thead><tr><th>Universo</th><th>Già in IWMO</th><th>Fuori IWMO</th><th>Copertura</th><th>Peso aggregato IWMO</th></tr></thead><tbody id="stats"></tbody></table></div>
+<h2>Classifica dei titoli</h2>
+<div class="controls"><label for="n">Ampiezza universo</label><select id="n"><option>40</option><option selected>100</option><option>60</option><option>80</option><option>150</option><option>200</option></select><input id="q" placeholder="Cerca titolo, ticker, settore o ISIN"></div>
+<div class="wrap"><table><thead><tr><th>Rango</th><th>Ticker</th><th>Società</th><th>Settore</th><th>6 mesi</th><th>12 mesi</th><th>Vol. 3 anni</th><th>Peso IWMO</th><th>Rank IWMO</th><th>Presenza</th></tr></thead><tbody id="rankings"></tbody></table></div>
+<h2>Titoli del ranking non presenti in IWMO</h2><p class="small">Elenco progressivo: si aggiorna in base all'ampiezza selezionata sopra.</p>
+<div class="wrap"><table><thead><tr><th>Rango</th><th>Ticker</th><th>Società</th><th>Settore</th><th>6 mesi</th><th>12 mesi</th><th>Vol. 3 anni</th></tr></thead><tbody id="missing"></tbody></table></div>
+<h2>Titoli già in IWMO con peso più basso</h2><p class="small">I 30 pesi più bassi tra i titoli compresi nei primi 200 del nostro ranking.</p>
+<div class="wrap"><table><thead><tr><th>Rango modello</th><th>Ticker</th><th>Società</th><th>6 mesi</th><th>12 mesi</th><th>Peso IWMO</th><th>Rank IWMO</th></tr></thead><tbody id="low"></tbody></table></div>
+<div class="footer">Fonti: snapshot holdings ufficiale iShares/BlackRock presente nel repository; universo proxy SWDA e momentum calcolato dal sistema IWMO. Il ranking è una ricerca indipendente, non la metodologia ufficiale MSCI. I rendimenti passati non garantiscono quelli futuri.</div>
+</main><script>
+let D;
+const fmt=(x,d=2)=>x==null?"—":Number(x).toFixed(d).replace(".",",")+"%";
+function row(x){return '<tr><td>'+x.parent_proxy_rank+'</td><td>'+x.ticker+'</td><td class="name">'+x.name+'</td><td>'+x.sector+'</td><td>'+fmt(x.momentum_6m_pct)+'</td><td>'+fmt(x.momentum_12m_pct)+'</td><td>'+fmt(x.volatility_3y_weekly_pct)+'</td><td>'+fmt(x.iwmo_weight_pct,3)+'</td><td>'+(x.iwmo_momentum_rank??"—")+'</td><td class="'+(x.in_iwmo?'yes':'no')+'">'+(x.in_iwmo?'Sì':'No')+'</td></tr>'}
+function render(){
+ const n=Number(document.getElementById('n').value),q=document.getElementById('q').value.toLowerCase();
+ const arr=D.top200.slice(0,n).filter(x=>[x.ticker,x.name,x.sector,x.isin].join(' ').toLowerCase().includes(q));
+ document.getElementById('rankings').innerHTML=arr.map(row).join('')||'<tr><td colspan="10">Nessun risultato</td></tr>';
+ const miss=D.top200.slice(0,n).filter(x=>!x.in_iwmo);
+ document.getElementById('missing').innerHTML=miss.map(x=>'<tr><td>'+x.parent_proxy_rank+'</td><td>'+x.ticker+'</td><td class="name">'+x.name+'</td><td>'+x.sector+'</td><td>'+fmt(x.momentum_6m_pct)+'</td><td>'+fmt(x.momentum_12m_pct)+'</td><td>'+fmt(x.volatility_3y_weekly_pct)+'</td></tr>').join('')||'<tr><td colspan="7">Nessun titolo esterno a IWMO in questo intervallo</td></tr>';
+}
+fetch('holdings/momentum_expansion_iwmo.json').then(r=>r.json()).then(d=>{
+ D=d;
+ const s=d.summary.find(x=>x.universe_n===100),a=d.summary.find(x=>x.universe_n===200);
+ document.getElementById('kpis').innerHTML=[
+ ['Universo eleggibile',d.eligible_universe_count],['Azioni IWMO confrontate',d.iwmo_equity_positions],['Primi 60 già in IWMO','60 / 60'],['Primi 100 già in IWMO',s.matched_iwmo+' / 100']
+ ].map(x=>'<div class="card"><div class="k">'+x[0]+'</div><div class="v">'+x[1]+'</div></div>').join('');
+ document.getElementById('stats').innerHTML=d.summary.map(x=>'<tr><td>Top '+x.universe_n+'</td><td>'+x.matched_iwmo+'</td><td>'+x.not_in_iwmo+'</td><td>'+fmt(x.coverage_pct)+'</td><td>'+fmt(x.combined_iwmo_weight_pct,3)+'</td></tr>').join('');
+ document.getElementById('low').innerHTML=d.lowest_weight_matches_top200.map(x=>'<tr><td>'+x.parent_proxy_rank+'</td><td>'+x.ticker+'</td><td class="name">'+x.name+'</td><td>'+fmt(x.momentum_6m_pct)+'</td><td>'+fmt(x.momentum_12m_pct)+'</td><td>'+fmt(x.iwmo_weight_pct,3)+'</td><td>'+x.iwmo_momentum_rank+'</td></tr>').join('');
+ render();document.getElementById('n').addEventListener('change',render);document.getElementById('q').addEventListener('input',render);
+}).catch(e=>{document.getElementById('rankings').innerHTML='<tr><td colspan="10">Dati non caricati: '+e+'</td></tr>'});
+</script></body></html>
