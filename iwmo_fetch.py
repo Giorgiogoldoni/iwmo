@@ -247,6 +247,7 @@ def main():
         etp.columns = etp.columns.get_level_values(0)
     etp = etp.dropna(subset=['Close','High','Low'])  # eliminate incomplete Yahoo daily bars
 
+    etp_opens   = [round(float(c),4) for c in etp['Open'].tolist()]
     etp_closes  = [round(float(c),4) for c in etp['Close'].tolist()]
     etp_highs   = [round(float(c),4) for c in etp['High'].tolist()]
     etp_lows    = [round(float(c),4) for c in etp['Low'].tolist()]
@@ -367,6 +368,7 @@ def main():
 
             'etp': {
                 'dates':     etp_dates,
+                'opens':     etp_opens,
                 'closes':    etp_closes,
                 'highs':     etp_highs,
                 'lows':      etp_lows,
@@ -444,6 +446,7 @@ def main():
         output['updated_display'] = now.strftime('%d/%m/%Y %H:%M')
 
         output['etp']['dates'] = etp_dates
+        output['etp']['opens'] = etp_opens
         output['etp']['closes'] = etp_closes
         output['etp']['highs'] = etp_highs
         output['etp']['lows'] = etp_lows
