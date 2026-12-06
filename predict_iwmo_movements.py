@@ -16,14 +16,19 @@ from pathlib import Path
 
 import numpy as np
 from sklearn.impute import SimpleImputer
-from sklearn.linear_model import LogisticRegression
-from sklearn.metrics import roc_auc_score, log_loss, brier_score_loss
+from sklearn.linear_model import LogisticRegression, Ridge
+from sklearn.metrics import roc_auc_score, log_loss, brier_score_loss, mean_absolute_error, mean_squared_error
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import StandardScaler
 
 ROOT = Path("holdings")
 OUT_JSON = ROOT / "iwmo_predictive_model.json"
 OUT_CSV = ROOT / "iwmo_predictive_model.csv"
+WEIGHT_FEATURES = [
+    "rank_pct", "momentum_z", "risk_adjusted_6m", "risk_adjusted_12m",
+    "momentum_acceleration", "momentum_gap_pct", "parent_weight_pct",
+    "log_parent_weight", "volatility_3y_pct", "previous_weight_pct",
+]
 FEATURES = [
     "rank_pct", "momentum_z", "risk_adjusted_6m", "risk_adjusted_12m",
     "momentum_acceleration", "momentum_gap_pct", "parent_weight_pct",
@@ -166,6 +171,7 @@ def make_rows(doc, previous=None):
         out.append({
             "key": k, "ticker": r.get("ticker"), "name": r.get("name"),
             "isin": r.get("isin"), "sector": r.get("sector") or r.get("Sector"),
+            "observed_weight_pct": num("actual_iwmo_weight_pct"),
             "has_momentum_data": bool(rank is not None and ra6 is not None and ra12 is not None and mz is not None),
             "features": feats,
         })
@@ -223,6 +229,56 @@ def baseline_scores(rows, mode, target_n=None):
     scores = np.zeros(len(rows), dtype=float)
     scores[chosen] = 1.0
     return scores
+
+
+def weight_sample(rows, target_weights, previous_mode):
+    X, y, selected = [], [], []
+    for row in rows:
+        if previous_mode == "embedded_prior":
+            previous_weight = float(row["features"]["prior_weight_pct"] or 0.0)
+        else:
+            previous_weight = float(row.get("observed_weight_pct") or 0.0)
+        target_weight = resolve_alias(row, target_weights)
+        if previous_weight <= 0 or target_weight is None or float(target_weight) <= 0:
+            continue
+        f = row["features"]
+        values = [
+            f["rank_pct"], f["momentum_z"], f["risk_adjusted_6m"],
+            f["risk_adjusted_12m"], f["momentum_acceleration"],
+            f["momentum_gap_pct"], f["parent_weight_pct"],
+            f["log_parent_weight"], f["volatility_3y_pct"], previous_weight,
+        ]
+        X.append(values)
+        y.append(math.log(float(target_weight) / previous_weight))
+        selected.append(row)
+    return np.asarray(X, dtype=float), np.asarray(y, dtype=float), selected
+
+
+def make_weight_model():
+    return Pipeline([
+        ("impute", SimpleImputer(strategy="median", add_indicator=True)),
+        ("scale", StandardScaler()),
+        ("ridge", Ridge(alpha=20.0)),
+    ])
+
+
+def weight_metrics(y, pred):
+    if len(y) == 0:
+        return {"n": 0}
+    baseline = np.zeros_like(y)
+    corr = float(np.corrcoef(y, pred)[0, 1]) if len(y) > 2 and np.std(y) > 0 and np.std(pred) > 0 else None
+    moved = np.abs(y) >= 0.02
+    direction = float(np.mean(np.sign(y[moved]) == np.sign(pred[moved]))) if np.any(moved) else None
+    return {
+        "n": int(len(y)),
+        "model_mae_log_change": round(float(mean_absolute_error(y, pred)), 5),
+        "persistence_mae_log_change": round(float(mean_absolute_error(y, baseline)), 5),
+        "model_rmse_log_change": round(float(np.sqrt(mean_squared_error(y, pred))), 5),
+        "persistence_rmse_log_change": round(float(np.sqrt(mean_squared_error(y, baseline))), 5),
+        "correlation_actual_vs_predicted": round(corr, 4) if corr is not None else None,
+        "direction_accuracy_on_moves_pct": round(direction * 100, 2) if direction is not None else None,
+        "material_moves": int(np.sum(moved)),
+    }
 
 
 def eval_episode(name, feature_rows, target_keys, target_count, model):
@@ -284,6 +340,21 @@ def main():
         "brier": round(float(brier_score_loss(y_test,p_test)),5),
     }
 
+    # Separate weight-change test on continuing constituents only.
+    jun_weights = prior_map(jun_snap)
+    nov_weights = prior_map(nov_snap)
+    Xw_train, yw_train, _ = weight_sample(apr_rows, jun_weights, "embedded_prior")
+    Xw_test, yw_test, sep_weight_rows = weight_sample(sep_rows, nov_weights, "observed")
+    weight_test = {"train_n": int(len(yw_train)), "test_n": int(len(yw_test))}
+    if len(yw_train) >= 20 and len(yw_test) >= 20:
+        wm = make_weight_model()
+        wm.fit(Xw_train, yw_train)
+        pw = wm.predict(Xw_test)
+        weight_test.update(weight_metrics(yw_test, pw))
+    else:
+        pw = np.zeros_like(yw_test)
+        weight_test["status"] = "insufficient matched continuing holdings"
+
     # Refit on both historical transitions, then score the latest point-in-time file.
     latest_doc = load_json(ROOT / "review_nov2026.json")
     latest_rows = make_rows(latest_doc, previous=prior_map(nov_snap))  # Nov 30 holdings are the prior state for the next review
@@ -292,6 +363,20 @@ def main():
     final_model = make_model()
     final_model.fit(matrix(train_rows), train_y)
     latest_p = final_model.predict_proba(matrix(latest_rows))[:,1]
+    Xw_apr, yw_apr, _ = weight_sample(apr_rows, jun_weights, "embedded_prior")
+    Xw_sep, yw_sep, _ = weight_sample(sep_rows, nov_weights, "observed")
+    Xw_all = np.vstack([Xw_apr, Xw_sep])
+    yw_all = np.concatenate([yw_apr, yw_sep])
+    final_weight_model = make_weight_model()
+    if len(yw_all) >= 20:
+        final_weight_model.fit(Xw_all, yw_all)
+        Xw_latest, _, latest_weight_rows = weight_sample(latest_rows, nov_weights, "observed")
+        latest_weight_predictions = final_weight_model.predict(Xw_latest) if len(Xw_latest) else np.asarray([])
+    else:
+        latest_weight_rows, latest_weight_predictions = [], np.asarray([])
+    weight_by_key = {}
+    for wr, change in zip(latest_weight_rows, latest_weight_predictions):
+        weight_by_key[wr["key"]] = float(change)
     target_n = min(N_TARGET, len(latest_rows))
     order = np.argsort(-latest_p)
     selected = set(order[:target_n].tolist())
@@ -315,6 +400,10 @@ def main():
             "momentum_z": row["features"]["momentum_z"],
             "momentum_acceleration": row["features"]["momentum_acceleration"],
             "parent_weight_pct": round(float(row["features"]["parent_weight_pct"]),6),
+            "estimated_relative_weight_change_pct": round((math.exp(weight_by_key[row["key"]])-1)*100,2) if row["key"] in weight_by_key else None,
+            "weight_direction": ("INCREASE" if weight_by_key.get(row["key"],0)>0.02 else
+                                 "DECREASE" if weight_by_key.get(row["key"],0)<-0.02 else
+                                 "FLAT") if row["key"] in weight_by_key else "NOT_CURRENT_HOLDING",
         })
     ranked.sort(key=lambda x:x["predicted_probability"], reverse=True)
     predictions = {
@@ -329,6 +418,7 @@ def main():
         "model": "regularized logistic regression; cross-sectional point-in-time features; C=0.12",
         "features": FEATURES,
         "strict_temporal_holdout": holdout,
+        "weight_change_holdout": weight_test,
         "in_sample_diagnostics": [
             eval_episode("Apr->Jun (training)",apr_rows,jun_keys,jun_count,make_model()),
             eval_episode("Sep->Nov (training)",sep_rows,nov_keys,nov_count,make_model()),
@@ -349,6 +439,8 @@ def main():
             "unranked_non_members": sum(1 for x in ranked if x["prediction"]=="UNRANKED"),
             "latest_universe": len(ranked),
             "prior_members_in_latest_universe": int(sum(r["features"]["prior_member"] for r in latest_rows)),
+            "weight_increase_signals": sum(1 for x in ranked if x["weight_direction"]=="INCREASE"),
+            "weight_decrease_signals": sum(1 for x in ranked if x["weight_direction"]=="DECREASE"),
         },
         "predictions": ranked,
     }
