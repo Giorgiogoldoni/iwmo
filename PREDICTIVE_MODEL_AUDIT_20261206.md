@@ -1,0 +1,50 @@
+# IWMO Predictive Model — audit 6 dicembre 2026
+
+## Obiettivo
+
+Stimare **prima della revisione successiva** quali componenti IWMO saranno mantenuti, eliminati o introdotti. Il modello non deve ricostruire a posteriori le holdings e non deve usare variabili osservate alla data-obiettivo.
+
+## Implementazione
+
+- Script: `predict_iwmo_movements.py`
+- Workflow: `.github/workflows/iwmo-predictive-model.yml`
+- Output: `holdings/iwmo_predictive_model.json` e `holdings/iwmo_predictive_model.csv`
+- Segnale corrente: 30 novembre 2026.
+- Variabili: percentile di ranking, momentum z-score, momentum risk-adjusted 6/12 mesi, accelerazione 6-12 mesi, differenza momentum 6-12 mesi, peso nel Parent, volatilità, appartenenza e peso nella precedente IWMO.
+- Modello: regressione logistica regolarizzata. Le holdings alla data-obiettivo sono usate solo per creare le etichette, mai come input.
+
+## Validazione temporale disponibile
+
+| Fase | Segnali | Holdings-obiettivo |
+|---|---|---|
+| Addestramento | 30/04/2026 | 30/06/2026 |
+| Test temporale | 30/09/2026 | 30/11/2026 |
+
+Il test di settembre-novembre copre 1.249 titoli nel Parent proxy; 331 dei 352 componenti azionari IWMO risultano abbinati all'universo, copertura 94,03%.
+
+### Risultato del test fuori campione
+
+| Metodo | Precisione/Recall top-N |
+|---|---:|
+| Regressione logistica | 60,73% |
+| Solo ranking momentum | 64,95% |
+| Buffer precedente + ranking | 65,26% |
+| Sola permanenza | 45,62% |
+
+AUC della regressione logistica: 0,8513; Brier score: 0,1380; log-loss: 0,44752.
+
+**Conclusione:** il modello distingue in parte i titoli più probabili, ma nella selezione dei componenti non supera il semplice benchmark buffer + ranking. Il primo modello, quindi, **non è ancora un sistema predittivo validato** e non va usato per impartire segnali operativi. L'accuratezza in-sample (86,8% sul primo periodo) rispetto al 60,7% del test segnala rischio di overfitting.
+
+## Correzioni di qualità dati
+
+I titoli privi di momentum/rank non devono essere classificati automaticamente come uscite probabili. Lo script li separa come `DATA_GAP` / `UNRANKED`, distinguendoli dai veri `EXIT_RISK`. La riconciliazione tra snapshot usa ISIN e, quando assente, alias non ambigui ticker-borsa/nome.
+
+## Cosa manca per raggiungere l'obiettivo
+
+1. Aumentare il numero di coppie storiche indipendenti segnale-obiettivo, recuperando ulteriori snapshot ufficiali BlackRock e ricostruendo i segnali point-in-time.
+2. Confrontare più famiglie di modelli e soglie solo con validazione walk-forward, senza selezionare parametri sul test finale.
+3. Separare la previsione di entrate/uscite dalla previsione delle variazioni di peso.
+4. Per i pesi, testare la variazione futura rispetto al benchmark di persistenza, includendo il rendimento relativo del titolo, la variazione della capitalizzazione Parent e il turnover parziale.
+5. Richiedere un vantaggio ripetibile rispetto a buffer + ranking e persistenza su più revisioni prima di promuovere il modello.
+
+**Stato:** pipeline e primo modello implementati; capacità predittiva ancora insufficiente. Output e metriche aggiornati dal workflow GitHub Actions.
