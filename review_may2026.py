@@ -114,7 +114,14 @@ def build_alias_index(items):
     return aliases
 
 def resolve_key(row, alias_index):
+    # Never fall back from a present-but-unmatched ISIN to ticker/exchange:
+    # that can incorrectly merge different share classes or securities.
+    isin=str(row.get("isin") or row.get("ISIN") or "").strip().upper()
+    if isin:
+        return alias_index.get("ISIN:"+isin)
     for alias in alias_keys(row):
+        if alias.startswith("ISIN:"):
+            continue
         canonical=alias_index.get(alias)
         if canonical:
             return canonical
