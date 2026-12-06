@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T08:38:29.791948+00:00",
+  "generated_at": "2026-12-06T08:40:43.693310+00:00",
   "periods": [
     {
       "signal_date": "2026-04-30",
@@ -7,62 +7,65 @@
       "previous_holdings_date": "2026-03-31",
       "file": "holdings/review_may2026.json",
       "parent_rows": 1308,
-      "matched_actual_equity_weight_pct": 103.09245940740995,
-      "matched_previous_equity_weight_pct": 104.06667682395441,
+      "matched_actual_equity_weight_pct": 100.89481778052047,
+      "matched_previous_equity_weight_pct": 100.312249125883,
+      "data_integrity_warnings": [
+        "Matched actual IWMO weights sum to 100.895%, above 100.5%; investigate duplicate security mapping."
+      ],
       "model_weight_totals_pct": {
-        "pure": 100.00000000000007,
-        "buffer": 100.00000000000004,
-        "partial50": 99.99999999999989
+        "pure": 99.9999999999999,
+        "buffer": 99.99999999999997,
+        "partial50": 100.00000000000007
       },
       "membership": {
         "previous_persistence": {
-          "tp": 251,
-          "fp": 111,
-          "fn": 98,
-          "tn": 848,
-          "precision_pct": 69.33701657458563,
-          "recall_pct": 71.91977077363897,
-          "f1_pct": 70.60478199718706
+          "tp": 245,
+          "fp": 106,
+          "fn": 96,
+          "tn": 861,
+          "precision_pct": 69.8005698005698,
+          "recall_pct": 71.8475073313783,
+          "f1_pct": 70.80924855491328
         },
         "pure_rank": {
-          "tp": 282,
-          "fp": 68,
-          "fn": 67,
-          "tn": 891,
-          "precision_pct": 80.57142857142857,
-          "recall_pct": 80.80229226361033,
-          "f1_pct": 80.68669527896996
-        },
-        "rank_buffer": {
           "tp": 279,
           "fp": 71,
-          "fn": 70,
-          "tn": 888,
+          "fn": 62,
+          "tn": 896,
           "precision_pct": 79.71428571428572,
-          "recall_pct": 79.94269340974212,
-          "f1_pct": 79.82832618025752
+          "recall_pct": 81.81818181818183,
+          "f1_pct": 80.75253256150506
+        },
+        "rank_buffer": {
+          "tp": 277,
+          "fp": 73,
+          "fn": 64,
+          "tn": 894,
+          "precision_pct": 79.14285714285715,
+          "recall_pct": 81.23167155425219,
+          "f1_pct": 80.17366136034731
         }
       },
       "weight_error_full_parent_universe_pp": {
         "previous_weight_persistence": {
-          "mae_pp": 0.06267896709599965,
-          "rmse_pp": 0.2778475958542264,
-          "correlation": 0.610488420009754
+          "mae_pp": 0.06268400533879799,
+          "rmse_pp": 0.28432268835448177,
+          "correlation": 0.6089766974533716
         },
         "parent_momentum_pure": {
-          "mae_pp": 0.04172919740682272,
-          "rmse_pp": 0.17054229138359936,
-          "correlation": 0.8608130823521927
+          "mae_pp": 0.041131118654020644,
+          "rmse_pp": 0.17245624150365016,
+          "correlation": 0.8633682020823318
         },
         "parent_momentum_buffer": {
-          "mae_pp": 0.04611949427504273,
-          "rmse_pp": 0.24625929704199928,
-          "correlation": 0.712745988950557
+          "mae_pp": 0.04631370910486413,
+          "rmse_pp": 0.24912221657962907,
+          "correlation": 0.7134821258594775
         },
         "buffer_plus_partial50": {
-          "mae_pp": 0.047395674693319303,
-          "rmse_pp": 0.25883485566336806,
-          "correlation": 0.680942105824694
+          "mae_pp": 0.047381189586015844,
+          "rmse_pp": 0.26165045920703484,
+          "correlation": 0.682916099356816
         }
       },
       "caveats": [
@@ -79,62 +82,66 @@
       "previous_holdings_date": "2026-06-30",
       "file": "holdings/review_sep2026.json",
       "parent_rows": 1247,
-      "matched_actual_equity_weight_pct": 103.00899437803156,
-      "matched_previous_equity_weight_pct": 103.02341270553724,
+      "matched_actual_equity_weight_pct": 101.08509646522253,
+      "matched_previous_equity_weight_pct": 100.82577107864773,
+      "data_integrity_warnings": [
+        "Matched actual IWMO weights sum to 101.085%, above 100.5%; investigate duplicate security mapping.",
+        "Matched previous IWMO weights sum to 100.826%, above 100.5%; investigate duplicate security mapping."
+      ],
       "model_weight_totals_pct": {
-        "pure": 100.0,
-        "buffer": 99.99999999999991,
-        "partial50": 100.0
+        "pure": 100.00000000000011,
+        "buffer": 100.0,
+        "partial50": 100.00000000000011
       },
       "membership": {
         "previous_persistence": {
-          "tp": 259,
-          "fp": 98,
-          "fn": 104,
-          "tn": 786,
-          "precision_pct": 72.54901960784314,
-          "recall_pct": 71.34986225895317,
-          "f1_pct": 71.94444444444446
+          "tp": 253,
+          "fp": 96,
+          "fn": 96,
+          "tn": 802,
+          "precision_pct": 72.49283667621776,
+          "recall_pct": 72.49283667621776,
+          "f1_pct": 72.49283667621778
         },
         "pure_rank": {
-          "tp": 245,
-          "fp": 102,
-          "fn": 118,
-          "tn": 782,
-          "precision_pct": 70.60518731988472,
-          "recall_pct": 67.4931129476584,
-          "f1_pct": 69.01408450704226
+          "tp": 243,
+          "fp": 104,
+          "fn": 106,
+          "tn": 794,
+          "precision_pct": 70.02881844380403,
+          "recall_pct": 69.62750716332378,
+          "f1_pct": 69.82758620689656
         },
         "rank_buffer": {
-          "tp": 274,
-          "fp": 73,
-          "fn": 89,
-          "tn": 811,
-          "precision_pct": 78.96253602305475,
-          "recall_pct": 75.48209366391184,
-          "f1_pct": 77.18309859154931
+          "tp": 272,
+          "fp": 75,
+          "fn": 77,
+          "tn": 823,
+          "precision_pct": 78.38616714697406,
+          "recall_pct": 77.93696275071633,
+          "f1_pct": 78.16091954022988
         }
       },
       "weight_error_full_parent_universe_pp": {
         "previous_weight_persistence": {
-          "mae_pp": 0.03276088275631939,
-          "rmse_pp": 0.11272797500913068,
-          "correlation": 0.944378749502216
+          "mae_pp": 0.03276413590352044,
+          "rmse_pp": 0.11462952396380573,
+          "correlation": 0.9445891142820285
         },
         "parent_momentum_pure": {
-          "mae_pp": 0.05078764754328392,
-          "rmse_pp": 0.21347584200128306,
-          "correlation": 0.795998523534491
+          "mae_pp": 0.05011576914726635,
+          "rmse_pp": 0.21285805878398645,
+          "correlation": 0.7993928746889571
         },
         "parent_momentum_buffer": {
-          "mae_pp": 0.039722578385532836,
-          "rmse_pp": 0.18522810623217964,
-          "correlation": 0.8455602428830247
+          "mae_pp": 0.03915153022088856,
+          "rmse_pp": 0.18507374234476526,
+          "correlation": 0.8478659989812082
         },
         "buffer_plus_partial50": {
-          "mae_pp": 0.025617727420845452,
-          "rmse_pp": 0.1191842895421976,
-          "correlation": 0.9344192871728584
+          "mae_pp": 0.024799953651698747,
+          "rmse_pp": 0.1186266752273948,
+          "correlation": 0.9361316389095737
         }
       },
       "caveats": [
@@ -153,6 +160,7 @@
       "parent_rows": 1211,
       "matched_actual_equity_weight_pct": 97.85611421561006,
       "matched_previous_equity_weight_pct": 99.50698628217131,
+      "data_integrity_warnings": [],
       "model_weight_totals_pct": {
         "pure": 99.9999999999999,
         "buffer": 99.99999999999993,
@@ -220,19 +228,19 @@
   ],
   "equal_period_mean_membership": {
     "previous_persistence": {
-      "precision_pct": 70.58969237270043,
-      "recall_pct": 70.51844910610214,
-      "f1_pct": 70.541456983434
+      "precision_pct": 70.72548247082003,
+      "recall_pct": 70.87535276443678,
+      "f1_pct": 70.79240991326719
     },
     "pure_rank": {
-      "precision_pct": 78.34609578701797,
-      "recall_pct": 77.1460874513753,
-      "f1_pct": 77.73383238204234
+      "precision_pct": 77.86825854261012,
+      "recall_pct": 78.19618204145425,
+      "f1_pct": 78.02694537617214
     },
     "rank_buffer": {
-      "precision_pct": 83.53588582407026,
-      "recall_pct": 82.18921473883704,
-      "f1_pct": 82.84885847247699
+      "precision_pct": 83.15328667490051,
+      "recall_pct": 83.4371638159419,
+      "f1_pct": 83.28991051540044
     }
   }
 }

@@ -1,6 +1,6 @@
 # IWMO — walk-forward audit of archived review reconstructions
 
-Generated: 2026-12-06T08:38:29.791883+00:00
+Generated: 2026-12-06T08:40:43.693277+00:00
 
 ## Scope
 
@@ -18,12 +18,12 @@ Metrics are computed across the available SWDA Parent proxy universe. The persis
 
 | Period | Method | Precision | Recall | F1 |
 |---|---|---:|---:|---:|
-| 2026-04-30 → 2026-06-30 | Previous membership | 69.34% | 71.92% | 70.60% |
-| 2026-04-30 → 2026-06-30 | Pure momentum rank | 80.57% | 80.80% | 80.69% |
-| 2026-04-30 → 2026-06-30 | Rank + buffer | 79.71% | 79.94% | 79.83% |
-| 2026-09-30 → 2026-09-30 | Previous membership | 72.55% | 71.35% | 71.94% |
-| 2026-09-30 → 2026-09-30 | Pure momentum rank | 70.61% | 67.49% | 69.01% |
-| 2026-09-30 → 2026-09-30 | Rank + buffer | 78.96% | 75.48% | 77.18% |
+| 2026-04-30 → 2026-06-30 | Previous membership | 69.80% | 71.85% | 70.81% |
+| 2026-04-30 → 2026-06-30 | Pure momentum rank | 79.71% | 81.82% | 80.75% |
+| 2026-04-30 → 2026-06-30 | Rank + buffer | 79.14% | 81.23% | 80.17% |
+| 2026-09-30 → 2026-09-30 | Previous membership | 72.49% | 72.49% | 72.49% |
+| 2026-09-30 → 2026-09-30 | Pure momentum rank | 70.03% | 69.63% | 69.83% |
+| 2026-09-30 → 2026-09-30 | Rank + buffer | 78.39% | 77.94% | 78.16% |
 | 2026-11-30 → 2026-11-30 | Previous membership | 69.88% | 68.29% | 69.08% |
 | 2026-11-30 → 2026-11-30 | Pure momentum rank | 83.86% | 83.14% | 83.50% |
 | 2026-11-30 → 2026-11-30 | Rank + buffer | 91.93% | 91.14% | 91.54% |
@@ -32,9 +32,16 @@ Metrics are computed across the available SWDA Parent proxy universe. The persis
 
 | Method | Precision | Recall | F1 |
 |---|---:|---:|---:|
-| Previous membership | 70.59% | 70.52% | 70.54% |
-| Pure momentum rank | 78.35% | 77.15% | 77.73% |
-| Rank + buffer | 83.54% | 82.19% | 82.85% |
+| Previous membership | 70.73% | 70.88% | 70.79% |
+| Pure momentum rank | 77.87% | 78.20% | 78.03% |
+| Rank + buffer | 83.15% | 83.44% | 83.29% |
+
+## Data-integrity checks
+
+- 2026-04-30: Matched actual IWMO weights sum to 100.895%, above 100.5%; investigate duplicate security mapping.
+- 2026-09-30: Matched actual IWMO weights sum to 101.085%, above 100.5%; investigate duplicate security mapping.
+- 2026-09-30: Matched previous IWMO weights sum to 100.826%, above 100.5%; investigate duplicate security mapping.
+- 2026-11-30: matched IWMO weights do not exceed the 100.5% guardrail
 
 ## Weight distribution errors
 
@@ -42,8 +49,8 @@ Weights are normalized to 100% over the securities matched to the historical SWD
 
 | Signal → target | Previous-weight persistence MAE | Parent×Momentum MAE | Buffer MAE | Buffer + 50% partial-turnover MAE |
 |---|---:|---:|---:|---:|
-| 2026-04-30 → 2026-06-30 | 0.0627 | 0.0417 | 0.0461 | 0.0474 |
-| 2026-09-30 → 2026-09-30 | 0.0328 | 0.0508 | 0.0397 | 0.0256 |
+| 2026-04-30 → 2026-06-30 | 0.0627 | 0.0411 | 0.0463 | 0.0474 |
+| 2026-09-30 → 2026-09-30 | 0.0328 | 0.0501 | 0.0392 | 0.0248 |
 | 2026-11-30 → 2026-11-30 | 0.0603 | 0.0348 | 0.0281 | 0.0149 |
 
 ## Interpretation and limitations
