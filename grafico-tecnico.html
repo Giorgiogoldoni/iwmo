@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IWMO — Grafico tecnico RAPTOR</title>
+<script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+<style>
+:root{color-scheme:light;--ink:#172033;--muted:#667085;--line:#dfe4ec;--panel:#f7f9fc}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font:14px/1.45 Arial,sans-serif}
+main{max-width:1500px;margin:auto;padding:18px}
+h1{font-size:22px;margin:0 0 4px}.sub{color:var(--muted);font-size:12px;margin-bottom:14px}
+.toolbar{display:flex;flex-wrap:wrap;gap:8px 14px;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--panel);margin-bottom:10px}
+label{display:flex;align-items:center;gap:6px;white-space:nowrap;font-size:13px}input{accent-color:#2457a6}
+select,button{border:1px solid #cbd3df;background:#fff;border-radius:6px;padding:6px 9px;color:var(--ink)}
+.stats{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.stat{border:1px solid var(--line);border-radius:8px;padding:7px 10px;min-width:120px}.stat b{display:block;font-size:15px}.stat span{color:var(--muted);font-size:11px}
+#chart{width:100%;height:690px;border:1px solid var(--line);border-radius:10px}
+.note{font-size:11px;color:var(--muted);margin-top:8px}
+.status{padding:9px 12px;border-radius:7px;background:#fff8e6;color:#805b00;margin:8px 0}
+@media(max-width:700px){main{padding:10px}#chart{height:560px}.toolbar{gap:9px 12px}}
+</style></head>
+<body><main>
+<h1>IWMO — RAPTOR Technical Chart</h1>
+<div class="sub">Candele OHLC reali · Heikin Ashi T3 · Donchian 20 · KAMA Cloud · KAMA standard · KAMAL5</div>
+<div class="toolbar" id="controls">
+<label><input type="checkbox" data-layer="price" checked>Candele normali</label>
+<label><input type="checkbox" data-layer="ha" checked>Heikin Ashi T3</label>
+<label><input type="checkbox" data-layer="donchian" checked>Donchian 20</label>
+<label><input type="checkbox" data-layer="cloud" checked>KAMA Cloud</label>
+<label><input type="checkbox" data-layer="kama" checked>KAMA standard</label>
+<label><input type="checkbox" data-layer="kamal5" checked>KAMAL5 BUY/SELL</label>
+<label><input type="checkbox" data-layer="rsi">RSI 14</label>
+<label><input type="checkbox" data-layer="volume">Volumi</label>
+<label>Periodo <select id="range"><option value="120">6 mesi</option><option value="250" selected>1 anno</option><option value="500">2 anni</option><option value="1000">4 anni</option><option value="all">Tutto</option></select></label>
+<button id="reset">Reset vista</button>
+</div>
+<div id="status" class="status">Caricamento dati…</div>
+<div class="stats" id="stats"></div>
+<div id="chart"></div>
+<div class="note">Nota: le Heikin Ashi T3 sono una trasformazione filtrata e non prezzi negoziabili. Le candele normali usano Open/High/Low/Close adjusted di Yahoo Finance. Se il vecchio archivio non contiene gli Open, per quelle sole date viene usato il close precedente come apertura provvisoria: il fetch successivo popolerà gli Open reali. KAMA standard: ER(10), fast 2, slow 30. KAMA Cloud: KAMA RAPTOR fast/slow già presenti nel dataset. I segnali KAMAL5 sono quelli calcolati dal motore RAPTOR.</div>
+</main>
+<script>
+const $=s=>document.querySelector(s);let raw,allTraces=[],currentLayout;
+function ema(a,p){const k=2/(p+1),o=Array(a.length).fill(null);let v=null;for(let i=0;i<a.length;i++){if(a[i]==null||!Number.isFinite(a[i]))continue;v=v==null?a[i]:a[i]*k+v*(1-k);o[i]=v}return o}
+function t3(a,p=5,vf=.7){const e1=ema(a,p),e2=ema(e1,p),e3=ema(e2,p),e4=ema(e3,p),e5=ema(e4,p),e6=ema(e5,p);const c1=-vf**3,c2=3*vf**2+3*vf**3,c3=-6*vf**2-3*vf-3*vf**3,c4=1+3*vf+3*vf**2+vf**3;return a.map((_,i)=>[e3[i],e4[i],e5[i],e6[i]].some(x=>x==null)?null:c1*e6[i]+c2*e5[i]+c3*e4[i]+c4*e3[i])}
+function kama(close,erPeriod=10,fast=2,slow=30){let out=Array(close.length).fill(null),prev=null;const fastSC=2/(fast+1),slowSC=2/(slow+1);for(let i=0;i<close.length;i++){if(i<erPeriod){prev=close[i];continue}const change=Math.abs(close[i]-close[i-erPeriod]);let vol=0;for(let j=i-erPeriod+1;j<=i;j++)vol+=Math.abs(close[j]-close[j-1]);const er=vol?change/vol:0,sc=Math.pow(er*(fastSC-slowSC)+slowSC,2);prev=prev==null?close[i-erPeriod]:prev+sc*(close[i]-prev);out[i]=prev}return out}
+function heikin(o,h,l,c){let ho=[],hc=[],hh=[],hl=[];for(let i=0;i<c.length;i++){const cc=(o[i]+h[i]+l[i]+c[i])/4,oo=i?(ho[i-1]+hc[i-1])/2:(o[i]+c[i])/2;ho.push(oo);hc.push(cc);hh.push(Math.max(h[i],oo,cc));hl.push(Math.min(l[i],oo,cc))}return {o:ho,c:hc,h:hh,l:hl}}
+function donchian(h,l,n=20){let u=[],d=[],m=[];for(let i=0;i<h.length;i++){if(i<n-1){u.push(null);d.push(null);m.push(null);continue}const hi=Math.max(...h.slice(i-n+1,i+1)),lo=Math.min(...l.slice(i-n+1,i+1));u.push(hi);d.push(lo);m.push((hi+lo)/2)}return {u,d,m}}
+function rsi(a,n=14){let x=Array(a.length).fill(null);if(a.length<=n)return x;let g=0,lo=0;for(let i=1;i<=n;i++){let d=a[i]-a[i-1];g+=Math.max(d,0);lo+=Math.max(-d,0)}g/=n;lo/=n;x[n]=lo===0?100:100-100/(1+g/lo);for(let i=n+1;i<a.length;i++){let d=a[i]-a[i-1];g=(g*(n-1)+Math.max(d,0))/n;lo=(lo*(n-1)+Math.max(-d,0))/n;x[i]=lo===0?100:100-100/(1+g/lo)}return x}
+function traceLine(x,y,name,color,dash='solid',width=1.5,axis='y',extra={}){return {type:'scatter',mode:'lines',x,y,name,line:{color,width,dash},yaxis:axis,connectgaps:false,hovertemplate:'%{x}<br>'+name+': %{y:.2f}<extra></extra>',...extra}}
+function addCandles(x,o,h,l,c,name,up,down,opacity=1){return {type:'candlestick',x,open:o,high:h,low:l,close:c,name,increasing:{line:{color:up,width:1},fillcolor:up},decreasing:{line:{color:down,width:1},fillcolor:down},opacity,showlegend:true}}
+function build(d){const e=d.etp,x=e.dates,c=e.closes,h=e.highs,l=e.lows,o=e.opens?.length===c.length?e.opens:c.map((v,i)=>i?c[i-1]:v),v=e.volumes||c.map(()=>0);const ha=heikin(o,h,l,c),haO=t3(ha.o),haC=t3(ha.c),haH=t3(ha.h),haL=t3(ha.l),dc=donchian(h,l,20),ks=e.kama_slow||[],kf=e.kama_fast||[],kn=kama(c),rr=rsi(c);
+const traces=[],groups={};
+function push(layer,t){groups[layer]??=[];groups[layer].push(traces.length);traces.push(t)}
+push('price',addCandles(x,o,h,l,c,'IWMO OHLC','#16865b','#d94b4b',1));
+push('ha',addCandles(x,haO,haH,haL,haC,'Heikin Ashi T3','#00a88f','#e07a36',.48));
+push('donchian',traceLine(x,dc.u,'Donchian upper 20','#667085','dot',1));
+push('donchian',traceLine(x,dc.d,'Donchian lower 20','#667085','dot',1));
+push('donchian',traceLine(x,dc.m,'Donchian mid 20','#98a2b3','dash',1));
+push('cloud',traceLine(x,ks,'KAMA Cloud slow','#c58b22','solid',1.2));
+push('cloud',traceLine(x,kf,'KAMA Cloud fast','#167dba','solid',1.5));
+const cloudUpper=kf.map((z,i)=>z==null||ks[i]==null?null:Math.max(z,ks[i])),cloudLower=kf.map((z,i)=>z==null||ks[i]==null?null:Math.min(z,ks[i]));
+push('cloud',{type:'scatter',mode:'lines',x,y:cloudUpper,line:{width:0},showlegend:false,hoverinfo:'skip'});
+push('cloud',{type:'scatter',mode:'lines',x,y:cloudLower,line:{width:0},fill:'tonexty',fillcolor:'rgba(22,125,186,.12)',showlegend:false,hoverinfo:'skip'});
+push('kama',traceLine(x,kn,'KAMA standard (10,2,30)','#7b3fb3','solid',2));
+const sig=e.kamal5_signals||[],buyX=[],buyY=[],sellX=[],sellY=[];for(let i=0;i<sig.length;i++){if(sig[i]==='BUY'){buyX.push(x[i]);buyY.push(l[i]*.992)}if(sig[i]==='SELL'){sellX.push(x[i]);sellY.push(h[i]*1.008)}}
+push('kamal5',{type:'scatter',mode:'markers',x:buyX,y:buyY,name:'KAMAL5 BUY',marker:{symbol:'triangle-up',size:11,color:'#00a66a',line:{color:'#075c3d',width:1}},hovertemplate:'BUY %{x}<extra></extra>'});
+push('kamal5',{type:'scatter',mode:'markers',x:sellX,y:sellY,name:'KAMAL5 SELL',marker:{symbol:'triangle-down',size:11,color:'#e34b4b',line:{color:'#8e2222',width:1}},hovertemplate:'SELL %{x}<extra></extra>'});
+push('rsi',traceLine(x,rr,'RSI 14','#a04cc2','solid',1.5,'y2'));
+push('rsi',{type:'scatter',mode:'lines',x,y:x.map(()=>70),name:'RSI 70',yaxis:'y2',line:{color:'#d99a9a',dash:'dot',width:1},showlegend:false,hoverinfo:'skip'});
+push('rsi',{type:'scatter',mode:'lines',x,y:x.map(()=>30),name:'RSI 30',yaxis:'y2',line:{color:'#8bbca6',dash:'dot',width:1},showlegend:false,hoverinfo:'skip'});
+push('volume',{type:'bar',x,y:v,name:'Volumi',marker:{color:'rgba(90,110,140,.28)'},yaxis:'y3',showlegend:true});
+allTraces=traces;const last=c.length-1,change=(c[last]/c[last-1]-1)*100;
+$('#stats').innerHTML=[['Ultimo close',c[last].toFixed(2)],['Variazione',change.toFixed(2)+'%'],['KAMA standard',kn[last]?.toFixed(2)??'—'],['KAMAL5',e.kamal5_stats?.last_signal||'—'],['Ultima seduta',x[last]]].map(z=>'<div class="stat"><span>'+z[0]+'</span><b>'+z[1]+'</b></div>').join('');
+$('#status').textContent='Dati aggiornati: '+(d.updated_display||d.updated_at||'—')+' · '+x[0]+' → '+x[last]+' · '+c.length+' sedute. Candele normali in verde/rosso; Heikin Ashi T3 in turchese/arancio.';
+currentLayout={paper_bgcolor:'#fff',plot_bgcolor:'#fff',margin:{l:55,r:55,t:28,b:42},hovermode:'x unified',dragmode:'pan',legend:{orientation:'h',y:1.04,x:0,font:{size:11}},xaxis:{rangeslider:{visible:false},showgrid:true,gridcolor:'#edf0f4',type:'date'},yaxis:{domain:[.24,1],title:'Prezzo',showgrid:true,gridcolor:'#edf0f4',side:'right'},yaxis2:{domain:[.08,.20],range:[0,100],title:'RSI',showgrid:true,gridcolor:'#edf0f4',side:'right'},yaxis3:{domain:[0,.06],title:'Vol.',showgrid:false,side:'right'},font:{family:'Arial',color:'#263247',size:11}};
+applyRange();applyLayers();Plotly.newPlot('chart',traces,currentLayout,{responsive:true,displaylogo:false,scrollZoom:true});
+}
+function applyLayers(){const enabled={};document.querySelectorAll('#controls input[data-layer]').forEach(i=>enabled[i.dataset.layer]=i.checked);const visible=allTraces.map((_,i)=>{for(const [k,ids] of Object.entries(window.layerMap||{}))if(ids.includes(i))return enabled[k]?'legendonly':false;return true});}
+function applyRange(){if(!allTraces.length)return;const n=$('#range').value,count=n==='all'?raw.etp.dates.length:Math.min(+n,raw.etp.dates.length),dates=raw.etp.dates;const start=dates[Math.max(0,dates.length-count)];Plotly.relayout('chart',{'xaxis.range':[start,dates[dates.length-1]]})}
+function redrawVisibility(){if(!allTraces.length)return;const enabled={};document.querySelectorAll('#controls input[data-layer]').forEach(i=>enabled[i.dataset.layer]=i.checked);const mapping={price:[0],ha:[1],donchian:[2,3,4],cloud:[5,6,7,8],kama:[9],kamal5:[10,11],rsi:[12,13,14],volume:[15]};const vis=Array(allTraces.length).fill(true);for(const [k,ids] of Object.entries(mapping))ids.forEach(i=>vis[i]=enabled[k]);Plotly.restyle('chart',{visible:vis})}
+fetch('./iwmo.json?ts='+Date.now()).then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json()}).then(d=>{raw=d;build(d);document.querySelectorAll('#controls input').forEach(i=>i.addEventListener('change',redrawVisibility));$('#range').addEventListener('change',applyRange);$('#reset').addEventListener('click',()=>{applyRange();Plotly.relayout('chart',{ 'yaxis.autorange':true,'yaxis2.autorange':true})});}).catch(e=>{$('#status').textContent='Errore caricamento iwmo.json: '+e.message});
+</script></body></html>
