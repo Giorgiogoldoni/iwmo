@@ -286,7 +286,7 @@ def main():
 
     # Refit on both historical transitions, then score the latest point-in-time file.
     latest_doc = load_json(ROOT / "review_nov2026.json")
-    latest_rows = make_rows(latest_doc)  # previous membership is Sep 30; Nov actual fields are ignored
+    latest_rows = make_rows(latest_doc, previous=prior_map(nov_snap))  # Nov 30 holdings are the prior state for the next review
     train_rows = apr_rows + sep_rows
     train_y = np.concatenate([labels(apr_rows,jun_keys), labels(sep_rows,nov_keys)])
     final_model = make_model()
@@ -301,8 +301,8 @@ def main():
         pred_in = idx in selected
         ranked.append({
             "ticker": row["ticker"], "name": row["name"], "isin": row["isin"],
-            "sector": row["sector"], "prior_member_sep_2026": prior,
-            "prior_weight_pct_sep_2026": round(float(row["features"]["prior_weight_pct"] or 0),5),
+            "sector": row["sector"], "prior_member_nov_2026": prior,
+            "prior_weight_pct_nov_2026": round(float(row["features"]["prior_weight_pct"] or 0),5),
             "predicted_probability": round(float(latest_p[idx]),6),
             "predicted_rank": int(np.where(order == idx)[0][0]) + 1,
             "data_status": "COMPLETE" if row["has_momentum_data"] else "INCOMPLETE",
