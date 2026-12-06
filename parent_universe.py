@@ -122,7 +122,8 @@ def download_prices(rows):
                 raw[sym] = {"momentum_6m_pct":round(r6*100,2),"momentum_12m_pct":round(r12*100,2),
                             "volatility_3y_weekly_pct":round(vol*100,2),
                             "risk_adjusted_6m":r6/vol,"risk_adjusted_12m":r12/vol,
-                            "momentum_data_date":str(close.index[-22].date())}
+                            "momentum_data_date":str(close.index[-22].date()),
+                            "latest_quote_date":str(close.index[-1].date())}
             except Exception:
                 continue
         print("Yahoo coverage batch", min(start+CHUNK_SIZE,len(syms)), "/",len(syms), "valid",len(raw))
@@ -251,11 +252,28 @@ def main():
 
     assign_weights(selected,"model_weight_pre_cap_pct","model_weight_capped_pct")
     assign_weights(buffer_selected,"buffer_model_weight_pre_cap_pct","buffer_model_weight_capped_pct")
+    # Independent 40-stock candidate portfolio; research shortlist, not a live recommendation.
+    eligible_candidates = [x for x in ranked if x.get("momentum_6m_pct", -1) > 0
+                           and x.get("momentum_12m_pct", -1) > 0
+                           and x.get("volatility_3y_weekly_pct", 999) <= 60]
+    candidate_portfolio = []
+    sector_counts = {}
+    for x in eligible_candidates:
+        sector = x.get("Sector") or "Other"
+        if sector_counts.get(sector, 0) >= 6:
+            continue
+        candidate_portfolio.append(x)
+        sector_counts[sector] = sector_counts.get(sector, 0) + 1
+        if len(candidate_portfolio) >= 40:
+            break
+    candidate_isins = {x.get("isin") for x in candidate_portfolio}
     selected_isins = {x.get("isin") for x in selected}
     buffer_isins = {x.get("isin") for x in buffer_selected}
     for x in rows:
         x["selected_proxy"] = x.get("isin") in selected_isins
         x["buffer_selected_proxy"] = x.get("isin") in buffer_isins
+        x["candidate_40"] = x.get("isin") in candidate_isins
+        x["candidate_equal_weight_pct"] = round(100.0 / len(candidate_portfolio), 4) if x.get("isin") in candidate_isins and candidate_portfolio else None
         x.setdefault("model_weight_pre_cap_pct", None)
         x.setdefault("model_weight_capped_pct", None)
         x.setdefault("buffer_model_weight_pre_cap_pct", None)
@@ -266,17 +284,23 @@ def main():
     current_date = max((x.get("momentum_data_date") for x in rows if x.get("momentum_data_date")), default=None)
     # Explicit quote-coverage diagnostics: symbol mapping alone is not proof of usable price history.
     dated_rows = [x for x in rows if x.get("momentum_data_date")]
-    date_counts = {}
+    momentum_date_counts, quote_date_counts = {}, {}
     for item in dated_rows:
         d = item["momentum_data_date"]
-        date_counts[d] = date_counts.get(d, 0) + 1
+        momentum_date_counts[d] = momentum_date_counts.get(d, 0) + 1
+        qd = item.get("latest_quote_date")
+        if qd:
+            quote_date_counts[qd] = quote_date_counts.get(qd, 0) + 1
+    latest_quote_date = max(quote_date_counts, default=None)
     quote_coverage = {
       "priced_constituents": len(mom),
       "unpriced_or_insufficient_history": len(rows) - len(mom),
       "coverage_pct_by_constituent_count": round(len(mom) / len(rows) * 100, 2) if rows else 0,
       "coverage_pct_by_parent_weight": round(sum(x.get("weight_pct") or 0 for x in rows if x.get("yahoo_symbol") in mom) / total_weight * 100, 2) if total_weight else 0,
-      "latest_price_date": current_date,
-      "price_date_distribution": dict(sorted(date_counts.items()))
+      "latest_quote_date": latest_quote_date,
+      "latest_momentum_endpoint": current_date,
+      "quote_date_distribution": dict(sorted(quote_date_counts.items())),
+      "momentum_endpoint_distribution": dict(sorted(momentum_date_counts.items()))
     }
     matched = [x for x in rows if x.get("in_iwmo")]
     selected_matched = [x for x in selected if x.get("in_iwmo")]
@@ -291,6 +315,10 @@ def main():
       "momentum_coverage":len(mom),
       "momentum_data_date":current_date,
       "quote_coverage":quote_coverage,
+      "candidate_portfolio_count":len(candidate_portfolio),
+      "candidate_portfolio_sector_counts":sector_counts,
+      "candidate_portfolio_method":"Top momentum rank among names with positive 6m and 12m returns, 3y weekly volatility <=60%, maximum six constituents per sector; equal-weight research model, not an official MSCI or BlackRock rule.",
+      "candidate_portfolio":[{"ticker":x.get("ticker"),"name":x.get("name"),"isin":x.get("isin"),"sector":x.get("Sector"),"yahoo_symbol":x.get("yahoo_symbol"),"parent_proxy_rank":x.get("parent_proxy_rank"),"momentum_6m_pct":x.get("momentum_6m_pct"),"momentum_12m_pct":x.get("momentum_12m_pct"),"volatility_3y_weekly_pct":x.get("volatility_3y_weekly_pct"),"momentum_score_proxy":x.get("momentum_score_proxy"),"latest_quote_date":x.get("latest_quote_date"),"equal_weight_pct":round(100.0/len(candidate_portfolio),4)} for x in candidate_portfolio],
       "target_constituents":TARGET_CONSTITUENTS,
       "selected_count":len(selected),
       "selected_match_iwmo_count":len([x for x in selected if x.get("in_iwmo")]),
