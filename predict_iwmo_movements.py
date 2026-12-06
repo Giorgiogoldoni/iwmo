@@ -1,0 +1,316 @@
+#!/usr/bin/env python3
+"""Point-in-time predictive model for the next IWMO constituent review.
+
+Training episodes:
+  2026-04-30 features -> 2026-06-30 official IWMO holdings
+  2026-09-30 features -> 2026-11-30 official IWMO holdings (strict temporal holdout)
+
+Inference:
+  2026-11-30 features -> next review, using only 2026-09-30 prior holdings.
+No target-date holdings, current membership, or target weights enter the features.
+"""
+from __future__ import annotations
+import csv, json, math, re
+from datetime import datetime, timezone
+from pathlib import Path
+
+import numpy as np
+from sklearn.impute import SimpleImputer
+from sklearn.linear_model import LogisticRegression
+from sklearn.metrics import roc_auc_score, log_loss, brier_score_loss
+from sklearn.pipeline import Pipeline
+from sklearn.preprocessing import StandardScaler
+
+ROOT = Path("holdings")
+OUT_JSON = ROOT / "iwmo_predictive_model.json"
+OUT_CSV = ROOT / "iwmo_predictive_model.csv"
+FEATURES = [
+    "rank_pct", "momentum_z", "risk_adjusted_6m", "risk_adjusted_12m",
+    "momentum_acceleration", "momentum_gap_pct", "parent_weight_pct",
+    "log_parent_weight", "volatility_3y_pct", "prior_member", "prior_weight_pct",
+]
+N_TARGET = 347
+
+
+def norm(v):
+    return re.sub(r"[^A-Z0-9]", "", str(v or "").upper())
+
+
+def key(row):
+    isin = norm(row.get("isin") or row.get("ISIN"))
+    if isin:
+        return "ISIN:" + isin
+    ticker = norm(row.get("ticker") or row.get("Issuer Ticker"))
+    name = norm(row.get("name") or row.get("Name"))
+    return "TN:" + ticker + "|" + name if ticker and name else ("T:" + ticker if ticker else "N:" + name)
+
+
+def load_json(path):
+    with open(path, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def equity_keys(snapshot):
+    rows = [r for r in snapshot.get("holdings", [])
+            if str(r.get("Asset Class") or "Equity").strip().lower() == "equity"]
+    return {key(r) for r in rows if key(r)}
+
+
+def prior_map(snapshot):
+    rows = [r for r in snapshot.get("holdings", [])
+            if str(r.get("Asset Class") or "Equity").strip().lower() == "equity"]
+    out = {}
+    for r in rows:
+        k = key(r)
+        if not k:
+            continue
+        out[k] = out.get(k, 0.0) + float(r.get("weight_pct") or 0.0)
+    return out
+
+
+def make_rows(doc, previous=None):
+    rows = doc.get("holdings", [])
+    n = max(1, len(rows))
+    out = []
+    for r in rows:
+        if str(r.get("asset_class") or r.get("Asset Class") or "Equity").lower() != "equity":
+            continue
+        k = key(r)
+        if not k:
+            continue
+        prior_weight = None
+        prior_member = None
+        if previous is not None:
+            prior_weight = previous.get(k, 0.0)
+            prior_member = 1.0 if k in previous else 0.0
+        elif "in_previous_iwmo" in r:
+            prior_member = 1.0 if r.get("in_previous_iwmo") else 0.0
+            prior_weight = float(r.get("previous_iwmo_weight_pct") or 0.0)
+        else:
+            prior_member = 0.0
+            prior_weight = 0.0
+
+        rank = r.get("proxy_rank")
+        if rank is None:
+            rank = r.get("momentum_rank")
+        try:
+            rank_pct = float(rank) / n if rank is not None else 1.0
+        except (TypeError, ValueError):
+            rank_pct = 1.0
+
+        def num(name):
+            try:
+                v = float(r.get(name))
+                return v if math.isfinite(v) else None
+            except (TypeError, ValueError):
+                return None
+
+        ra6, ra12 = num("risk_adjusted_6m"), num("risk_adjusted_12m")
+        m6, m12 = num("momentum_6m_pct"), num("momentum_12m_pct")
+        parent = num("parent_weight_pct")
+        vol = num("volatility_3y_pct")
+        mz = num("momentum_z")
+        if mz is None:
+            mz = num("momentum_z_winsorized")
+        if mz is None:
+            mz = num("momentum_score_proxy")
+            if mz is not None:
+                mz -= 1.0
+        parent = max(parent or 0.0, 1e-8)
+        feats = {
+            "rank_pct": rank_pct,
+            "momentum_z": mz,
+            "risk_adjusted_6m": ra6,
+            "risk_adjusted_12m": ra12,
+            "momentum_acceleration": (ra6 - ra12) if ra6 is not None and ra12 is not None else None,
+            "momentum_gap_pct": (m6 - m12) if m6 is not None and m12 is not None else None,
+            "parent_weight_pct": parent,
+            "log_parent_weight": math.log(parent),
+            "volatility_3y_pct": vol,
+            "prior_member": prior_member,
+            "prior_weight_pct": prior_weight,
+        }
+        out.append({
+            "key": k, "ticker": r.get("ticker"), "name": r.get("name"),
+            "isin": r.get("isin"), "sector": r.get("sector") or r.get("Sector"),
+            "features": feats,
+        })
+    return out
+
+
+def make_model():
+    return Pipeline([
+        ("impute", SimpleImputer(strategy="median", add_indicator=True)),
+        ("scale", StandardScaler()),
+        ("logit", LogisticRegression(C=0.12, max_iter=3000, solver="lbfgs")),
+    ])
+
+
+def matrix(rows):
+    return np.asarray([[r["features"].get(f) for f in FEATURES] for r in rows], dtype=float)
+
+
+def labels(rows, target_keys):
+    return np.asarray([1 if r["key"] in target_keys else 0 for r in rows], dtype=int)
+
+
+def topn_metrics(rows, y, scores, n):
+    n = min(max(1, int(n)), len(rows))
+    order = np.argsort(-np.asarray(scores))[:n]
+    chosen = set(order.tolist())
+    actual = set(np.where(y == 1)[0].tolist())
+    tp = len(chosen & actual)
+    precision = tp / n if n else 0.0
+    recall = tp / len(actual) if actual else 0.0
+    return {
+        "selected": n, "true_positives": tp,
+        "precision_pct": round(100 * precision, 2),
+        "recall_pct": round(100 * recall, 2),
+        "f1_pct": round(100 * (2 * precision * recall / (precision + recall)) if precision + recall else 0, 2),
+    }
+
+
+def baseline_scores(rows, mode):
+    if mode == "rank":
+        return np.asarray([-r["features"]["rank_pct"] for r in rows])
+    if mode == "persistence":
+        return np.asarray([r["features"]["prior_member"] for r in rows])
+    # Simple buffer: existing constituents ranked inside 150% band first,
+    # then fill remaining slots by momentum rank. No target information used.
+    return np.asarray([
+        (2.0 if r["features"]["prior_member"] else 0.0)
+        - r["features"]["rank_pct"]
+        for r in rows
+    ])
+
+
+def eval_episode(name, feature_rows, target_keys, model):
+    y = labels(feature_rows, target_keys)
+    X = matrix(feature_rows)
+    model.fit(X, y)
+    p = model.predict_proba(X)[:, 1]
+    n = int(y.sum())
+    out = {
+        "episode": name, "universe": len(feature_rows),
+        "actual_constituents_in_universe": n,
+        "target_coverage_pct": round(100 * n / max(1, len(target_keys)), 2),
+        "model": topn_metrics(feature_rows, y, p, n),
+        "rank_only": topn_metrics(feature_rows, y, baseline_scores(feature_rows, "rank"), n),
+        "prior_membership_only": topn_metrics(feature_rows, y, baseline_scores(feature_rows, "persistence"), n),
+        "buffer_plus_rank": topn_metrics(feature_rows, y, baseline_scores(feature_rows, "buffer"), n),
+        "auc": round(float(roc_auc_score(y, p)), 4) if len(np.unique(y)) == 2 else None,
+        "log_loss": round(float(log_loss(y, np.clip(p, 1e-6, 1-1e-6))), 5),
+        "brier": round(float(brier_score_loss(y, p)), 5),
+    }
+    return out
+
+
+def main():
+    # Apr point-in-time signals predict the June official holdings.
+    apr_doc = load_json(ROOT / "review_may2026.json")
+    jun_snap = load_json(ROOT / "snapshots/20260630.json")
+    apr_rows = make_rows(apr_doc)  # previous membership is embedded in the April review file
+    jun_keys = equity_keys(jun_snap)
+
+    # Sep point-in-time signals predict the Nov official holdings.
+    sep_doc = load_json(ROOT / "historical_model_20260930.json")
+    jun_prior = prior_map(jun_snap)
+    sep_rows = make_rows(sep_doc, previous=jun_prior)
+    nov_snap = load_json(ROOT / "snapshots/20261130.json")
+    nov_keys = equity_keys(nov_snap)
+
+    # Strict temporal holdout: fit only on Apr->Jun, score Sep->Nov.
+    temporal_model = make_model()
+    y_train = labels(apr_rows, jun_keys)
+    temporal_model.fit(matrix(apr_rows), y_train)
+    y_test = labels(sep_rows, nov_keys)
+    p_test = temporal_model.predict_proba(matrix(sep_rows))[:, 1]
+    n_test = int(y_test.sum())
+    holdout = {
+        "train_episode": "2026-04-30 signals -> 2026-06-30 holdings",
+        "test_episode": "2026-09-30 signals -> 2026-11-30 holdings",
+        "train_universe": len(apr_rows),
+        "test_universe": len(sep_rows),
+        "test_actual_constituents_in_universe": n_test,
+        "test_target_coverage_pct": round(100*n_test/max(1,len(nov_keys)),2),
+        "model": topn_metrics(sep_rows, y_test, p_test, n_test),
+        "rank_only": topn_metrics(sep_rows, y_test, baseline_scores(sep_rows,"rank"), n_test),
+        "prior_membership_only": topn_metrics(sep_rows, y_test, baseline_scores(sep_rows,"persistence"), n_test),
+        "buffer_plus_rank": topn_metrics(sep_rows, y_test, baseline_scores(sep_rows,"buffer"), n_test),
+        "auc": round(float(roc_auc_score(y_test,p_test)),4) if len(np.unique(y_test))==2 else None,
+        "log_loss": round(float(log_loss(y_test,np.clip(p_test,1e-6,1-1e-6))),5),
+        "brier": round(float(brier_score_loss(y_test,p_test)),5),
+    }
+
+    # Refit on both historical transitions, then score the latest point-in-time file.
+    latest_doc = load_json(ROOT / "review_nov2026.json")
+    latest_rows = make_rows(latest_doc)  # previous membership is Sep 30; Nov actual fields are ignored
+    train_rows = apr_rows + sep_rows
+    train_y = np.concatenate([labels(apr_rows,jun_keys), labels(sep_rows,nov_keys)])
+    final_model = make_model()
+    final_model.fit(matrix(train_rows), train_y)
+    latest_p = final_model.predict_proba(matrix(latest_rows))[:,1]
+    target_n = min(N_TARGET, len(latest_rows))
+    order = np.argsort(-latest_p)
+    selected = set(order[:target_n].tolist())
+    ranked = []
+    for idx, row in enumerate(latest_rows):
+        prior = bool(row["features"]["prior_member"])
+        pred_in = idx in selected
+        ranked.append({
+            "ticker": row["ticker"], "name": row["name"], "isin": row["isin"],
+            "sector": row["sector"], "prior_member_sep_2026": prior,
+            "prior_weight_pct_sep_2026": round(float(row["features"]["prior_weight_pct"] or 0),5),
+            "predicted_probability": round(float(latest_p[idx]),6),
+            "predicted_rank": int(np.where(order == idx)[0][0]) + 1,
+            "prediction": ("RETAIN" if prior and pred_in else
+                           "EXIT_RISK" if prior and not pred_in else
+                           "ENTRY_CANDIDATE" if pred_in else "OUTSIDE"),
+            "rank_pct": round(float(row["features"]["rank_pct"]),5),
+            "momentum_z": row["features"]["momentum_z"],
+            "momentum_acceleration": row["features"]["momentum_acceleration"],
+            "parent_weight_pct": round(float(row["features"]["parent_weight_pct"]),6),
+        })
+    ranked.sort(key=lambda x:x["predicted_probability"], reverse=True)
+    predictions = {
+        "generated_at": datetime.now(timezone.utc).isoformat(),
+        "signal_as_of": latest_doc.get("as_of_date"),
+        "target_review": "next official IWMO review after signal date; date not assumed",
+        "target_constituents": target_n,
+        "training_episodes": [
+            {"signals_as_of":"2026-04-30","target_holdings_as_of":"2026-06-30"},
+            {"signals_as_of":"2026-09-30","target_holdings_as_of":"2026-11-30"},
+        ],
+        "model": "regularized logistic regression; cross-sectional point-in-time features; C=0.12",
+        "features": FEATURES,
+        "strict_temporal_holdout": holdout,
+        "in_sample_diagnostics": [
+            eval_episode("Apr->Jun (training)",apr_rows,jun_keys,make_model()),
+            eval_episode("Sep->Nov (training)",sep_rows,nov_keys,make_model()),
+        ],
+        "limitations": [
+            "Only two independent historical review transitions are currently available; estimates are experimental.",
+            "The strict holdout is one review cycle and cannot establish robust predictive superiority.",
+            "The SWDA proxy universe may omit or mismatch securities; target coverage is reported explicitly.",
+            "The model predicts constituent membership, not yet the magnitude or direction of each holding-weight change.",
+            "No claim is made that this reproduces undisclosed BlackRock implementation details.",
+            "Do not use the output as an automatic trading instruction.",
+        ],
+        "summary": {
+            "predicted_retain": sum(1 for x in ranked if x["prediction"]=="RETAIN"),
+            "predicted_exit_risk": sum(1 for x in ranked if x["prediction"]=="EXIT_RISK"),
+            "entry_candidates": sum(1 for x in ranked if x["prediction"]=="ENTRY_CANDIDATE"),
+            "latest_universe": len(ranked),
+        },
+        "predictions": ranked,
+    }
+    OUT_JSON.parent.mkdir(exist_ok=True, parents=True)
+    OUT_JSON.write_text(json.dumps(predictions,ensure_ascii=False,indent=2),encoding="utf-8")
+    fields=list(ranked[0].keys()) if ranked else []
+    with OUT_CSV.open("w",newline="",encoding="utf-8-sig") as f:
+        writer=csv.DictWriter(f,fieldnames=fields); writer.writeheader(); writer.writerows(ranked)
+    print(json.dumps({"holdout":holdout,"summary":predictions["summary"],"json":str(OUT_JSON),"csv":str(OUT_CSV)},ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    main()
