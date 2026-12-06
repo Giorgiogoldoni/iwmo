@@ -64,6 +64,11 @@ def evaluate(signal_date, target_date, path):
     buffered = [num(x.get("buffer_proforma_weight_pct")) for x in rows]
     partial = [num(x.get("buffer_partial50_weight_pct")) for x in rows]
     actual_total, previous_total = sum(actual), sum(previous)
+    integrity_warnings = []
+    if actual_total > 100.5:
+        integrity_warnings.append(f"Matched actual IWMO weights sum to {actual_total:.3f}%, above 100.5%; investigate duplicate security mapping.")
+    if previous_total > 100.5:
+        integrity_warnings.append(f"Matched previous IWMO weights sum to {previous_total:.3f}%, above 100.5%; investigate duplicate security mapping.")
     # Normalize the matched universe to 100% to compare weight distributions.
     actual_n = [x * 100 / actual_total for x in actual] if actual_total else actual
     previous_n = [x * 100 / previous_total for x in previous] if previous_total else previous
@@ -81,6 +86,7 @@ def evaluate(signal_date, target_date, path):
         "file": path, "parent_rows": len(rows),
         "matched_actual_equity_weight_pct": actual_total,
         "matched_previous_equity_weight_pct": previous_total,
+        "data_integrity_warnings": integrity_warnings,
         "model_weight_totals_pct": {"pure": pure_total, "buffer": buffered_total, "partial50": partial_total},
         "membership": {
             "previous_persistence": score_membership(previous_member, actual_member),
@@ -145,6 +151,13 @@ def main():
     labels = {"previous_persistence":"Previous membership", "pure_rank":"Pure momentum rank", "rank_buffer":"Rank + buffer"}
     for method, vals in aggregate.items():
         md.append(f"| {labels[method]} | {vals['precision_pct']:.2f}% | {vals['recall_pct']:.2f}% | {vals['f1_pct']:.2f}% |")
+    md += ["", "## Data-integrity checks", ""]
+    for p in periods:
+        if p["data_integrity_warnings"]:
+            for warning in p["data_integrity_warnings"]:
+                md.append(f"- {p['signal_date']}: {warning}")
+        else:
+            md.append(f"- {p['signal_date']}: matched IWMO weights do not exceed the 100.5% guardrail")
     md += ["", "## Weight distribution errors", "",
            "Weights are normalized to 100% over the securities matched to the historical SWDA Parent proxy. Errors are cross-sectional MAE/RMSE in percentage points; lower is better. The persistence baseline holds prior weights unchanged.",
            "", "| Signal → target | Previous-weight persistence MAE | Parent×Momentum MAE | Buffer MAE | Buffer + 50% partial-turnover MAE |", "|---|---:|---:|---:|---:|"]
