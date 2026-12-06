@@ -166,6 +166,7 @@ def make_rows(doc, previous=None):
         out.append({
             "key": k, "ticker": r.get("ticker"), "name": r.get("name"),
             "isin": r.get("isin"), "sector": r.get("sector") or r.get("Sector"),
+            "has_momentum_data": bool(rank is not None and ra6 is not None and ra12 is not None and mz is not None),
             "features": feats,
         })
     return out
