@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IWMO — Modello predittivo</title>
+<style>
+:root{color-scheme:light;--ink:#17212b;--muted:#66727d;--line:#dce2e7;--panel:#f5f7f9;--blue:#1769aa;--green:#167344;--red:#b42318;--amber:#9a6700}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font:14px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header{padding:18px 20px;background:#17212b;color:#fff}header h1{font-size:21px;margin:0 0 4px}header p{margin:0;color:#d0d7de;font-size:12px}
+main{max-width:1180px;margin:auto;padding:16px}
+.warning{padding:12px 14px;background:#fff8e6;border-left:4px solid #d99a00;margin-bottom:16px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:9px;margin:14px 0}
+.kpi{border:1px solid var(--line);border-radius:7px;padding:11px;background:var(--panel)}.kpi small{display:block;color:var(--muted);font-size:11px}.kpi b{font-size:22px}
+section{margin:18px 0}h2{font-size:16px;margin:0 0 9px}
+table{width:100%;border-collapse:collapse;font-size:12px}th,td{padding:8px 7px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}th{background:#f1f4f6;position:sticky;top:0}
+.tablewrap{overflow:auto;max-height:68vh;border:1px solid var(--line);border-radius:7px}
+.pill{font-weight:700;font-size:10px;padding:3px 6px;border-radius:4px;background:#eef2f6}
+.RETAIN{color:var(--green)}.EXIT_RISK{color:var(--red)}.ENTRY_CANDIDATE{color:var(--blue)}.DATA_GAP,.UNRANKED{color:var(--amber)}
+.controls{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:8px 0}
+select,input{padding:8px;border:1px solid var(--line);border-radius:5px;background:white;color:var(--ink)}
+a{color:var(--blue)}.muted{color:var(--muted);font-size:12px}.error{color:var(--red);padding:20px}
+@media(max-width:600px){main{padding:11px}header{padding:15px}.kpi b{font-size:19px}th,td{padding:7px 6px}}
+</style>
+</head>
+<body>
+<header><h1>IWMO · Modello predittivo</h1><p>Previsione delle possibili entrate, permanenze e uscite alla prossima revisione</p></header>
+<main>
+<div class="warning"><b>Modello sperimentale, non segnale operativo.</b> Il primo test fuori campione non ha ancora battuto il benchmark buffer + ranking. Le probabilità sono stime del modello, non probabilità ufficiali BlackRock. I titoli con dati insufficienti sono separati dai rischi di uscita.</div>
+<div id="status" class="muted">Caricamento dati…</div>
+<div id="kpis" class="kpis"></div>
+<section><h2>Validazione fuori campione</h2><div id="validation" class="tablewrap"></div></section>
+<section>
+<h2>Previsioni per titolo</h2>
+<div class="controls"><label for="filter">Classificazione</label><select id="filter"><option value="ALL">Tutte</option><option>ENTRY_CANDIDATE</option><option>RETAIN</option><option>EXIT_RISK</option><option>DATA_GAP</option><option>UNRANKED</option><option>OUTSIDE</option></select><input id="search" placeholder="Cerca ticker o società"></div>
+<div class="tablewrap"><table><thead><tr><th>Rank</th><th>Ticker</th><th>Società</th><th>Previsione</th><th>Prob.</th><th>Precedente</th><th>Mom. z</th><th>Accel. 6-12m</th></tr></thead><tbody id="rows"></tbody></table></div>
+</section>
+<p class="muted">Fonti e file: <a href="holdings/iwmo_predictive_model.json">JSON</a> · <a href="holdings/iwmo_predictive_model.csv">CSV</a> · <a href="PREDICTIVE_MODEL_AUDIT_20261206.md">Audit metodologico</a> · <a href="https://github.com/Giorgiogoldoni/iwmo/actions/workflows/iwmo-predictive-model.yml">Workflow</a></p>
+</main>
+<script>
+let data=null;
+const fmt=(x,d=1)=>x==null||!Number.isFinite(Number(x))?"—":Number(x).toFixed(d);
+function cell(x){return x==null?"—":String(x)}
+function render(){
+ const h=data.strict_temporal_holdout,s=data.summary;
+ document.getElementById("status").textContent="Segnali al "+data.signal_as_of+" · generato "+new Date(data.generated_at).toLocaleString("it-IT")+" · "+data.predictions.length+" titoli";
+ document.getElementById("kpis").innerHTML=[
+ ["Mantenere",s.predicted_retain],["Candidati ingresso",s.entry_candidates],["Rischio uscita",s.predicted_exit_risk],["Gap dati",s.data_gap_prior_members],["Universo",s.latest_universe]
+ ].map(x=>'<div class="kpi"><small>'+x[0]+'</small><b>'+x[1]+'</b></div>').join("");
+ const rows=[["Modello",h.model],["Solo ranking",h.rank_only],["Buffer + ranking",h.buffer_plus_rank],["Sola permanenza",h.prior_membership_only]];
+ document.getElementById("validation").innerHTML='<table><thead><tr><th>Metodo</th><th>Precisione</th><th>Recall</th><th>F1</th></tr></thead><tbody>'+rows.map(([n,x])=>'<tr><td>'+n+'</td><td>'+fmt(x.precision_pct)+'%</td><td>'+fmt(x.recall_pct)+'%</td><td>'+fmt(x.f1_pct)+'%</td></tr>').join("")+'</tbody></table><p class="muted">AUC '+fmt(h.auc,3)+' · Brier '+fmt(h.brier,4)+' · copertura target '+fmt(h.test_target_coverage_pct)+'%. Test: '+h.test_episode+'.</p>';
+ renderRows();
+}
+function renderRows(){
+ const f=document.getElementById("filter").value,q=document.getElementById("search").value.toLowerCase();
+ const arr=data.predictions.filter(x=>(f==="ALL"||x.prediction===f)&&((x.ticker||"").toLowerCase().includes(q)||(x.name||"").toLowerCase().includes(q)));
+ document.getElementById("rows").innerHTML=arr.map(x=>'<tr><td>'+x.predicted_rank+'</td><td><b>'+cell(x.ticker)+'</b></td><td>'+cell(x.name)+'</td><td><span class="pill '+x.prediction+'">'+x.prediction+'</span></td><td>'+fmt(x.predicted_probability*100)+'%</td><td>'+ (x.prior_member_sep_2026?"Sì":"No")+'</td><td>'+fmt(x.momentum_z,2)+'</td><td>'+fmt(x.momentum_acceleration,2)+'</td></tr>').join("");
+}
+document.getElementById("filter").addEventListener("change",renderRows);
+document.getElementById("search").addEventListener("input",renderRows);
+fetch("holdings/iwmo_predictive_model.json").then(r=>{if(!r.ok)throw Error("JSON non disponibile");return r.json()}).then(j=>{data=j;render()}).catch(e=>document.getElementById("status").innerHTML='<p class="error">'+e.message+'</p>');
+</script>
+</body></html>
