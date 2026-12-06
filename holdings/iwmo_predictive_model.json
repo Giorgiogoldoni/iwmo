@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T08:11:27.536396+00:00",
+  "generated_at": "2026-12-06T08:12:16.805660+00:00",
   "signal_as_of": "2026-11-30",
   "target_review": "next official IWMO review after signal date; date not assumed",
   "target_constituents": 347,
@@ -57,10 +57,10 @@
     },
     "buffer_plus_rank": {
       "selected": 331,
-      "true_positives": 157,
-      "precision_pct": 47.43,
-      "recall_pct": 47.43,
-      "f1_pct": 47.43
+      "true_positives": 215,
+      "precision_pct": 64.95,
+      "recall_pct": 64.95,
+      "f1_pct": 64.95
     },
     "auc": 0.8513,
     "log_loss": 0.44752,
@@ -95,10 +95,10 @@
       },
       "buffer_plus_rank": {
         "selected": 341,
-        "true_positives": 237,
-        "precision_pct": 69.5,
-        "recall_pct": 69.5,
-        "f1_pct": 69.5
+        "true_positives": 272,
+        "precision_pct": 79.77,
+        "recall_pct": 79.77,
+        "f1_pct": 79.77
       },
       "auc": 0.9666,
       "log_loss": 0.20026,
@@ -132,10 +132,10 @@
       },
       "buffer_plus_rank": {
         "selected": 331,
-        "true_positives": 157,
-        "precision_pct": 47.43,
-        "recall_pct": 47.43,
-        "f1_pct": 47.43
+        "true_positives": 216,
+        "precision_pct": 65.26,
+        "recall_pct": 65.26,
+        "f1_pct": 65.26
       },
       "auc": 0.8878,
       "log_loss": 0.3622,
