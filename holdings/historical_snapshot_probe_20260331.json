@@ -1,0 +1,21 @@
+{
+  "generated_at": "2026-12-06T07:54:41.845145+00:00",
+  "results": [
+    {
+      "label": "IWMO",
+      "portfolio_id": "270051",
+      "as_of_date": "2026-03-31",
+      "rows": 373,
+      "equity_rows": 350,
+      "source_weight_sum_pct_rounded": 65.0
+    },
+    {
+      "label": "SWDA",
+      "portfolio_id": "251882",
+      "as_of_date": "2026-03-31",
+      "rows": 1346,
+      "equity_rows": 1309,
+      "source_weight_sum_pct_rounded": 36.0
+    }
+  ]
+}
