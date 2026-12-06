@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IWMO · Portafoglio momentum indipendente</title>
+<style>
+:root{--ink:#17212b;--muted:#65717d;--line:#dce2e8;--soft:#f5f7f9;--blue:#1769aa;--amber:#a76500}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font:14px/1.5 system-ui,-apple-system,Segoe UI,Arial,sans-serif}
+header{background:#121a22;color:white;padding:15px 18px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}header strong{font-size:17px}header a{color:#d8e9f8;text-decoration:none;font-size:12px}
+main{max-width:1250px;margin:auto;padding:16px}.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:9px;margin:14px 0}.kpi{border:1px solid var(--line);border-radius:8px;padding:11px;background:var(--soft)}.kpi small{display:block;color:var(--muted);font-size:11px}.kpi b{font-size:21px}
+.note{padding:12px;background:#fff8e8;border-left:4px solid var(--amber);margin:12px 0;color:#59451e}.tablewrap{overflow:auto;border:1px solid var(--line);border-radius:8px}table{border-collapse:collapse;width:100%;font-size:12px;white-space:nowrap}th,td{padding:8px;border-bottom:1px solid #e8edf1;text-align:right;font-variant-numeric:tabular-nums}th{position:sticky;top:0;background:#eef3f7}th:nth-child(-n+4),td:nth-child(-n+4){text-align:left}tr:hover td{background:#f8fafc}.controls{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.controls input,.controls select{padding:9px;border:1px solid var(--line);border-radius:6px;min-width:145px;background:white}
+@media(max-width:600px){main{padding:11px}th,td{padding:7px}}
+</style></head><body>
+<header><strong>IWMO · PORTAFOGLIO MOMENTUM INDIPENDENTE</strong><a href="index.html">Dashboard</a><a href="parent.html">Parent MSCI World</a><a href="holdings.html">IWMO ufficiale</a><span id="asof" style="margin-left:auto;font-size:11px;color:#c5d2dd">Caricamento…</span></header>
+<main>
+<h2>Rosa quantitativa di 40 azioni globali</h2>
+<p>Selezione autonoma dal Parent proxy SWDA: non è il portafoglio ufficiale IWMO e non pretende di replicare la metodologia MSCI.</p>
+<div id="kpis" class="kpis"></div>
+<div class="note"><b>Regole della rosa:</b> momentum a 6 e 12 mesi entrambi positivo (calcolato escludendo l'ultimo mese), volatilità settimanale annualizzata a 3 anni non superiore al 60%; ordinamento per rank momentum del modello Parent; massimo 6 titoli per settore; peso teorico uguale per tutti. Il limite di volatilità evita che pochi titoli estremamente volatili dominino la graduatoria. È una rosa di ricerca, non un ordine di acquisto: prima dell'uso operativo vanno verificati quotazione, liquidità, valuta, costi e regime fiscale del singolo titolo.</div>
+<h3>Composizione proposta</h3>
+<div class="controls"><input id="q" placeholder="Cerca ticker o società"><select id="sector"><option value="">Tutti i settori</option></select></div>
+<div class="tablewrap"><table><thead><tr><th>Peso %</th><th>Rank</th><th>Ticker</th><th>Società</th><th>Settore</th><th>Mom. 6m %</th><th>Mom. 12m %</th><th>Vol. 3a %</th><th>Score</th><th>Quotazione</th></tr></thead><tbody id="rows"><tr><td colspan="10">Caricamento…</td></tr></tbody></table></div>
+<h3>Distribuzione settoriale</h3><div id="sectors" class="tablewrap"></div>
+<p id="foot" style="color:#65717d;font-size:11px;margin-top:8px"></p>
+</main>
+<script>
+let candidates=[];
+const n=(v,d=2)=>v==null||!Number.isFinite(+v)?'—':(+v).toFixed(d);
+function render(){
+ const q=document.getElementById('q').value.toLowerCase(),s=document.getElementById('sector').value;
+ const a=candidates.filter(x=>(!q||((x.ticker+' '+x.name).toLowerCase().includes(q)))&&(!s||(x.Sector||'Altro')===s));
+ document.getElementById('rows').innerHTML=a.map(x=>'<tr><td>'+n(100/candidates.length,2)+'</td><td>'+n(x.parent_proxy_rank,0)+'</td><td><b>'+x.ticker+'</b></td><td>'+x.name+'</td><td>'+(x.Sector||'Altro')+'</td><td>'+n(x.momentum_6m_pct)+'</td><td>'+n(x.momentum_12m_pct)+'</td><td>'+n(x.volatility_3y_weekly_pct)+'</td><td>'+n(x.momentum_score_proxy,3)+'</td><td>'+x.yahoo_symbol+'</td></tr>').join('')||'<tr><td colspan="10">Nessun risultato</td></tr>';
+}
+fetch('holdings/parent_universe.json?t='+Date.now()).then(r=>{if(!r.ok)throw Error('Dati non disponibili');return r.json()}).then(j=>{
+ const ranked=j.holdings.filter(x=>x.momentum_combined_raw!=null).sort((a,b)=>a.parent_proxy_rank-b.parent_proxy_rank);
+ const eligible=ranked.filter(x=>x.momentum_6m_pct>0&&x.momentum_12m_pct>0&&x.volatility_3y_weekly_pct<=60);
+ const counts={};
+ candidates=[];
+ for(const x of eligible){const sec=x.Sector||'Altro';if((counts[sec]||0)>=6)continue;candidates.push(x);counts[sec]=(counts[sec]||0)+1;if(candidates.length>=40)break;}
+ document.getElementById('asof').textContent='SWDA aggiornato '+j.generated_at.slice(0,10)+' · momentum fino a '+j.momentum_data_date;
+ document.getElementById('kpis').innerHTML=[
+ ['Universo azionario',j.parent_equity_count],['Con momentum',j.momentum_coverage],['Ammissibili ai filtri',eligible.length],['Titoli selezionati',candidates.length],['Peso per titolo',n(100/candidates.length,2)+'%'],['Settori rappresentati',Object.keys(counts).length]
+ ].map(x=>'<div class="kpi"><small>'+x[0]+'</small><b>'+x[1]+'</b></div>').join('');
+ const sel=document.getElementById('sector');Object.keys(counts).sort().forEach(x=>{const o=document.createElement('option');o.value=x;o.textContent=x+' ('+counts[x]+')';sel.appendChild(o)});
+ document.getElementById('sectors').innerHTML='<table><thead><tr><th>Settore</th><th>Titoli</th><th>Peso %</th></tr></thead><tbody>'+Object.entries(counts).sort((a,b)=>b[1]-a[1]).map(([k,v])=>'<tr><td>'+k+'</td><td>'+v+'</td><td>'+n(v*100/candidates.length,2)+'</td></tr>').join('')+'</tbody></table>';
+ document.getElementById('foot').textContent='La data “momentum fino a” è intenzionalmente arretrata di circa un mese perché la formula esclude l’ultimo mese per ridurre il reversal di breve periodo. Ultimo prezzo effettivo e freschezza dei singoli feed devono essere monitorati separatamente.';
+ render();
+}).catch(e=>{document.getElementById('rows').innerHTML='<tr><td colspan="10">'+e.message+'</td></tr>';document.getElementById('asof').textContent='Errore caricamento'});
+['q','sector'].forEach(id=>document.getElementById(id).addEventListener(id==='q'?'input':'change',render));
+</script></body></html>
