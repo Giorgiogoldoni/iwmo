@@ -203,18 +203,25 @@ def topn_metrics(rows, y, scores, n):
     }
 
 
-def baseline_scores(rows, mode):
+def baseline_scores(rows, mode, target_n=None):
     if mode == "rank":
         return np.asarray([-r["features"]["rank_pct"] for r in rows])
     if mode == "persistence":
         return np.asarray([r["features"]["prior_member"] for r in rows])
-    # Simple buffer: existing constituents ranked inside 150% band first,
-    # then fill remaining slots by momentum rank. No target information used.
-    return np.asarray([
-        (2.0 if r["features"]["prior_member"] else 0.0)
-        - r["features"]["rank_pct"]
-        for r in rows
-    ])
+    # MSCI-style buffer proxy: retain prior constituents inside the 150% rank band,
+    # then fill remaining places with the best-ranked non-retained names.
+    n = min(max(1, int(target_n or 347)), len(rows))
+    rank_order = sorted(range(len(rows)), key=lambda i: rows[i]["features"]["rank_pct"])
+    band = 1.5 * n / max(1, len(rows))
+    retained = [i for i in rank_order
+                if rows[i]["features"]["prior_member"] and rows[i]["features"]["rank_pct"] <= band]
+    chosen = retained[:n]
+    if len(chosen) < n:
+        chosen_set = set(chosen)
+        chosen.extend(i for i in rank_order if i not in chosen_set and len(chosen) < n)
+    scores = np.zeros(len(rows), dtype=float)
+    scores[chosen] = 1.0
+    return scores
 
 
 def eval_episode(name, feature_rows, target_keys, target_count, model):
@@ -228,9 +235,9 @@ def eval_episode(name, feature_rows, target_keys, target_count, model):
         "actual_constituents_in_universe": n,
         "target_coverage_pct": round(100 * n / max(1, target_count), 2),
         "model": topn_metrics(feature_rows, y, p, n),
-        "rank_only": topn_metrics(feature_rows, y, baseline_scores(feature_rows, "rank"), n),
-        "prior_membership_only": topn_metrics(feature_rows, y, baseline_scores(feature_rows, "persistence"), n),
-        "buffer_plus_rank": topn_metrics(feature_rows, y, baseline_scores(feature_rows, "buffer"), n),
+        "rank_only": topn_metrics(feature_rows, y, baseline_scores(feature_rows, "rank", n), n),
+        "prior_membership_only": topn_metrics(feature_rows, y, baseline_scores(feature_rows, "persistence", n), n),
+        "buffer_plus_rank": topn_metrics(feature_rows, y, baseline_scores(feature_rows, "buffer", n), n),
         "auc": round(float(roc_auc_score(y, p)), 4) if len(np.unique(y)) == 2 else None,
         "log_loss": round(float(log_loss(y, np.clip(p, 1e-6, 1-1e-6))), 5),
         "brier": round(float(brier_score_loss(y, p)), 5),
