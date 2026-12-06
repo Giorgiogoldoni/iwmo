@@ -54,7 +54,7 @@ function render(){
 function renderRows(){
  const f=document.getElementById("filter").value,q=document.getElementById("search").value.toLowerCase();
  const arr=data.predictions.filter(x=>(f==="ALL"||x.prediction===f)&&((x.ticker||"").toLowerCase().includes(q)||(x.name||"").toLowerCase().includes(q)));
- document.getElementById("rows").innerHTML=arr.map(x=>'<tr><td>'+x.predicted_rank+'</td><td><b>'+cell(x.ticker)+'</b></td><td>'+cell(x.name)+'</td><td><span class="pill '+x.prediction+'">'+x.prediction+'</span></td><td>'+fmt(x.predicted_probability*100)+'%</td><td>'+ (x.prior_member_nov_2026?"Sì":"No")+'</td><td>'+fmt(x.momentum_z,2)+'</td><td>'+fmt(x.momentum_acceleration,2)+'</td></tr>').join("");
+ document.getElementById("rows").innerHTML=arr.map(x=>'<tr><td>'+x.predicted_rank+'</td><td><b>'+cell(x.ticker)+'</b></td><td>'+cell(x.name)+'</td><td><span class="pill '+x.prediction+'">'+x.prediction+'</span></td><td>'+fmt(x.predicted_probability*100)+'%</td><td>'+ (x.prior_member_nov_2026?"Sì":"No")+'</td><td>'+fmt(x.momentum_z,2)+'</td><td>'+fmt(x.momentum_acceleration,2)+'</td><td>'+cell(x.weight_direction)+' '+(x.estimated_relative_weight_change_pct==null?'':fmt(x.estimated_relative_weight_change_pct,1)+'%')+'</td></tr>').join("");
 }
 document.getElementById("filter").addEventListener("change",renderRows);
 document.getElementById("search").addEventListener("input",renderRows);
