@@ -1,0 +1,40 @@
+name: IWMO Predictive Model
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "predict_iwmo_movements.py"
+      - "holdings/review_may2026.json"
+      - "holdings/historical_model_20260930.json"
+      - "holdings/review_nov2026.json"
+      - "holdings/snapshots/20260630.json"
+      - "holdings/snapshots/20261130.json"
+      - ".github/workflows/iwmo-predictive-model.yml"
+permissions:
+  contents: write
+concurrency:
+  group: iwmo-predictive-model
+  cancel-in-progress: false
+jobs:
+  predict:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install model dependencies
+        run: pip install numpy scikit-learn
+      - name: Train, validate and score next review
+        run: python predict_iwmo_movements.py
+      - name: Commit prediction and diagnostics
+        run: |
+          git config user.name "IWMO Predictive Model Bot"
+          git config user.email "iwmo-predictive@noreply.github.com"
+          git add holdings/iwmo_predictive_model.json holdings/iwmo_predictive_model.csv
+          git diff --staged --quiet || git commit -m "Add IWMO next-review predictive model"
+          git fetch origin main
+          git rebase -X theirs origin/main
+          git push
