@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T08:12:16.805660+00:00",
+  "generated_at": "2026-12-06T08:12:56.349848+00:00",
   "signal_as_of": "2026-11-30",
   "target_review": "next official IWMO review after signal date; date not assumed",
   "target_constituents": 347,
@@ -33,7 +33,8 @@
     "train_universe": 1308,
     "test_universe": 1249,
     "test_actual_constituents_in_universe": 331,
-    "test_target_coverage_pct": 23.53,
+    "test_target_coverage_pct": 94.03,
+    "test_prior_members_in_universe": 349,
     "model": {
       "selected": 331,
       "true_positives": 201,
@@ -57,10 +58,10 @@
     },
     "buffer_plus_rank": {
       "selected": 331,
-      "true_positives": 215,
-      "precision_pct": 64.95,
-      "recall_pct": 64.95,
-      "f1_pct": 64.95
+      "true_positives": 216,
+      "precision_pct": 65.26,
+      "recall_pct": 65.26,
+      "f1_pct": 65.26
     },
     "auc": 0.8513,
     "log_loss": 0.44752,
@@ -154,7 +155,8 @@
     "predicted_retain": 225,
     "predicted_exit_risk": 117,
     "entry_candidates": 122,
-    "latest_universe": 1211
+    "latest_universe": 1211,
+    "prior_members_in_latest_universe": 342
   },
   "predictions": [
     {
