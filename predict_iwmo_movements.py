@@ -41,8 +41,44 @@ def key(row):
     if isin:
         return "ISIN:" + isin
     ticker = norm(row.get("ticker") or row.get("Issuer Ticker"))
+    exchange = norm(row.get("exchange") or row.get("Exchange"))
     name = norm(row.get("name") or row.get("Name"))
+    if ticker and exchange:
+        return "TICKEREX:" + ticker + "|" + exchange
     return "TN:" + ticker + "|" + name if ticker and name else ("T:" + ticker if ticker else "N:" + name)
+
+
+def aliases(row):
+    out = []
+    isin = norm(row.get("isin") or row.get("ISIN"))
+    ticker = norm(row.get("ticker") or row.get("Issuer Ticker"))
+    exchange = norm(row.get("exchange") or row.get("Exchange"))
+    name = norm(row.get("name") or row.get("Name"))
+    if isin: out.append("ISIN:" + isin)
+    if ticker and exchange: out.append("TICKEREX:" + ticker + "|" + exchange)
+    if ticker and name: out.append("TN:" + ticker + "|" + name)
+    if name: out.append("NAME:" + name)
+    return out
+
+
+def alias_index(rows, weighted=False):
+    index = {}
+    for row in rows:
+        value = float(row.get("weight_pct") or 0.0) if weighted else True
+        for alias in aliases(row):
+            if alias not in index:
+                index[alias] = value
+            elif index[alias] != value:
+                index[alias] = None
+    return index
+
+
+def resolve_alias(row, index):
+    for alias in aliases(row):
+        value = index.get(alias, "__missing__")
+        if value != "__missing__" and value is not None:
+            return value
+    return None
 
 
 def load_json(path):
@@ -50,22 +86,18 @@ def load_json(path):
         return json.load(f)
 
 
-def equity_keys(snapshot):
-    rows = [r for r in snapshot.get("holdings", [])
+def equity_rows(snapshot):
+    return [r for r in snapshot.get("holdings", [])
             if str(r.get("Asset Class") or "Equity").strip().lower() == "equity"]
-    return {key(r) for r in rows if key(r)}
+
+
+def equity_keys(snapshot):
+    rows = equity_rows(snapshot)
+    return alias_index(rows), len(rows)
 
 
 def prior_map(snapshot):
-    rows = [r for r in snapshot.get("holdings", [])
-            if str(r.get("Asset Class") or "Equity").strip().lower() == "equity"]
-    out = {}
-    for r in rows:
-        k = key(r)
-        if not k:
-            continue
-        out[k] = out.get(k, 0.0) + float(r.get("weight_pct") or 0.0)
-    return out
+    return alias_index(equity_rows(snapshot), weighted=True)
 
 
 def make_rows(doc, previous=None):
@@ -81,8 +113,9 @@ def make_rows(doc, previous=None):
         prior_weight = None
         prior_member = None
         if previous is not None:
-            prior_weight = previous.get(k, 0.0)
-            prior_member = 1.0 if k in previous else 0.0
+            matched_weight = resolve_alias(r, previous)
+            prior_weight = float(matched_weight or 0.0)
+            prior_member = 1.0 if matched_weight is not None else 0.0
         elif "in_previous_iwmo" in r:
             prior_member = 1.0 if r.get("in_previous_iwmo") else 0.0
             prior_weight = float(r.get("previous_iwmo_weight_pct") or 0.0)
@@ -150,8 +183,8 @@ def matrix(rows):
     return np.asarray([[r["features"].get(f) for f in FEATURES] for r in rows], dtype=float)
 
 
-def labels(rows, target_keys):
-    return np.asarray([1 if r["key"] in target_keys else 0 for r in rows], dtype=int)
+def labels(rows, target_aliases):
+    return np.asarray([1 if resolve_alias(r, target_aliases) is True else 0 for r in rows], dtype=int)
 
 
 def topn_metrics(rows, y, scores, n):
@@ -184,7 +217,7 @@ def baseline_scores(rows, mode):
     ])
 
 
-def eval_episode(name, feature_rows, target_keys, model):
+def eval_episode(name, feature_rows, target_keys, target_count, model):
     y = labels(feature_rows, target_keys)
     X = matrix(feature_rows)
     model.fit(X, y)
@@ -193,7 +226,7 @@ def eval_episode(name, feature_rows, target_keys, model):
     out = {
         "episode": name, "universe": len(feature_rows),
         "actual_constituents_in_universe": n,
-        "target_coverage_pct": round(100 * n / max(1, len(target_keys)), 2),
+        "target_coverage_pct": round(100 * n / max(1, target_count), 2),
         "model": topn_metrics(feature_rows, y, p, n),
         "rank_only": topn_metrics(feature_rows, y, baseline_scores(feature_rows, "rank"), n),
         "prior_membership_only": topn_metrics(feature_rows, y, baseline_scores(feature_rows, "persistence"), n),
@@ -210,14 +243,14 @@ def main():
     apr_doc = load_json(ROOT / "review_may2026.json")
     jun_snap = load_json(ROOT / "snapshots/20260630.json")
     apr_rows = make_rows(apr_doc)  # previous membership is embedded in the April review file
-    jun_keys = equity_keys(jun_snap)
+    jun_keys, jun_count = equity_keys(jun_snap)
 
     # Sep point-in-time signals predict the Nov official holdings.
     sep_doc = load_json(ROOT / "historical_model_20260930.json")
     jun_prior = prior_map(jun_snap)
     sep_rows = make_rows(sep_doc, previous=jun_prior)
     nov_snap = load_json(ROOT / "snapshots/20261130.json")
-    nov_keys = equity_keys(nov_snap)
+    nov_keys, nov_count = equity_keys(nov_snap)
 
     # Strict temporal holdout: fit only on Apr->Jun, score Sep->Nov.
     temporal_model = make_model()
@@ -285,8 +318,8 @@ def main():
         "features": FEATURES,
         "strict_temporal_holdout": holdout,
         "in_sample_diagnostics": [
-            eval_episode("Apr->Jun (training)",apr_rows,jun_keys,make_model()),
-            eval_episode("Sep->Nov (training)",sep_rows,nov_keys,make_model()),
+            eval_episode("Apr->Jun (training)",apr_rows,jun_keys,jun_count,make_model()),
+            eval_episode("Sep->Nov (training)",sep_rows,nov_keys,nov_count,make_model()),
         ],
         "limitations": [
             "Only two independent historical review transitions are currently available; estimates are experimental.",
