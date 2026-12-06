@@ -304,9 +304,12 @@ def main():
             "prior_weight_pct_sep_2026": round(float(row["features"]["prior_weight_pct"] or 0),5),
             "predicted_probability": round(float(latest_p[idx]),6),
             "predicted_rank": int(np.where(order == idx)[0][0]) + 1,
+            "data_status": "COMPLETE" if row["has_momentum_data"] else "INCOMPLETE",
             "prediction": ("RETAIN" if prior and pred_in else
+                           "DATA_GAP" if prior and not pred_in and not row["has_momentum_data"] else
                            "EXIT_RISK" if prior and not pred_in else
-                           "ENTRY_CANDIDATE" if pred_in else "OUTSIDE"),
+                           "ENTRY_CANDIDATE" if pred_in and row["has_momentum_data"] else
+                           "UNRANKED" if not row["has_momentum_data"] else "OUTSIDE"),
             "rank_pct": round(float(row["features"]["rank_pct"]),5),
             "momentum_z": row["features"]["momentum_z"],
             "momentum_acceleration": row["features"]["momentum_acceleration"],
@@ -341,6 +344,8 @@ def main():
             "predicted_retain": sum(1 for x in ranked if x["prediction"]=="RETAIN"),
             "predicted_exit_risk": sum(1 for x in ranked if x["prediction"]=="EXIT_RISK"),
             "entry_candidates": sum(1 for x in ranked if x["prediction"]=="ENTRY_CANDIDATE"),
+            "data_gap_prior_members": sum(1 for x in ranked if x["prediction"]=="DATA_GAP"),
+            "unranked_non_members": sum(1 for x in ranked if x["prediction"]=="UNRANKED"),
             "latest_universe": len(ranked),
             "prior_members_in_latest_universe": int(sum(r["features"]["prior_member"] for r in latest_rows)),
         },
