@@ -163,7 +163,86 @@
         "median_pp": 0.02263,
         "positive_pct": 82.4
       }
-    ]
+    ],
+    "weight_prediction": {
+      "method": "Strict ISIN join from September 2026 signal universe to November 2026 IWMO holdings. Actual November weights are compared with September persistence and two Parent-weight × Momentum-Score model variants. Weights are not adjusted for subsequent price drift, FX or corporate actions.",
+      "common_isin": 1151,
+      "ranked_isin": 486,
+      "retained_ranked_isin": 216,
+      "top347": {
+        "selected_with_isin": 330,
+        "november_holdings": 329,
+        "overlap": 222,
+        "precision_pct": 67.2727,
+        "recall_pct": 67.4772,
+        "november_weight_captured_pct": 69.146914
+      },
+      "all_common": {
+        "persistence": {
+          "n": 1151,
+          "mae_pp": 0.06111566,
+          "rmse_pp": 0.24761075,
+          "correlation": 0.7116526
+        },
+        "parent_momentum_uncapped": {
+          "n": 1151,
+          "mae_pp": 0.07681101,
+          "rmse_pp": 0.35055559,
+          "correlation": 0.65296503
+        },
+        "parent_momentum_cap5_sensitivity": {
+          "n": 1151,
+          "mae_pp": 0.06134966,
+          "rmse_pp": 0.23533612,
+          "correlation": 0.75792575
+        }
+      },
+      "ranked_only": {
+        "persistence": {
+          "n": 486,
+          "mae_pp": 0.12149968,
+          "rmse_pp": 0.3657316,
+          "correlation": 0.70631138
+        },
+        "parent_momentum_uncapped": {
+          "n": 486,
+          "mae_pp": 0.16730076,
+          "rmse_pp": 0.53379784,
+          "correlation": 0.64192487
+        },
+        "parent_momentum_cap5_sensitivity": {
+          "n": 486,
+          "mae_pp": 0.13068346,
+          "rmse_pp": 0.35364459,
+          "correlation": 0.7507109
+        }
+      },
+      "retained_only": {
+        "persistence": {
+          "n": 216,
+          "mae_pp": 0.09527022,
+          "rmse_pp": 0.20590774,
+          "correlation": 0.94257984
+        },
+        "parent_momentum_uncapped": {
+          "n": 216,
+          "mae_pp": 0.15147223,
+          "rmse_pp": 0.33842963,
+          "correlation": 0.85171857
+        },
+        "parent_momentum_cap5_sensitivity": {
+          "n": 216,
+          "mae_pp": 0.12846355,
+          "rmse_pp": 0.3003659,
+          "correlation": 0.87512309
+        }
+      },
+      "caveats": [
+        "The 5% issuer cap is an unverified sensitivity assumption, not a confirmed MSCI World Momentum rule.",
+        "The partial-turnover estimate in the September reconstruction uses June ETF holdings as the previous-constituent proxy, so it is not a clean November turnover forecast.",
+        "Actual November ETF weights include price drift, FX, corporate actions and optimized sampling."
+      ]
+    }
   },
   "rows": [
     {
