@@ -186,9 +186,9 @@
         },
         "parent_momentum_uncapped": {
           "n": 1151,
-          "mae_pp": 0.07681101,
-          "rmse_pp": 0.35055559,
-          "correlation": 0.65296503
+          "mae_pp": 0.06772809,
+          "rmse_pp": 0.33811371,
+          "correlation": 0.67798151
         },
         "parent_momentum_cap5_sensitivity": {
           "n": 1151,
@@ -206,9 +206,9 @@
         },
         "parent_momentum_uncapped": {
           "n": 486,
-          "mae_pp": 0.16730076,
-          "rmse_pp": 0.53379784,
-          "correlation": 0.64192487
+          "mae_pp": 0.14578957,
+          "rmse_pp": 0.51443913,
+          "correlation": 0.6697985
         },
         "parent_momentum_cap5_sensitivity": {
           "n": 486,
@@ -226,9 +226,9 @@
         },
         "parent_momentum_uncapped": {
           "n": 216,
-          "mae_pp": 0.15147223,
-          "rmse_pp": 0.33842963,
-          "correlation": 0.85171857
+          "mae_pp": 0.13717757,
+          "rmse_pp": 0.32411686,
+          "correlation": 0.86452986
         },
         "parent_momentum_cap5_sensitivity": {
           "n": 216,
