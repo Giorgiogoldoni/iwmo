@@ -272,7 +272,8 @@ def main():
         "train_universe": len(apr_rows),
         "test_universe": len(sep_rows),
         "test_actual_constituents_in_universe": n_test,
-        "test_target_coverage_pct": round(100*n_test/max(1,len(nov_keys)),2),
+        "test_target_coverage_pct": round(100*n_test/max(1,nov_count),2),
+        "test_prior_members_in_universe": int(sum(r["features"]["prior_member"] for r in sep_rows)),
         "model": topn_metrics(sep_rows, y_test, p_test, n_test),
         "rank_only": topn_metrics(sep_rows, y_test, baseline_scores(sep_rows,"rank",n_test), n_test),
         "prior_membership_only": topn_metrics(sep_rows, y_test, baseline_scores(sep_rows,"persistence",n_test), n_test),
@@ -341,6 +342,7 @@ def main():
             "predicted_exit_risk": sum(1 for x in ranked if x["prediction"]=="EXIT_RISK"),
             "entry_candidates": sum(1 for x in ranked if x["prediction"]=="ENTRY_CANDIDATE"),
             "latest_universe": len(ranked),
+            "prior_members_in_latest_universe": int(sum(r["features"]["prior_member"] for r in latest_rows)),
         },
         "predictions": ranked,
     }
