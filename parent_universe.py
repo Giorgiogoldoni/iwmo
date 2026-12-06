@@ -264,6 +264,20 @@ def main():
         x["buffer_active_weight_vs_iwmo_pp"] = (x["buffer_model_weight_capped_pct"] - x["actual_iwmo_weight_pct"]) if x["buffer_model_weight_capped_pct"] is not None and x["actual_iwmo_weight_pct"] is not None else None
     rows.sort(key=lambda x:(x.get("parent_proxy_rank") or 99999))
     current_date = max((x.get("momentum_data_date") for x in rows if x.get("momentum_data_date")), default=None)
+    # Explicit quote-coverage diagnostics: symbol mapping alone is not proof of usable price history.
+    dated_rows = [x for x in rows if x.get("momentum_data_date")]
+    date_counts = {}
+    for item in dated_rows:
+        d = item["momentum_data_date"]
+        date_counts[d] = date_counts.get(d, 0) + 1
+    quote_coverage = {
+      "priced_constituents": len(mom),
+      "unpriced_or_insufficient_history": len(rows) - len(mom),
+      "coverage_pct_by_constituent_count": round(len(mom) / len(rows) * 100, 2) if rows else 0,
+      "coverage_pct_by_parent_weight": round(sum(x.get("weight_pct") or 0 for x in rows if x.get("yahoo_symbol") in mom) / total_weight * 100, 2) if total_weight else 0,
+      "latest_price_date": current_date,
+      "price_date_distribution": dict(sorted(date_counts.items()))
+    }
     matched = [x for x in rows if x.get("in_iwmo")]
     selected_matched = [x for x in selected if x.get("in_iwmo")]
     result = {
@@ -276,6 +290,7 @@ def main():
       "parent_weight_sum_pct":round(total_weight,4),
       "momentum_coverage":len(mom),
       "momentum_data_date":current_date,
+      "quote_coverage":quote_coverage,
       "target_constituents":TARGET_CONSTITUENTS,
       "selected_count":len(selected),
       "selected_match_iwmo_count":len([x for x in selected if x.get("in_iwmo")]),
