@@ -245,7 +245,7 @@ def main():
 
     if hasattr(etp.columns, 'levels'):
         etp.columns = etp.columns.get_level_values(0)
-    etp = etp.dropna(subset=['Close','High','Low'])  # eliminate incomplete Yahoo daily bars
+    etp = etp.dropna(subset=['Open','Close','High','Low'])  # eliminate incomplete Yahoo daily bars
 
     etp_opens   = [round(float(c),4) for c in etp['Open'].tolist()]
     etp_closes  = [round(float(c),4) for c in etp['Close'].tolist()]
