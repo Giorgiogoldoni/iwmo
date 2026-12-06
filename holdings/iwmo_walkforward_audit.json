@@ -1,0 +1,238 @@
+{
+  "generated_at": "2026-12-06T08:37:25.833211+00:00",
+  "periods": [
+    {
+      "signal_date": "2026-04-30",
+      "target_holdings_date": "2026-06-30",
+      "previous_holdings_date": null,
+      "file": "holdings/review_may2026.json",
+      "parent_rows": 1308,
+      "matched_actual_equity_weight_pct": 103.09245940740995,
+      "matched_previous_equity_weight_pct": 104.06667682395441,
+      "model_weight_totals_pct": {
+        "pure": 100.00000000000007,
+        "buffer": 100.00000000000004,
+        "partial50": 99.99999999999989
+      },
+      "membership": {
+        "previous_persistence": {
+          "tp": 251,
+          "fp": 111,
+          "fn": 98,
+          "tn": 848,
+          "precision_pct": 69.33701657458563,
+          "recall_pct": 71.91977077363897,
+          "f1_pct": 70.60478199718706
+        },
+        "pure_rank": {
+          "tp": 282,
+          "fp": 68,
+          "fn": 67,
+          "tn": 891,
+          "precision_pct": 80.57142857142857,
+          "recall_pct": 80.80229226361033,
+          "f1_pct": 80.68669527896996
+        },
+        "rank_buffer": {
+          "tp": 279,
+          "fp": 71,
+          "fn": 70,
+          "tn": 888,
+          "precision_pct": 79.71428571428572,
+          "recall_pct": 79.94269340974212,
+          "f1_pct": 79.82832618025752
+        }
+      },
+      "weight_error_full_parent_universe_pp": {
+        "previous_weight_persistence": {
+          "mae_pp": 0.06267896709599965,
+          "rmse_pp": 0.2778475958542264,
+          "correlation": 0.610488420009754
+        },
+        "parent_momentum_pure": {
+          "mae_pp": 0.04172919740682272,
+          "rmse_pp": 0.17054229138359936,
+          "correlation": 0.8608130823521927
+        },
+        "parent_momentum_buffer": {
+          "mae_pp": 0.04611949427504273,
+          "rmse_pp": 0.24625929704199928,
+          "correlation": 0.712745988950557
+        },
+        "buffer_plus_partial50": {
+          "mae_pp": 0.047395674693319303,
+          "rmse_pp": 0.25883485566336806,
+          "correlation": 0.680942105824694
+        }
+      },
+      "caveats": [
+        "SWDA is a proxy for the MSCI World Parent universe, not official MSCI constituents and float-adjusted weights.",
+        "Previous IWMO ETF holdings proxy prior index membership; ETF sampling can differ from index membership.",
+        "The persistence benchmark holds previous weights unchanged; it is not yet drift-adjusted for security total returns and FX.",
+        "The partial-turnover model is a methodology proxy, not a proven MSCI implementation rule.",
+        "May signal dated 2026-04-30 is compared with the available IWMO snapshot dated 2026-06-30; this is a later target snapshot, not an exact effective-date file."
+      ]
+    },
+    {
+      "signal_date": "2026-09-30",
+      "target_holdings_date": "2026-09-30",
+      "previous_holdings_date": null,
+      "file": "holdings/review_sep2026.json",
+      "parent_rows": 1247,
+      "matched_actual_equity_weight_pct": 103.00899437803156,
+      "matched_previous_equity_weight_pct": 103.02341270553724,
+      "model_weight_totals_pct": {
+        "pure": 100.0,
+        "buffer": 99.99999999999991,
+        "partial50": 100.0
+      },
+      "membership": {
+        "previous_persistence": {
+          "tp": 259,
+          "fp": 98,
+          "fn": 104,
+          "tn": 786,
+          "precision_pct": 72.54901960784314,
+          "recall_pct": 71.34986225895317,
+          "f1_pct": 71.94444444444446
+        },
+        "pure_rank": {
+          "tp": 245,
+          "fp": 102,
+          "fn": 118,
+          "tn": 782,
+          "precision_pct": 70.60518731988472,
+          "recall_pct": 67.4931129476584,
+          "f1_pct": 69.01408450704226
+        },
+        "rank_buffer": {
+          "tp": 274,
+          "fp": 73,
+          "fn": 89,
+          "tn": 811,
+          "precision_pct": 78.96253602305475,
+          "recall_pct": 75.48209366391184,
+          "f1_pct": 77.18309859154931
+        }
+      },
+      "weight_error_full_parent_universe_pp": {
+        "previous_weight_persistence": {
+          "mae_pp": 0.03276088275631939,
+          "rmse_pp": 0.11272797500913068,
+          "correlation": 0.944378749502216
+        },
+        "parent_momentum_pure": {
+          "mae_pp": 0.05078764754328392,
+          "rmse_pp": 0.21347584200128306,
+          "correlation": 0.795998523534491
+        },
+        "parent_momentum_buffer": {
+          "mae_pp": 0.039722578385532836,
+          "rmse_pp": 0.18522810623217964,
+          "correlation": 0.8455602428830247
+        },
+        "buffer_plus_partial50": {
+          "mae_pp": 0.025617727420845452,
+          "rmse_pp": 0.1191842895421976,
+          "correlation": 0.9344192871728584
+        }
+      },
+      "caveats": [
+        "SWDA is a proxy for the MSCI World Parent universe, not official MSCI constituents and float-adjusted weights.",
+        "Previous IWMO ETF holdings proxy prior index membership; ETF sampling can differ from index membership.",
+        "The persistence benchmark holds previous weights unchanged; it is not yet drift-adjusted for security total returns and FX.",
+        "The partial-turnover model is a methodology proxy, not a proven MSCI implementation rule.",
+        "May signal dated 2026-04-30 is compared with the available IWMO snapshot dated 2026-06-30; this is a later target snapshot, not an exact effective-date file."
+      ]
+    },
+    {
+      "signal_date": "2026-11-30",
+      "target_holdings_date": "2026-11-30",
+      "previous_holdings_date": null,
+      "file": "holdings/review_nov2026.json",
+      "parent_rows": 1211,
+      "matched_actual_equity_weight_pct": 97.85611421561006,
+      "matched_previous_equity_weight_pct": 99.50698628217131,
+      "model_weight_totals_pct": {
+        "pure": 99.9999999999999,
+        "buffer": 99.99999999999993,
+        "partial50": 100.00000000000006
+      },
+      "membership": {
+        "previous_persistence": {
+          "tp": 239,
+          "fp": 103,
+          "fn": 111,
+          "tn": 758,
+          "precision_pct": 69.88304093567251,
+          "recall_pct": 68.28571428571428,
+          "f1_pct": 69.07514450867053
+        },
+        "pure_rank": {
+          "tp": 291,
+          "fp": 56,
+          "fn": 59,
+          "tn": 805,
+          "precision_pct": 83.86167146974063,
+          "recall_pct": 83.14285714285714,
+          "f1_pct": 83.50071736011479
+        },
+        "rank_buffer": {
+          "tp": 319,
+          "fp": 28,
+          "fn": 31,
+          "tn": 833,
+          "precision_pct": 91.93083573487031,
+          "recall_pct": 91.14285714285715,
+          "f1_pct": 91.53515064562411
+        }
+      },
+      "weight_error_full_parent_universe_pp": {
+        "previous_weight_persistence": {
+          "mae_pp": 0.06026115729844256,
+          "rmse_pp": 0.2436594708178364,
+          "correlation": 0.72412716352175
+        },
+        "parent_momentum_pure": {
+          "mae_pp": 0.03475033932918666,
+          "rmse_pp": 0.13559627903382052,
+          "correlation": 0.9185595530934988
+        },
+        "parent_momentum_buffer": {
+          "mae_pp": 0.02807253971090612,
+          "rmse_pp": 0.11744099487150718,
+          "correlation": 0.9401236857311714
+        },
+        "buffer_plus_partial50": {
+          "mae_pp": 0.01491340371556227,
+          "rmse_pp": 0.09033719801678329,
+          "correlation": 0.9616555569948138
+        }
+      },
+      "caveats": [
+        "SWDA is a proxy for the MSCI World Parent universe, not official MSCI constituents and float-adjusted weights.",
+        "Previous IWMO ETF holdings proxy prior index membership; ETF sampling can differ from index membership.",
+        "The persistence benchmark holds previous weights unchanged; it is not yet drift-adjusted for security total returns and FX.",
+        "The partial-turnover model is a methodology proxy, not a proven MSCI implementation rule.",
+        "May signal dated 2026-04-30 is compared with the available IWMO snapshot dated 2026-06-30; this is a later target snapshot, not an exact effective-date file."
+      ]
+    }
+  ],
+  "equal_period_mean_membership": {
+    "previous_persistence": {
+      "precision_pct": 70.58969237270043,
+      "recall_pct": 70.51844910610214,
+      "f1_pct": 70.541456983434
+    },
+    "pure_rank": {
+      "precision_pct": 78.34609578701797,
+      "recall_pct": 77.1460874513753,
+      "f1_pct": 77.73383238204234
+    },
+    "rank_buffer": {
+      "precision_pct": 83.53588582407026,
+      "recall_pct": 82.18921473883704,
+      "f1_pct": 82.84885847247699
+    }
+  }
+}
