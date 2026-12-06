@@ -114,17 +114,18 @@ def build_alias_index(items):
     return aliases
 
 def resolve_key(row, alias_index):
-    # Never fall back from a present-but-unmatched ISIN to ticker/exchange:
-    # that can incorrectly merge different share classes or securities.
+    # Prefer exact ISIN. Without an ISIN, require an exact ticker+exchange
+    # or exact company-name alias; never use ticker-only fallback.
     isin=str(row.get("isin") or row.get("ISIN") or "").strip().upper()
     if isin:
         return alias_index.get("ISIN:"+isin)
-    for alias in alias_keys(row):
-        if alias.startswith("ISIN:"):
-            continue
-        canonical=alias_index.get(alias)
-        if canonical:
-            return canonical
+    ticker=normalized_name(row.get("ticker") or row.get("Issuer Ticker"))
+    exchange=normalized_name(row.get("exchange") or row.get("Exchange"))
+    name=normalized_name(row.get("name") or row.get("Name"))
+    if ticker and exchange:
+        return alias_index.get("TICKEREX:"+ticker+"|"+exchange)
+    if name:
+        return alias_index.get("NAME:"+name)
     return None
 
 def holdings_by_security(items):
