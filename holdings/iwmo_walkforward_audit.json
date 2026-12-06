@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-06T08:37:25.833211+00:00",
+  "generated_at": "2026-12-06T08:38:29.791948+00:00",
   "periods": [
     {
       "signal_date": "2026-04-30",
       "target_holdings_date": "2026-06-30",
-      "previous_holdings_date": null,
+      "previous_holdings_date": "2026-03-31",
       "file": "holdings/review_may2026.json",
       "parent_rows": 1308,
       "matched_actual_equity_weight_pct": 103.09245940740995,
@@ -76,7 +76,7 @@
     {
       "signal_date": "2026-09-30",
       "target_holdings_date": "2026-09-30",
-      "previous_holdings_date": null,
+      "previous_holdings_date": "2026-06-30",
       "file": "holdings/review_sep2026.json",
       "parent_rows": 1247,
       "matched_actual_equity_weight_pct": 103.00899437803156,
@@ -148,7 +148,7 @@
     {
       "signal_date": "2026-11-30",
       "target_holdings_date": "2026-11-30",
-      "previous_holdings_date": null,
+      "previous_holdings_date": "2026-09-30",
       "file": "holdings/review_nov2026.json",
       "parent_rows": 1211,
       "matched_actual_equity_weight_pct": 97.85611421561006,

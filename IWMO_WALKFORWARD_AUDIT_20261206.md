@@ -1,6 +1,6 @@
 # IWMO — walk-forward audit of archived review reconstructions
 
-Generated: 2026-12-06T08:37:25.833144+00:00
+Generated: 2026-12-06T08:38:29.791883+00:00
 
 ## Scope
 
@@ -8,9 +8,9 @@ Three signal/target pairs already archived in the repository are evaluated indep
 
 | Signal date | Target IWMO snapshot | Prior IWMO snapshot | Parent rows |
 |---|---|---|---:|
-| 2026-04-30 | 2026-06-30 | None | 1308 |
-| 2026-09-30 | 2026-09-30 | None | 1247 |
-| 2026-11-30 | 2026-11-30 | None | 1211 |
+| 2026-04-30 | 2026-06-30 | 2026-03-31 | 1308 |
+| 2026-09-30 | 2026-09-30 | 2026-06-30 | 1247 |
+| 2026-11-30 | 2026-11-30 | 2026-09-30 | 1211 |
 
 ## Membership classification
 
