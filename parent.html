@@ -39,7 +39,7 @@ fetch('holdings/parent_universe.json?t='+Date.now()).then(r=>{if(!r.ok)throw Err
  data=j.holdings;
  document.getElementById('asof').textContent='Prezzi al '+(j.momentum_data_date||'n.d.')+' · generato '+j.generated_at.slice(0,10);
  document.getElementById('kpis').innerHTML=[
- ['Universo Parent proxy',j.parent_equity_count],['Momentum disponibile',j.momentum_coverage],['Copertura per peso',n(j.quote_coverage?.coverage_pct_by_parent_weight,1)+'%'],['Prezzi al',j.quote_coverage?.latest_price_date||j.momentum_data_date||'n.d.'],['Top 50 / Top 100', 'graduatoria dinamica'],['Peso IWMO intercettato',n(j.selected_match_iwmo_weight_pct,2)+'%']
+ ['Universo Parent proxy',j.parent_equity_count],['Momentum disponibile',j.momentum_coverage],['Copertura per peso',n(j.quote_coverage?.coverage_pct_by_parent_weight,1)+'%'],['Prezzi al',j.quote_coverage?.latest_quote_date||'n.d.'],['Top 50 / Top 100', 'graduatoria dinamica'],['Peso IWMO intercettato',n(j.selected_match_iwmo_weight_pct,2)+'%']
  ].map(x=>'<div class="kpi"><small>'+x[0]+'</small><b>'+x[1]+'</b></div>').join('');
  document.getElementById('limits').textContent='Limiti: '+j.limitations.join('; ')+'. Fonte universo: '+j.source_status+'.';
  render();
