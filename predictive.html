@@ -25,7 +25,7 @@ a{color:var(--blue)}.muted{color:var(--muted);font-size:12px}.error{color:var(--
 <body>
 <header><h1>IWMO · Modello predittivo</h1><p>Previsione delle possibili entrate, permanenze e uscite alla prossima revisione</p></header>
 <main>
-<div class="warning"><b>Modello sperimentale, non segnale operativo.</b> Il primo test fuori campione non ha ancora battuto il benchmark buffer + ranking. Le probabilità sono stime del modello, non probabilità ufficiali BlackRock. I titoli con dati insufficienti sono separati dai rischi di uscita.</div>
+<div class="warning"><b>Modello sperimentale, non segnale operativo.</b> Il test fuori campione non batte il benchmark buffer + ranking; il modello dei pesi non batte la persistenza. Le probabilità e le variazioni di peso sono stime non validate. I titoli con dati insufficienti sono separati dai rischi di uscita.</div>
 <div id="status" class="muted">Caricamento dati…</div>
 <div id="kpis" class="kpis"></div>
 <section><h2>Validazione fuori campione</h2><div id="validation" class="tablewrap"></div></section>
@@ -47,7 +47,8 @@ function render(){
  ["Mantenere",s.predicted_retain],["Candidati ingresso",s.entry_candidates],["Rischio uscita",s.predicted_exit_risk],["Gap dati",s.data_gap_prior_members],["Universo",s.latest_universe]
  ].map(x=>'<div class="kpi"><small>'+x[0]+'</small><b>'+x[1]+'</b></div>').join("");
  const rows=[["Modello",h.model],["Solo ranking",h.rank_only],["Buffer + ranking",h.buffer_plus_rank],["Sola permanenza",h.prior_membership_only]];
- document.getElementById("validation").innerHTML='<table><thead><tr><th>Metodo</th><th>Precisione</th><th>Recall</th><th>F1</th></tr></thead><tbody>'+rows.map(([n,x])=>'<tr><td>'+n+'</td><td>'+fmt(x.precision_pct)+'%</td><td>'+fmt(x.recall_pct)+'%</td><td>'+fmt(x.f1_pct)+'%</td></tr>').join("")+'</tbody></table><p class="muted">AUC '+fmt(h.auc,3)+' · Brier '+fmt(h.brier,4)+' · copertura target '+fmt(h.test_target_coverage_pct)+'%. Test: '+h.test_episode+'.</p>';
+ const w=data.weight_change_holdout;
+ document.getElementById("validation").innerHTML='<table><thead><tr><th>Metodo</th><th>Precisione</th><th>Recall</th><th>F1</th></tr></thead><tbody>'+rows.map(([n,x])=>'<tr><td>'+n+'</td><td>'+fmt(x.precision_pct)+'%</td><td>'+fmt(x.recall_pct)+'%</td><td>'+fmt(x.f1_pct)+'%</td></tr>').join("")+'</tbody></table><p class="muted">AUC '+fmt(h.auc,3)+' · Brier '+fmt(h.brier,4)+' · copertura target '+fmt(h.test_target_coverage_pct)+'%. Test: '+h.test_episode+'.</p><p class="muted">Variazione peso (n='+w.test_n+'): MAE modello '+fmt(w.model_mae_log_change,3)+' vs persistenza '+fmt(w.persistence_mae_log_change,3)+'; accuratezza direzione '+fmt(w.direction_accuracy_on_moves_pct)+'%. Il modello pesi non supera la persistenza.</p>';
  renderRows();
 }
 function renderRows(){
