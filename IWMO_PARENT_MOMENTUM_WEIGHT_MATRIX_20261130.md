@@ -1,66 +1,74 @@
-# IWMO — matrice completa Parent / Momentum / pesi
+# IWMO — matrice Parent / Momentum / capitalizzazione e pesi
+
 **Data di riferimento:** 30 novembre 2026  
-**Generata:** 6 dicembre 2026  
+**Ricalcolo matching:** 6 dicembre 2026, dopo correzione collisioni ticker tra mercati  
 **Fonte Parent:** snapshot storico iShares SWDA, proxy investibile MSCI World  
 **Fonte IWMO:** snapshot storico ufficiale BlackRock al 30/11/2026  
-**Prezzi:** momentum con data di osservazione fino al 29/10/2026 circa, escluso l'ultimo mese.
+**Prezzi:** rendimenti locali 6/12 mesi, escluso l'ultimo mese; ultimo prezzo circa 29-30/10/2026.
 
-## Perimetro e copertura
-- Righe azionarie Parent: 1211
-- Titoli con momentum calcolabile: 1132 (su 1211)
+## 1. Perimetro e copertura
+
+- Righe azionarie Parent: 1.211
+- Titoli con momentum calcolabile: 1.132
 - Partecipazioni azionarie IWMO: 352
-- Selezione modello con buffer: 347
-- Match modello/IWMO: 321
-- Match selezionati con peso effettivo disponibile: 321
-- Titoli IWMO precedenti inclusi nel Parent: 342
-- Titoli senza score momentum: 79
+- Target indice MSCI World Momentum: 347 componenti
+- Selezione pura per rank: 347; match con IWMO: 291
+- Selezione con buffer: 347; match con IWMO: 319
+- Peso IWMO catturato dalla selezione con buffer: 94,71%
+- Copertura prezzi: 96,86% del peso Parent; risk-free mancante: 1,07% del peso Parent
 
-## Risultato del modello con buffer + turnover parziale 50%
-| Metrica | Risultato |
-|---|---:|
-| Precisione | 92.51% |
-| Recall | 91.19% |
-| Peso IWMO catturato | 96.40% |
-| Correlazione pesi modello / IWMO | 0.9859 |
-| MAE | 0.0326 p.p. |
-| RMSE | 0.0947 p.p. |
-| Sovrapposizione top 10 | 9/10 |
+## 2. La capitalizzazione conta: confronto dei modelli di ponderazione
 
-## Interpretazione
-La matrice CSV allegata contiene per ogni titolo Parent: identificativi, peso SWDA proxy, rendimenti 6/12 mesi, volatilità, rendimenti in eccesso dal risk-free locale, score e rank ricostruiti, pesi pro-forma, peso stimato con buffer/turnover, peso IWMO effettivo e peso IWMO precedente.
+Il test mantiene **identica la selezione pura di 347 titoli** e cambia solo la formula di peso. Il confronto usa i 291 titoli selezionati con peso IWMO abbinato. La capitalizzazione Parent deriva dai market value SWDA, quindi è una proxy della capitalizzazione corretta per flottante MSCI.
 
-Il dato più utile è la correlazione 0.9859 e l'errore medio assoluto 0.0326 p.p. sui titoli abbinati. È una buona capacità di ricostruzione dei pesi del fondo, ma non prova che l'algoritmo proprietario sia identico: SWDA è un proxy del Parent e IWMO è un fondo a replica ottimizzata.
+| Modello di peso | Correlazione con peso IWMO | MAE (p.p.) | RMSE (p.p.) |
+|---|---:|---:|---:|
+| A. Capitalizzazione Parent pura + cap emittente 5% | 0,8980 | 0,1048 | 0,2584 |
+| B. Capitalizzazione Parent × Momentum Score + cap emittente 5% | 0,9366 | 0,0884 | 0,2214 |
 
-Il test con turnover parziale è particolarmente sensibile all'uso dei pesi IWMO precedenti come proxy della permanenza nell'indice. Questo passaggio rende il confronto più vicino ai pesi del fondo ma riduce l'indipendenza della validazione. Non va quindi letto come una previsione out-of-sample.
+Il modello B migliora la correlazione da 0,8980 a 0,9366 e riduce MAE/RMSE rispetto alla capitalizzazione pura. Questo è coerente con la struttura MSCI: il peso di partenza è legato alla capitalizzazione del Parent e viene modificato dal Momentum Score; il limite per emittente agisce successivamente.
 
-## Principali differenze assolute tra peso modello e peso IWMO
-| Ticker | Rank | Peso modello % | Peso IWMO % | Scarto p.p. |
-|---|---:|---:|---:|---:|
-| ROP | 368 | 0.5035 | 1.4883 | -0.9848 |
-| AMD | 75 | 4.3715 | 3.6241 | 0.7474 |
-| MRK | 137 | 0.6779 | 0.0472 | 0.6306 |
-| AMAT | 264 | 1.5653 | 1.2138 | 0.3515 |
-| XOM | 89 | 2.8679 | 3.2110 | -0.3431 |
-| STX | 54 | 1.2312 | 0.8984 | 0.3328 |
-| MRVL | 109 | 0.7897 | 0.5545 | 0.2353 |
-| JNJ | 69 | 3.0271 | 3.2396 | -0.2126 |
-| WDC | 100 | 1.0046 | 0.8033 | 0.2013 |
-| MU | 7 | 5.0000 | 4.8030 | 0.1970 |
-| ROP | 63 | 1.2925 | 1.4883 | -0.1958 |
-| MRK | 55 | 1.5565 | 1.7337 | -0.1772 |
-| KO | 90 | 1.1842 | 1.3527 | -0.1685 |
-| CVX | 107 | 1.4445 | 1.5996 | -0.1550 |
-| DELL | 12 | 0.7092 | 0.5584 | 0.1507 |
+**Attenzione:** il cap al 5% è una regola di lavoro da verificare rispetto alla metodologia applicabile e al raggruppamento degli emittenti; non va trattato come prova definitiva di ogni dettaglio operativo. Inoltre il confronto usa la selezione ricostruita e non un elenco ufficiale MSCI completo.
 
-## Titoli IWMO non selezionati dal modello buffer
-Il numero di partecipazioni correnti IWMO che non rientrano nella selezione buffer, nell'universo Parent abbinato, è 43. Sono casi prioritari per controllare differenze di replica, corporate actions, identificativi e data di review; non vanno automaticamente classificati come errori del fondo.
+## 3. Selezione e buffer
 
-## Limiti da mantenere espliciti
-1. SWDA è un proxy investibile, non il file completo dei componenti e dei pesi float-adjusted MSCI World.
-2. Il modello applica una ricostruzione del buffer e del turnover, non una riproduzione certificata dell'algoritmo MSCI.
-3. Il 50% di turnover parziale usa i precedenti holdings IWMO come proxy e quindi non costituisce un test totalmente indipendente.
-4. Le differenze di peso tra ETF e indice possono dipendere dalla replica ottimizzata, dal cash, dai derivati e dalle date dei dati.
-5. Il limite del 5% per emittente resta un'ipotesi di scenario, non una regola dimostrata per IWMO.
+| Metrica | Selezione pura | Rank buffer |
+|---|---:|---:|
+| Titoli selezionati | 347 | 347 |
+| Match IWMO | 291 | 319 |
+| Precisione | 83,86% | 91,93% |
+| Recall | 82,67% | 90,63% |
+| Peso IWMO catturato | 90,41% | 94,71% |
+| Correlazione pesi prima del turnover | 0,9366 | 0,9378 |
+| MAE (p.p.) | 0,0884 | 0,0849 |
+| RMSE (p.p.) | 0,2214 | 0,2157 |
 
-## File collegato
-La matrice riga per riga è disponibile in `holdings/iwmo_parent_momentum_weight_matrix_20261130.csv`.
+Il modello buffer + turnover parziale 50% riporta correlazione 0,9927, MAE 0,0267 p.p., RMSE 0,0695 p.p. e top-10 overlap 9/10. È un confronto descrittivo, **non una validazione indipendente**: usa i precedenti pesi IWMO come proxy di permanenza e aggiustamento del turnover. Il buffer ricostruito usa il precedente portafoglio ETF, non i precedenti componenti ufficiali dell'indice.
+
+## 4. Controllo delle collisioni cross-market
+
+Il matching è stato corretto: non viene più utilizzato un alias generico basato sul solo ticker. I casi verificati ora sono distinti:
+
+| Ticker | ISIN | Emittente / linea | Peso IWMO |
+|---|---|---|---:|
+| ROP | CH1499059983 | Roche PS (Svizzera) | 1,4883% |
+| ROP | US7766961061 | Roper Technologies (USA) | non abbinato |
+| MRK | US58933Y1055 | Merck & Co (USA) | 1,7337% |
+| MRK | DE0006599905 | Merck (Germania) | 0,0472% |
+
+Questo elimina la precedente attribuzione errata del peso Roche a Roper e riduce le distorsioni nelle metriche. La matrice CSV è stata rigenerata direttamente dal CSV di review appena ricalcolato, mantenendo identificativi e pesi per ISIN.
+
+## 5. Lettura dei risultati
+
+La capitalizzazione pura spiega già una parte importante della struttura dei pesi, ma il momentum migliora la corrispondenza con IWMO nel campione. Il risultato non autorizza ancora a usare il modello come previsore: una parte della corrispondenza dipende dalla selezione proxy e dal cap ipotizzato. Il turnover 50% migliora molto la somiglianza perché incorpora il portafoglio precedente, ma non è una prova indipendente della formula.
+
+## 6. Limiti e prossimi test
+
+1. SWDA è un proxy investibile del Parent MSCI World, non il file ufficiale completo dei componenti e dei pesi float-adjusted.
+2. Il Momentum Score è una ricostruzione quantitativa, non il valore ufficiale MSCI.
+3. Il precedente IWMO è un proxy per buffer e turnover, non la composizione ufficiale precedente dell'indice.
+4. La replica ottimizzata dell'ETF può differire dall'indice per campionamento, liquidità, corporate actions e gestione operativa.
+5. Il cap e il raggruppamento per emittente richiedono un controllo metodologico più approfondito.
+6. Il test decisivo è out-of-sample su più revisioni storiche: stimare selezione e pesi usando solo informazioni disponibili alla data, quindi confrontarli con il successivo snapshot IWMO senza usare holdings futuri.
+
+**Conclusione provvisoria:** la capitalizzazione non è un dettaglio accessorio. Nel campione la ponderazione capitalizzazione × momentum con cap emittente riproduce meglio i pesi osservati rispetto alla capitalizzazione pura. Il vantaggio va verificato su più date prima di considerare il modello utilizzabile per anticipare le modifiche future.
