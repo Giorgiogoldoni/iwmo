@@ -1,0 +1,37 @@
+name: IWMO May 2026 Review Reconstruction
+on:
+  push:
+    paths:
+      - "probe_blackrock_historical_20260331.py"
+      - "review_may2026.py"
+      - ".github/workflows/review-may2026.yml"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: iwmo-may2026-review-reconstruction
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: pip install requests pandas numpy yfinance
+      - name: Retrieve official IWMO and SWDA March 2026 snapshots
+        run: python probe_blackrock_historical_20260331.py
+      - name: Reconstruct May 2026 review using April 30 point-in-time data
+        run: python review_may2026.py
+      - name: Commit historical snapshots and May review
+        run: |
+          git config user.name "IWMO Monitor Bot"
+          git config user.email "iwmo-monitor@noreply.github.com"
+          git add holdings/snapshots/20260331.json holdings/parent_snapshots/20260331.json holdings/raw_csv/20260331.csv holdings/historical_snapshot_probe_20260331.json holdings/review_may2026.json holdings/review_may2026.csv holdings/parent_snapshots/20260430.json
+          git diff --staged --quiet || git commit -m "Reconstruct MSCI World Momentum May 2026 review"
+          git fetch origin main
+          git rebase -X theirs origin/main
+          git push
