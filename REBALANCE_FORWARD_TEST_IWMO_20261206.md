@@ -133,6 +133,47 @@ Per ora non trasformerei il rank in una regola automatica di sovrappeso. Il pros
 - modello semplice di persistenza (peso precedente invariato);
 - benchmark casuale/decile per controllare che il risultato non sia dovuto alla distribuzione dei pesi.
 
+## Verifica aggiuntiva: peso previsto contro persistenza
+
+Ho aggiunto un secondo confronto, distinto dalla correlazione tra score e variazione di peso. Il join è stato rifatto in modo conservativo per **ISIN**, collegando il ranking del 30 settembre al peso effettivo del 30 novembre.
+
+### Copertura del test
+- Universo comune con ISIN: **1.151 titoli**.
+- Titoli con ranking settembre disponibile e ISIN confrontabile: **486**.
+- Nel gruppo con ranking: **216 mantenuti**, **64 nuove entrate**, **70 uscite** e **136 non presenti in nessuno dei due snapshot**.
+- Tra i primi 347 ranghi (in realtà 330 titoli con ISIN e score positivo nel campione confrontabile): **222** risultano presenti a novembre.
+- Precisione del gruppo top: **67,27%**; recall sulle partecipazioni novembre confrontabili: **67,48%**; peso IWMO novembre intercettato: **69,15%**.
+
+### Confronto delle previsioni di peso
+
+Per ogni titolo del campione comune ho confrontato il peso IWMO effettivo di novembre con due stime formulate usando solo informazioni disponibili a settembre:
+- **Persistenza:** peso IWMO osservato a settembre, mantenuto invariato; zero per i titoli non presenti a settembre.
+- **Modello puro:** peso pro-forma di settembre, calcolato come peso Parent SWDA proxy × Momentum Score, normalizzato e applicato ai titoli selezionati; zero per gli altri.
+
+| Campione | Metodo | MAE (pp) | RMSE (pp) | Correlazione |
+|---|---|---:|---:|---:|
+| Tutti i 1.151 ISIN comuni | Persistenza | 0,06112 | 0,24761 | 0,7117 |
+| Tutti i 1.151 ISIN comuni | Modello puro | 0,06135 | 0,23534 | 0,7579 |
+| 486 titoli con rank valido | Persistenza | 0,12150 | 0,36573 | 0,7063 |
+| 486 titoli con rank valido | Modello puro | 0,13068 | 0,35364 | 0,7507 |
+| 216 titoli mantenuti con rank valido | Persistenza | 0,09527 | 0,20591 | 0,9426 |
+| 216 titoli mantenuti con rank valido | Modello puro | 0,12846 | 0,30037 | 0,8751 |
+
+### Lettura corretta
+
+Il modello puro aumenta la correlazione cross-sectional, ma **non migliora il MAE rispetto alla semplice persistenza**. Soprattutto, sui 216 titoli mantenuti, la persistenza è nettamente migliore sia per MAE sia per RMSE. Il modello tende a ridistribuire troppo i pesi rispetto alla continuità effettiva del portafoglio.
+
+Il dato è coerente con il test precedente: il ranking aiuta a identificare una parte delle partecipazioni successive, ma non basta a prevedere la variazione dei pesi. La persistenza delle posizioni e dei pesi è un benchmark forte e deve essere superata prima di attribuire valore predittivo al modello.
+
+**Nota sul turnover parziale:** non ho usato la colonna `buffer_partial50_weight_pct` come previsione primaria di novembre. Quella stima nel file di settembre usa lo snapshot IWMO del 30 giugno come proxy del portafoglio precedente, non uno snapshot ufficiale MSCI immediatamente precedente alla revisione di novembre. È quindi troppo datata per costituire un confronto pulito sul turnover di novembre.
+
+### Decisione provvisoria
+
+- Non usare il ranking per sovrappesare automaticamente i titoli già detenuti.
+- Mantenere la persistenza come benchmark minimo.
+- Separare il problema della **selezione** (chi entra o resta) dal problema della **ponderazione** (quanto pesa).
+- Il prossimo test dovrà usare almeno un altro trimestre e, per la componente buffer, lo snapshot IWMO/indice immediatamente precedente alla revisione.
+
 ## Limiti
 - This is a one-interval forward diagnostic: signal snapshot 2026-09-30, next ETF holdings snapshot 2026-11-30.
 - The September ranking is reconstructed from SWDA parent holdings and price/risk-free proxies, not official MSCI parent constituents or the official MSCI Momentum score file.
