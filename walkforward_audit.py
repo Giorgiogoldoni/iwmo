@@ -77,7 +77,7 @@ def evaluate(signal_date, target_date, path):
     buffered_member = [num(x.get("buffer_proforma_weight_pct")) > 0 for x in rows]
     return {
         "signal_date": signal_date, "target_holdings_date": doc.get("actual_holdings_as_of_date", target_date),
-        "previous_holdings_date": doc.get("previous_holdings_date"),
+        "previous_holdings_date": (doc.get("metrics") or {}).get("previous_holdings_date"),
         "file": path, "parent_rows": len(rows),
         "matched_actual_equity_weight_pct": actual_total,
         "matched_previous_equity_weight_pct": previous_total,
