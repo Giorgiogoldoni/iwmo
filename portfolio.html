@@ -35,7 +35,7 @@ fetch('holdings/parent_universe.json?t='+Date.now()).then(r=>{if(!r.ok)throw Err
  const counts={};
  candidates=[];
  for(const x of eligible){const sec=x.Sector||'Altro';if((counts[sec]||0)>=6)continue;candidates.push(x);counts[sec]=(counts[sec]||0)+1;if(candidates.length>=40)break;}
- document.getElementById('asof').textContent='SWDA aggiornato '+j.generated_at.slice(0,10)+' · momentum fino a '+j.momentum_data_date;
+ document.getElementById('asof').textContent='SWDA aggiornato '+j.generated_at.slice(0,10)+' · prezzi fino a '+(j.quote_coverage?.latest_quote_date||'n.d.')+' · momentum fino a '+j.momentum_data_date;
  document.getElementById('kpis').innerHTML=[
  ['Universo azionario',j.parent_equity_count],['Con momentum',j.momentum_coverage],['Ammissibili ai filtri',eligible.length],['Titoli selezionati',candidates.length],['Peso per titolo',n(100/candidates.length,2)+'%'],['Settori rappresentati',Object.keys(counts).length]
  ].map(x=>'<div class="kpi"><small>'+x[0]+'</small><b>'+x[1]+'</b></div>').join('');
