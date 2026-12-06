@@ -98,7 +98,9 @@ def alias_keys(row):
     keys=[]
     if isin: keys.append("ISIN:"+isin)
     if ticker and exchange: keys.append("TICKEREX:"+ticker+"|"+exchange)
-    if ticker: keys.append("TICKER:"+ticker)
+    # Never use a generic ticker-only alias: the same ticker can identify
+    # unrelated issuers on different exchanges (e.g. ROP, MRK).
+    # If ISIN and ticker+exchange do not match, use only an exact unique name.
     if name: keys.append("NAME:"+name)
     return keys
 
