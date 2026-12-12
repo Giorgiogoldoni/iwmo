@@ -1,551 +1,319 @@
 {
-  "as_of": "2026-12-11T02:40:58.755824+00:00",
+  "as_of": "2026-12-12T02:32:09.772938+00:00",
   "source": "https://www.ishares.com/varnish-api/blk-one01-product-data/product-data/api/v2/get-product-data?appSubType=ISHARES&appType=PRODUCT_PAGE&component=holdings.all&locale=en_GB&portfolioId=270051&targetSite=uk-ishares&userType=individual&excludeContent=true",
   "source_status": "official_blackrock",
-  "previous_snapshot": "2026-12-10T00:08:32.138673+00:00",
+  "previous_snapshot": "2026-12-11T02:40:58.755824+00:00",
   "comparison_status": "compared_with_previous_official",
-  "holding_count": 376,
+  "holding_count": 374,
   "composition_changed": false,
   "added": [],
   "removed": [],
   "weight_changes": [
     {
-      "ticker": "MU",
-      "name": "MICRON TECHNOLOGY",
-      "old_weight": 4.66473,
-      "new_weight": 5.16981,
-      "delta_pp": 0.5051
-    },
-    {
       "ticker": "AMD",
       "name": "ADVANCED MICRO DEVICES",
-      "old_weight": 3.57837,
-      "new_weight": 3.73099,
-      "delta_pp": 0.1526
-    },
-    {
-      "ticker": "USD",
-      "name": "USD CASH",
-      "old_weight": 0.25201,
-      "new_weight": 0.14858,
-      "delta_pp": -0.1034
-    },
-    {
-      "ticker": "PANW",
-      "name": "PALO ALTO NETWORKS",
-      "old_weight": 1.92333,
-      "new_weight": 1.85274,
-      "delta_pp": -0.0706
-    },
-    {
-      "ticker": "CSCO",
-      "name": "CISCO SYSTEMS INC",
-      "old_weight": 2.14663,
-      "new_weight": 2.21062,
-      "delta_pp": 0.064
-    },
-    {
-      "ticker": "CRWD",
-      "name": "CROWDSTRIKE HOLDINGS CLASS A",
-      "old_weight": 1.20961,
-      "new_weight": 1.15333,
-      "delta_pp": -0.0563
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML HOLDING",
-      "old_weight": 2.19726,
-      "new_weight": 2.14772,
-      "delta_pp": -0.0495
+      "old_weight": 3.73099,
+      "new_weight": 3.56833,
+      "delta_pp": -0.1627
     },
     {
       "ticker": "AMAT",
       "name": "APPLIED MATERIAL",
-      "old_weight": 1.16744,
-      "new_weight": 1.20574,
-      "delta_pp": 0.0383
+      "old_weight": 1.20574,
+      "new_weight": 1.12866,
+      "delta_pp": -0.0771
     },
-    {
-      "ticker": "LLY",
-      "name": "ELI LILLY",
-      "old_weight": 2.88863,
-      "new_weight": 2.85031,
-      "delta_pp": -0.0383
-    },
-    {
-      "ticker": "285A",
-      "name": "KIOXIA HOLDINGS",
-      "old_weight": 0.5958,
-      "new_weight": 0.55756,
-      "delta_pp": -0.0382
-    },
-    {
-      "ticker": "WDC",
-      "name": "WESTERN DIGITAL CORP",
-      "old_weight": 0.75159,
-      "new_weight": 0.78981,
-      "delta_pp": 0.0382
-    },
-    {
-      "ticker": "8035",
-      "name": "TOKYO ELECTRON",
-      "old_weight": 0.42996,
-      "new_weight": 0.39236,
-      "delta_pp": -0.0376
-    },
-    {
-      "ticker": "STX",
-      "name": "SEAGATE TECHNOLOGY HOLDINGS PLC",
-      "old_weight": 0.82571,
-      "new_weight": 0.8606,
-      "delta_pp": 0.0349
-    },
-    {
-      "ticker": "JPY",
-      "name": "JPY/USD",
-      "old_weight": 0.03314,
-      "new_weight": 0,
-      "delta_pp": -0.0331
-    },
-    {
-      "ticker": "MRK",
-      "name": "MERCK & CO",
-      "old_weight": 1.76858,
-      "new_weight": 1.73688,
-      "delta_pp": -0.0317
-    },
-    {
-      "ticker": "8306",
-      "name": "MITSUBISHI UFJ FINANCIAL GROUP",
-      "old_weight": 0.8945,
-      "new_weight": 0.863,
-      "delta_pp": -0.0315
-    },
-    {
-      "ticker": "6857",
-      "name": "ADVANTEST",
-      "old_weight": 0.546,
-      "new_weight": 0.5171,
-      "delta_pp": -0.0289
-    },
-    {
-      "ticker": "SNDK",
-      "name": "SANDISK",
-      "old_weight": 0.67755,
-      "new_weight": 0.70326,
-      "delta_pp": 0.0257
-    },
-    {
-      "ticker": "TXN",
-      "name": "TEXAS INSTRUMENT",
-      "old_weight": 0.96998,
-      "new_weight": 0.99482,
-      "delta_pp": 0.0248
-    },
-    {
-      "ticker": "MRVL",
-      "name": "MARVELL TECHNOLOGY",
-      "old_weight": 0.5661,
-      "new_weight": 0.59077,
-      "delta_pp": 0.0247
-    },
-    {
-      "ticker": "FTNT",
-      "name": "FORTINET",
-      "old_weight": 0.47894,
-      "new_weight": 0.45419,
-      "delta_pp": -0.0247
-    },
-    {
-      "ticker": "JNJ",
-      "name": "JOHNSON & JOHNSON",
-      "old_weight": 3.22844,
-      "new_weight": 3.20669,
-      "delta_pp": -0.0217
-    },
-    {
-      "ticker": "8411",
-      "name": "MIZUHO FINANCIAL GROUP",
-      "old_weight": 0.48901,
-      "new_weight": 0.46743,
-      "delta_pp": -0.0216
-    },
-    {
-      "ticker": "KO",
-      "name": "COCA-COLA",
-      "old_weight": 1.3795,
-      "new_weight": 1.35957,
-      "delta_pp": -0.0199
-    },
-    {
-      "ticker": "NET",
-      "name": "CLOUDFLARE CLASS A",
-      "old_weight": 0.26706,
-      "new_weight": 0.24719,
-      "delta_pp": -0.0199
-    },
-    {
-      "ticker": "AAPL",
-      "name": "APPLE",
-      "old_weight": 2.89605,
-      "new_weight": 2.87652,
-      "delta_pp": -0.0195
-    },
-    {
-      "ticker": "8316",
-      "name": "SUMITOMO MITSUI FINANCIAL GROUP",
-      "old_weight": 0.60979,
-      "new_weight": 0.59142,
-      "delta_pp": -0.0184
-    },
-    {
-      "ticker": "DELL",
-      "name": "DELL TECHNOLOGIES INC CLASS C",
-      "old_weight": 0.58621,
-      "new_weight": 0.60408,
-      "delta_pp": 0.0179
-    },
-    {
-      "ticker": "BNY",
-      "name": "BANK OF NEW YORK MELLON CORP",
-      "old_weight": 0.4592,
-      "new_weight": 0.44268,
-      "delta_pp": -0.0165
-    },
-    {
-      "ticker": "6098",
-      "name": "RECRUIT HOLDINGS",
-      "old_weight": 0.74561,
-      "new_weight": 0.76206,
-      "delta_pp": 0.0164
-    },
-    {
-      "ticker": "TMO",
-      "name": "THERMO FISHER SCIENTIFIC",
-      "old_weight": 0.55803,
-      "new_weight": 0.54171,
-      "delta_pp": -0.0163
-    },
-    {
-      "ticker": "IBE",
-      "name": "IBERDROLA",
-      "old_weight": 0.77981,
-      "new_weight": 0.76429,
-      "delta_pp": -0.0155
-    },
-    {
-      "ticker": "CAD",
-      "name": "CAD CASH",
-      "old_weight": 0.01323,
-      "new_weight": -0.00186,
-      "delta_pp": -0.0151
-    },
-    {
-      "ticker": "LITE",
-      "name": "LUMENTUM HOLDINGS",
-      "old_weight": 0.3592,
-      "new_weight": 0.37388,
-      "delta_pp": 0.0147
-    },
-    {
-      "ticker": "RY",
-      "name": "ROYAL BANK OF CANADA",
-      "old_weight": 1.63028,
-      "new_weight": 1.616,
-      "delta_pp": -0.0143
-    },
-    {
-      "ticker": "OKTA",
-      "name": "OKTA CLASS A",
-      "old_weight": 0.18678,
-      "new_weight": 0.17354,
-      "delta_pp": -0.0132
-    },
-    {
-      "ticker": "ADI",
-      "name": "ANALOG DEVICES",
-      "old_weight": 0.69692,
-      "new_weight": 0.70878,
-      "delta_pp": 0.0119
-    },
-    {
-      "ticker": "TD",
-      "name": "TORONTO DOMINION",
-      "old_weight": 1.19881,
-      "new_weight": 1.1875,
-      "delta_pp": -0.0113
-    },
-    {
-      "ticker": "CM",
-      "name": "CANADIAN IMPERIAL BANK OF COMMERCE",
-      "old_weight": 0.57569,
-      "new_weight": 0.56464,
-      "delta_pp": -0.0111
-    },
-    {
-      "ticker": "CSX",
-      "name": "CSX",
-      "old_weight": 0.4121,
-      "new_weight": 0.40152,
-      "delta_pp": -0.0106
-    }
-  ],
-  "quantity_changes": [
     {
       "ticker": "MU",
       "name": "MICRON TECHNOLOGY",
-      "isin": "US5951121038",
-      "old_units": 354849.0,
-      "new_units": 355531.0,
-      "delta_units": 682.0,
-      "delta_units_pct": 0.1922,
-      "estimated_flow_value": 504052.56,
-      "old_weight": 4.66473,
-      "new_weight": 5.16981,
-      "delta_weight_pp": 0.5051,
-      "note": "Variazione quantità: proxy di attività, da verificare per corporate action e operazioni tecniche"
-    },
-    {
-      "ticker": "CSCO",
-      "name": "CISCO SYSTEMS INC",
-      "isin": "US17275R1023",
-      "old_units": 928261.0,
-      "new_units": 931901.0,
-      "delta_units": 3640.0,
-      "delta_units_pct": 0.3921,
-      "estimated_flow_value": 438874.8,
-      "old_weight": 2.14663,
-      "new_weight": 2.21062,
-      "delta_weight_pp": 0.064,
-      "note": "Variazione quantità: proxy di attività, da verificare per corporate action e operazioni tecniche"
-    },
-    {
-      "ticker": "6098",
-      "name": "RECRUIT HOLDINGS",
-      "isin": "JP3970300004",
-      "old_units": 349100.0,
-      "new_units": 353000.0,
-      "delta_units": 3900.0,
-      "delta_units_pct": 1.1172,
-      "estimated_flow_value": 427929.27,
-      "old_weight": 0.74561,
-      "new_weight": 0.76206,
-      "delta_weight_pp": 0.0164,
-      "note": "Variazione quantità: proxy di attività, da verificare per corporate action e operazioni tecniche"
-    },
-    {
-      "ticker": "AMAT",
-      "name": "APPLIED MATERIAL",
-      "isin": "US0382221051",
-      "old_units": 186708.0,
-      "new_units": 187999.0,
-      "delta_units": 1291.0,
-      "delta_units_pct": 0.6915,
-      "estimated_flow_value": 420840.18,
-      "old_weight": 1.16744,
-      "new_weight": 1.20574,
-      "delta_weight_pp": 0.0383,
-      "note": "Variazione quantità: proxy di attività, da verificare per corporate action e operazioni tecniche"
-    },
-    {
-      "ticker": "AMD",
-      "name": "ADVANCED MICRO DEVICES",
-      "isin": "US0079031078",
-      "old_units": 432164.0,
-      "new_units": 433104.0,
-      "delta_units": 940.0,
-      "delta_units_pct": 0.2175,
-      "estimated_flow_value": 411579.0,
-      "old_weight": 3.57837,
-      "new_weight": 3.73099,
-      "delta_weight_pp": 0.1526,
-      "note": "Variazione quantità: proxy di attività, da verificare per corporate action e operazioni tecniche"
-    },
-    {
-      "ticker": "V",
-      "name": "VISA CLASS A",
-      "isin": "US92826C8394",
-      "old_units": 172873.0,
-      "new_units": 173802.0,
-      "delta_units": 929.0,
-      "delta_units_pct": 0.5374,
-      "estimated_flow_value": 408499.88,
-      "old_weight": 1.49465,
-      "new_weight": 1.50362,
-      "delta_weight_pp": 0.009,
-      "note": "Variazione quantità: proxy di attività, da verificare per corporate action e operazioni tecniche"
-    },
-    {
-      "ticker": "MFC",
-      "name": "MANULIFE FINANCIAL",
-      "isin": "CA56501R1064",
-      "old_units": 270834.0,
-      "new_units": 280406.0,
-      "delta_units": 9572.0,
-      "delta_units_pct": 3.5343,
-      "estimated_flow_value": 406182.36,
-      "old_weight": 0.22774,
-      "new_weight": 0.23411,
-      "delta_weight_pp": 0.0064,
-      "note": "Variazione quantità: proxy di attività, da verificare per corporate action e operazioni tecniche"
-    },
-    {
-      "ticker": "AAPL",
-      "name": "APPLE",
-      "isin": "US0378331005",
-      "old_units": 413883.0,
-      "new_units": 415036.0,
-      "delta_units": 1153.0,
-      "delta_units_pct": 0.2786,
-      "estimated_flow_value": 406167.31,
-      "old_weight": 2.89605,
-      "new_weight": 2.87652,
-      "delta_weight_pp": -0.0195,
-      "note": "Variazione quantità: proxy di attività, da verificare per corporate action e operazioni tecniche"
+      "old_weight": 5.16981,
+      "new_weight": 5.10263,
+      "delta_pp": -0.0672
     },
     {
       "ticker": "XOM",
       "name": "EXXONMOBIL HOLDINGS CORP",
-      "isin": "US30233Q1085",
-      "old_units": 1014223.0,
-      "new_units": 1016707.0,
-      "delta_units": 2484.0,
-      "delta_units_pct": 0.2449,
-      "estimated_flow_value": 405662.04,
-      "old_weight": 3.26206,
-      "new_weight": 3.26674,
-      "delta_weight_pp": 0.0047,
-      "note": "Variazione quantità: proxy di attività, da verificare per corporate action e operazioni tecniche"
+      "old_weight": 3.26674,
+      "new_weight": 3.31015,
+      "delta_pp": 0.0434
     },
     {
-      "ticker": "BAYN",
-      "name": "BAYER AG",
-      "isin": "DE000BAY0017",
-      "old_units": 217526.0,
-      "new_units": 224288.0,
-      "delta_units": 6762.0,
-      "delta_units_pct": 3.1086,
-      "estimated_flow_value": 403939.58,
-      "old_weight": 0.25383,
-      "new_weight": 0.2636,
-      "delta_weight_pp": 0.0098,
-      "note": "Variazione quantità: proxy di attività, da verificare per corporate action e operazioni tecniche"
+      "ticker": "SNDK",
+      "name": "SANDISK",
+      "old_weight": 0.70326,
+      "new_weight": 0.66097,
+      "delta_pp": -0.0423
     },
     {
-      "ticker": "CVX",
-      "name": "CHEVRON",
-      "isin": "US1667641005",
-      "old_units": 384892.0,
-      "new_units": 386792.0,
-      "delta_units": 1900.0,
-      "delta_units_pct": 0.4936,
-      "estimated_flow_value": 403503.0,
-      "old_weight": 1.61607,
-      "new_weight": 1.61613,
-      "delta_weight_pp": 0.0001,
-      "note": "Variazione quantità: proxy di attività, da verificare per corporate action e operazioni tecniche"
+      "ticker": "ABBV",
+      "name": "ABBVIE",
+      "old_weight": 1.19218,
+      "new_weight": 1.23158,
+      "delta_pp": 0.0394
     },
     {
-      "ticker": "BHP",
-      "name": "BHP GROUP LTD",
-      "isin": "AU000000BHP4",
-      "old_units": 885066.0,
-      "new_units": 895630.0,
-      "delta_units": 10564.0,
-      "delta_units_pct": 1.1936,
-      "estimated_flow_value": 403453.34,
-      "old_weight": 0.66709,
-      "new_weight": 0.67298,
-      "delta_weight_pp": 0.0059,
-      "note": "Variazione quantità: proxy di attività, da verificare per corporate action e operazioni tecniche"
-    },
-    {
-      "ticker": "GRMN",
-      "name": "GARMIN",
-      "isin": "CH0114405324",
-      "old_units": 18843.0,
-      "new_units": 20248.0,
-      "delta_units": 1405.0,
-      "delta_units_pct": 7.4563,
-      "estimated_flow_value": 402785.4,
-      "old_weight": 0.1069,
-      "new_weight": 0.11421,
-      "delta_weight_pp": 0.0073,
-      "note": "Variazione quantità: proxy di attività, da verificare per corporate action e operazioni tecniche"
-    },
-    {
-      "ticker": "RY",
-      "name": "ROYAL BANK OF CANADA",
-      "isin": "CA7800871021",
-      "old_units": 435761.0,
-      "new_units": 437901.0,
-      "delta_units": 2140.0,
-      "delta_units_pct": 0.4911,
-      "estimated_flow_value": 401397.07,
-      "old_weight": 1.63028,
-      "new_weight": 1.616,
-      "delta_weight_pp": -0.0143,
-      "note": "Variazione quantità: proxy di attività, da verificare per corporate action e operazioni tecniche"
+      "ticker": "STX",
+      "name": "SEAGATE TECHNOLOGY HOLDINGS PLC",
+      "old_weight": 0.8606,
+      "new_weight": 0.82965,
+      "delta_pp": -0.031
     },
     {
       "ticker": "JNJ",
       "name": "JOHNSON & JOHNSON",
-      "isin": "US4781601046",
-      "old_units": 609893.0,
-      "new_units": 611397.0,
-      "delta_units": 1504.0,
-      "delta_units_pct": 0.2466,
-      "estimated_flow_value": 400936.32,
-      "old_weight": 3.22844,
-      "new_weight": 3.20669,
-      "delta_weight_pp": -0.0217,
-      "note": "Variazione quantità: proxy di attività, da verificare per corporate action e operazioni tecniche"
+      "old_weight": 3.20669,
+      "new_weight": 3.17963,
+      "delta_pp": -0.0271
     },
     {
-      "ticker": "A",
-      "name": "AGILENT TECHNOLOGIES",
-      "isin": "US00846U1016",
-      "old_units": 29497.0,
-      "new_units": 31675.0,
-      "delta_units": 2178.0,
-      "delta_units_pct": 7.3838,
-      "estimated_flow_value": 398007.72,
-      "old_weight": 0.10729,
-      "new_weight": 0.11388,
-      "delta_weight_pp": 0.0066,
-      "note": "Variazione quantità: proxy di attività, da verificare per corporate action e operazioni tecniche"
+      "ticker": "CVX",
+      "name": "CHEVRON",
+      "old_weight": 1.61613,
+      "new_weight": 1.64309,
+      "delta_pp": 0.027
     },
     {
-      "ticker": "LLY",
-      "name": "ELI LILLY",
-      "isin": "US5324571083",
-      "old_units": 102633.0,
-      "new_units": 102915.0,
-      "delta_units": 282.0,
-      "delta_units_pct": 0.2748,
-      "estimated_flow_value": 396968.58,
-      "old_weight": 2.88863,
-      "new_weight": 2.85031,
-      "delta_weight_pp": -0.0383,
-      "note": "Variazione quantità: proxy di attività, da verificare per corporate action e operazioni tecniche"
+      "ticker": "8306",
+      "name": "MITSUBISHI UFJ FINANCIAL GROUP",
+      "old_weight": 0.863,
+      "new_weight": 0.88879,
+      "delta_pp": 0.0258
     },
     {
-      "ticker": "GM",
-      "name": "GENERAL MOTORS",
-      "isin": "US37045V1008",
-      "old_units": 135409.0,
-      "new_units": 140184.0,
-      "delta_units": 4775.0,
-      "delta_units_pct": 3.5264,
-      "estimated_flow_value": 396707.0,
-      "old_weight": 0.22402,
-      "new_weight": 0.22914,
-      "delta_weight_pp": 0.0051,
-      "note": "Variazione quantità: proxy di attività, da verificare per corporate action e operazioni tecniche"
+      "ticker": "WDC",
+      "name": "WESTERN DIGITAL CORP",
+      "old_weight": 0.78981,
+      "new_weight": 0.76439,
+      "delta_pp": -0.0254
+    },
+    {
+      "ticker": "TXN",
+      "name": "TEXAS INSTRUMENT",
+      "old_weight": 0.99482,
+      "new_weight": 0.9695,
+      "delta_pp": -0.0253
+    },
+    {
+      "ticker": "DELL",
+      "name": "DELL TECHNOLOGIES INC CLASS C",
+      "old_weight": 0.60408,
+      "new_weight": 0.57873,
+      "delta_pp": -0.0253
+    },
+    {
+      "ticker": "CRWD",
+      "name": "CROWDSTRIKE HOLDINGS CLASS A",
+      "old_weight": 1.15333,
+      "new_weight": 1.12857,
+      "delta_pp": -0.0248
+    },
+    {
+      "ticker": "KO",
+      "name": "COCA-COLA",
+      "old_weight": 1.35957,
+      "new_weight": 1.38422,
+      "delta_pp": 0.0247
+    },
+    {
+      "ticker": "CSCO",
+      "name": "CISCO SYSTEMS INC",
+      "old_weight": 2.21062,
+      "new_weight": 2.18739,
+      "delta_pp": -0.0232
+    },
+    {
+      "ticker": "285A",
+      "name": "KIOXIA HOLDINGS",
+      "old_weight": 0.55756,
+      "new_weight": 0.58023,
+      "delta_pp": 0.0227
+    },
+    {
+      "ticker": "ROP",
+      "name": "ROCHE PS PAR AG",
+      "old_weight": 1.4839,
+      "new_weight": 1.46254,
+      "delta_pp": -0.0214
+    },
+    {
+      "ticker": "6098",
+      "name": "RECRUIT HOLDINGS",
+      "old_weight": 0.76206,
+      "new_weight": 0.78197,
+      "delta_pp": 0.0199
+    },
+    {
+      "ticker": "BHP",
+      "name": "BHP GROUP LTD",
+      "old_weight": 0.67298,
+      "new_weight": 0.69281,
+      "delta_pp": 0.0198
+    },
+    {
+      "ticker": "PANW",
+      "name": "PALO ALTO NETWORKS",
+      "old_weight": 1.85274,
+      "new_weight": 1.83421,
+      "delta_pp": -0.0185
+    },
+    {
+      "ticker": "MRVL",
+      "name": "MARVELL TECHNOLOGY",
+      "old_weight": 0.59077,
+      "new_weight": 0.57281,
+      "delta_pp": -0.018
+    },
+    {
+      "ticker": "6857",
+      "name": "ADVANTEST",
+      "old_weight": 0.5171,
+      "new_weight": 0.53476,
+      "delta_pp": 0.0177
+    },
+    {
+      "ticker": "MRK",
+      "name": "MERCK & CO",
+      "old_weight": 1.73688,
+      "new_weight": 1.75453,
+      "delta_pp": 0.0176
+    },
+    {
+      "ticker": "ADI",
+      "name": "ANALOG DEVICES",
+      "old_weight": 0.70878,
+      "new_weight": 0.69131,
+      "delta_pp": -0.0175
+    },
+    {
+      "ticker": "8316",
+      "name": "SUMITOMO MITSUI FINANCIAL GROUP",
+      "old_weight": 0.59142,
+      "new_weight": 0.60863,
+      "delta_pp": 0.0172
+    },
+    {
+      "ticker": "HPE",
+      "name": "HEWLETT PACKARD ENTERPRISE",
+      "old_weight": 0.3634,
+      "new_weight": 0.34663,
+      "delta_pp": -0.0168
+    },
+    {
+      "ticker": "8411",
+      "name": "MIZUHO FINANCIAL GROUP",
+      "old_weight": 0.46743,
+      "new_weight": 0.48265,
+      "delta_pp": 0.0152
+    },
+    {
+      "ticker": "VLO",
+      "name": "VALERO ENERGY CORP",
+      "old_weight": 0.72332,
+      "new_weight": 0.73803,
+      "delta_pp": 0.0147
+    },
+    {
+      "ticker": "COP",
+      "name": "CONOCOPHILLIPS",
+      "old_weight": 0.70329,
+      "new_weight": 0.71793,
+      "delta_pp": 0.0146
+    },
+    {
+      "ticker": "WELL",
+      "name": "WELLTOWER",
+      "old_weight": 0.69039,
+      "new_weight": 0.70492,
+      "delta_pp": 0.0145
+    },
+    {
+      "ticker": "USD",
+      "name": "USD CASH",
+      "old_weight": 0.14858,
+      "new_weight": 0.13426,
+      "delta_pp": -0.0143
+    },
+    {
+      "ticker": "IBE",
+      "name": "IBERDROLA",
+      "old_weight": 0.76429,
+      "new_weight": 0.77779,
+      "delta_pp": 0.0135
+    },
+    {
+      "ticker": "D05",
+      "name": "DBS GROUP HOLDINGS LTD",
+      "old_weight": 0.56275,
+      "new_weight": 0.5759,
+      "delta_pp": 0.0131
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML HOLDING",
+      "old_weight": 2.14772,
+      "new_weight": 2.16022,
+      "delta_pp": 0.0125
+    },
+    {
+      "ticker": "9983",
+      "name": "FAST RETAILING",
+      "old_weight": 0.32132,
+      "new_weight": 0.33346,
+      "delta_pp": 0.0121
+    },
+    {
+      "ticker": "O39",
+      "name": "OVERSEA-CHINESE BANKING",
+      "old_weight": 0.50995,
+      "new_weight": 0.52191,
+      "delta_pp": 0.012
+    },
+    {
+      "ticker": "6752",
+      "name": "PANASONIC HOLDINGS",
+      "old_weight": 0.27979,
+      "new_weight": 0.29128,
+      "delta_pp": 0.0115
+    },
+    {
+      "ticker": "TD",
+      "name": "TORONTO DOMINION",
+      "old_weight": 1.1875,
+      "new_weight": 1.19899,
+      "delta_pp": 0.0115
+    },
+    {
+      "ticker": "CAD",
+      "name": "CAD CASH",
+      "old_weight": -0.00186,
+      "new_weight": 0.00961,
+      "delta_pp": 0.0115
+    },
+    {
+      "ticker": "6981",
+      "name": "MURATA MANUFACTURING",
+      "old_weight": 0.32377,
+      "new_weight": 0.33517,
+      "delta_pp": 0.0114
+    },
+    {
+      "ticker": "AAPL",
+      "name": "APPLE",
+      "old_weight": 2.87652,
+      "new_weight": 2.8654,
+      "delta_pp": -0.0111
+    },
+    {
+      "ticker": "BZFUT",
+      "name": "CASH COLLATERAL USD BZFUT",
+      "old_weight": 0.02668,
+      "new_weight": 0.01638,
+      "delta_pp": -0.0103
     }
   ],
+  "quantity_changes": [],
   "drift_adjusted_weight_changes": [],
-  "quantity_change_count": 18,
+  "quantity_change_count": 0,
   "drift_adjusted_count": 0,
   "drift_method": "Equity continuing holdings only; estimated unit value = Market Value / Nominal. Actual and drift-only weights normalized within the continuing matched equity cohort. Quantity changes can include corporate actions, not only trades."
 }
