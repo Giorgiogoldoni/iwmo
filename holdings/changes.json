@@ -1,363 +1,255 @@
 {
-  "as_of": "2026-12-15T06:43:29.347697+00:00",
+  "as_of": "2026-12-16T04:22:32.377892+00:00",
   "source": "https://www.ishares.com/varnish-api/blk-one01-product-data/product-data/api/v2/get-product-data?appSubType=ISHARES&appType=PRODUCT_PAGE&component=holdings.all&locale=en_GB&portfolioId=270051&targetSite=uk-ishares&userType=individual&excludeContent=true",
   "source_status": "official_blackrock",
-  "previous_snapshot": "2026-12-12T02:32:09.772938+00:00",
+  "previous_snapshot": "2026-12-15T06:43:29.347697+00:00",
   "comparison_status": "compared_with_previous_official",
-  "holding_count": 371,
-  "composition_changed": false,
-  "added": [],
+  "holding_count": 373,
+  "composition_changed": true,
+  "added": [
+    {
+      "ticker": "MFSH7",
+      "name": "MSCI EAFE INDEX MAR 27",
+      "weight": 0
+    },
+    {
+      "ticker": "NQH7",
+      "name": "NASDAQ 100 E-MINI MAR 27",
+      "weight": 0
+    }
+  ],
   "removed": [],
   "weight_changes": [
     {
       "ticker": "MU",
       "name": "MICRON TECHNOLOGY",
-      "old_weight": 5.10263,
-      "new_weight": 5.48884,
-      "delta_pp": 0.3862
-    },
-    {
-      "ticker": "XOM",
-      "name": "EXXONMOBIL HOLDINGS CORP",
-      "old_weight": 3.31015,
-      "new_weight": 3.16395,
-      "delta_pp": -0.1462
+      "old_weight": 5.48884,
+      "new_weight": 5.40961,
+      "delta_pp": -0.0792
     },
     {
       "ticker": "AMD",
       "name": "ADVANCED MICRO DEVICES",
-      "old_weight": 3.56833,
-      "new_weight": 3.71348,
-      "delta_pp": 0.1452
-    },
-    {
-      "ticker": "CVX",
-      "name": "CHEVRON",
-      "old_weight": 1.64309,
-      "new_weight": 1.56611,
-      "delta_pp": -0.077
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML HOLDING",
-      "old_weight": 2.16022,
-      "new_weight": 2.23459,
-      "delta_pp": 0.0744
-    },
-    {
-      "ticker": "6098",
-      "name": "RECRUIT HOLDINGS",
-      "old_weight": 0.78197,
-      "new_weight": 0.71799,
-      "delta_pp": -0.064
-    },
-    {
-      "ticker": "AMAT",
-      "name": "APPLIED MATERIAL",
-      "old_weight": 1.12866,
-      "new_weight": 1.18846,
-      "delta_pp": 0.0598
-    },
-    {
-      "ticker": "SHEL",
-      "name": "SHELL",
-      "old_weight": 1.21154,
-      "new_weight": 1.16114,
-      "delta_pp": -0.0504
+      "old_weight": 3.71348,
+      "new_weight": 3.63954,
+      "delta_pp": -0.0739
     },
     {
       "ticker": "CSCO",
       "name": "CISCO SYSTEMS INC",
-      "old_weight": 2.18739,
-      "new_weight": 2.23539,
-      "delta_pp": 0.048
-    },
-    {
-      "ticker": "DELL",
-      "name": "DELL TECHNOLOGIES INC CLASS C",
-      "old_weight": 0.57873,
-      "new_weight": 0.53223,
-      "delta_pp": -0.0465
-    },
-    {
-      "ticker": "JNJ",
-      "name": "JOHNSON & JOHNSON",
-      "old_weight": 3.17963,
-      "new_weight": 3.22404,
-      "delta_pp": 0.0444
-    },
-    {
-      "ticker": "285A",
-      "name": "KIOXIA HOLDINGS",
-      "old_weight": 0.58023,
-      "new_weight": 0.53912,
-      "delta_pp": -0.0411
-    },
-    {
-      "ticker": "LLY",
-      "name": "ELI LILLY",
-      "old_weight": 2.85096,
-      "new_weight": 2.88661,
-      "delta_pp": 0.0356
-    },
-    {
-      "ticker": "TTE",
-      "name": "TOTALENERGIES",
-      "old_weight": 0.868,
-      "new_weight": 0.83589,
-      "delta_pp": -0.0321
+      "old_weight": 2.23539,
+      "new_weight": 2.28147,
+      "delta_pp": 0.0461
     },
     {
       "ticker": "TXN",
       "name": "TEXAS INSTRUMENT",
-      "old_weight": 0.9695,
-      "new_weight": 1.00011,
-      "delta_pp": 0.0306
+      "old_weight": 1.00011,
+      "new_weight": 0.95728,
+      "delta_pp": -0.0428
     },
     {
-      "ticker": "COP",
-      "name": "CONOCOPHILLIPS",
-      "old_weight": 0.71793,
-      "new_weight": 0.68774,
-      "delta_pp": -0.0302
+      "ticker": "JNJ",
+      "name": "JOHNSON & JOHNSON",
+      "old_weight": 3.22404,
+      "new_weight": 3.2643,
+      "delta_pp": 0.0403
     },
     {
-      "ticker": "ADI",
-      "name": "ANALOG DEVICES",
-      "old_weight": 0.69131,
-      "new_weight": 0.72027,
-      "delta_pp": 0.029
+      "ticker": "AMAT",
+      "name": "APPLIED MATERIAL",
+      "old_weight": 1.18846,
+      "new_weight": 1.14966,
+      "delta_pp": -0.0388
     },
     {
       "ticker": "WDC",
       "name": "WESTERN DIGITAL CORP",
-      "old_weight": 0.76439,
-      "new_weight": 0.78979,
-      "delta_pp": 0.0254
-    },
-    {
-      "ticker": "8306",
-      "name": "MITSUBISHI UFJ FINANCIAL GROUP",
-      "old_weight": 0.88879,
-      "new_weight": 0.86375,
-      "delta_pp": -0.025
-    },
-    {
-      "ticker": "6857",
-      "name": "ADVANTEST",
-      "old_weight": 0.53476,
-      "new_weight": 0.5106,
-      "delta_pp": -0.0242
-    },
-    {
-      "ticker": "BHP",
-      "name": "BHP GROUP LTD",
-      "old_weight": 0.69281,
-      "new_weight": 0.66858,
-      "delta_pp": -0.0242
-    },
-    {
-      "ticker": "RY",
-      "name": "ROYAL BANK OF CANADA",
-      "old_weight": 1.60726,
-      "new_weight": 1.63099,
-      "delta_pp": 0.0237
-    },
-    {
-      "ticker": "EUR",
-      "name": "EUR CASH",
-      "old_weight": -5e-05,
-      "new_weight": 0.02213,
-      "delta_pp": 0.0222
-    },
-    {
-      "ticker": "CNQ",
-      "name": "CANADIAN NATURAL RESOURCES LTD",
-      "old_weight": 0.50485,
-      "new_weight": 0.48352,
-      "delta_pp": -0.0213
-    },
-    {
-      "ticker": "SU",
-      "name": "SUNCOR ENERGY",
-      "old_weight": 0.50031,
-      "new_weight": 0.47924,
-      "delta_pp": -0.0211
-    },
-    {
-      "ticker": "O39",
-      "name": "OVERSEA-CHINESE BANKING",
-      "old_weight": 0.52191,
-      "new_weight": 0.50124,
-      "delta_pp": -0.0207
-    },
-    {
-      "ticker": "VLO",
-      "name": "VALERO ENERGY CORP",
-      "old_weight": 0.73803,
-      "new_weight": 0.71744,
-      "delta_pp": -0.0206
-    },
-    {
-      "ticker": "8316",
-      "name": "SUMITOMO MITSUI FINANCIAL GROUP",
-      "old_weight": 0.60863,
-      "new_weight": 0.58855,
-      "delta_pp": -0.0201
-    },
-    {
-      "ticker": "MRVL",
-      "name": "MARVELL TECHNOLOGY",
-      "old_weight": 0.57281,
-      "new_weight": 0.5926,
-      "delta_pp": 0.0198
-    },
-    {
-      "ticker": "PANW",
-      "name": "PALO ALTO NETWORKS",
-      "old_weight": 1.83421,
-      "new_weight": 1.8535,
-      "delta_pp": 0.0193
-    },
-    {
-      "ticker": "D05",
-      "name": "DBS GROUP HOLDINGS LTD",
-      "old_weight": 0.5759,
-      "new_weight": 0.55659,
-      "delta_pp": -0.0193
-    },
-    {
-      "ticker": "PSX",
-      "name": "PHILLIPS 66",
-      "old_weight": 0.6064,
-      "new_weight": 0.58791,
-      "delta_pp": -0.0185
-    },
-    {
-      "ticker": "8411",
-      "name": "MIZUHO FINANCIAL GROUP",
-      "old_weight": 0.48265,
-      "new_weight": 0.46457,
-      "delta_pp": -0.0181
-    },
-    {
-      "ticker": "LITE",
-      "name": "LUMENTUM HOLDINGS",
-      "old_weight": 0.36446,
-      "new_weight": 0.38247,
-      "delta_pp": 0.018
-    },
-    {
-      "ticker": "BP.",
-      "name": "BP PLC",
-      "old_weight": 0.41902,
-      "new_weight": 0.40111,
-      "delta_pp": -0.0179
-    },
-    {
-      "ticker": "6981",
-      "name": "MURATA MANUFACTURING",
-      "old_weight": 0.33517,
-      "new_weight": 0.31751,
-      "delta_pp": -0.0177
-    },
-    {
-      "ticker": "TRGP",
-      "name": "TARGA RESOURCES",
-      "old_weight": 0.35849,
-      "new_weight": 0.34195,
-      "delta_pp": -0.0165
+      "old_weight": 0.78979,
+      "new_weight": 0.82641,
+      "delta_pp": 0.0366
     },
     {
       "ticker": "STX",
       "name": "SEAGATE TECHNOLOGY HOLDINGS PLC",
-      "old_weight": 0.82965,
-      "new_weight": 0.84529,
-      "delta_pp": 0.0156
+      "old_weight": 0.84529,
+      "new_weight": 0.8794,
+      "delta_pp": 0.0341
     },
     {
-      "ticker": "9983",
-      "name": "FAST RETAILING",
-      "old_weight": 0.33346,
-      "new_weight": 0.318,
-      "delta_pp": -0.0155
+      "ticker": "BMY",
+      "name": "BRISTOL MYERS SQUIBB",
+      "old_weight": 0.3974,
+      "new_weight": 0.36707,
+      "delta_pp": -0.0303
     },
     {
-      "ticker": "EOG",
-      "name": "EOG RESOURCES",
-      "old_weight": 0.33116,
-      "new_weight": 0.3162,
-      "delta_pp": -0.015
+      "ticker": "AAPL",
+      "name": "APPLE",
+      "old_weight": 2.86739,
+      "new_weight": 2.84028,
+      "delta_pp": -0.0271
     },
     {
-      "ticker": "NET",
-      "name": "CLOUDFLARE CLASS A",
-      "old_weight": 0.24044,
-      "new_weight": 0.22686,
-      "delta_pp": -0.0136
+      "ticker": "RY",
+      "name": "ROYAL BANK OF CANADA",
+      "old_weight": 1.63099,
+      "new_weight": 1.60516,
+      "delta_pp": -0.0258
+    },
+    {
+      "ticker": "PANW",
+      "name": "PALO ALTO NETWORKS",
+      "old_weight": 1.8535,
+      "new_weight": 1.8278,
+      "delta_pp": -0.0257
+    },
+    {
+      "ticker": "6098",
+      "name": "RECRUIT HOLDINGS",
+      "old_weight": 0.71799,
+      "new_weight": 0.74211,
+      "delta_pp": 0.0241
+    },
+    {
+      "ticker": "6857",
+      "name": "ADVANTEST",
+      "old_weight": 0.5106,
+      "new_weight": 0.53458,
+      "delta_pp": 0.024
     },
     {
       "ticker": "ROP",
       "name": "ROCHE PS PAR AG",
-      "old_weight": 1.46254,
-      "new_weight": 1.47568,
-      "delta_pp": 0.0131
+      "old_weight": 1.47568,
+      "new_weight": 1.45634,
+      "delta_pp": -0.0193
     },
     {
-      "ticker": "MPC",
-      "name": "MARATHON PETROLEUM",
-      "old_weight": 0.61979,
-      "new_weight": 0.60695,
-      "delta_pp": -0.0128
+      "ticker": "ADI",
+      "name": "ANALOG DEVICES",
+      "old_weight": 0.72027,
+      "new_weight": 0.70102,
+      "delta_pp": -0.0192
     },
     {
-      "ticker": "CVE",
-      "name": "CENOVUS ENERGY",
-      "old_weight": 0.20919,
-      "new_weight": 0.19671,
-      "delta_pp": -0.0125
-    },
-    {
-      "ticker": "8035",
-      "name": "TOKYO ELECTRON",
-      "old_weight": 0.3993,
-      "new_weight": 0.38714,
-      "delta_pp": -0.0122
+      "ticker": "NOVN",
+      "name": "NOVARTIS AG",
+      "old_weight": 1.21448,
+      "new_weight": 1.19612,
+      "delta_pp": -0.0184
     },
     {
       "ticker": "TD",
       "name": "TORONTO DOMINION",
-      "old_weight": 1.19899,
-      "new_weight": 1.18711,
-      "delta_pp": -0.0119
+      "old_weight": 1.18711,
+      "new_weight": 1.16906,
+      "delta_pp": -0.0181
     },
     {
-      "ticker": "MRK",
-      "name": "MERCK & CO",
-      "old_weight": 1.75453,
-      "new_weight": 1.76623,
-      "delta_pp": 0.0117
+      "ticker": "GILD",
+      "name": "GILEAD SCIENCES",
+      "old_weight": 0.48877,
+      "new_weight": 0.47325,
+      "delta_pp": -0.0155
     },
     {
-      "ticker": "JPY",
-      "name": "JPY CASH",
-      "old_weight": 5e-05,
-      "new_weight": 0.01063,
-      "delta_pp": 0.0106
+      "ticker": "DDOG",
+      "name": "DATADOG INC CLASS A",
+      "old_weight": 0.20592,
+      "new_weight": 0.22101,
+      "delta_pp": 0.0151
     },
     {
-      "ticker": "ENI",
-      "name": "ENI",
-      "old_weight": 0.2938,
-      "new_weight": 0.28348,
-      "delta_pp": -0.0103
+      "ticker": "PM",
+      "name": "PHILIP MORRIS INTERNATIONAL",
+      "old_weight": 0.66021,
+      "new_weight": 0.67507,
+      "delta_pp": 0.0149
+    },
+    {
+      "ticker": "8766",
+      "name": "TOKIO MARINE HOLDINGS",
+      "old_weight": 0.31364,
+      "new_weight": 0.29976,
+      "delta_pp": -0.0139
+    },
+    {
+      "ticker": "BAYN",
+      "name": "BAYER AG",
+      "old_weight": 0.26333,
+      "new_weight": 0.27723,
+      "delta_pp": 0.0139
     },
     {
       "ticker": "SNOW",
       "name": "SNOWFLAKE",
-      "old_weight": 0.23462,
-      "new_weight": 0.22452,
-      "delta_pp": -0.0101
+      "old_weight": 0.22452,
+      "new_weight": 0.23758,
+      "delta_pp": 0.0131
+    },
+    {
+      "ticker": "WELL",
+      "name": "WELLTOWER",
+      "old_weight": 0.71279,
+      "new_weight": 0.72592,
+      "delta_pp": 0.0131
+    },
+    {
+      "ticker": "IBE",
+      "name": "IBERDROLA",
+      "old_weight": 0.78144,
+      "new_weight": 0.79395,
+      "delta_pp": 0.0125
+    },
+    {
+      "ticker": "MRK",
+      "name": "MERCK & CO",
+      "old_weight": 1.76623,
+      "new_weight": 1.77867,
+      "delta_pp": 0.0124
+    },
+    {
+      "ticker": "6981",
+      "name": "MURATA MANUFACTURING",
+      "old_weight": 0.31751,
+      "new_weight": 0.32923,
+      "delta_pp": 0.0117
+    },
+    {
+      "ticker": "9983",
+      "name": "FAST RETAILING",
+      "old_weight": 0.318,
+      "new_weight": 0.32902,
+      "delta_pp": 0.011
+    },
+    {
+      "ticker": "COP",
+      "name": "CONOCOPHILLIPS",
+      "old_weight": 0.68774,
+      "new_weight": 0.67673,
+      "delta_pp": -0.011
+    },
+    {
+      "ticker": "CRWD",
+      "name": "CROWDSTRIKE HOLDINGS CLASS A",
+      "old_weight": 1.12324,
+      "new_weight": 1.11275,
+      "delta_pp": -0.0105
+    },
+    {
+      "ticker": "SNDK",
+      "name": "SANDISK",
+      "old_weight": 0.6681,
+      "new_weight": 0.67848,
+      "delta_pp": 0.0104
+    },
+    {
+      "ticker": "V",
+      "name": "VISA CLASS A",
+      "old_weight": 1.52254,
+      "new_weight": 1.53271,
+      "delta_pp": 0.0102
     }
   ],
   "quantity_changes": [],
