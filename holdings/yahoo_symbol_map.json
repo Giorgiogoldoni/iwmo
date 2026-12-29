@@ -4,217 +4,217 @@
     "name": "MICRON TECHNOLOGY INC",
     "isin": "US5951121038",
     "yahoo_symbol": "MU",
-    "weight_pct": 5.29595,
+    "weight_pct": 5.20224,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 140
+    "momentum_rank": 111
   },
   {
     "ticker": "AMD",
     "name": "ADVANCED MICRO DEVICES",
     "isin": "US0079031078",
     "yahoo_symbol": "AMD",
-    "weight_pct": 4.08292,
+    "weight_pct": 4.11128,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 250
+    "momentum_rank": 219
   },
   {
     "ticker": "XOM",
     "name": "EXXONMOBIL HOLDINGS CORP",
     "isin": "US30233Q1085",
     "yahoo_symbol": "XOM",
-    "weight_pct": 3.19075,
+    "weight_pct": 3.21752,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 179
+    "momentum_rank": 151
   },
   {
     "ticker": "JNJ",
     "name": "JOHNSON & JOHNSON",
     "isin": "US4781601046",
     "yahoo_symbol": "JNJ",
-    "weight_pct": 3.08804,
+    "weight_pct": 3.10644,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 74
+    "momentum_rank": 54
   },
   {
     "ticker": "AAPL",
     "name": "APPLE",
     "isin": "US0378331005",
     "yahoo_symbol": "AAPL",
-    "weight_pct": 2.8112,
+    "weight_pct": 2.79746,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 209
+    "momentum_rank": 204
   },
   {
     "ticker": "LLY",
     "name": "ELI LILLY",
     "isin": "US5324571083",
     "yahoo_symbol": "LLY",
-    "weight_pct": 2.72203,
+    "weight_pct": 2.71658,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 224
+    "momentum_rank": 237
   },
   {
     "ticker": "CSCO",
     "name": "CISCO SYSTEMS INC",
     "isin": "US17275R1023",
     "yahoo_symbol": "CSCO",
-    "weight_pct": 2.43285,
+    "weight_pct": 2.41559,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 328
+    "momentum_rank": 327
   },
   {
     "ticker": "ASML",
     "name": "ASML HOLDING",
     "isin": "NL0010273215",
     "yahoo_symbol": "ASML.AS",
-    "weight_pct": 2.23002,
+    "weight_pct": 2.27146,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 327
+    "momentum_rank": 331
   },
   {
     "ticker": "PANW",
     "name": "PALO ALTO NETWORKS",
     "isin": "US6974351057",
     "yahoo_symbol": "PANW",
-    "weight_pct": 2.02771,
+    "weight_pct": 2.02561,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 53
+    "momentum_rank": 61
   },
   {
     "ticker": "MRK",
     "name": "MERCK & CO",
     "isin": "US58933Y1055",
     "yahoo_symbol": "MRK",
-    "weight_pct": 1.69266,
+    "weight_pct": 1.68594,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 150
+    "momentum_rank": 184
   },
   {
     "ticker": "CVX",
     "name": "CHEVRON",
     "isin": "US1667641005",
     "yahoo_symbol": "CVX",
-    "weight_pct": 1.58958,
+    "weight_pct": 1.61699,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 106
+    "momentum_rank": 96
   },
   {
     "ticker": "RY",
     "name": "ROYAL BANK OF CANADA",
     "isin": "CA7800871021",
     "yahoo_symbol": "RY.TO",
-    "weight_pct": 1.56935,
+    "weight_pct": 1.56861,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 135
+    "momentum_rank": 166
   },
   {
     "ticker": "V",
     "name": "VISA CLASS A",
     "isin": "US92826C8394",
     "yahoo_symbol": "V",
-    "weight_pct": 1.52371,
+    "weight_pct": 1.52357,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 46
+    "momentum_rank": 47
   },
   {
     "ticker": "ROP",
     "name": "ROCHE PS PAR AG",
     "isin": "CH1499059983",
     "yahoo_symbol": "ROP.SW",
-    "weight_pct": 1.48406,
+    "weight_pct": 1.48191,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 118
+    "momentum_rank": 107
   },
   {
     "ticker": "KO",
     "name": "COCA-COLA",
     "isin": "US1912161007",
     "yahoo_symbol": "KO",
-    "weight_pct": 1.32573,
+    "weight_pct": 1.33772,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 23
+    "momentum_rank": 22
   },
   {
     "ticker": "CRWD",
     "name": "CROWDSTRIKE HOLDINGS CLASS A",
     "isin": "US22788C1053",
     "yahoo_symbol": "CRWD",
-    "weight_pct": 1.21052,
+    "weight_pct": 1.20962,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 188
+    "momentum_rank": 196
   },
   {
     "ticker": "ABBV",
     "name": "ABBVIE",
     "isin": "US00287Y1091",
     "yahoo_symbol": "ABBV",
-    "weight_pct": 1.19175,
+    "weight_pct": 1.19492,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 108
+    "momentum_rank": 127
   },
   {
     "ticker": "SHEL",
     "name": "SHELL",
     "isin": "GB00BP6MXD84",
     "yahoo_symbol": "SHEL.L",
-    "weight_pct": 1.17916,
+    "weight_pct": 1.1783,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 176
+    "momentum_rank": 157
   },
   {
     "ticker": "NOVN",
     "name": "NOVARTIS AG",
     "isin": "CH0012005267",
     "yahoo_symbol": "NOVN.SW",
-    "weight_pct": 1.16266,
+    "weight_pct": 1.1627,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 184
+    "momentum_rank": 192
   },
   {
     "ticker": "TD",
     "name": "TORONTO DOMINION",
     "isin": "CA8911605092",
     "yahoo_symbol": "TD.TO",
-    "weight_pct": 1.15184,
+    "weight_pct": 1.1513,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 81
+    "momentum_rank": 72
   },
   {
     "ticker": "AMAT",
     "name": "APPLIED MATERIAL",
     "isin": "US0382221051",
     "yahoo_symbol": "AMAT",
-    "weight_pct": 1.09601,
+    "weight_pct": 1.12057,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 330
+    "momentum_rank": 335
   },
   {
     "ticker": "MA",
     "name": "MASTERCARD CLASS A",
     "isin": "US57636Q1040",
     "yahoo_symbol": "MA",
-    "weight_pct": 1.03527,
+    "weight_pct": 1.03068,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
     "momentum_rank": 66
@@ -224,77 +224,77 @@
     "name": "TEXAS INSTRUMENT",
     "isin": "US8825081040",
     "yahoo_symbol": "TXN",
-    "weight_pct": 1.02272,
+    "weight_pct": 1.0286,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 214
+    "momentum_rank": 175
   },
   {
     "ticker": "STX",
     "name": "SEAGATE TECHNOLOGY HOLDINGS PLC",
     "isin": "IE00BKVD2N49",
     "yahoo_symbol": "STX",
-    "weight_pct": 0.95767,
+    "weight_pct": 0.96702,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 278
+    "momentum_rank": 267
   },
   {
     "ticker": "WDC",
     "name": "WESTERN DIGITAL",
     "isin": "US9581021055",
     "yahoo_symbol": "WDC",
-    "weight_pct": 0.89807,
+    "weight_pct": 0.8954,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 302
-  },
-  {
-    "ticker": "8306",
-    "name": "MITSUBISHI UFJ FINANCIAL GROUP",
-    "isin": "JP3902900004",
-    "yahoo_symbol": "8306.T",
-    "weight_pct": 0.82655,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 254
+    "momentum_rank": 290
   },
   {
     "ticker": "TTE",
     "name": "TOTALENERGIES",
     "isin": "FR0000120271",
     "yahoo_symbol": "TTE.PA",
-    "weight_pct": 0.82568,
+    "weight_pct": 0.83209,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 190
+    "momentum_rank": 191
+  },
+  {
+    "ticker": "8306",
+    "name": "MITSUBISHI UFJ FINANCIAL GROUP",
+    "isin": "JP3902900004",
+    "yahoo_symbol": "8306.T",
+    "weight_pct": 0.82663,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 256
   },
   {
     "ticker": "IBE",
     "name": "IBERDROLA",
     "isin": "ES0144580Y14",
     "yahoo_symbol": "IBE.MC",
-    "weight_pct": 0.77336,
+    "weight_pct": 0.77313,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 57
+    "momentum_rank": 51
   },
   {
     "ticker": "VLO",
     "name": "VALERO ENERGY CORP",
     "isin": "US91913Y1001",
     "yahoo_symbol": "VLO",
-    "weight_pct": 0.75762,
+    "weight_pct": 0.75924,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 41
+    "momentum_rank": 35
   },
   {
     "ticker": "ADI",
     "name": "ANALOG DEVICES",
     "isin": "US0326541051",
     "yahoo_symbol": "ADI",
-    "weight_pct": 0.73413,
+    "weight_pct": 0.74096,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
     "momentum_rank": 300
@@ -304,27 +304,27 @@
     "name": "WELLTOWER",
     "isin": "US95040Q1040",
     "yahoo_symbol": "WELL",
-    "weight_pct": 0.72682,
+    "weight_pct": 0.72317,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 167
+    "momentum_rank": 142
   },
   {
     "ticker": "COP",
     "name": "CONOCOPHILLIPS",
     "isin": "US20825C1045",
     "yahoo_symbol": "COP",
-    "weight_pct": 0.70106,
+    "weight_pct": 0.70866,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 105
+    "momentum_rank": 90
   },
   {
     "ticker": "6098",
     "name": "RECRUIT HOLDINGS",
     "isin": "JP3970300004",
     "yahoo_symbol": "6098.T",
-    "weight_pct": 0.69552,
+    "weight_pct": 0.68546,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
     "momentum_rank": 11
@@ -334,17 +334,17 @@
     "name": "BHP GROUP LTD",
     "isin": "AU000000BHP4",
     "yahoo_symbol": "BHP.AX",
-    "weight_pct": 0.67106,
+    "weight_pct": 0.67025,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 316
+    "momentum_rank": 304
   },
   {
     "ticker": "SNDK",
-    "name": "SANDISK CORP",
+    "name": "SANDISK",
     "isin": "US80004C2008",
     "yahoo_symbol": "SNDK",
-    "weight_pct": 0.65572,
+    "weight_pct": 0.65794,
     "history_status": "partial_history",
     "momentum_method_used": null,
     "momentum_rank": null
@@ -354,197 +354,197 @@
     "name": "PHILIP MORRIS INTERNATIONAL",
     "isin": "US7181721090",
     "yahoo_symbol": "PM",
-    "weight_pct": 0.65147,
+    "weight_pct": 0.65659,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 260
+    "momentum_rank": 261
   },
   {
     "ticker": "AMGN",
     "name": "AMGEN",
     "isin": "US0311621009",
     "yahoo_symbol": "AMGN",
-    "weight_pct": 0.64139,
+    "weight_pct": 0.63964,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 69
-  },
-  {
-    "ticker": "DELL",
-    "name": "DELL TECHNOLOGIES INC CLASS C",
-    "isin": "US24703L2025",
-    "yahoo_symbol": "DELL",
-    "weight_pct": 0.62831,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 153
+    "momentum_rank": 70
   },
   {
     "ticker": "MRVL",
     "name": "MARVELL TECHNOLOGY",
     "isin": "US5738741041",
     "yahoo_symbol": "MRVL",
-    "weight_pct": 0.61411,
+    "weight_pct": 0.61948,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 317
+    "momentum_rank": 305
   },
   {
     "ticker": "MPC",
     "name": "MARATHON PETROLEUM",
     "isin": "US56585A1025",
     "yahoo_symbol": "MPC",
-    "weight_pct": 0.61387,
+    "weight_pct": 0.61299,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 39
+    "momentum_rank": 27
+  },
+  {
+    "ticker": "DELL",
+    "name": "DELL TECHNOLOGIES INC CLASS C",
+    "isin": "US24703L2025",
+    "yahoo_symbol": "DELL",
+    "weight_pct": 0.60817,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 162
   },
   {
     "ticker": "PSX",
     "name": "PHILLIPS 66",
     "isin": "US7185461040",
     "yahoo_symbol": "PSX",
-    "weight_pct": 0.60383,
+    "weight_pct": 0.60696,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 37
+    "momentum_rank": 32
   },
   {
     "ticker": "BNS",
     "name": "BANK OF NOVA SCOTIA",
     "isin": "CA0641491075",
     "yahoo_symbol": "BNS.TO",
-    "weight_pct": 0.58497,
+    "weight_pct": 0.5847,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 128
+    "momentum_rank": 132
   },
   {
     "ticker": "8316",
     "name": "SUMITOMO MITSUI FINANCIAL GROUP",
     "isin": "JP3890350006",
     "yahoo_symbol": "8316.T",
-    "weight_pct": 0.57273,
-    "history_status": "not_returned_by_yahoo",
-    "momentum_method_used": null,
-    "momentum_rank": null
+    "weight_pct": 0.57207,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 235
   },
   {
     "ticker": "TMO",
     "name": "THERMO FISHER SCIENTIFIC",
     "isin": "US8835561023",
     "yahoo_symbol": "TMO",
-    "weight_pct": 0.56421,
+    "weight_pct": 0.56378,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 152
+    "momentum_rank": 188
   },
   {
     "ticker": "CM",
     "name": "CANADIAN IMPERIAL BANK OF COMMERCE",
     "isin": "CA1360691010",
     "yahoo_symbol": "CM.TO",
-    "weight_pct": 0.54894,
+    "weight_pct": 0.54868,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 259
+    "momentum_rank": 243
   },
   {
     "ticker": "ALV",
     "name": "ALLIANZ",
     "isin": "DE0008404005",
     "yahoo_symbol": "ALV.DE",
-    "weight_pct": 0.54466,
+    "weight_pct": 0.5447,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 121
-  },
-  {
-    "ticker": "285A",
-    "name": "KIOXIA HOLDINGS",
-    "isin": "JP3236330001",
-    "yahoo_symbol": "285A.T",
-    "weight_pct": 0.52557,
-    "history_status": "partial_history",
-    "momentum_method_used": null,
-    "momentum_rank": null
+    "momentum_rank": 92
   },
   {
     "ticker": "D05",
     "name": "DBS GROUP HOLDINGS LTD",
     "isin": "SG1L01001701",
     "yahoo_symbol": "D05.SI",
-    "weight_pct": 0.52539,
+    "weight_pct": 0.5263,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 219
-  },
-  {
-    "ticker": "6857",
-    "name": "ADVANTEST",
-    "isin": "JP3122400009",
-    "yahoo_symbol": "6857.T",
-    "weight_pct": 0.52128,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 321
+    "momentum_rank": 228
   },
   {
     "ticker": "FTNT",
     "name": "FORTINET INC",
     "isin": "US34959E1091",
     "yahoo_symbol": "FTNT",
-    "weight_pct": 0.52009,
+    "weight_pct": 0.5221,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 205
+    "momentum_rank": 210
   },
   {
     "ticker": "UNP",
     "name": "UNION PACIFIC",
     "isin": "US9078181081",
     "yahoo_symbol": "UNP",
-    "weight_pct": 0.51602,
+    "weight_pct": 0.52137,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 130
+    "momentum_rank": 143
+  },
+  {
+    "ticker": "285A",
+    "name": "KIOXIA HOLDINGS",
+    "isin": "JP3236330001",
+    "yahoo_symbol": "285A.T",
+    "weight_pct": 0.50293,
+    "history_status": "partial_history",
+    "momentum_method_used": null,
+    "momentum_rank": null
+  },
+  {
+    "ticker": "6857",
+    "name": "ADVANTEST",
+    "isin": "JP3122400009",
+    "yahoo_symbol": "6857.T",
+    "weight_pct": 0.50291,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 316
   },
   {
     "ticker": "SU",
     "name": "SUNCOR ENERGY",
     "isin": "CA8672241079",
     "yahoo_symbol": "SU.TO",
-    "weight_pct": 0.48539,
+    "weight_pct": 0.48516,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 192
+    "momentum_rank": 169
   },
   {
     "ticker": "CNQ",
     "name": "CANADIAN NATURAL RESOURCES LTD",
     "isin": "CA1363851017",
     "yahoo_symbol": "CNQ.TO",
-    "weight_pct": 0.48266,
+    "weight_pct": 0.48243,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 227
+    "momentum_rank": 218
   },
   {
     "ticker": "O39",
     "name": "OVERSEA-CHINESE BANKING",
     "isin": "SG1S04926220",
     "yahoo_symbol": "O39.SI",
-    "weight_pct": 0.48196,
+    "weight_pct": 0.48119,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 32
+    "momentum_rank": 33
   },
   {
     "ticker": "GILD",
     "name": "GILEAD SCIENCES INC",
     "isin": "US3755581036",
     "yahoo_symbol": "GILD",
-    "weight_pct": 0.46126,
+    "weight_pct": 0.46797,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
     "momentum_rank": 63
@@ -554,147 +554,137 @@
     "name": "MIZUHO FINANCIAL GROUP",
     "isin": "JP3885780001",
     "yahoo_symbol": "8411.T",
-    "weight_pct": 0.45693,
+    "weight_pct": 0.45594,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 243
+    "momentum_rank": 215
   },
   {
     "ticker": "BBVA",
     "name": "BANCO BILBAO VIZCAYA ARGENTARIA",
     "isin": "ES0113211835",
     "yahoo_symbol": "BBVA.MC",
-    "weight_pct": 0.4518,
+    "weight_pct": 0.45091,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 265
+    "momentum_rank": 259
   },
   {
     "ticker": "BNY",
     "name": "BANK OF NEW YORK MELLON CORP",
     "isin": "US0640581007",
     "yahoo_symbol": "BNY",
-    "weight_pct": 0.43967,
+    "weight_pct": 0.43999,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 147
+    "momentum_rank": 133
   },
   {
     "ticker": "LITE",
     "name": "LUMENTUM HOLDINGS",
     "isin": "US55024U1097",
     "yahoo_symbol": "LITE",
-    "weight_pct": 0.40414,
+    "weight_pct": 0.40517,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 323
+    "momentum_rank": 313
   },
   {
     "ticker": "CSX",
     "name": "CSX",
     "isin": "US1264081035",
     "yahoo_symbol": "CSX",
-    "weight_pct": 0.39836,
+    "weight_pct": 0.40111,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 51
+    "momentum_rank": 48
   },
   {
     "ticker": "BMO",
     "name": "BANK OF MONTREAL",
     "isin": "CA0636711016",
     "yahoo_symbol": "BMO.TO",
-    "weight_pct": 0.39789,
+    "weight_pct": 0.3977,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 191
+    "momentum_rank": 200
   },
   {
     "ticker": "BP.",
     "name": "BP PLC",
     "isin": "GB0007980591",
     "yahoo_symbol": "BP.L",
-    "weight_pct": 0.39574,
+    "weight_pct": 0.39545,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 276
-  },
-  {
-    "ticker": "8035",
-    "name": "TOKYO ELECTRON",
-    "isin": "JP3571400005",
-    "yahoo_symbol": "8035.T",
-    "weight_pct": 0.39297,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 337
+    "momentum_rank": 271
   },
   {
     "ticker": "HPE",
     "name": "HEWLETT PACKARD ENTERPRISE",
     "isin": "US42824C1099",
     "yahoo_symbol": "HPE",
-    "weight_pct": 0.39086,
+    "weight_pct": 0.38343,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 137
+    "momentum_rank": 150
   },
   {
-    "ticker": "4502",
-    "name": "TAKEDA PHARMACEUTICAL",
-    "isin": "JP3463000004",
-    "yahoo_symbol": "4502.T",
-    "weight_pct": 0.36372,
+    "ticker": "8035",
+    "name": "TOKYO ELECTRON",
+    "isin": "JP3571400005",
+    "yahoo_symbol": "8035.T",
+    "weight_pct": 0.38331,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 3
+    "momentum_rank": 337
   },
   {
     "ticker": "BMY",
     "name": "BRISTOL MYERS SQUIBB",
     "isin": "US1101221083",
     "yahoo_symbol": "BMY",
-    "weight_pct": 0.36022,
+    "weight_pct": 0.363,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 236
+    "momentum_rank": 255
+  },
+  {
+    "ticker": "4502",
+    "name": "TAKEDA PHARMACEUTICAL",
+    "isin": "JP3463000004",
+    "yahoo_symbol": "4502.T",
+    "weight_pct": 0.36233,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 4
   },
   {
     "ticker": "TRGP",
     "name": "TARGA RESOURCES",
     "isin": "US87612G1013",
     "yahoo_symbol": "TRGP",
-    "weight_pct": 0.35748,
+    "weight_pct": 0.35668,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 112
+    "momentum_rank": 128
   },
   {
     "ticker": "MAR",
     "name": "MARRIOTT INTERNATIONAL CLASS A",
     "isin": "US5719032022",
     "yahoo_symbol": "MAR",
-    "weight_pct": 0.34525,
+    "weight_pct": 0.34776,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 155
-  },
-  {
-    "ticker": "MRNA",
-    "name": "MODERNA",
-    "isin": "US60770K1079",
-    "yahoo_symbol": "MRNA",
-    "weight_pct": 0.33141,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 1
+    "momentum_rank": 149
   },
   {
     "ticker": "TRV",
     "name": "TRAVELERS COMPANIES",
     "isin": "US89417E1091",
     "yahoo_symbol": "TRV",
-    "weight_pct": 0.32954,
+    "weight_pct": 0.33033,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
     "momentum_rank": 20
@@ -704,257 +694,267 @@
     "name": "EOG RESOURCES",
     "isin": "US26875P1012",
     "yahoo_symbol": "EOG",
-    "weight_pct": 0.32045,
+    "weight_pct": 0.32211,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 187
-  },
-  {
-    "ticker": "6981",
-    "name": "MURATA MANUFACTURING",
-    "isin": "JP3914400001",
-    "yahoo_symbol": "6981.T",
-    "weight_pct": 0.31769,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 313
+    "momentum_rank": 180
   },
   {
     "ticker": "INVE B",
     "name": "INVESTOR CLASS B",
     "isin": "SE0015811963",
     "yahoo_symbol": "INVE-B.ST",
-    "weight_pct": 0.316,
+    "weight_pct": 0.31452,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 113
-  },
-  {
-    "ticker": "9983",
-    "name": "FAST RETAILING",
-    "isin": "JP3802300008",
-    "yahoo_symbol": "9983.T",
-    "weight_pct": 0.30709,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 156
+    "momentum_rank": 110
   },
   {
     "ticker": "TGT",
     "name": "TARGET CORP",
     "isin": "US87612E1064",
     "yahoo_symbol": "TGT",
-    "weight_pct": 0.30375,
+    "weight_pct": 0.31207,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
     "momentum_rank": 7
+  },
+  {
+    "ticker": "MRNA",
+    "name": "MODERNA",
+    "isin": "US60770K1079",
+    "yahoo_symbol": "MRNA",
+    "weight_pct": 0.31042,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 1
+  },
+  {
+    "ticker": "6981",
+    "name": "MURATA MANUFACTURING",
+    "isin": "JP3914400001",
+    "yahoo_symbol": "6981.T",
+    "weight_pct": 0.30794,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 314
+  },
+  {
+    "ticker": "9983",
+    "name": "FAST RETAILING",
+    "isin": "JP3802300008",
+    "yahoo_symbol": "9983.T",
+    "weight_pct": 0.30368,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 159
   },
   {
     "ticker": "NA",
     "name": "NATIONAL BANK OF CANADA",
     "isin": "CA6330671034",
     "yahoo_symbol": "NA.TO",
-    "weight_pct": 0.30221,
+    "weight_pct": 0.30207,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 235
+    "momentum_rank": 247
   },
   {
     "ticker": "8766",
     "name": "TOKIO MARINE HOLDINGS",
     "isin": "JP3910660004",
     "yahoo_symbol": "8766.T",
-    "weight_pct": 0.29787,
+    "weight_pct": 0.30036,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 125
+    "momentum_rank": 129
   },
   {
     "ticker": "JCI",
     "name": "JOHNSON CONTROLS INTERNATIONAL PLC",
     "isin": "IE00BY7QL619",
     "yahoo_symbol": "JCI",
-    "weight_pct": 0.29698,
+    "weight_pct": 0.29647,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 284
+    "momentum_rank": 289
   },
   {
     "ticker": "ENI",
     "name": "ENI",
     "isin": "IT0003132476",
     "yahoo_symbol": "ENI.MI",
-    "weight_pct": 0.28308,
+    "weight_pct": 0.28278,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 132
-  },
-  {
-    "ticker": "NET",
-    "name": "CLOUDFLARE INC CLASS A",
-    "isin": "US18915M1071",
-    "yahoo_symbol": "NET",
-    "weight_pct": 0.27952,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 245
+    "momentum_rank": 121
   },
   {
     "ticker": "ROST",
     "name": "ROSS STORES",
     "isin": "US7782961038",
     "yahoo_symbol": "ROST",
-    "weight_pct": 0.27816,
+    "weight_pct": 0.28269,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 252
+    "momentum_rank": 266
   },
   {
     "ticker": "NUE",
     "name": "NUCOR",
     "isin": "US6703461052",
     "yahoo_symbol": "NUE",
-    "weight_pct": 0.27715,
+    "weight_pct": 0.28025,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 170
+    "momentum_rank": 154
+  },
+  {
+    "ticker": "NET",
+    "name": "CLOUDFLARE INC CLASS A",
+    "isin": "US18915M1071",
+    "yahoo_symbol": "NET",
+    "weight_pct": 0.27752,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 244
   },
   {
     "ticker": "DE",
     "name": "DEERE",
     "isin": "US2441991054",
     "yahoo_symbol": "DE",
-    "weight_pct": 0.27451,
+    "weight_pct": 0.27385,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 174
+    "momentum_rank": 178
   },
   {
     "ticker": "6752",
     "name": "PANASONIC HOLDINGS",
     "isin": "JP3866800000",
     "yahoo_symbol": "6752.T",
-    "weight_pct": 0.27399,
+    "weight_pct": 0.27149,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 257
+    "momentum_rank": 258
   },
   {
     "ticker": "BAYN",
     "name": "BAYER AG",
     "isin": "DE000BAY0017",
     "yahoo_symbol": "BAYN.DE",
-    "weight_pct": 0.26399,
+    "weight_pct": 0.26272,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 48
-  },
-  {
-    "ticker": "ADP",
-    "name": "AUTOMATIC DATA PROCESSING",
-    "isin": "US0530151036",
-    "yahoo_symbol": "ADP",
-    "weight_pct": 0.25787,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 40
+    "momentum_rank": 37
   },
   {
     "ticker": "FDX",
     "name": "FEDEX CORP",
     "isin": "US31428X1063",
     "yahoo_symbol": "FDX",
-    "weight_pct": 0.25738,
+    "weight_pct": 0.26124,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 248
+    "momentum_rank": 250
+  },
+  {
+    "ticker": "ADP",
+    "name": "AUTOMATIC DATA PROCESSING",
+    "isin": "US0530151036",
+    "yahoo_symbol": "ADP",
+    "weight_pct": 0.25938,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 44
   },
   {
     "ticker": "GM",
     "name": "GENERAL MOTORS",
     "isin": "US37045V1008",
     "yahoo_symbol": "GM",
-    "weight_pct": 0.2518,
+    "weight_pct": 0.24966,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 297
+    "momentum_rank": 306
   },
   {
     "ticker": "SNOW",
     "name": "SNOWFLAKE",
     "isin": "US8334451098",
     "yahoo_symbol": "SNOW",
-    "weight_pct": 0.24286,
+    "weight_pct": 0.24616,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 312
+    "momentum_rank": 325
   },
   {
     "ticker": "VRTX",
     "name": "VERTEX PHARMACEUTICALS",
     "isin": "US92532F1003",
     "yahoo_symbol": "VRTX",
-    "weight_pct": 0.24131,
+    "weight_pct": 0.24013,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 162
+    "momentum_rank": 233
   },
   {
     "ticker": "6861",
     "name": "KEYENCE",
     "isin": "JP3236200006",
     "yahoo_symbol": "6861.T",
-    "weight_pct": 0.24109,
+    "weight_pct": 0.23902,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 290
-  },
-  {
-    "ticker": "INGA",
-    "name": "ING GROEP",
-    "isin": "NL0011821202",
-    "yahoo_symbol": "INGA.AS",
-    "weight_pct": 0.23556,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 269
-  },
-  {
-    "ticker": "DDOG",
-    "name": "DATADOG INC CLASS A",
-    "isin": "US23804L1035",
-    "yahoo_symbol": "DDOG",
-    "weight_pct": 0.23544,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 344
+    "momentum_rank": 278
   },
   {
     "ticker": "REP",
     "name": "REPSOL",
     "isin": "ES0173516115",
     "yahoo_symbol": "REP.MC",
-    "weight_pct": 0.23481,
+    "weight_pct": 0.23787,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 45
+    "momentum_rank": 40
+  },
+  {
+    "ticker": "INGA",
+    "name": "ING GROEP",
+    "isin": "NL0011821202",
+    "yahoo_symbol": "INGA.AS",
+    "weight_pct": 0.23599,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 269
   },
   {
     "ticker": "DB1",
     "name": "DEUTSCHE BOERSE AG",
     "isin": "DE0005810055",
     "yahoo_symbol": "DB1.DE",
-    "weight_pct": 0.23462,
+    "weight_pct": 0.23465,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 16
+    "momentum_rank": 14
+  },
+  {
+    "ticker": "DDOG",
+    "name": "DATADOG INC CLASS A",
+    "isin": "US23804L1035",
+    "yahoo_symbol": "DDOG",
+    "weight_pct": 0.23284,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 345
   },
   {
     "ticker": "2914",
     "name": "JAPAN TOBACCO",
     "isin": "JP3726800000",
     "yahoo_symbol": "2914.T",
-    "weight_pct": 0.2268,
+    "weight_pct": 0.22911,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
     "momentum_rank": 342
@@ -964,147 +964,147 @@
     "name": "MANULIFE FINANCIAL",
     "isin": "CA56501R1064",
     "yahoo_symbol": "MFC.TO",
-    "weight_pct": 0.22531,
+    "weight_pct": 0.2252,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 201
+    "momentum_rank": 205
   },
   {
     "ticker": "CNR",
     "name": "CANADIAN NATIONAL RAILWAY",
     "isin": "CA1363751027",
     "yahoo_symbol": "CNR.TO",
-    "weight_pct": 0.22516,
+    "weight_pct": 0.22506,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 58
-  },
-  {
-    "ticker": "LMT",
-    "name": "LOCKHEED MARTIN",
-    "isin": "US5398301094",
-    "yahoo_symbol": "LMT",
-    "weight_pct": 0.22386,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 208
+    "momentum_rank": 73
   },
   {
     "ticker": "CB",
     "name": "CHUBB",
     "isin": "CH0044328745",
     "yahoo_symbol": "CB",
-    "weight_pct": 0.2238,
+    "weight_pct": 0.22444,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 75
+    "momentum_rank": 69
   },
   {
-    "ticker": "TEVA",
-    "name": "TEVA PHARMACEUTICAL INDUSTRIES",
-    "isin": "IL0006290147",
-    "yahoo_symbol": "TEVA",
-    "weight_pct": 0.22245,
+    "ticker": "LMT",
+    "name": "LOCKHEED MARTIN",
+    "isin": "US5398301094",
+    "yahoo_symbol": "LMT",
+    "weight_pct": 0.22358,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 168
+    "momentum_rank": 193
   },
   {
     "ticker": "KEYS",
     "name": "KEYSIGHT TECHNOLOGIES",
     "isin": "US49338L1035",
     "yahoo_symbol": "KEYS",
-    "weight_pct": 0.22212,
+    "weight_pct": 0.22204,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 277
+    "momentum_rank": 298
   },
   {
     "ticker": "POW",
     "name": "POWER CORPORATION OF CANADA",
     "isin": "CA7392391016",
     "yahoo_symbol": "POW.TO",
-    "weight_pct": 0.2217,
+    "weight_pct": 0.2216,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 97
+    "momentum_rank": 103
   },
   {
     "ticker": "TRP",
     "name": "TC ENERGY",
     "isin": "CA87807B1076",
     "yahoo_symbol": "TRP.TO",
-    "weight_pct": 0.21877,
+    "weight_pct": 0.21867,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
     "momentum_rank": 285
+  },
+  {
+    "ticker": "TEVA",
+    "name": "TEVA PHARMACEUTICAL INDUSTRIES",
+    "isin": "IL0006290147",
+    "yahoo_symbol": "TEVA",
+    "weight_pct": 0.21856,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 190
   },
   {
     "ticker": "HUM",
     "name": "HUMANA",
     "isin": "US4448591028",
     "yahoo_symbol": "HUM",
-    "weight_pct": 0.21575,
+    "weight_pct": 0.21827,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 101
-  },
-  {
-    "ticker": "RVMD",
-    "name": "REVOLUTION MEDICINES",
-    "isin": "US76155X1000",
-    "yahoo_symbol": "RVMD",
-    "weight_pct": 0.21342,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 85
+    "momentum_rank": 114
   },
   {
     "ticker": "ALL",
     "name": "ALLSTATE",
     "isin": "US0200021014",
     "yahoo_symbol": "ALL",
-    "weight_pct": 0.21197,
+    "weight_pct": 0.21169,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
     "momentum_rank": 86
-  },
-  {
-    "ticker": "MNST",
-    "name": "MONSTER BEVERAGE",
-    "isin": "US61174X1090",
-    "yahoo_symbol": "MNST",
-    "weight_pct": 0.21028,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 299
   },
   {
     "ticker": "CP",
     "name": "CANADIAN PACIFIC KANSAS CITY",
     "isin": "CA13646K1084",
     "yahoo_symbol": "CP.TO",
-    "weight_pct": 0.20971,
+    "weight_pct": 0.20961,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 136
+    "momentum_rank": 153
+  },
+  {
+    "ticker": "MNST",
+    "name": "MONSTER BEVERAGE",
+    "isin": "US61174X1090",
+    "yahoo_symbol": "MNST",
+    "weight_pct": 0.20961,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 317
+  },
+  {
+    "ticker": "RVMD",
+    "name": "REVOLUTION MEDICINES",
+    "isin": "US76155X1000",
+    "yahoo_symbol": "RVMD",
+    "weight_pct": 0.20924,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 108
   },
   {
     "ticker": "SDZ",
     "name": "SANDOZ GROUP AG",
     "isin": "CH1243598427",
     "yahoo_symbol": "SDZ.SW",
-    "weight_pct": 0.20555,
+    "weight_pct": 0.20309,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 52
+    "momentum_rank": 83
   },
   {
     "ticker": "REGN",
     "name": "REGENERON PHARMACEUTICALS INC",
     "isin": "US75886F1075",
     "yahoo_symbol": "REGN",
-    "weight_pct": 0.20381,
+    "weight_pct": 0.2021,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
     "momentum_rank": 94
@@ -1114,67 +1114,57 @@
     "name": "ORIX",
     "isin": "JP3200450009",
     "yahoo_symbol": "8591.T",
-    "weight_pct": 0.19864,
+    "weight_pct": 0.19818,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 256
-  },
-  {
-    "ticker": "GWW",
-    "name": "WW GRAINGER INC",
-    "isin": "US3848021040",
-    "yahoo_symbol": "GWW",
-    "weight_pct": 0.19698,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 68
+    "momentum_rank": 251
   },
   {
     "ticker": "RPRX",
     "name": "ROYALTY PHARMA PLC CLASS A",
     "isin": "GB00BMVP7Y09",
     "yahoo_symbol": "RPRX",
-    "weight_pct": 0.19632,
+    "weight_pct": 0.19729,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 6
+    "momentum_rank": 5
   },
   {
     "ticker": "ZURN",
     "name": "ZURICH INSURANCE GROUP AG",
     "isin": "CH0011075394",
     "yahoo_symbol": "ZURN.SW",
-    "weight_pct": 0.19628,
+    "weight_pct": 0.19649,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 207
+    "momentum_rank": 181
+  },
+  {
+    "ticker": "GWW",
+    "name": "WW GRAINGER INC",
+    "isin": "US3848021040",
+    "yahoo_symbol": "GWW",
+    "weight_pct": 0.19574,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 55
   },
   {
     "ticker": "CVE",
     "name": "CENOVUS ENERGY",
     "isin": "CA15135U1093",
     "yahoo_symbol": "CVE.TO",
-    "weight_pct": 0.19392,
+    "weight_pct": 0.19383,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 223
+    "momentum_rank": 197
   },
   {
     "ticker": "ABI",
     "name": "ANHEUSER-BUSCH INBEV SA",
     "isin": "BE0974293251",
     "yahoo_symbol": "ABI.BR",
-    "weight_pct": 0.19385,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 218
-  },
-  {
-    "ticker": "NTAP",
-    "name": "NETAPP INC",
-    "isin": "US64110D1046",
-    "yahoo_symbol": "NTAP",
-    "weight_pct": 0.19322,
+    "weight_pct": 0.19308,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
     "momentum_rank": 198
@@ -1184,117 +1174,127 @@
     "name": "OKTA CLASS A",
     "isin": "US6792951054",
     "yahoo_symbol": "OKTA",
-    "weight_pct": 0.19099,
+    "weight_pct": 0.19153,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 8
+    "momentum_rank": 15
+  },
+  {
+    "ticker": "NTAP",
+    "name": "NETAPP INC",
+    "isin": "US64110D1046",
+    "yahoo_symbol": "NTAP",
+    "weight_pct": 0.18823,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 242
   },
   {
     "ticker": "BIIB",
     "name": "BIOGEN",
     "isin": "US09062X1037",
     "yahoo_symbol": "BIIB",
-    "weight_pct": 0.18686,
+    "weight_pct": 0.18648,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 73
+    "momentum_rank": 81
   },
   {
     "ticker": "OR",
     "name": "LOREAL SA",
     "isin": "FR0000120321",
     "yahoo_symbol": "OR.PA",
-    "weight_pct": 0.18659,
+    "weight_pct": 0.18638,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 196
+    "momentum_rank": 194
   },
   {
     "ticker": "STT",
     "name": "STATE STREET CORP",
     "isin": "US8574771031",
     "yahoo_symbol": "STT",
-    "weight_pct": 0.18597,
+    "weight_pct": 0.18601,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 169
+    "momentum_rank": 155
   },
   {
     "ticker": "DHL",
     "name": "DHL AG",
     "isin": "DE0005552004",
     "yahoo_symbol": "DHL.DE",
-    "weight_pct": 0.18334,
+    "weight_pct": 0.18386,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 240
+    "momentum_rank": 234
   },
   {
     "ticker": "8053",
     "name": "SUMITOMO",
     "isin": "JP3404600003",
     "yahoo_symbol": "8053.T",
-    "weight_pct": 0.18183,
+    "weight_pct": 0.1823,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 301
+    "momentum_rank": 295
   },
   {
     "ticker": "8630",
     "name": "SOMPO HOLDINGS",
     "isin": "JP3165000005",
     "yahoo_symbol": "8630.T",
-    "weight_pct": 0.17734,
+    "weight_pct": 0.17971,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 55
+    "momentum_rank": 45
   },
   {
     "ticker": "WAB",
     "name": "WESTINGHOUSE AIR BRAKE TECHNOLOGIE",
     "isin": "US9297401088",
     "yahoo_symbol": "WAB",
-    "weight_pct": 0.16864,
+    "weight_pct": 0.1683,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 134
+    "momentum_rank": 131
   },
   {
     "ticker": "DVN",
     "name": "DEVON ENERGY",
     "isin": "US25179M1036",
     "yahoo_symbol": "DVN",
-    "weight_pct": 0.16339,
+    "weight_pct": 0.16282,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 309
-  },
-  {
-    "ticker": "SPG",
-    "name": "SIMON PROPERTY GROUP REIT INC",
-    "isin": "US8288061091",
-    "yahoo_symbol": "SPG",
-    "weight_pct": 0.16,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 158
+    "momentum_rank": 319
   },
   {
     "ticker": "7182",
     "name": "JAPAN POST BANK LTD",
     "isin": "JP3946750001",
     "yahoo_symbol": "7182.T",
-    "weight_pct": 0.15993,
+    "weight_pct": 0.16052,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 103
+    "momentum_rank": 101
+  },
+  {
+    "ticker": "SPG",
+    "name": "SIMON PROPERTY GROUP REIT INC",
+    "isin": "US8288061091",
+    "yahoo_symbol": "SPG",
+    "weight_pct": 0.16044,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 163
   },
   {
     "ticker": "GALD",
     "name": "GALDERMA GROUP N AG",
     "isin": "CH1335392721",
     "yahoo_symbol": "GALD.SW",
-    "weight_pct": 0.15853,
+    "weight_pct": 0.15748,
     "history_status": "partial_history",
     "momentum_method_used": null,
     "momentum_rank": null
@@ -1304,250 +1304,250 @@
     "name": "NATERA",
     "isin": "US6323071042",
     "yahoo_symbol": "NTRA",
-    "weight_pct": 0.1528,
+    "weight_pct": 0.15002,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 226
+    "momentum_rank": 238
   },
   {
     "ticker": "8750",
     "name": "DAIICHI LIFE GROUP",
     "isin": "JP3476480003",
     "yahoo_symbol": "8750.T",
-    "weight_pct": 0.14714,
+    "weight_pct": 0.14788,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 131
-  },
-  {
-    "ticker": "SLF",
-    "name": "SUN LIFE FINANCIAL INC",
-    "isin": "CA8667961053",
-    "yahoo_symbol": "SLF.TO",
-    "weight_pct": 0.14509,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 251
+    "momentum_rank": 137
   },
   {
     "ticker": "OXY",
     "name": "OCCIDENTAL PETROLEUM",
     "isin": "US6745991058",
     "yahoo_symbol": "OXY",
-    "weight_pct": 0.14406,
+    "weight_pct": 0.14558,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 275
+    "momentum_rank": 277
+  },
+  {
+    "ticker": "SLF",
+    "name": "SUN LIFE FINANCIAL INC",
+    "isin": "CA8667961053",
+    "yahoo_symbol": "SLF.TO",
+    "weight_pct": 0.14502,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 257
   },
   {
     "ticker": "8001",
     "name": "ITOCHU",
     "isin": "JP3143600009",
     "yahoo_symbol": "8001.T",
-    "weight_pct": 0.14174,
+    "weight_pct": 0.14252,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 217
+    "momentum_rank": 225
   },
   {
     "ticker": "ILMN",
     "name": "ILLUMINA",
     "isin": "US4523271090",
     "yahoo_symbol": "ILMN",
-    "weight_pct": 0.1413,
+    "weight_pct": 0.14225,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 165
+    "momentum_rank": 177
   },
   {
     "ticker": "CTAS",
     "name": "CINTAS",
     "isin": "US1729081059",
     "yahoo_symbol": "CTAS",
-    "weight_pct": 0.13914,
+    "weight_pct": 0.13995,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 104
+    "momentum_rank": 99
   },
   {
     "ticker": "HLT",
     "name": "HILTON WORLDWIDE HOLDINGS",
     "isin": "US43300A2033",
     "yahoo_symbol": "HLT",
-    "weight_pct": 0.13755,
+    "weight_pct": 0.13805,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 143
+    "momentum_rank": 146
   },
   {
     "ticker": "CABK",
     "name": "CAIXABANK SA",
     "isin": "ES0140609019",
     "yahoo_symbol": "CABK.MC",
-    "weight_pct": 0.13735,
+    "weight_pct": 0.13752,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 303
+    "momentum_rank": 307
   },
   {
     "ticker": "EQNR",
     "name": "EQUINOR",
     "isin": "NO0010096985",
     "yahoo_symbol": "EQNR.OL",
-    "weight_pct": 0.13459,
+    "weight_pct": 0.13567,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 116
-  },
-  {
-    "ticker": "6971",
-    "name": "KYOCERA",
-    "isin": "JP3249600002",
-    "yahoo_symbol": "6971.T",
-    "weight_pct": 0.13291,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 267
+    "momentum_rank": 122
   },
   {
     "ticker": "BDX",
     "name": "BECTON DICKINSON",
     "isin": "US0758871091",
     "yahoo_symbol": "BDX",
-    "weight_pct": 0.13181,
+    "weight_pct": 0.13229,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 14
-  },
-  {
-    "ticker": "STMPA",
-    "name": "STMICROELECTRONICS",
-    "isin": "NL0000226223",
-    "yahoo_symbol": "STMMI.MI",
-    "weight_pct": 0.13113,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 296
+    "momentum_rank": 17
   },
   {
     "ticker": "WDS",
     "name": "WOODSIDE ENERGY GROUP LTD",
     "isin": "AU0000224040",
     "yahoo_symbol": "WDS.AX",
-    "weight_pct": 0.13075,
+    "weight_pct": 0.13059,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 294
-  },
-  {
-    "ticker": "CSL",
-    "name": "CSL",
-    "isin": "AU000000CSL8",
-    "yahoo_symbol": "CSL.AX",
-    "weight_pct": 0.13043,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 13
+    "momentum_rank": 282
   },
   {
     "ticker": "CAH",
     "name": "CARDINAL HEALTH",
     "isin": "US14149Y1082",
     "yahoo_symbol": "CAH",
-    "weight_pct": 0.12981,
+    "weight_pct": 0.13033,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 49
+    "momentum_rank": 46
   },
   {
-    "ticker": "8309",
-    "name": "SUMITOMO MITSUI TRUST GROUP",
-    "isin": "JP3892100003",
-    "yahoo_symbol": "8309.T",
-    "weight_pct": 0.12849,
+    "ticker": "CSL",
+    "name": "CSL",
+    "isin": "AU000000CSL8",
+    "yahoo_symbol": "CSL.AX",
+    "weight_pct": 0.13027,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 87
+    "momentum_rank": 13
+  },
+  {
+    "ticker": "6971",
+    "name": "KYOCERA",
+    "isin": "JP3249600002",
+    "yahoo_symbol": "6971.T",
+    "weight_pct": 0.13023,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 268
+  },
+  {
+    "ticker": "STMPA",
+    "name": "STMICROELECTRONICS",
+    "isin": "NL0000226223",
+    "yahoo_symbol": "STMMI.MI",
+    "weight_pct": 0.12935,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 279
   },
   {
     "ticker": "STLD",
     "name": "STEEL DYNAMICS INC",
     "isin": "US8581191009",
     "yahoo_symbol": "STLD",
-    "weight_pct": 0.12708,
+    "weight_pct": 0.12863,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 304
+    "momentum_rank": 303
   },
   {
     "ticker": "8725",
     "name": "MS&AD INSURANCE GROUP HOLDINGS",
     "isin": "JP3890310000",
     "yahoo_symbol": "8725.T",
-    "weight_pct": 0.12619,
+    "weight_pct": 0.12802,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 77
+    "momentum_rank": 79
+  },
+  {
+    "ticker": "8309",
+    "name": "SUMITOMO MITSUI TRUST GROUP",
+    "isin": "JP3892100003",
+    "yahoo_symbol": "8309.T",
+    "weight_pct": 0.12785,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 75
   },
   {
     "ticker": "DGX",
     "name": "QUEST DIAGNOSTICS INC",
     "isin": "US74834L1008",
     "yahoo_symbol": "DGX",
-    "weight_pct": 0.12613,
+    "weight_pct": 0.1263,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 18
+    "momentum_rank": 21
   },
   {
     "ticker": "LNG",
     "name": "CHENIERE ENERGY",
     "isin": "US16411R2085",
     "yahoo_symbol": "LNG",
-    "weight_pct": 0.12576,
+    "weight_pct": 0.12567,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 89
-  },
-  {
-    "ticker": "WOW",
-    "name": "WOOLWORTHS GROUP",
-    "isin": "AU000000WOW2",
-    "yahoo_symbol": "WOW.AX",
-    "weight_pct": 0.12531,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 31
+    "momentum_rank": 77
   },
   {
     "ticker": "4503",
     "name": "ASTELLAS PHARMA",
     "isin": "JP3942400007",
     "yahoo_symbol": "4503.T",
+    "weight_pct": 0.12525,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 38
+  },
+  {
+    "ticker": "WOW",
+    "name": "WOOLWORTHS GROUP",
+    "isin": "AU000000WOW2",
+    "yahoo_symbol": "WOW.AX",
     "weight_pct": 0.12516,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 30
+    "momentum_rank": 52
   },
   {
     "ticker": "SWED A",
     "name": "SWEDBANK",
     "isin": "SE0000242455",
     "yahoo_symbol": "SWED-A.ST",
-    "weight_pct": 0.1233,
+    "weight_pct": 0.12411,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 80
+    "momentum_rank": 59
   },
   {
     "ticker": "EXPD",
     "name": "EXPEDITORS INTERNATIONAL OF WASHIN",
     "isin": "US3021301094",
     "yahoo_symbol": "EXPD",
-    "weight_pct": 0.122,
+    "weight_pct": 0.12256,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 88
+    "momentum_rank": 95
   },
   {
     "ticker": "GIVN",
@@ -1557,34 +1557,34 @@
     "weight_pct": 0.12181,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 83
+    "momentum_rank": 74
   },
   {
     "ticker": "AJG",
     "name": "ARTHUR J GALLAGHER",
     "isin": "US3635761097",
     "yahoo_symbol": "AJG",
-    "weight_pct": 0.11974,
+    "weight_pct": 0.12027,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 109
+    "momentum_rank": 113
   },
   {
     "ticker": "GMAB",
     "name": "GENMAB",
     "isin": "DK0010272202",
     "yahoo_symbol": "GMAB.CO",
-    "weight_pct": 0.11951,
+    "weight_pct": 0.12002,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 4
+    "momentum_rank": 2
   },
   {
     "ticker": "4578",
     "name": "OTSUKA HOLDINGS",
     "isin": "JP3188220002",
     "yahoo_symbol": "4578.T",
-    "weight_pct": 0.11943,
+    "weight_pct": 0.11929,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
     "momentum_rank": 124
@@ -1594,127 +1594,137 @@
     "name": "ARCELORMITTAL SA",
     "isin": "LU1598757687",
     "yahoo_symbol": "MT",
-    "weight_pct": 0.11928,
+    "weight_pct": 0.1188,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 280
+    "momentum_rank": 292
   },
   {
     "ticker": "LONN",
     "name": "LONZA GROUP AG",
     "isin": "CH0013841017",
     "yahoo_symbol": "LONN.SW",
-    "weight_pct": 0.11681,
+    "weight_pct": 0.11688,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 142
+    "momentum_rank": 134
   },
   {
     "ticker": "A",
     "name": "AGILENT TECHNOLOGIES",
     "isin": "US00846U1016",
     "yahoo_symbol": "A",
-    "weight_pct": 0.11504,
+    "weight_pct": 0.11479,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 213
+    "momentum_rank": 222
   },
   {
     "ticker": "6178",
     "name": "JAPAN POST HOLDINGS LTD",
     "isin": "JP3752900005",
     "yahoo_symbol": "6178.T",
-    "weight_pct": 0.11419,
+    "weight_pct": 0.11457,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 78
+    "momentum_rank": 68
   },
   {
     "ticker": "CNC",
     "name": "CENTENE CORP",
     "isin": "US15135B1017",
     "yahoo_symbol": "CNC",
-    "weight_pct": 0.11418,
+    "weight_pct": 0.11425,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 186
+    "momentum_rank": 199
   },
   {
     "ticker": "GWO",
     "name": "GREAT WEST LIFECO INC",
     "isin": "CA39138C1068",
     "yahoo_symbol": "GWO.TO",
-    "weight_pct": 0.11416,
+    "weight_pct": 0.1141,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 24
-  },
-  {
-    "ticker": "8015",
-    "name": "TOYOTA TSUSHO",
-    "isin": "JP3635000007",
-    "yahoo_symbol": "8015.T",
-    "weight_pct": 0.11353,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 333
+    "momentum_rank": 29
   },
   {
     "ticker": "GRMN",
     "name": "GARMIN",
     "isin": "CH0114405324",
     "yahoo_symbol": "GRMN",
-    "weight_pct": 0.11335,
+    "weight_pct": 0.11371,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 172
+    "momentum_rank": 145
+  },
+  {
+    "ticker": "8015",
+    "name": "TOYOTA TSUSHO",
+    "isin": "JP3635000007",
+    "yahoo_symbol": "8015.T",
+    "weight_pct": 0.11336,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 332
   },
   {
     "ticker": "G",
     "name": "ASSICURAZIONI GENERALI",
     "isin": "IT0000062072",
     "yahoo_symbol": "G.MI",
-    "weight_pct": 0.11215,
+    "weight_pct": 0.1118,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 183
+    "momentum_rank": 160
   },
   {
     "ticker": "FANG",
     "name": "DIAMONDBACK ENERGY",
     "isin": "US25278X1090",
     "yahoo_symbol": "FANG",
-    "weight_pct": 0.1115,
+    "weight_pct": 0.11161,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 308
+    "momentum_rank": 311
   },
   {
     "ticker": "DANSKE",
     "name": "DANSKE BANK",
     "isin": "DK0010274414",
     "yahoo_symbol": "DANSKE.CO",
-    "weight_pct": 0.11137,
+    "weight_pct": 0.11117,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 242
+    "momentum_rank": 226
   },
   {
     "ticker": "ROIV",
     "name": "ROIVANT SCIENCES LTD",
     "isin": "BMG762791017",
     "yahoo_symbol": "ROIV",
-    "weight_pct": 0.10643,
+    "weight_pct": 0.10706,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 10
+    "momentum_rank": 9
   },
   {
     "ticker": "ABN",
     "name": "ABN AMRO BANK NV",
     "isin": "NL0011540547",
     "yahoo_symbol": "ABN.AS",
-    "weight_pct": 0.10517,
+    "weight_pct": 0.1054,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 211
+  },
+  {
+    "ticker": "VEEV",
+    "name": "VEEVA SYSTEMS CLASS A",
+    "isin": "US9224751084",
+    "yahoo_symbol": "VEEV",
+    "weight_pct": 0.10278,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
     "momentum_rank": 195
@@ -1724,7 +1734,7 @@
     "name": "IBIDEN LTD",
     "isin": "JP3148800000",
     "yahoo_symbol": "4062.T",
-    "weight_pct": 0.10455,
+    "weight_pct": 0.10128,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
     "momentum_rank": 339
@@ -1734,37 +1744,27 @@
     "name": "IQVIA HOLDINGS INC",
     "isin": "US46266C1053",
     "yahoo_symbol": "IQV",
-    "weight_pct": 0.10163,
+    "weight_pct": 0.10122,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 244
-  },
-  {
-    "ticker": "VEEV",
-    "name": "VEEVA SYSTEMS CLASS A",
-    "isin": "US9224751084",
-    "yahoo_symbol": "VEEV",
-    "weight_pct": 0.1015,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 144
+    "momentum_rank": 252
   },
   {
     "ticker": "SN",
     "name": "SHARKNINJA",
     "isin": "KYG8068L1086",
     "yahoo_symbol": "SN",
-    "weight_pct": 0.09985,
+    "weight_pct": 0.10097,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 2
+    "momentum_rank": 3
   },
   {
     "ticker": "ALAB",
     "name": "ASTERA LABS",
     "isin": "US04626A1034",
     "yahoo_symbol": "ALAB",
-    "weight_pct": 0.09932,
+    "weight_pct": 0.10025,
     "history_status": "partial_history",
     "momentum_method_used": null,
     "momentum_rank": null
@@ -1774,887 +1774,887 @@
     "name": "WATERS CORP",
     "isin": "US9418481035",
     "yahoo_symbol": "WAT",
-    "weight_pct": 0.09825,
+    "weight_pct": 0.0981,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 255
+    "momentum_rank": 273
   },
   {
     "ticker": "MET",
     "name": "METLIFE",
     "isin": "US59156R1086",
     "yahoo_symbol": "MET",
-    "weight_pct": 0.0968,
+    "weight_pct": 0.09747,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 111
+    "momentum_rank": 109
   },
   {
     "ticker": "ESLT",
     "name": "ELBIT SYSTEMS",
     "isin": "IL0010811243",
     "yahoo_symbol": "ESLT",
-    "weight_pct": 0.09611,
+    "weight_pct": 0.09578,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 311
+    "momentum_rank": 296
   },
   {
     "ticker": "NN",
     "name": "NN GROUP",
     "isin": "NL0010773842",
     "yahoo_symbol": "NN.AS",
-    "weight_pct": 0.0945,
+    "weight_pct": 0.09516,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 148
+    "momentum_rank": 135
   },
   {
     "ticker": "AER",
     "name": "AERCAP HOLDINGS",
     "isin": "NL0000687663",
     "yahoo_symbol": "AER",
-    "weight_pct": 0.0942,
+    "weight_pct": 0.09476,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 122
+    "momentum_rank": 118
   },
   {
     "ticker": "DSFIR",
     "name": "DSM FIRMENICH AG",
     "isin": "CH1216478797",
     "yahoo_symbol": "DSFIR.AS",
-    "weight_pct": 0.09381,
+    "weight_pct": 0.09363,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 15
-  },
-  {
-    "ticker": "TSEM",
-    "name": "TOWER SEMICONDUCTOR",
-    "isin": "IL0010823792",
-    "yahoo_symbol": "TSEM",
-    "weight_pct": 0.09273,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 343
+    "momentum_rank": 12
   },
   {
     "ticker": "PPL",
     "name": "PEMBINA PIPELINE",
     "isin": "CA7063271034",
     "yahoo_symbol": "PPL.TO",
-    "weight_pct": 0.09213,
+    "weight_pct": 0.09209,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 166
-  },
-  {
-    "ticker": "ATI",
-    "name": "ATI",
-    "isin": "US01741R1023",
-    "yahoo_symbol": "ATI",
-    "weight_pct": 0.09158,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 164
+    "momentum_rank": 168
   },
   {
     "ticker": "VOD",
     "name": "VODAFONE GROUP PLC",
     "isin": "GB00BH4HKS39",
     "yahoo_symbol": "VOD.L",
-    "weight_pct": 0.09126,
+    "weight_pct": 0.09119,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 332
+    "momentum_rank": 336
+  },
+  {
+    "ticker": "ATI",
+    "name": "ATI",
+    "isin": "US01741R1023",
+    "yahoo_symbol": "ATI",
+    "weight_pct": 0.09113,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 161
   },
   {
     "ticker": "8604",
     "name": "NOMURA HOLDINGS",
     "isin": "JP3762600009",
     "yahoo_symbol": "8604.T",
-    "weight_pct": 0.09068,
+    "weight_pct": 0.0902,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 258
+    "momentum_rank": 249
   },
   {
     "ticker": "BBD.B",
     "name": "BOMBARDIER CLASS B",
     "isin": "CA0977518616",
     "yahoo_symbol": "BBD-B.TO",
-    "weight_pct": 0.08979,
+    "weight_pct": 0.08975,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 283
+    "momentum_rank": 280
+  },
+  {
+    "ticker": "TSEM",
+    "name": "TOWER SEMICONDUCTOR",
+    "isin": "IL0010823792",
+    "yahoo_symbol": "TSEM",
+    "weight_pct": 0.08935,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 343
   },
   {
     "ticker": "2388",
     "name": "BOC HONG KONG HOLDINGS LTD",
     "isin": "HK2388011192",
     "yahoo_symbol": "2388.HK",
-    "weight_pct": 0.08784,
+    "weight_pct": 0.08738,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 306
+    "momentum_rank": 294
   },
   {
     "ticker": "8308",
     "name": "RESONA HOLDINGS",
     "isin": "JP3500610005",
     "yahoo_symbol": "8308.T",
-    "weight_pct": 0.08734,
+    "weight_pct": 0.08718,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 292
+    "momentum_rank": 288
   },
   {
     "ticker": "LH",
     "name": "LABCORP HOLDINGS",
     "isin": "US5049221055",
     "yahoo_symbol": "LH",
-    "weight_pct": 0.0858,
+    "weight_pct": 0.08616,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 22
+    "momentum_rank": 28
   },
   {
     "ticker": "A5G",
     "name": "AIB GROUP PLC",
     "isin": "IE00BF0L3536",
     "yahoo_symbol": "A5G.IR",
-    "weight_pct": 0.08571,
+    "weight_pct": 0.08554,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 271
-  },
-  {
-    "ticker": "4004",
-    "name": "RESONAC HOLDINGS",
-    "isin": "JP3368000000",
-    "yahoo_symbol": "4004.T",
-    "weight_pct": 0.08515,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 238
+    "momentum_rank": 264
   },
   {
     "ticker": "FTI",
     "name": "TECHNIPFMC PLC",
     "isin": "GB00BDSFG982",
     "yahoo_symbol": "FTI",
-    "weight_pct": 0.08476,
+    "weight_pct": 0.08446,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 295
+    "momentum_rank": 301
   },
   {
     "ticker": "5020",
     "name": "ENEOS HOLDINGS",
     "isin": "JP3386450005",
     "yahoo_symbol": "5020.T",
-    "weight_pct": 0.0843,
+    "weight_pct": 0.08413,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 326
+    "momentum_rank": 320
+  },
+  {
+    "ticker": "4004",
+    "name": "RESONAC HOLDINGS",
+    "isin": "JP3368000000",
+    "yahoo_symbol": "4004.T",
+    "weight_pct": 0.08274,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 217
   },
   {
     "ticker": "WST",
     "name": "WEST PHARMACEUTICAL SERVICES INC",
     "isin": "US9553061055",
     "yahoo_symbol": "WST",
-    "weight_pct": 0.08259,
+    "weight_pct": 0.08195,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 231
+    "momentum_rank": 254
   },
   {
     "ticker": "NTRS",
     "name": "NORTHERN TRUST CORP",
     "isin": "US6658591044",
     "yahoo_symbol": "NTRS",
-    "weight_pct": 0.08173,
+    "weight_pct": 0.08176,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 239
+    "momentum_rank": 231
   },
   {
     "ticker": "KDP",
     "name": "KEURIG DR PEPPER INC",
     "isin": "US49271V1008",
     "yahoo_symbol": "KDP",
-    "weight_pct": 0.08156,
+    "weight_pct": 0.08147,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 139
+    "momentum_rank": 148
   },
   {
     "ticker": "L",
     "name": "LOBLAW COMPANIES LTD",
     "isin": "CA5394811015",
     "yahoo_symbol": "L.TO",
-    "weight_pct": 0.07977,
+    "weight_pct": 0.07973,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 194
-  },
-  {
-    "ticker": "P",
-    "name": "EVERPURE INC CLASS A",
-    "isin": "US74624M1027",
-    "yahoo_symbol": "P",
-    "weight_pct": 0.07801,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 282
-  },
-  {
-    "ticker": "7267",
-    "name": "HONDA MOTOR",
-    "isin": "JP3854600008",
-    "yahoo_symbol": "7267.T",
-    "weight_pct": 0.07726,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 233
-  },
-  {
-    "ticker": "IMO",
-    "name": "IMPERIAL OIL LTD",
-    "isin": "CA4530384086",
-    "yahoo_symbol": "IMO.TO",
-    "weight_pct": 0.07714,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 293
+    "momentum_rank": 207
   },
   {
     "ticker": "RSG",
     "name": "REPUBLIC SERVICES",
     "isin": "US7607591002",
     "yahoo_symbol": "RSG",
-    "weight_pct": 0.07694,
+    "weight_pct": 0.07772,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 91
+    "momentum_rank": 93
+  },
+  {
+    "ticker": "7267",
+    "name": "HONDA MOTOR",
+    "isin": "JP3854600008",
+    "yahoo_symbol": "7267.T",
+    "weight_pct": 0.07747,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 245
+  },
+  {
+    "ticker": "IMO",
+    "name": "IMPERIAL OIL LTD",
+    "isin": "CA4530384086",
+    "yahoo_symbol": "IMO.TO",
+    "weight_pct": 0.0771,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 284
   },
   {
     "ticker": "ELE",
     "name": "ENDESA SA",
     "isin": "ES0130670112",
     "yahoo_symbol": "ELE.MC",
-    "weight_pct": 0.07671,
+    "weight_pct": 0.07652,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 47
+    "momentum_rank": 42
+  },
+  {
+    "ticker": "P",
+    "name": "EVERPURE INC CLASS A",
+    "isin": "US74624M1027",
+    "yahoo_symbol": "P",
+    "weight_pct": 0.07643,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 286
   },
   {
     "ticker": "WCP",
     "name": "WHITECAP RESOURCES INC",
     "isin": "CA96467A2002",
     "yahoo_symbol": "WCP.TO",
-    "weight_pct": 0.07321,
+    "weight_pct": 0.07317,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 234
+    "momentum_rank": 223
   },
   {
     "ticker": "1605",
     "name": "INPEX",
     "isin": "JP3294460005",
     "yahoo_symbol": "1605.T",
-    "weight_pct": 0.07283,
+    "weight_pct": 0.07295,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 336
+    "momentum_rank": 334
   },
   {
     "ticker": "FFIV",
     "name": "F5",
     "isin": "US3156161024",
     "yahoo_symbol": "FFIV",
-    "weight_pct": 0.07259,
+    "weight_pct": 0.07242,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 298
+    "momentum_rank": 299
   },
   {
     "ticker": "2503",
     "name": "KIRIN HOLDINGS",
     "isin": "JP3258000003",
     "yahoo_symbol": "2503.T",
-    "weight_pct": 0.07074,
+    "weight_pct": 0.07038,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 33
+    "momentum_rank": 82
   },
   {
     "ticker": "UTHR",
     "name": "UNITED THERAPEUTICS CORP",
     "isin": "US91307C1027",
     "yahoo_symbol": "UTHR",
-    "weight_pct": 0.07029,
+    "weight_pct": 0.07021,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 270
-  },
-  {
-    "ticker": "TWLO",
-    "name": "TWILIO CLASS A",
-    "isin": "US90138F1021",
-    "yahoo_symbol": "TWLO",
-    "weight_pct": 0.07008,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 274
+    "momentum_rank": 276
   },
   {
     "ticker": "TECK.B",
     "name": "TECK RESOURCES SUBORDINATE VOTING",
     "isin": "CA8787422044",
     "yahoo_symbol": "TECK-B.TO",
-    "weight_pct": 0.06989,
+    "weight_pct": 0.06986,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 324
+    "momentum_rank": 333
+  },
+  {
+    "ticker": "TWLO",
+    "name": "TWILIO CLASS A",
+    "isin": "US90138F1021",
+    "yahoo_symbol": "TWLO",
+    "weight_pct": 0.06933,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 287
   },
   {
     "ticker": "HPQ",
     "name": "HP INC",
     "isin": "US40434L1052",
     "yahoo_symbol": "HPQ",
-    "weight_pct": 0.06979,
+    "weight_pct": 0.06933,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 228
+    "momentum_rank": 240
   },
   {
     "ticker": "RS",
     "name": "RELIANCE STEEL & ALUMINUM",
     "isin": "US7595091023",
     "yahoo_symbol": "RS",
-    "weight_pct": 0.06733,
+    "weight_pct": 0.06811,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 102
+    "momentum_rank": 100
   },
   {
     "ticker": "EBAY",
     "name": "EBAY",
     "isin": "US2786421030",
     "yahoo_symbol": "EBAY",
-    "weight_pct": 0.06718,
+    "weight_pct": 0.0665,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 206
+    "momentum_rank": 232
   },
   {
     "ticker": "1",
     "name": "CK HUTCHISON HOLDINGS",
     "isin": "KYG217651051",
     "yahoo_symbol": "0001.HK",
-    "weight_pct": 0.06653,
+    "weight_pct": 0.0661,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 314
+    "momentum_rank": 318
   },
   {
     "ticker": "9104",
     "name": "MITSUI OSK LINES LTD",
     "isin": "JP3362700001",
     "yahoo_symbol": "9104.T",
-    "weight_pct": 0.06538,
+    "weight_pct": 0.06578,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 120
+    "momentum_rank": 115
   },
   {
     "ticker": "DD",
     "name": "DUPONT DE NEMOURS",
     "isin": "US26614N2018",
     "yahoo_symbol": "DD",
-    "weight_pct": 0.06334,
+    "weight_pct": 0.06405,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 230
-  },
-  {
-    "ticker": "7832",
-    "name": "BANDAI NAMCO HOLDINGS INC",
-    "isin": "JP3778630008",
-    "yahoo_symbol": "7832.T",
-    "weight_pct": 0.06263,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 5
+    "momentum_rank": 227
   },
   {
     "ticker": "CPAY",
     "name": "CORPAY",
     "isin": "US2199481068",
     "yahoo_symbol": "CPAY",
-    "weight_pct": 0.06211,
+    "weight_pct": 0.06205,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 76
-  },
-  {
-    "ticker": "PST",
-    "name": "POSTE ITALIANE",
-    "isin": "IT0003796171",
-    "yahoo_symbol": "PST.MI",
-    "weight_pct": 0.06191,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 329
-  },
-  {
-    "ticker": "9735",
-    "name": "SECOM",
-    "isin": "JP3421800008",
-    "yahoo_symbol": "9735.T",
-    "weight_pct": 0.06175,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 34
-  },
-  {
-    "ticker": "HBAN",
-    "name": "HELVETIA BALOISE HOLDING N AG",
-    "isin": "CH0466642201",
-    "yahoo_symbol": "HBAN.SW",
-    "weight_pct": 0.06125,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 266
+    "momentum_rank": 87
   },
   {
     "ticker": "VACN",
     "name": "VAT GROUP AG",
     "isin": "CH0311864901",
     "yahoo_symbol": "VACN.SW",
-    "weight_pct": 0.06124,
+    "weight_pct": 0.06174,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 289
+    "momentum_rank": 302
+  },
+  {
+    "ticker": "HBAN",
+    "name": "HELVETIA BALOISE HOLDING N AG",
+    "isin": "CH0466642201",
+    "yahoo_symbol": "HBAN.SW",
+    "weight_pct": 0.06166,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 241
+  },
+  {
+    "ticker": "7832",
+    "name": "BANDAI NAMCO HOLDINGS INC",
+    "isin": "JP3778630008",
+    "yahoo_symbol": "7832.T",
+    "weight_pct": 0.06145,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 6
+  },
+  {
+    "ticker": "PST",
+    "name": "POSTE ITALIANE",
+    "isin": "IT0003796171",
+    "yahoo_symbol": "PST.MI",
+    "weight_pct": 0.06135,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 323
+  },
+  {
+    "ticker": "9735",
+    "name": "SECOM",
+    "isin": "JP3421800008",
+    "yahoo_symbol": "9735.T",
+    "weight_pct": 0.0609,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 41
   },
   {
     "ticker": "ENX",
     "name": "EURONEXT NV",
     "isin": "NL0006294274",
     "yahoo_symbol": "ENX.PA",
-    "weight_pct": 0.05821,
+    "weight_pct": 0.05839,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 44
+    "momentum_rank": 65
   },
   {
     "ticker": "TEAM",
     "name": "ATLASSIAN CORP CLASS A",
     "isin": "US0494681010",
     "yahoo_symbol": "TEAM",
-    "weight_pct": 0.05813,
+    "weight_pct": 0.05762,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 272
-  },
-  {
-    "ticker": "SOON",
-    "name": "SONOVA HOLDING AG",
-    "isin": "CH0012549785",
-    "yahoo_symbol": "SOON.SW",
-    "weight_pct": 0.05718,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 25
+    "momentum_rank": 315
   },
   {
     "ticker": "CF",
     "name": "CF INDUSTRIES HOLDINGS INC",
     "isin": "US1252691001",
     "yahoo_symbol": "CF",
-    "weight_pct": 0.05707,
+    "weight_pct": 0.05754,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 211
+    "momentum_rank": 185
+  },
+  {
+    "ticker": "SOON",
+    "name": "SONOVA HOLDING AG",
+    "isin": "CH0012549785",
+    "yahoo_symbol": "SOON.SW",
+    "weight_pct": 0.05719,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 31
   },
   {
     "ticker": "BIRG",
     "name": "BANK OF IRELAND GROUP PLC",
     "isin": "IE00BD1RP616",
     "yahoo_symbol": "BIRG.IR",
-    "weight_pct": 0.05663,
+    "weight_pct": 0.05652,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 310
+    "momentum_rank": 297
   },
   {
     "ticker": "8601",
     "name": "DAIWA SECURITIES GROUP",
     "isin": "JP3502200003",
     "yahoo_symbol": "8601.T",
-    "weight_pct": 0.05605,
+    "weight_pct": 0.05578,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 212
+    "momentum_rank": 206
   },
   {
     "ticker": "4661",
     "name": "ORIENTAL LAND",
     "isin": "JP3198900007",
     "yahoo_symbol": "4661.T",
-    "weight_pct": 0.05593,
+    "weight_pct": 0.05567,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 17
+    "momentum_rank": 16
   },
   {
     "ticker": "OMV",
     "name": "OMV",
     "isin": "AT0000743059",
     "yahoo_symbol": "OMV.VI",
-    "weight_pct": 0.05521,
+    "weight_pct": 0.05557,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 157
+    "momentum_rank": 140
   },
   {
     "ticker": "PFG",
     "name": "PRINCIPAL FINANCIAL GROUP INC",
     "isin": "US74251V1026",
     "yahoo_symbol": "PFG",
-    "weight_pct": 0.05439,
+    "weight_pct": 0.05437,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 216
+    "momentum_rank": 208
   },
   {
     "ticker": "U11",
     "name": "UNITED OVERSEAS BANK",
     "isin": "SG1M31001969",
     "yahoo_symbol": "U11.SI",
-    "weight_pct": 0.054,
+    "weight_pct": 0.05397,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 338
+    "momentum_rank": 341
   },
   {
     "ticker": "KNIN",
     "name": "KUEHNE UND NAGEL INTERNATIONAL AG",
     "isin": "CH0025238863",
     "yahoo_symbol": "KNIN.SW",
-    "weight_pct": 0.05208,
+    "weight_pct": 0.05218,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 114
-  },
-  {
-    "ticker": "ENLT",
-    "name": "ENLIGHT RENEWABLE ENERGY",
-    "isin": "IL0007200111",
-    "yahoo_symbol": "ENLT",
-    "weight_pct": 0.05173,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 291
+    "momentum_rank": 120
   },
   {
     "ticker": "UNI",
     "name": "UNIPOL ASSICURAZIONI SPA",
     "isin": "IT0004810054",
     "yahoo_symbol": "UNI.MI",
-    "weight_pct": 0.05144,
+    "weight_pct": 0.05157,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 241
+    "momentum_rank": 213
   },
   {
     "ticker": "5108",
     "name": "BRIDGESTONE",
     "isin": "JP3830800003",
     "yahoo_symbol": "5108.T",
-    "weight_pct": 0.05074,
+    "weight_pct": 0.05089,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 90
+    "momentum_rank": 125
   },
   {
     "ticker": "DXCM",
     "name": "DEXCOM INC",
     "isin": "US2521311074",
     "yahoo_symbol": "DXCM",
-    "weight_pct": 0.05014,
+    "weight_pct": 0.05025,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 249
-  },
-  {
-    "ticker": "QBE",
-    "name": "QBE INSURANCE GROUP",
-    "isin": "AU000000QBE9",
-    "yahoo_symbol": "QBE.AX",
-    "weight_pct": 0.0495,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 54
+    "momentum_rank": 248
   },
   {
     "ticker": "3407",
     "name": "ASAHI KASEI",
     "isin": "JP3111200006",
     "yahoo_symbol": "3407.T",
-    "weight_pct": 0.04943,
+    "weight_pct": 0.05018,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 318
-  },
-  {
-    "ticker": "BG",
-    "name": "BAWAG GROUP AG",
-    "isin": "AT0000BAWAG2",
-    "yahoo_symbol": "BG.VI",
-    "weight_pct": 0.04926,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 210
-  },
-  {
-    "ticker": "TELIA",
-    "name": "TELIA COMPANY",
-    "isin": "SE0000667925",
-    "yahoo_symbol": "TELIA.ST",
-    "weight_pct": 0.04848,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 151
+    "momentum_rank": 322
   },
   {
     "ticker": "DLTR",
     "name": "DOLLAR TREE INC",
     "isin": "US2567461080",
     "yahoo_symbol": "DLTR",
-    "weight_pct": 0.04801,
+    "weight_pct": 0.05009,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 117
+    "momentum_rank": 187
   },
   {
-    "ticker": "VLTO",
-    "name": "VERALTO",
-    "isin": "US92338C1036",
-    "yahoo_symbol": "VLTO",
-    "weight_pct": 0.04716,
+    "ticker": "ENLT",
+    "name": "ENLIGHT RENEWABLE ENERGY",
+    "isin": "IL0007200111",
+    "yahoo_symbol": "ENLT",
+    "weight_pct": 0.05002,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 43
+    "momentum_rank": 283
+  },
+  {
+    "ticker": "BG",
+    "name": "BAWAG GROUP AG",
+    "isin": "AT0000BAWAG2",
+    "yahoo_symbol": "BG.VI",
+    "weight_pct": 0.04947,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 272
+  },
+  {
+    "ticker": "QBE",
+    "name": "QBE INSURANCE GROUP",
+    "isin": "AU000000QBE9",
+    "yahoo_symbol": "QBE.AX",
+    "weight_pct": 0.04944,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 71
+  },
+  {
+    "ticker": "TELIA",
+    "name": "TELIA COMPANY",
+    "isin": "SE0000667925",
+    "yahoo_symbol": "TELIA.ST",
+    "weight_pct": 0.04806,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 152
   },
   {
     "ticker": "MRK",
     "name": "MERCK",
     "isin": "DE0006599905",
     "yahoo_symbol": "MRK.DE",
-    "weight_pct": 0.04709,
+    "weight_pct": 0.04743,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 221
-  },
-  {
-    "ticker": "SGRO",
-    "name": "SEGRO REIT PLC",
-    "isin": "GB00B5ZN1N88",
-    "yahoo_symbol": "SGRO.L",
-    "weight_pct": 0.04701,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 115
+    "momentum_rank": 224
   },
   {
     "ticker": "6326",
     "name": "KUBOTA",
     "isin": "JP3266400005",
     "yahoo_symbol": "6326.T",
-    "weight_pct": 0.04696,
+    "weight_pct": 0.04734,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 334
+    "momentum_rank": 330
+  },
+  {
+    "ticker": "VLTO",
+    "name": "VERALTO",
+    "isin": "US92338C1036",
+    "yahoo_symbol": "VLTO",
+    "weight_pct": 0.04728,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 58
+  },
+  {
+    "ticker": "SGRO",
+    "name": "SEGRO REIT PLC",
+    "isin": "GB00B5ZN1N88",
+    "yahoo_symbol": "SGRO.L",
+    "weight_pct": 0.04698,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 130
   },
   {
     "ticker": "RBI",
     "name": "RAIFFEISEN BANK INTERNATIONAL AG",
     "isin": "AT0000606306",
     "yahoo_symbol": "RBI.VI",
-    "weight_pct": 0.04566,
+    "weight_pct": 0.04515,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 160
+    "momentum_rank": 156
   },
   {
     "ticker": "CCEP",
     "name": "COCA COLA EUROPACIFIC PARTNERS PLC",
     "isin": "GB00BDCPN049",
     "yahoo_symbol": "CCEP.L",
-    "weight_pct": 0.04475,
+    "weight_pct": 0.04488,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 60
+    "momentum_rank": 67
   },
   {
     "ticker": "4452",
     "name": "KAO",
     "isin": "JP3205800000",
     "yahoo_symbol": "4452.T",
-    "weight_pct": 0.04461,
+    "weight_pct": 0.04466,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 71
+    "momentum_rank": 76
   },
   {
     "ticker": "ALA",
     "name": "ALTAGAS",
     "isin": "CA0213611001",
     "yahoo_symbol": "ALA.TO",
-    "weight_pct": 0.04451,
+    "weight_pct": 0.04449,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 177
+    "momentum_rank": 173
   },
   {
     "ticker": "MG",
     "name": "MAGNA INTERNATIONAL",
     "isin": "CA5592224011",
     "yahoo_symbol": "MG.TO",
-    "weight_pct": 0.04437,
+    "weight_pct": 0.04435,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 264
+    "momentum_rank": 270
   },
   {
     "ticker": "DNB",
     "name": "DNB BANK",
     "isin": "NO0010161896",
     "yahoo_symbol": "DNB.OL",
-    "weight_pct": 0.04413,
+    "weight_pct": 0.04379,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 133
+    "momentum_rank": 116
   },
   {
     "ticker": "KRZ",
     "name": "KERRY GROUP PLC",
     "isin": "IE0004906560",
     "yahoo_symbol": "KRZ.IR",
-    "weight_pct": 0.04367,
+    "weight_pct": 0.04359,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 28
-  },
-  {
-    "ticker": "TEN",
-    "name": "TENARIS SA",
-    "isin": "LU2598331598",
-    "yahoo_symbol": "TEN",
-    "weight_pct": 0.04358,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 79
+    "momentum_rank": 24
   },
   {
     "ticker": "SHB A",
     "name": "SVENSKA HANDELSBANKEN-A SHS",
     "isin": "SE0007100599",
     "yahoo_symbol": "SHB-A.ST",
-    "weight_pct": 0.04345,
+    "weight_pct": 0.04349,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 175
+    "momentum_rank": 171
+  },
+  {
+    "ticker": "TEN",
+    "name": "TENARIS SA",
+    "isin": "LU2598331598",
+    "yahoo_symbol": "TEN",
+    "weight_pct": 0.0434,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 62
   },
   {
     "ticker": "PUB",
     "name": "PUBLICIS GROUPE",
     "isin": "FR0000130577",
     "yahoo_symbol": "PUB.PA",
-    "weight_pct": 0.04311,
+    "weight_pct": 0.04294,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 180
+    "momentum_rank": 214
   },
   {
     "ticker": "IHG",
     "name": "INTERCONTINENTAL HOTELS GROUP PLC",
     "isin": "GB00BHJYC057",
     "yahoo_symbol": "IHG.L",
-    "weight_pct": 0.0427,
+    "weight_pct": 0.04273,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 202
+    "momentum_rank": 201
   },
   {
     "ticker": "7186",
     "name": "YOKOHAMA FINANCIAL GROUP",
     "isin": "JP3305990008",
     "yahoo_symbol": "7186.T",
-    "weight_pct": 0.0421,
+    "weight_pct": 0.04206,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 261
+    "momentum_rank": 246
   },
   {
     "ticker": "IFF",
     "name": "INTERNATIONAL FLAVORS & FRAGRANCES",
     "isin": "US4595061015",
     "yahoo_symbol": "IFF",
-    "weight_pct": 0.04175,
+    "weight_pct": 0.04168,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 247
-  },
-  {
-    "ticker": "HEXA B",
-    "name": "HEXAGON CLASS B",
-    "isin": "SE0015961909",
-    "yahoo_symbol": "HEXA-B.ST",
-    "weight_pct": 0.04156,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 320
-  },
-  {
-    "ticker": "IAG",
-    "name": "IA FINANCIAL INC",
-    "isin": "CA45075E1043",
-    "yahoo_symbol": "IAG.TO",
-    "weight_pct": 0.04147,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 99
+    "momentum_rank": 253
   },
   {
     "ticker": "NESTE",
     "name": "NESTE",
     "isin": "FI0009013296",
     "yahoo_symbol": "NESTE.HE",
-    "weight_pct": 0.04137,
+    "weight_pct": 0.04147,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 315
+    "momentum_rank": 293
+  },
+  {
+    "ticker": "IAG",
+    "name": "IA FINANCIAL INC",
+    "isin": "CA45075E1043",
+    "yahoo_symbol": "IAG.TO",
+    "weight_pct": 0.04145,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 104
+  },
+  {
+    "ticker": "HEXA B",
+    "name": "HEXAGON CLASS B",
+    "isin": "SE0015961909",
+    "yahoo_symbol": "HEXA-B.ST",
+    "weight_pct": 0.04124,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 324
   },
   {
     "ticker": "8795",
     "name": "T&D HOLDINGS",
     "isin": "JP3539220008",
     "yahoo_symbol": "8795.T",
-    "weight_pct": 0.04056,
+    "weight_pct": 0.04069,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 138
+    "momentum_rank": 144
   },
   {
     "ticker": "CCH",
     "name": "COCA COLA HBC AG",
     "isin": "CH0198251305",
     "yahoo_symbol": "CCH.L",
-    "weight_pct": 0.04038,
+    "weight_pct": 0.04035,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
     "momentum_rank": 281
@@ -2664,180 +2664,180 @@
     "name": "TECHTRONIC INDUSTRIES",
     "isin": "HK0669013440",
     "yahoo_symbol": "0669.HK",
-    "weight_pct": 0.04028,
+    "weight_pct": 0.03972,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 161
-  },
-  {
-    "ticker": "5801",
-    "name": "FURUKAWA ELECTRIC LTD",
-    "isin": "JP3827200001",
-    "yahoo_symbol": "5801.T",
-    "weight_pct": 0.03886,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 331
+    "momentum_rank": 139
   },
   {
     "ticker": "AKRBP",
     "name": "AKER BP",
     "isin": "NO0010345853",
     "yahoo_symbol": "AKRBP.OL",
-    "weight_pct": 0.03877,
+    "weight_pct": 0.03923,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 319
+    "momentum_rank": 321
+  },
+  {
+    "ticker": "5801",
+    "name": "FURUKAWA ELECTRIC LTD",
+    "isin": "JP3827200001",
+    "yahoo_symbol": "5801.T",
+    "weight_pct": 0.03815,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 326
   },
   {
     "ticker": "8331",
     "name": "CHIBA BANK",
     "isin": "JP3511800009",
     "yahoo_symbol": "8331.T",
-    "weight_pct": 0.03839,
+    "weight_pct": 0.038,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 203
+    "momentum_rank": 179
   },
   {
     "ticker": "LYB",
     "name": "LYONDELLBASELL INDUSTRIES CLASS A",
     "isin": "NL0009434992",
     "yahoo_symbol": "LYB",
-    "weight_pct": 0.03725,
+    "weight_pct": 0.03755,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 322
+    "momentum_rank": 328
   },
   {
     "ticker": "SOBI",
     "name": "SWEDISH ORPHAN BIOVITRUM",
     "isin": "SE0000872095",
     "yahoo_symbol": "SOBI.ST",
-    "weight_pct": 0.03701,
+    "weight_pct": 0.03697,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 146
-  },
-  {
-    "ticker": "SGSN",
-    "name": "SGS AG",
-    "isin": "CH1256740924",
-    "yahoo_symbol": "SGSN.SW",
-    "weight_pct": 0.03686,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 237
-  },
-  {
-    "ticker": "AGS",
-    "name": "AGEAS",
-    "isin": "BE0974264930",
-    "yahoo_symbol": "AGS.BR",
-    "weight_pct": 0.03669,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 59
-  },
-  {
-    "ticker": "ADM",
-    "name": "ADMIRAL GROUP PLC",
-    "isin": "GB00B02J6398",
-    "yahoo_symbol": "ADM.L",
-    "weight_pct": 0.03663,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 182
-  },
-  {
-    "ticker": "ORNBV",
-    "name": "ORION CLASS B",
-    "isin": "FI0009014377",
-    "yahoo_symbol": "ORNBV.HE",
-    "weight_pct": 0.03662,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 12
+    "momentum_rank": 136
   },
   {
     "ticker": "4684",
     "name": "OBIC LTD",
     "isin": "JP3173400007",
     "yahoo_symbol": "4684.T",
-    "weight_pct": 0.03654,
+    "weight_pct": 0.03685,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 21
+    "momentum_rank": 23
+  },
+  {
+    "ticker": "SGSN",
+    "name": "SGS AG",
+    "isin": "CH1256740924",
+    "yahoo_symbol": "SGSN.SW",
+    "weight_pct": 0.03666,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 239
+  },
+  {
+    "ticker": "ADM",
+    "name": "ADMIRAL GROUP PLC",
+    "isin": "GB00B02J6398",
+    "yahoo_symbol": "ADM.L",
+    "weight_pct": 0.0366,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 165
+  },
+  {
+    "ticker": "AGS",
+    "name": "AGEAS",
+    "isin": "BE0974264930",
+    "yahoo_symbol": "AGS.BR",
+    "weight_pct": 0.03655,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 43
+  },
+  {
+    "ticker": "ORNBV",
+    "name": "ORION CLASS B",
+    "isin": "FI0009014377",
+    "yahoo_symbol": "ORNBV.HE",
+    "weight_pct": 0.03642,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 10
   },
   {
     "ticker": "MICC",
     "name": "MAGNUM ICE CREAM",
     "isin": "NL0015002MS2",
     "yahoo_symbol": "MICC.AS",
-    "weight_pct": 0.03629,
+    "weight_pct": 0.03618,
     "history_status": "partial_history",
     "momentum_method_used": null,
     "momentum_rank": null
-  },
-  {
-    "ticker": "LGEN",
-    "name": "LEGAL AND GENERAL GROUP PLC",
-    "isin": "GB0005603997",
-    "yahoo_symbol": "LGEN.L",
-    "weight_pct": 0.03561,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 232
-  },
-  {
-    "ticker": "KEY",
-    "name": "KEYERA",
-    "isin": "CA4932711001",
-    "yahoo_symbol": "KEY.TO",
-    "weight_pct": 0.03551,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 305
-  },
-  {
-    "ticker": "STO",
-    "name": "SANTOS",
-    "isin": "AU000000STO6",
-    "yahoo_symbol": "STO.AX",
-    "weight_pct": 0.0355,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 222
-  },
-  {
-    "ticker": "CPU",
-    "name": "COMPUTERSHARE LTD",
-    "isin": "AU000000CPU5",
-    "yahoo_symbol": "CPU.AX",
-    "weight_pct": 0.03548,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 72
-  },
-  {
-    "ticker": "8697",
-    "name": "JAPAN EXCHANGE GROUP",
-    "isin": "JP3183200009",
-    "yahoo_symbol": "8697.T",
-    "weight_pct": 0.03546,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 268
   },
   {
     "ticker": "9101",
     "name": "NIPPON YUSEN",
     "isin": "JP3753000003",
     "yahoo_symbol": "9101.T",
-    "weight_pct": 0.03545,
+    "weight_pct": 0.03617,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
     "momentum_rank": 141
+  },
+  {
+    "ticker": "LGEN",
+    "name": "LEGAL AND GENERAL GROUP PLC",
+    "isin": "GB0005603997",
+    "yahoo_symbol": "LGEN.L",
+    "weight_pct": 0.03559,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 236
+  },
+  {
+    "ticker": "BBY",
+    "name": "BEST BUY INC",
+    "isin": "US0865161014",
+    "yahoo_symbol": "BBY",
+    "weight_pct": 0.03559,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 202
+  },
+  {
+    "ticker": "KEY",
+    "name": "KEYERA",
+    "isin": "CA4932711001",
+    "yahoo_symbol": "KEY.TO",
+    "weight_pct": 0.03549,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 312
+  },
+  {
+    "ticker": "STO",
+    "name": "SANTOS",
+    "isin": "AU000000STO6",
+    "yahoo_symbol": "STO.AX",
+    "weight_pct": 0.03546,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 209
+  },
+  {
+    "ticker": "CPU",
+    "name": "COMPUTERSHARE LTD",
+    "isin": "AU000000CPU5",
+    "yahoo_symbol": "CPU.AX",
+    "weight_pct": 0.03544,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 85
   },
   {
     "ticker": "PKG",
@@ -2847,237 +2847,237 @@
     "weight_pct": 0.03527,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 204
+    "momentum_rank": 203
+  },
+  {
+    "ticker": "8697",
+    "name": "JAPAN EXCHANGE GROUP",
+    "isin": "JP3183200009",
+    "yahoo_symbol": "8697.T",
+    "weight_pct": 0.03511,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 262
   },
   {
     "ticker": "RO",
     "name": "ROCHE HOLDING AG",
     "isin": "CH0012032113",
     "yahoo_symbol": "RO.SW",
-    "weight_pct": 0.03507,
+    "weight_pct": 0.03504,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 126
-  },
-  {
-    "ticker": "SCMN",
-    "name": "SWISSCOM AG",
-    "isin": "CH0008742519",
-    "yahoo_symbol": "SCMN.SW",
-    "weight_pct": 0.03473,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 145
-  },
-  {
-    "ticker": "BBY",
-    "name": "BEST BUY INC",
-    "isin": "US0865161014",
-    "yahoo_symbol": "BBY",
-    "weight_pct": 0.03469,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 163
+    "momentum_rank": 123
   },
   {
     "ticker": "BCP",
     "name": "BANCO COMERCIAL PORTUGUES SA",
     "isin": "PTBCP0AM0015",
     "yahoo_symbol": "BCP.LS",
-    "weight_pct": 0.03455,
+    "weight_pct": 0.03454,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
     "momentum_rank": 229
+  },
+  {
+    "ticker": "SCMN",
+    "name": "SWISSCOM AG",
+    "isin": "CH0008742519",
+    "yahoo_symbol": "SCMN.SW",
+    "weight_pct": 0.03448,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 147
   },
   {
     "ticker": "FPH",
     "name": "FISHER AND PAYKEL HEALTHCARE CORPO",
     "isin": "NZFAPE0001S2",
     "yahoo_symbol": "FPH",
-    "weight_pct": 0.03452,
+    "weight_pct": 0.03447,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 345
-  },
-  {
-    "ticker": "DAL",
-    "name": "DELTA AIR LINES",
-    "isin": "US2473617023",
-    "yahoo_symbol": "DAL",
-    "weight_pct": 0.03438,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 262
+    "momentum_rank": 346
   },
   {
     "ticker": "BNZL",
     "name": "BUNZL",
     "isin": "GB00B0744B38",
     "yahoo_symbol": "BNZL.L",
-    "weight_pct": 0.03427,
+    "weight_pct": 0.03424,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 84
+    "momentum_rank": 78
+  },
+  {
+    "ticker": "DAL",
+    "name": "DELTA AIR LINES",
+    "isin": "US2473617023",
+    "yahoo_symbol": "DAL",
+    "weight_pct": 0.03413,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 260
   },
   {
     "ticker": "5713",
     "name": "SUMITOMO METAL MINING",
     "isin": "JP3402600005",
     "yahoo_symbol": "5713.T",
-    "weight_pct": 0.03422,
+    "weight_pct": 0.03393,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 341
+    "momentum_rank": 344
   },
   {
     "ticker": "WSM",
     "name": "WILLIAMS SONOMA",
     "isin": "US9699041011",
     "yahoo_symbol": "WSM",
-    "weight_pct": 0.033,
+    "weight_pct": 0.0327,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 288
+    "momentum_rank": 309
   },
   {
     "ticker": "INDU C",
     "name": "INDUSTRIVARDEN SERIES",
     "isin": "SE0000107203",
     "yahoo_symbol": "INDU-C.ST",
-    "weight_pct": 0.0318,
+    "weight_pct": 0.03165,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 215
+    "momentum_rank": 216
   },
   {
     "ticker": "IGM",
     "name": "IGM FINANCIAL INC",
     "isin": "CA4495861060",
     "yahoo_symbol": "IGM.TO",
-    "weight_pct": 0.03144,
+    "weight_pct": 0.03142,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 70
+    "momentum_rank": 60
   },
   {
     "ticker": "4307",
     "name": "NOMURA RESEARCH INSTITUTE",
     "isin": "JP3762800005",
     "yahoo_symbol": "4307.T",
-    "weight_pct": 0.0302,
+    "weight_pct": 0.03028,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 225
+    "momentum_rank": 220
   },
   {
     "ticker": "DPLM",
     "name": "DIPLOMA PLC",
     "isin": "GB0001826634",
     "yahoo_symbol": "DPLM.L",
-    "weight_pct": 0.03,
+    "weight_pct": 0.02998,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 307
-  },
-  {
-    "ticker": "EMSN",
-    "name": "EMS-CHEMIE HOLDING AG",
-    "isin": "CH0016440353",
-    "yahoo_symbol": "EMSN.SW",
-    "weight_pct": 0.0298,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 42
+    "momentum_rank": 310
   },
   {
     "ticker": "PNDORA",
     "name": "PANDORA",
     "isin": "DK0060252690",
     "yahoo_symbol": "PNDORA.CO",
-    "weight_pct": 0.02954,
+    "weight_pct": 0.02995,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 129
+    "momentum_rank": 126
+  },
+  {
+    "ticker": "EMSN",
+    "name": "EMS-CHEMIE HOLDING AG",
+    "isin": "CH0016440353",
+    "yahoo_symbol": "EMSN.SW",
+    "weight_pct": 0.02953,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 39
   },
   {
     "ticker": "7453",
     "name": "RYOHIN KEIKAKU",
     "isin": "JP3976300008",
     "yahoo_symbol": "7453.T",
-    "weight_pct": 0.02939,
+    "weight_pct": 0.02902,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 95
+    "momentum_rank": 102
   },
   {
     "ticker": "MNG",
     "name": "M&G PLC",
     "isin": "GB00BKFB1C65",
     "yahoo_symbol": "MNG.L",
-    "weight_pct": 0.02863,
+    "weight_pct": 0.02861,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 287
+    "momentum_rank": 291
   },
   {
     "ticker": "KRX",
     "name": "KINGSPAN GROUP PLC",
     "isin": "IE0004927939",
     "yahoo_symbol": "KRX.IR",
-    "weight_pct": 0.02793,
+    "weight_pct": 0.02787,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 253
+    "momentum_rank": 275
   },
   {
     "ticker": "NDSN",
     "name": "NORDSON",
     "isin": "US6556631025",
     "yahoo_symbol": "NDSN",
-    "weight_pct": 0.02764,
+    "weight_pct": 0.02741,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 149
+    "momentum_rank": 164
   },
   {
     "ticker": "BS6",
     "name": "YANGZIJIANG SHIPBUILDING (HOLDINGS",
     "isin": "SG1U76934819",
     "yahoo_symbol": "BS6.SI",
-    "weight_pct": 0.02689,
+    "weight_pct": 0.02686,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
     "momentum_rank": 263
-  },
-  {
-    "ticker": "19",
-    "name": "SWIRE PACIFIC LTD A",
-    "isin": "HK0019000162",
-    "yahoo_symbol": "0019.HK",
-    "weight_pct": 0.02678,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 27
   },
   {
     "ticker": "ASRNL",
     "name": "ASR NEDERLAND",
     "isin": "NL0011872643",
     "yahoo_symbol": "ASRNL.AS",
-    "weight_pct": 0.02677,
+    "weight_pct": 0.02683,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 29
+    "momentum_rank": 26
+  },
+  {
+    "ticker": "19",
+    "name": "SWIRE PACIFIC LTD A",
+    "isin": "HK0019000162",
+    "yahoo_symbol": "0019.HK",
+    "weight_pct": 0.0267,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 19
   },
   {
     "ticker": "HEN3",
     "name": "HENKEL & KGAA PREF AG",
     "isin": "DE0006048432",
     "yahoo_symbol": "HEN3.DE",
-    "weight_pct": 0.02675,
+    "weight_pct": 0.0267,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 67
+    "momentum_rank": 53
   },
   {
     "ticker": "ERF",
@@ -3087,214 +3087,204 @@
     "weight_pct": 0.02668,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 65
+    "momentum_rank": 91
   },
   {
     "ticker": "MAERSK B",
     "name": "A P MOLLER MAERSK B",
     "isin": "DK0010244508",
     "yahoo_symbol": "MAERSK-B.CO",
-    "weight_pct": 0.02598,
+    "weight_pct": 0.02618,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 199
+    "momentum_rank": 186
   },
   {
     "ticker": "SDLF",
     "name": "STANDARD LIFE PLC",
     "isin": "GB00BGXQNP29",
     "yahoo_symbol": "SDLF.L",
-    "weight_pct": 0.02597,
+    "weight_pct": 0.02596,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 173
+    "momentum_rank": 167
   },
   {
     "ticker": "SY1",
     "name": "SYMRISE AG",
     "isin": "DE000SYM9999",
     "yahoo_symbol": "SY1.DE",
-    "weight_pct": 0.02565,
+    "weight_pct": 0.02556,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 93
-  },
-  {
-    "ticker": "7735",
-    "name": "SCREEN HOLDINGS LTD",
-    "isin": "JP3494600004",
-    "yahoo_symbol": "7735.T",
-    "weight_pct": 0.02555,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 340
+    "momentum_rank": 80
   },
   {
     "ticker": "EG",
     "name": "EVEREST GROUP",
     "isin": "BMG3223R1088",
     "yahoo_symbol": "EG",
-    "weight_pct": 0.02533,
+    "weight_pct": 0.0255,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 38
+    "momentum_rank": 36
   },
   {
-    "ticker": "7272",
-    "name": "YAMAHA MOTOR",
-    "isin": "JP3942800008",
-    "yahoo_symbol": "7272.T",
-    "weight_pct": 0.02506,
+    "ticker": "7735",
+    "name": "SCREEN HOLDINGS LTD",
+    "isin": "JP3494600004",
+    "yahoo_symbol": "7735.T",
+    "weight_pct": 0.0254,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 62
+    "momentum_rank": 338
   },
   {
     "ticker": "1308",
     "name": "SITC INTERNATIONAL HOLDINGS",
     "isin": "KYG8187G1055",
     "yahoo_symbol": "1308.HK",
-    "weight_pct": 0.02503,
+    "weight_pct": 0.02522,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 246
+    "momentum_rank": 230
+  },
+  {
+    "ticker": "7272",
+    "name": "YAMAHA MOTOR",
+    "isin": "JP3942800008",
+    "yahoo_symbol": "7272.T",
+    "weight_pct": 0.02481,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 64
   },
   {
     "ticker": "INDU A",
     "name": "INDUSTRIVARDEN A",
     "isin": "SE0000190126",
     "yahoo_symbol": "INDU-A.ST",
-    "weight_pct": 0.02463,
+    "weight_pct": 0.0245,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 220
+    "momentum_rank": 221
   },
   {
     "ticker": "QIA",
     "name": "QIAGEN",
     "isin": "NL0015002SN0",
     "yahoo_symbol": "QIA.DE",
-    "weight_pct": 0.02418,
+    "weight_pct": 0.02406,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 159
+    "momentum_rank": 174
   },
   {
     "ticker": "PSON",
     "name": "PEARSON PLC",
     "isin": "GB0006776081",
     "yahoo_symbol": "PSON.L",
-    "weight_pct": 0.02388,
+    "weight_pct": 0.02387,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 119
-  },
-  {
-    "ticker": "CU",
-    "name": "CANADIAN UTILITIES CLASS A",
-    "isin": "CA1367178326",
-    "yahoo_symbol": "CU.TO",
-    "weight_pct": 0.02307,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 107
+    "momentum_rank": 112
   },
   {
     "ticker": "7181",
     "name": "JAPAN POST INSURANCE LTD",
     "isin": "JP3233250004",
     "yahoo_symbol": "7181.T",
+    "weight_pct": 0.02318,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 183
+  },
+  {
+    "ticker": "CU",
+    "name": "CANADIAN UTILITIES CLASS A",
+    "isin": "CA1367178326",
+    "yahoo_symbol": "CU.TO",
     "weight_pct": 0.02306,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 189
+    "momentum_rank": 106
   },
   {
     "ticker": "AMUN",
     "name": "AMUNDI SA",
     "isin": "FR0004125920",
     "yahoo_symbol": "AMUN.PA",
-    "weight_pct": 0.02123,
+    "weight_pct": 0.02126,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 181
-  },
-  {
-    "ticker": "HARL",
-    "name": "HAREL INSURANCE INVESTMENTS & FINA",
-    "isin": "IL0005850180",
-    "yahoo_symbol": "HARL",
-    "weight_pct": 0.02063,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 19
+    "momentum_rank": 176
   },
   {
     "ticker": "WN",
     "name": "GEORGE WESTON",
     "isin": "CA9611485090",
     "yahoo_symbol": "WN.TO",
-    "weight_pct": 0.02037,
+    "weight_pct": 0.02036,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 96
+    "momentum_rank": 97
   },
   {
     "ticker": "HEIO",
     "name": "HEINEKEN HOLDING NV",
     "isin": "NL0000008977",
     "yahoo_symbol": "HEIO.AS",
-    "weight_pct": 0.02036,
+    "weight_pct": 0.0203,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 64
+    "momentum_rank": 49
   },
   {
     "ticker": "BCVN",
     "name": "BC VAUD N",
     "isin": "CH0531751755",
     "yahoo_symbol": "BCVN.SW",
-    "weight_pct": 0.02023,
+    "weight_pct": 0.0202,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 35
+    "momentum_rank": 30
   },
   {
     "ticker": "KESKOB",
     "name": "KESKO CORP CLASS B",
     "isin": "FI0009000202",
     "yahoo_symbol": "KESKOB.HE",
-    "weight_pct": 0.01997,
+    "weight_pct": 0.01978,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 26
+    "momentum_rank": 25
+  },
+  {
+    "ticker": "HARL",
+    "name": "HAREL INSURANCE INVESTMENTS & FINA",
+    "isin": "IL0005850180",
+    "yahoo_symbol": "HARL",
+    "weight_pct": 0.01977,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 18
   },
   {
     "ticker": "LOTB",
     "name": "LOTUS BAKERIES NV",
     "isin": "BE0003604155",
     "yahoo_symbol": "LOTB.BR",
-    "weight_pct": 0.01952,
+    "weight_pct": 0.01954,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 9
+    "momentum_rank": 8
   },
   {
     "ticker": "4768",
     "name": "OTSUKA CORP",
     "isin": "JP3188200004",
     "yahoo_symbol": "4768.T",
-    "weight_pct": 0.01946,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 56
-  },
-  {
-    "ticker": "9843",
-    "name": "NITORI HOLDINGS",
-    "isin": "JP3756100008",
-    "yahoo_symbol": "9843.T",
-    "weight_pct": 0.01881,
+    "weight_pct": 0.01952,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
     "momentum_rank": 50
@@ -3304,40 +3294,40 @@
     "name": "DEMANT",
     "isin": "DK0060738599",
     "yahoo_symbol": "DEMANT.CO",
-    "weight_pct": 0.0184,
+    "weight_pct": 0.01848,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 82
+    "momentum_rank": 57
   },
   {
     "ticker": "MAERSK A",
     "name": "A P MOLLER MAERSK",
     "isin": "DK0010244425",
     "yahoo_symbol": "MAERSK-A.CO",
-    "weight_pct": 0.01832,
+    "weight_pct": 0.01843,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 197
+    "momentum_rank": 182
+  },
+  {
+    "ticker": "9843",
+    "name": "NITORI HOLDINGS",
+    "isin": "JP3756100008",
+    "yahoo_symbol": "9843.T",
+    "weight_pct": 0.01823,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 56
   },
   {
     "ticker": "4188",
     "name": "MITSUBISHI CHEMICAL GROUP",
     "isin": "JP3897700005",
     "yahoo_symbol": "4188.T",
-    "weight_pct": 0.01794,
+    "weight_pct": 0.01774,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 286
-  },
-  {
-    "ticker": "SW",
-    "name": "SODEXO SA",
-    "isin": "FR0000121220",
-    "yahoo_symbol": "SW.PA",
-    "weight_pct": 0.01739,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 127
+    "momentum_rank": 308
   },
   {
     "ticker": "GET",
@@ -3350,14 +3340,24 @@
     "momentum_rank": 98
   },
   {
+    "ticker": "SW",
+    "name": "SODEXO SA",
+    "isin": "FR0000121220",
+    "yahoo_symbol": "SW.PA",
+    "weight_pct": 0.01726,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 105
+  },
+  {
     "ticker": "2801",
     "name": "KIKKOMAN CORP",
     "isin": "JP3240400006",
     "yahoo_symbol": "2801.T",
-    "weight_pct": 0.01656,
+    "weight_pct": 0.01649,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 110
+    "momentum_rank": 117
   },
   {
     "ticker": "EVK",
@@ -3367,67 +3367,67 @@
     "weight_pct": 0.01638,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 193
+    "momentum_rank": 189
   },
   {
     "ticker": "BMED",
     "name": "BANCA MEDIOLANUM",
     "isin": "IT0004776628",
     "yahoo_symbol": "BMED.MI",
-    "weight_pct": 0.01624,
+    "weight_pct": 0.01626,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 279
-  },
-  {
-    "ticker": "4612",
-    "name": "NIPPON PAINT HOLDINGS",
-    "isin": "JP3749400002",
-    "yahoo_symbol": "4612.T",
-    "weight_pct": 0.01575,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 61
-  },
-  {
-    "ticker": "7309",
-    "name": "SHIMANO INC",
-    "isin": "JP3358000002",
-    "yahoo_symbol": "7309.T",
-    "weight_pct": 0.0154,
-    "history_status": "available",
-    "momentum_method_used": "6m+12m",
-    "momentum_rank": 154
+    "momentum_rank": 265
   },
   {
     "ticker": "VAR",
     "name": "VAR ENERGI",
     "isin": "NO0011202772",
     "yahoo_symbol": "VAR.OL",
-    "weight_pct": 0.01529,
+    "weight_pct": 0.01552,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 273
+    "momentum_rank": 274
+  },
+  {
+    "ticker": "4612",
+    "name": "NIPPON PAINT HOLDINGS",
+    "isin": "JP3749400002",
+    "yahoo_symbol": "4612.T",
+    "weight_pct": 0.01545,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 89
+  },
+  {
+    "ticker": "7309",
+    "name": "SHIMANO INC",
+    "isin": "JP3358000002",
+    "yahoo_symbol": "7309.T",
+    "weight_pct": 0.01532,
+    "history_status": "available",
+    "momentum_method_used": "6m+12m",
+    "momentum_rank": 158
   },
   {
     "ticker": "EVO",
     "name": "EVOLUTION",
     "isin": "SE0012673267",
     "yahoo_symbol": "EVO.ST",
-    "weight_pct": 0.01431,
+    "weight_pct": 0.01432,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 123
+    "momentum_rank": 119
   },
   {
     "ticker": "9107",
     "name": "KAWASAKI KISEN LTD",
     "isin": "JP3223800008",
     "yahoo_symbol": "9107.T",
-    "weight_pct": 0.01336,
+    "weight_pct": 0.01347,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 171
+    "momentum_rank": 172
   },
   {
     "ticker": "HEN",
@@ -3437,67 +3437,67 @@
     "weight_pct": 0.01321,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 92
+    "momentum_rank": 84
   },
   {
     "ticker": "7550",
     "name": "ZENSHO HOLDINGS",
     "isin": "JP3429300001",
     "yahoo_symbol": "7550.T",
-    "weight_pct": 0.01292,
+    "weight_pct": 0.0128,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 36
+    "momentum_rank": 34
   },
   {
     "ticker": "DHER",
     "name": "DELIVERY HERO",
     "isin": "DE000A2E4K43",
     "yahoo_symbol": "DHER.DE",
-    "weight_pct": 0.01195,
+    "weight_pct": 0.0117,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 200
+    "momentum_rank": 212
   },
   {
     "ticker": "1997",
     "name": "WHARF REAL ESTATE INVESTMENT COMPA",
     "isin": "KYG9593A1040",
     "yahoo_symbol": "1997.HK",
-    "weight_pct": 0.01087,
+    "weight_pct": 0.01097,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 178
+    "momentum_rank": 138
   },
   {
     "ticker": "1038",
     "name": "CHEUNG KONG INFRASTRUCTURE HOLDING",
     "isin": "BMG2178K1009",
     "yahoo_symbol": "1038.HK",
-    "weight_pct": 0.00913,
+    "weight_pct": 0.00909,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 100
+    "momentum_rank": 88
   },
   {
     "ticker": "5019",
     "name": "IDEMITSU KOSAN LTD",
     "isin": "JP3142500002",
     "yahoo_symbol": "5019.T",
-    "weight_pct": 0.00823,
+    "weight_pct": 0.00826,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 335
+    "momentum_rank": 329
   },
   {
     "ticker": "SOF",
     "name": "SOFINA SA",
     "isin": "BE0003717312",
     "yahoo_symbol": "SOF.BR",
-    "weight_pct": 0.00817,
+    "weight_pct": 0.00814,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 185
+    "momentum_rank": 170
   },
   {
     "ticker": "2299955D",
@@ -3507,6 +3507,6 @@
     "weight_pct": 0.0,
     "history_status": "available",
     "momentum_method_used": "6m+12m",
-    "momentum_rank": 325
+    "momentum_rank": 340
   }
 ]
